@@ -1,93 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-11-28T18:47:22.654Z",
+  "adamscheftermirror.bsky.social": "2026-11-28T19:32:23.415Z",
   "rapsheet.bsky.social": "2026-11-28T19:01:40.765Z",
   "nflnewsreposterbot.bsky.social": "2026-11-25T21:41:32.820Z",
-  "insidenflnews.bsky.social": "2026-11-28T16:39:40.266Z",
+  "insidenflnews.bsky.social": "2026-11-28T19:22:43.534Z",
   "nflnewsposter.bsky.social": "2026-11-28T18:43:14.712Z",
   "rotoworld-fb.bsky.social": "2026-11-28T18:45:12.000Z",
   "rotowirenfl.bsky.social": "2026-11-28T18:34:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3mzqmqhynj52b|kylermurray|out|status",
-   "at": "2026-11-07T19:24:19.000Z",
-   "seen": "2026-11-07T19:38:42.361Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3mzqmqhynj52b",
-   "player": "Kyler Murray",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Kyler Murray: Out for Monday's game \n\n https://www.rotowire.com/football/player/kyler-murray-13613"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzqmqp7jnc2x|jauanjennings|out|status",
-   "at": "2026-11-07T19:24:26.898Z",
-   "seen": "2026-11-07T19:38:42.361Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzqmqp7jnc2x",
-   "player": "Jauan Jennings",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Jauan Jennings (calf) ruled out Week 9."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn5ka4hc2f|johnnynewton|active|return",
-   "at": "2026-11-07T19:31:37.877Z",
-   "seen": "2026-11-07T19:38:42.361Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn5ka4hc2f",
-   "player": "Johnny Newton",
-   "team": "WAS",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.95,
-   "text": "The Commanders are activating DL Johnny Newton, who practiced fully all week as he's recovering from a torn pectoral muscle, to the 53-man roster from IR. He was previously listed as questionable."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn6thfas2f|josephossai|out|status",
-   "at": "2026-11-07T19:32:21.112Z",
-   "seen": "2026-11-07T19:38:42.361Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn6thfas2f",
-   "player": "Joseph Ossai",
-   "team": "NYJ",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "The Jets have downgraded Joseph Ossai, Nahshon Wright and VJ Payne to out. All were previously questionable."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn6thfas2f|nahshonwright|out|status",
-   "at": "2026-11-07T19:32:21.112Z",
-   "seen": "2026-11-07T19:38:42.361Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn6thfas2f",
-   "player": "Nahshon Wright",
-   "team": "NYJ",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "The Jets have downgraded Joseph Ossai, Nahshon Wright and VJ Payne to out. All were previously questionable."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn6thfas2f|vjpayne|out|status",
-   "at": "2026-11-07T19:32:21.112Z",
-   "seen": "2026-11-07T19:38:42.361Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mzqn6thfas2f",
-   "player": "VJ Payne",
-   "team": "NYJ",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "The Jets have downgraded Joseph Ossai, Nahshon Wright and VJ Payne to out. All were previously questionable."
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3mzqnnlcr5d2t|kylermurray|out|status",
    "at": "2026-11-07T19:40:35.000Z",
@@ -17468,6 +17390,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "[Schefter] A second opinion on Bears TE Colston Loveland’s sprained MCL showed that he now is expected to avoid being placed on injured reserve, and the team is considering him week to week, per sourc"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fggkjgoc2e|colstonloveland|out|status",
+   "at": "2026-11-28T19:22:30.118Z",
+   "seen": "2026-11-28T19:36:31.532Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fggkjgoc2e",
+   "player": "Colston Loveland",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Schefter: Colston Loveland now expected to avoid being placed on IR and is considered week-to-week following second opinion on sprained MCL."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fgyag6rc2z|raheimsanders|active|status",
+   "at": "2026-11-28T19:32:23.415Z",
+   "seen": "2026-11-28T19:36:31.532Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fgyag6rc2z",
+   "player": "Raheim Sanders",
+   "team": "CLE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Browns activated RB Raheim Sanders from injured reserve and waived RB Jaleel McLaughlin.\n\nOriginal post"
   }
  ]
 }
