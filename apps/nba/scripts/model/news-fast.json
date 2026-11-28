@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-11-28T21:09:55.000Z",
+  "rotowirenba.bsky.social": "2026-11-28T22:10:15.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-27T14:55:11.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqtjztmcu2t|nicclaxton|questionable|status",
-   "at": "2026-11-07T21:25:59.000Z",
-   "seen": "2026-11-07T22:15:42.826Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqtjztmcu2t",
-   "player": "Nic Claxton",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Nic Claxton: Downgraded to questionable \n\n https://www.rotowire.com/basketball/player/nic-claxton-4827"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqw3kaeec2f|lukadoncic|questionable|status",
-   "at": "2026-11-07T22:11:34.000Z",
-   "seen": "2026-11-07T22:15:42.826Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqw3kaeec2f",
-   "player": "Luka Doncic",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Luka Doncic: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqzfpsjpx2x|joanberinger|questionable|status",
    "at": "2026-11-07T23:10:56.000Z",
@@ -6570,6 +6544,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Anthony Davis: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fo56un552r|bilalcoulibaly|none|starting",
+   "at": "2026-11-28T21:40:25.000Z",
+   "seen": "2026-11-28T22:15:52.481Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fo56un552r",
+   "player": "Bilal Coulibaly",
+   "team": "WAS",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Bilal Coulibaly: Starting Saturday \n\n https://www.rotowire.com/basketball/player/bilal-coulibaly-5945"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fpsji5iq2r|graysonallen|active|return",
+   "at": "2026-11-28T22:10:15.000Z",
+   "seen": "2026-11-28T22:15:52.481Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fpsji5iq2r",
+   "player": "Grayson Allen",
+   "team": "PHX",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Grayson Allen: Returning Saturday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
   }
  ]
 }
