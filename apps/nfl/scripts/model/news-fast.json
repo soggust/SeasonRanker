@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-11-28T04:12:17.220Z",
-  "rapsheet.bsky.social": "2026-11-27T22:22:47.352Z",
+  "adamscheftermirror.bsky.social": "2026-11-28T18:32:24.561Z",
+  "rapsheet.bsky.social": "2026-11-28T18:28:48.216Z",
   "nflnewsreposterbot.bsky.social": "2026-11-25T21:41:32.820Z",
   "insidenflnews.bsky.social": "2026-11-28T16:39:40.266Z",
-  "nflnewsposter.bsky.social": "2026-11-28T17:38:28.777Z",
+  "nflnewsposter.bsky.social": "2026-11-28T18:19:41.893Z",
   "rotoworld-fb.bsky.social": "2026-11-28T17:43:13.000Z",
-  "rotowirenfl.bsky.social": "2026-11-28T17:32:00.000Z"
+  "rotowirenfl.bsky.social": "2026-11-28T18:34:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzqj5blqbu2s|deshaunwatson|questionable|status",
-   "at": "2026-11-07T18:19:53.773Z",
-   "seen": "2026-11-07T18:39:23.242Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzqj5blqbu2s",
-   "player": "Deshaun Watson",
-   "team": "CLE",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Browns QB Deshaun Watson now has cleared concussion protocol and remains questionable for Sunday’s game at New Orleans.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzqk52aits2x|joshpalmer|out|status",
    "at": "2026-11-07T18:37:39.892Z",
@@ -17455,6 +17442,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jonathon Brooks (groin) questionable for Week 12"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fcs4rvt52p|colstonloveland|out|status",
+   "at": "2026-11-28T18:17:23.197Z",
+   "seen": "2026-11-28T18:35:07.406Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fcs4rvt52p",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "A second opinion on Bears TE Colston Loveland’s sprained MCL showed that he now is expected to avoid being placed on injured reserve, and the team is considering him week to week, per source.\n\nOrigina"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3fcuuwdtd2h|colstonloveland|questionable|status",
+   "at": "2026-11-28T18:18:55.000Z",
+   "seen": "2026-11-28T18:35:07.406Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3fcuuwdtd2h",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "Colston Loveland: Avoids IR for now \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3fcwauidc2x|colstonloveland|out|status",
+   "at": "2026-11-28T18:19:41.893Z",
+   "seen": "2026-11-28T18:35:07.406Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3fcwauidc2x",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Schefter] A second opinion on Bears TE Colston Loveland’s sprained MCL showed that he now is expected to avoid being placed on injured reserve, and the team is considering him week to week, per sourc"
   }
  ]
 }
