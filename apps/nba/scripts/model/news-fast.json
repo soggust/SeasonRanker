@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-11-28T22:10:15.000Z",
+  "rotowirenba.bsky.social": "2026-11-28T23:13:49.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-27T14:55:11.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqzfpsjpx2x|joanberinger|questionable|status",
-   "at": "2026-11-07T23:10:56.000Z",
-   "seen": "2026-11-08T00:18:20.653Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqzfpsjpx2x",
-   "player": "Joan Beringer",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Joan Beringer: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/joan-beringer-6576"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqzmj5deq2y|laurimarkkanen|questionable|status",
-   "at": "2026-11-07T23:14:44.000Z",
-   "seen": "2026-11-08T00:18:20.653Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzqzmj5deq2y",
-   "player": "Lauri Markkanen",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Lauri Markkanen: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/lauri-markkanen-4119"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzr2ocq5mj2n|anthonydavis|out|status",
    "at": "2026-11-07T23:33:38.000Z",
@@ -6570,6 +6544,58 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Grayson Allen: Returning Saturday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fstzfh6k2i|moussadiabate|questionable|status",
+   "at": "2026-11-28T23:04:46.000Z",
+   "seen": "2026-11-28T23:16:13.698Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fstzfh6k2i",
+   "player": "Moussa Diabate",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Moussa Diabate: Now questionable Saturday \n\n https://www.rotowire.com/basketball/player/moussa-diabate-5708"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ft23gbal2q|ryankalkbrenner|none|starting",
+   "at": "2026-11-28T23:08:10.000Z",
+   "seen": "2026-11-28T23:16:13.698Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ft23gbal2q",
+   "player": "Ryan Kalkbrenner",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Ryan Kalkbrenner: Starting in place of Diabate Saturday \n\n https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftcnhqq62d|zachedey|doubtful|status",
+   "at": "2026-11-28T23:12:57.000Z",
+   "seen": "2026-11-28T23:16:13.698Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftcnhqq62d",
+   "player": "Zach Edey",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Zach Edey: Doubtful to play Sunday \n\n https://www.rotowire.com/basketball/player/zach-edey-6263"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fte6vzsm2v|mitchellrobinson|questionable|status",
+   "at": "2026-11-28T23:13:49.000Z",
+   "seen": "2026-11-28T23:16:13.698Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fte6vzsm2v",
+   "player": "Mitchell Robinson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Mitchell Robinson: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
   }
  ]
 }
