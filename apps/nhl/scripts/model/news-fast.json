@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-11-26T15:03:47.542Z",
   "notfriedgehnic.bsky.social": "2026-11-27T23:36:27.619Z",
-  "dailyfaceoff.bsky.social": "2026-11-28T16:03:01.000Z",
+  "dailyfaceoff.bsky.social": "2026-11-28T17:50:14.000Z",
   "dfotoronto.bsky.social": "2026-11-28T17:15:35.000Z",
   "marklazerus.bsky.social": "2026-11-28T17:21:15.523Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzqhnbdtfh2g|tavares|active|return",
-   "at": "2026-11-07T17:53:02.000Z",
-   "seen": "2026-11-07T17:55:08.654Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzqhnbdtfh2g",
-   "player": "Tavares",
-   "team": "TOR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Leafs’ Tavares to return after nine-game absence"
-  },
   {
    "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3mzqhu5vng22l|bobyram|questionable|status",
    "at": "2026-11-07T17:56:54.257Z",
@@ -3153,6 +3140,32 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Maple Leafs place Chris Tanev on IR, activate Nick Blankenburg from IR"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3facerdpd2r|eliaspettersson|out|status",
+   "at": "2026-11-28T17:32:47.000Z",
+   "seen": "2026-11-28T17:53:52.931Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3facerdpd2r",
+   "player": "Elias Pettersson",
+   "team": "VAN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Canucks’ Elias Pettersson placed on IR"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fbblkmle2d|martinpospisil|active|return",
+   "at": "2026-11-28T17:50:14.000Z",
+   "seen": "2026-11-28T17:53:52.931Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fbblkmle2d",
+   "player": "Martin Pospisil",
+   "team": "CGY",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Flames’ Martin Pospisil to return to lineup Saturday against Rangers"
   }
  ]
 }

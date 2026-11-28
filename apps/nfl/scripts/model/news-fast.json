@@ -5,63 +5,11 @@
   "rapsheet.bsky.social": "2026-11-27T22:22:47.352Z",
   "nflnewsreposterbot.bsky.social": "2026-11-25T21:41:32.820Z",
   "insidenflnews.bsky.social": "2026-11-28T16:39:40.266Z",
-  "nflnewsposter.bsky.social": "2026-11-28T17:12:11.641Z",
-  "rotoworld-fb.bsky.social": "2026-11-28T16:58:22.000Z",
+  "nflnewsposter.bsky.social": "2026-11-28T17:38:28.777Z",
+  "rotoworld-fb.bsky.social": "2026-11-28T17:43:13.000Z",
   "rotowirenfl.bsky.social": "2026-11-28T17:32:00.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzqhadq2v22o|mylesgarrett|active|return",
-   "at": "2026-11-07T17:45:49.275Z",
-   "seen": "2026-11-07T17:55:08.654Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzqhadq2v22o",
-   "player": "Myles Garrett",
-   "team": null,
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Myles Garrett (knee) officially activated from IR."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3mzqherveeu2y|mylesgarrett|active|return",
-   "at": "2026-11-07T17:48:18.000Z",
-   "seen": "2026-11-07T17:55:08.654Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3mzqherveeu2y",
-   "player": "Myles Garrett",
-   "team": null,
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Myles Garrett: Activated from IR \n\n https://www.rotowire.com/football/player/myles-garrett-11914"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3mzqhm6fip22i|jordyntyson|active|status",
-   "at": "2026-11-07T17:52:26.337Z",
-   "seen": "2026-11-07T17:55:08.654Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3mzqhm6fip22i",
-   "player": "Jordyn Tyson",
-   "team": "NO",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "[Schultz] Saints rookie WR Jordyn Tyson plans to make his NFL debut Sunday vs the Browns.\n\nTyson, the No. 8 overall pick, has yet to play this season due to a hamstring, but “should be good to go” for"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3mzqhnbdkcd2y|mylesgarrett|active|return",
-   "at": "2026-11-07T17:53:02.000Z",
-   "seen": "2026-11-07T17:55:08.654Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3mzqhnbdkcd2y",
-   "player": "Myles Garrett",
-   "team": "LAR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.6,
-   "text": "Rams activate Myles Garrett from IR"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3mzqhpij6sk2i|deshaunwatson|questionable|status",
    "at": "2026-11-07T17:54:17.611Z",
@@ -17546,6 +17494,45 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Tetairoa McMillan: Will play Monday night \n\n https://www.rotowire.com/football/player/tetairoa-mcmillan-18547"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3fakjx2yk25|pukanacua|out|status",
+   "at": "2026-11-28T17:37:21.283Z",
+   "seen": "2026-11-28T17:53:52.931Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3fakjx2yk25",
+   "player": "Puka Nacua",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Pelissero] The Rams haven’t completely closed the door on Puka Nacua returning in the playoffs. But they aren’t expecting to get their star receiver back from surgery for a complete MCL tear that was"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3famxqbrt25|tetairoamcmillan|active|status",
+   "at": "2026-11-28T17:38:42.000Z",
+   "seen": "2026-11-28T17:53:52.931Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3famxqbrt25",
+   "player": "Tetairoa McMillan",
+   "team": "CAR",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Tetairoa McMillan (foot) off injury report vs. Bucs"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3fav22hoz2g|jonathonbrooks|questionable|status",
+   "at": "2026-11-28T17:43:13.000Z",
+   "seen": "2026-11-28T17:53:52.931Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3fav22hoz2g",
+   "player": "Jonathon Brooks",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jonathon Brooks (groin) questionable for Week 12"
   }
  ]
 }
