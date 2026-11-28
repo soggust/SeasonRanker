@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-11-28T19:37:26.000Z",
+  "rotowirenba.bsky.social": "2026-11-28T20:31:25.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-27T14:55:11.000Z"
  },
@@ -6544,6 +6544,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Tyler Herro: Won't play against OKC \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fjlnuhgm2i|anthonydavis|questionable|status",
+   "at": "2026-11-28T20:19:02.000Z",
+   "seen": "2026-11-28T20:39:23.441Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fjlnuhgm2i",
+   "player": "Anthony Davis",
+   "team": "DAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Anthony Davis: Battling illness, iffy for Saturday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fkbsj7wx2r|anthonyblack|out|status",
+   "at": "2026-11-28T20:31:25.000Z",
+   "seen": "2026-11-28T20:39:23.441Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fkbsj7wx2r",
+   "player": "Anthony Black",
+   "team": "ORL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Anthony Black: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/anthony-black-5910"
   }
  ]
 }
