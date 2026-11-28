@@ -4,49 +4,10 @@
   "johnston-bot.bsky.social": "2026-11-26T15:03:47.542Z",
   "notfriedgehnic.bsky.social": "2026-11-27T23:36:27.619Z",
   "dailyfaceoff.bsky.social": "2026-11-28T16:03:01.000Z",
-  "dfotoronto.bsky.social": "2026-11-28T16:56:52.000Z",
-  "marklazerus.bsky.social": "2026-11-28T04:28:02.838Z"
+  "dfotoronto.bsky.social": "2026-11-28T17:15:35.000Z",
+  "marklazerus.bsky.social": "2026-11-28T17:21:15.523Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzqfdrujmu2g|johntavares|active|return",
-   "at": "2026-11-07T17:11:57.000Z",
-   "seen": "2026-11-07T17:12:14.750Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzqfdrujmu2g",
-   "player": "John Tavares",
-   "team": "TOR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Leafs vs Canadiens Game 18 Preview: Tavares Returns, McKenna Off PP1, Bobrovsky Starts & Best Bets"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzqfdrujmu2g|mckenna|none|role",
-   "at": "2026-11-07T17:11:57.000Z",
-   "seen": "2026-11-07T17:12:14.750Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzqfdrujmu2g",
-   "player": "McKenna",
-   "team": "TOR",
-   "status": "none",
-   "kind": "role",
-   "confidence": 0.8,
-   "text": "Leafs vs Canadiens Game 18 Preview: Tavares Returns, McKenna Off PP1, Bobrovsky Starts & Best Bets"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzqfdt3tli25|antonlundell|questionable|status",
-   "at": "2026-11-07T17:11:58.000Z",
-   "seen": "2026-11-07T17:12:14.750Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzqfdt3tli25",
-   "player": "Anton Lundell",
-   "team": "FLA",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Panthers’ Anton Lundell day-to-day with undisclosed injury"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzqhnbdtfh2g|tavares|active|return",
    "at": "2026-11-07T17:53:02.000Z",
