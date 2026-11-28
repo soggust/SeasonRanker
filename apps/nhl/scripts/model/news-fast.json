@@ -4,7 +4,7 @@
   "johnston-bot.bsky.social": "2026-11-26T15:03:47.542Z",
   "notfriedgehnic.bsky.social": "2026-11-27T23:36:27.619Z",
   "dailyfaceoff.bsky.social": "2026-11-28T16:03:01.000Z",
-  "dfotoronto.bsky.social": "2026-11-28T15:05:29.848Z",
+  "dfotoronto.bsky.social": "2026-11-28T16:25:15.864Z",
   "marklazerus.bsky.social": "2026-11-28T04:28:02.838Z"
  },
  "claims": [
@@ -3166,6 +3166,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Sabres’ Noah Ostlund out ‘at least a month’ with injury"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3f4jmvyss25|christanev|out|status",
+   "at": "2026-11-28T16:25:15.864Z",
+   "seen": "2026-11-28T16:27:14.840Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3f4jmvyss25",
+   "player": "Chris Tanev",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "The Leafs have placed Chris Tanev on IR and activated Nick Blankeburg off IR"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3f4jmvyss25|nickblankeburg|active|status",
+   "at": "2026-11-28T16:25:15.864Z",
+   "seen": "2026-11-28T16:27:14.840Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3f4jmvyss25",
+   "player": "Nick Blankeburg",
+   "team": "TOR",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "The Leafs have placed Chris Tanev on IR and activated Nick Blankeburg off IR"
   }
  ]
 }
