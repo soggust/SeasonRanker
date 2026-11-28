@@ -4,10 +4,10 @@
   "adamscheftermirror.bsky.social": "2026-11-28T04:12:17.220Z",
   "rapsheet.bsky.social": "2026-11-27T22:22:47.352Z",
   "nflnewsreposterbot.bsky.social": "2026-11-25T21:41:32.820Z",
-  "insidenflnews.bsky.social": "2026-11-28T15:21:57.863Z",
+  "insidenflnews.bsky.social": "2026-11-28T16:39:40.266Z",
   "nflnewsposter.bsky.social": "2026-11-28T02:19:20.277Z",
   "rotoworld-fb.bsky.social": "2026-11-28T14:35:42.000Z",
-  "rotowirenfl.bsky.social": "2026-11-28T00:54:12.000Z"
+  "rotowirenfl.bsky.social": "2026-11-28T16:48:18.000Z"
  },
  "claims": [
   {
@@ -17481,6 +17481,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Fowler] Rams offensive guard Bill Murray tore his Achilles tendon Wednesday vs. Green Bay, per sources. Murray started the game at left guard and acquitted himself well. \n\nLos Angeles down another of"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3f5bkvzlc2l|davisallen|out|status",
+   "at": "2026-11-28T16:38:39.080Z",
+   "seen": "2026-11-28T16:49:13.211Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3f5bkvzlc2l",
+   "player": "Davis Allen",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Rams TE Davis Allen (ankle) will be placed on IR and miss at least 4 games."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3f5dfb7lc2l|davanteadams|out|status",
+   "at": "2026-11-28T16:39:40.266Z",
+   "seen": "2026-11-28T16:49:13.211Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3f5dfb7lc2l",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Rams WR Davante Adams (hamstring) will not have his 21-day practice window opened this week."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3f5eq5h6t2j|davanteadams|out|status",
+   "at": "2026-11-28T16:40:25.000Z",
+   "seen": "2026-11-28T16:49:13.211Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3f5eq5h6t2j",
+   "player": "Davante Adams",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Davante Adams: Won't return for Week 13 \n\n https://www.rotowire.com/football/player/davante-adams-9455"
   }
  ]
 }
