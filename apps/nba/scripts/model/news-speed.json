@@ -1,98 +1,6 @@
 {
  "sport": "nba",
  "entries": {
-  "401910011|cjmccollum|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "CJ McCollum",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T21:27:02.601Z",
-    "own": "2026-11-17T21:08:25.000Z",
-    "why": "@rotowirenba.bsky.social: CJ McCollum: Out four weeks with calf strain \n\n https:"
-   }
-  },
-  "401910011|tyjerome|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Ty Jerome",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T22:19:16.935Z",
-    "own": "2026-11-17T22:07:54.000Z",
-    "why": "@rotowirenba.bsky.social: Ty Jerome: Won't play Wednesday \n\n https://www.rotowir"
-   }
-  },
-  "401910011|kawhileonard|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Kawhi Leonard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T23:15:23.569Z",
-    "own": "2026-11-17T22:25:16.000Z",
-    "why": "@rotowirenba.bsky.social: Kawhi Leonard: To miss at least one more week \n\n https"
-   }
-  },
-  "401910011|kingstonflemings|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Kingston Flemings",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T23:15:23.569Z",
-    "own": "2026-11-17T23:06:12.000Z",
-    "why": "@rotowirenba.bsky.social: Kingston Flemings: Won't play Wednesday \n\n https://www"
-   }
-  },
-  "401910011|patrickwilliams|q": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "4",
-   "name": "Patrick Williams",
-   "status": "q",
-   "athlete": "4431687",
-   "espn": {
-    "seen": "2026-11-18T00:04:36.298Z",
-    "own": "2026-11-17T21:04:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-18T20:13:25.236Z",
-    "own": "2026-11-17T21:45:45.567Z"
-   }
-  },
-  "401910011|tobeawaka|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "4",
-   "name": "Tobe Awaka",
-   "status": "out",
-   "athlete": "5105555",
-   "espn": {
-    "seen": "2026-11-18T00:04:36.298Z",
-    "own": "2026-11-17T20:53:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-18T20:13:25.236Z",
-    "own": "2026-11-17T21:00:44.582Z"
-   }
-  },
-  "401910011|calebwilson|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "4",
-   "name": "Caleb Wilson",
-   "status": "out",
-   "athlete": "5095151",
-   "espn": {
-    "seen": "2026-11-18T00:04:36.298Z",
-    "own": "2026-11-12T21:35:00.000Z"
-   }
-  },
   "401910015|julianstrawther|out": {
    "game": "401910015",
    "start": "2026-11-19T02:30Z",
@@ -163,42 +71,6 @@
     "seen": "2026-11-17T22:19:16.935Z",
     "own": "2026-11-17T22:08:25.000Z",
     "why": "@rotowirenba.bsky.social: Jaylen Brown: Out with hamstring strain \n\n https://www"
-   }
-  },
-  "401910011|deniavdija|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Deni Avdija",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T00:48:54.467Z",
-    "own": "2026-11-18T00:28:32.000Z",
-    "why": "@rotowirenba.bsky.social: Deni Avdija: Ruled out Tuesday \n\n https://www.rotowire"
-   }
-  },
-  "401910011|preciousachiuwa|q": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Precious Achiuwa",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T00:48:54.467Z",
-    "own": "2026-11-18T00:29:37.000Z",
-    "why": "@rotowirenba.bsky.social: Precious Achiuwa: Questionable for Wednesday \n\n https:"
-   }
-  },
-  "401910011|deandrehunter|q": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "De'Andre Hunter",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T00:48:54.467Z",
-    "own": "2026-11-18T00:33:08.000Z",
-    "why": "@rotowirenba.bsky.social: De'Andre Hunter: Questionable for Wednesday \n\n https:/"
    }
   },
   "401910015|deniavdija|out": {
@@ -889,18 +761,6 @@
     "why": "@rotowirenba.bsky.social: Jonathan Kuminga: Sitting out Tuesday \n\n https://www.r"
    }
   },
-  "401910011|graysonallen|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Grayson Allen",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T02:49:20.546Z",
-    "own": "2026-11-18T02:19:03.000Z",
-    "why": "@rotowirenba.bsky.social: Grayson Allen: Late scratch Tuesday \n\n https://www.rot"
-   }
-  },
   "401910014|graysonallen|out": {
    "game": "401910014",
    "start": "2026-11-19T01:00Z",
@@ -947,195 +807,6 @@
     "seen": "2026-11-18T02:49:20.546Z",
     "own": "2026-11-18T02:19:03.000Z",
     "why": "@rotowirenba.bsky.social: Grayson Allen: Late scratch Tuesday \n\n https://www.rot"
-   }
-  },
-  "401910012|kawhileonard|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Kawhi Leonard",
-   "status": "out",
-   "athlete": "6450",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-11-17T22:25:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-17T23:15:23.569Z",
-    "own": "2026-11-17T22:25:16.000Z",
-    "why": "@rotowirenba.bsky.social: Kawhi Leonard: To miss at least one more week \n\n https"
-   },
-   "sleeper": {
-    "seen": "2026-11-18T20:13:25.236Z",
-    "own": "2026-11-18T00:15:46.356Z"
-   }
-  },
-  "401910012|natebittle|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Nate Bittle",
-   "status": "out",
-   "athlete": "4432586",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-11-14T21:59:00.000Z"
-   }
-  },
-  "401910012|kevinmccullar|q": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Kevin McCullar Jr.",
-   "status": "q",
-   "athlete": "4411057",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-11-13T15:37:00.000Z"
-   }
-  },
-  "401910012|cjmccollum|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "CJ McCollum",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T21:27:02.601Z",
-    "own": "2026-11-17T21:08:25.000Z",
-    "why": "@rotowirenba.bsky.social: CJ McCollum: Out four weeks with calf strain \n\n https:"
-   }
-  },
-  "401910012|tyjerome|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Ty Jerome",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T22:19:16.935Z",
-    "own": "2026-11-17T22:07:54.000Z",
-    "why": "@rotowirenba.bsky.social: Ty Jerome: Won't play Wednesday \n\n https://www.rotowir"
-   }
-  },
-  "401910012|kingstonflemings|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Kingston Flemings",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-17T23:15:23.569Z",
-    "own": "2026-11-17T23:06:12.000Z",
-    "why": "@rotowirenba.bsky.social: Kingston Flemings: Won't play Wednesday \n\n https://www"
-   }
-  },
-  "401910012|deniavdija|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Deni Avdija",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T00:48:54.467Z",
-    "own": "2026-11-18T00:28:32.000Z",
-    "why": "@rotowirenba.bsky.social: Deni Avdija: Ruled out Tuesday \n\n https://www.rotowire"
-   }
-  },
-  "401910012|preciousachiuwa|q": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Precious Achiuwa",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T00:48:54.467Z",
-    "own": "2026-11-18T00:29:37.000Z",
-    "why": "@rotowirenba.bsky.social: Precious Achiuwa: Questionable for Wednesday \n\n https:"
-   }
-  },
-  "401910012|deandrehunter|q": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "De'Andre Hunter",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T00:48:54.467Z",
-    "own": "2026-11-18T00:33:08.000Z",
-    "why": "@rotowirenba.bsky.social: De'Andre Hunter: Questionable for Wednesday \n\n https:/"
-   }
-  },
-  "401910012|graysonallen|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Grayson Allen",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T02:49:20.546Z",
-    "own": "2026-11-18T02:19:03.000Z",
-    "why": "@rotowirenba.bsky.social: Grayson Allen: Late scratch Tuesday \n\n https://www.rot"
-   }
-  },
-  "401910012|felixokpara|q": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "27",
-   "name": "Felix Okpara",
-   "status": "q",
-   "athlete": "5105841",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-11-17T16:38:00.000Z"
-   }
-  },
-  "401910012|tristanvukcevic|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "27",
-   "name": "Tristan Vukcevic",
-   "status": "out",
-   "athlete": "4997537",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-11-16T18:14:00.000Z"
-   }
-  },
-  "401910012|reecebeekman|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "27",
-   "name": "Reece Beekman",
-   "status": "out",
-   "athlete": "4432187",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-11-02T18:22:00.000Z"
-   }
-  },
-  "401910012|justinchampagnie|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "27",
-   "name": "Justin Champagnie",
-   "status": "out",
-   "athlete": "4432907",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-10-28T18:38:00.000Z"
-   }
-  },
-  "401910012|jamirwatkins|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "27",
-   "name": "Jamir Watkins",
-   "status": "out",
-   "athlete": "4606840",
-   "espn": {
-    "seen": "2026-11-18T03:49:42.115Z",
-    "own": "2026-07-30T20:11:00.000Z"
    }
   },
   "401910013|bennedictmathurin|out": {
@@ -1649,79 +1320,6 @@
     "own": "2026-11-18T15:05:00.000Z"
    }
   },
-  "401910012|rjbarrett|q": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "RJ Barrett",
-   "status": "q",
-   "athlete": "4395625",
-   "espn": {
-    "seen": "2026-11-18T18:14:20.732Z",
-    "own": "2026-11-18T17:49:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-18T18:16:10.663Z",
-    "own": "2026-11-18T17:49:12.000Z",
-    "why": "@rotowirenba.bsky.social: RJ Barrett: Questionable to face Washington \n\n https:/"
-   },
-   "sleeper": {
-    "seen": "2026-11-18T20:13:25.236Z",
-    "own": "2026-11-18T19:35:52.478Z"
-   }
-  },
-  "401910012|scottiebarnes|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Scottie Barnes",
-   "status": "out",
-   "athlete": "4433134",
-   "espn": {
-    "seen": "2026-11-18T18:14:20.732Z",
-    "own": "2026-11-18T17:46:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-18T20:13:25.236Z",
-    "own": "2026-11-18T19:35:52.467Z"
-   }
-  },
-  "401910011|rjbarrett|q": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "RJ Barrett",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T18:16:10.663Z",
-    "own": "2026-11-18T17:49:12.000Z",
-    "why": "@rotowirenba.bsky.social: RJ Barrett: Questionable to face Washington \n\n https:/"
-   }
-  },
-  "401910011|ryanrollins|out": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Ryan Rollins",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T18:16:10.663Z",
-    "own": "2026-11-18T18:10:16.000Z",
-    "why": "@rotowirenba.bsky.social: Ryan Rollins: Ruled out Wednesday \n\n https://www.rotow"
-   }
-  },
-  "401910012|ryanrollins|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Ryan Rollins",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T18:16:10.663Z",
-    "own": "2026-11-18T18:10:16.000Z",
-    "why": "@rotowirenba.bsky.social: Ryan Rollins: Ruled out Wednesday \n\n https://www.rotow"
-   }
-  },
   "401910013|rjbarrett|q": {
    "game": "401910013",
    "start": "2026-11-19T01:00Z",
@@ -1902,59 +1500,6 @@
    "sleeper": {
     "seen": "2026-11-18T20:13:25.236Z",
     "own": "2026-11-17T23:45:46.191Z"
-   }
-  },
-  "401910012|rjbarrett|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "RJ Barrett",
-   "status": "out",
-   "athlete": "4395625",
-   "espn": {
-    "seen": "2026-11-18T23:06:40.651Z",
-    "own": "2026-11-18T22:55:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-18T23:17:52.439Z",
-    "own": "2026-11-18T22:55:50.000Z",
-    "why": "@rotowirenba.bsky.social: RJ Barrett: Won't play Wednesday \n\n https://www.rotowi"
-   }
-  },
-  "401910011|deniavdija|q": {
-   "game": "401910011",
-   "start": "2026-11-19T00:30Z",
-   "team": "17",
-   "name": "Deni Avdija",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T23:17:52.439Z",
-    "own": "2026-11-18T22:54:45.000Z",
-    "why": "@rotowirenba.bsky.social: Deni Avdija: Questionable versus Bucks \n\n https://www."
-   }
-  },
-  "401910012|deniavdija|q": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Deni Avdija",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-18T23:17:52.439Z",
-    "own": "2026-11-18T22:54:45.000Z",
-    "why": "@rotowirenba.bsky.social: Deni Avdija: Questionable versus Bucks \n\n https://www."
-   }
-  },
-  "401910012|brandoningram|out": {
-   "game": "401910012",
-   "start": "2026-11-19T00:30Z",
-   "team": "28",
-   "name": "Brandon Ingram",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-18T23:17:52.439Z",
-    "own": "2026-11-18T23:11:39.000Z",
-    "why": "@rotowirenba.bsky.social: Brandon Ingram: Ruled out for Thursday \n\n https://www."
    }
   },
   "401910013|deniavdija|q": {
@@ -16244,6 +15789,11 @@
    "espn": {
     "seen": "2026-11-29T00:00:37.861Z",
     "own": "2026-11-28T23:21:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
    }
   },
   "401910048|moussadiabate|q": {
@@ -16520,6 +16070,11 @@
    "espn": {
     "seen": "2026-11-29T00:00:37.861Z",
     "own": "2026-11-28T23:17:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
    }
   },
   "401910052|moussadiabate|q": {
@@ -16808,6 +16363,174 @@
     "seen": "2026-11-28T23:16:13.698Z",
     "own": "2026-11-28T23:13:49.000Z",
     "why": "@rotowirenba.bsky.social: Mitchell Robinson: Questionable for Sunday \n\n https://"
+   }
+  },
+  "401910048|keldonjohnson|q": {
+   "game": "401910048",
+   "start": "2026-11-29T01:00Z",
+   "team": "4",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910049|keldonjohnson|q": {
+   "game": "401910049",
+   "start": "2026-11-29T01:00Z",
+   "team": "15",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910049|joshgiddey|out": {
+   "game": "401910049",
+   "start": "2026-11-29T01:00Z",
+   "team": "15",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
+   }
+  },
+  "401910050|keldonjohnson|q": {
+   "game": "401910050",
+   "start": "2026-11-29T01:30Z",
+   "team": "10",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910050|joshgiddey|out": {
+   "game": "401910050",
+   "start": "2026-11-29T01:30Z",
+   "team": "10",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
+   }
+  },
+  "401910054|keldonjohnson|q": {
+   "game": "401910054",
+   "start": "2026-11-29T20:30Z",
+   "team": "5",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910054|joshgiddey|out": {
+   "game": "401910054",
+   "start": "2026-11-29T20:30Z",
+   "team": "5",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
+   }
+  },
+  "401910051|keldonjohnson|q": {
+   "game": "401910051",
+   "start": "2026-11-29T21:00Z",
+   "team": "29",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910051|joshgiddey|out": {
+   "game": "401910051",
+   "start": "2026-11-29T21:00Z",
+   "team": "29",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
+   }
+  },
+  "401910052|joshgiddey|out": {
+   "game": "401910052",
+   "start": "2026-11-29T21:00Z",
+   "team": "24",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
+   }
+  },
+  "401910056|keldonjohnson|q": {
+   "game": "401910056",
+   "start": "2026-11-29T23:00Z",
+   "team": "18",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910056|joshgiddey|out": {
+   "game": "401910056",
+   "start": "2026-11-29T23:00Z",
+   "team": "18",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
+   }
+  },
+  "401910057|keldonjohnson|q": {
+   "game": "401910057",
+   "start": "2026-11-29T23:00Z",
+   "team": "28",
+   "name": "Keldon Johnson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:17:49.000Z",
+    "why": "@rotowirenba.bsky.social: Keldon Johnson: Questionable for Sunday \n\n https://www"
+   }
+  },
+  "401910057|joshgiddey|out": {
+   "game": "401910057",
+   "start": "2026-11-29T23:00Z",
+   "team": "28",
+   "name": "Josh Giddey",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-11-29T00:12:40.079Z",
+    "own": "2026-11-28T23:21:22.000Z",
+    "why": "@rotowirenba.bsky.social: Josh Giddey: Ruled out Saturday \n\n https://www.rotowir"
    }
   }
  }
