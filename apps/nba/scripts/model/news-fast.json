@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-11-28T23:13:49.000Z",
+  "rotowirenba.bsky.social": "2026-11-28T23:25:49.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-27T14:55:11.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzr2ocq5mj2n|anthonydavis|out|status",
-   "at": "2026-11-07T23:33:38.000Z",
-   "seen": "2026-11-08T00:18:20.653Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzr2ocq5mj2n",
-   "player": "Anthony Davis",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Anthony Davis: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzr4malhmg2g|dannywolf|none|starting",
-   "at": "2026-11-08T00:08:17.000Z",
-   "seen": "2026-11-08T00:18:20.653Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzr4malhmg2g",
-   "player": "Danny Wolf",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Danny Wolf: Starting Saturday \n\n https://www.rotowire.com/basketball/player/danny-wolf-6560"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzr5wfisnt2n|meleekthomas|none|starting",
    "at": "2026-11-08T00:31:51.000Z",
@@ -6596,6 +6570,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Mitchell Robinson: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftlecfnj2o|keldonjohnson|questionable|status",
+   "at": "2026-11-28T23:17:49.000Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftlecfnj2o",
+   "player": "Keldon Johnson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Keldon Johnson: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/keldon-johnson-4782"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftrpfsxw2r|joshgiddey|out|status",
+   "at": "2026-11-28T23:21:22.000Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftrpfsxw2r",
+   "player": "Josh Giddey",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Josh Giddey: Ruled out Saturday \n\n https://www.rotowire.com/basketball/player/josh-giddey-5366"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftznfdvv2v|jalensmith|active|return",
+   "at": "2026-11-28T23:25:49.000Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftznfdvv2v",
+   "player": "Jalen Smith",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Jalen Smith: Returning Saturday \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
   }
  ]
 }

@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-11-26T15:03:47.542Z",
-  "notfriedgehnic.bsky.social": "2026-11-28T19:06:52.486Z",
-  "dailyfaceoff.bsky.social": "2026-11-28T22:42:08.000Z",
-  "dfotoronto.bsky.social": "2026-11-28T21:00:25.933Z",
+  "notfriedgehnic.bsky.social": "2026-11-29T00:11:42.934Z",
+  "dailyfaceoff.bsky.social": "2026-11-28T23:58:21.000Z",
+  "dfotoronto.bsky.social": "2026-11-28T23:35:57.000Z",
   "marklazerus.bsky.social": "2026-11-28T22:31:42.835Z"
  },
  "claims": [
@@ -3179,6 +3179,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Panthers’ Garnet Hathaway out 1-3 weeks with injury."
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3fvojsxwq25|rakell|out|status",
+   "at": "2026-11-28T23:55:23.789Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3fvojsxwq25",
+   "player": "Rakell",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Saturday Night Hockey begins now on /Sportsnet…streaming on Sportsnet+\n\nOTA/COLA\nWIG/NESY\nHellebuyck starting\nCLAY/NAGS\nTOTO/PUGH\nRakell out due to injury\n\nFollowed by\nEON/SALE\n\nEnjoy!"
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3fvojsxwq25|hellebuyck|none|starting",
+   "at": "2026-11-28T23:55:23.789Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3fvojsxwq25",
+   "player": "Hellebuyck",
+   "team": "WPG",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.75,
+   "text": "Saturday Night Hockey begins now on /Sportsnet…streaming on Sportsnet+\n\nOTA/COLA\nWIG/NESY\nHellebuyck starting\nCLAY/NAGS\nTOTO/PUGH\nRakell out due to injury\n\nFollowed by\nEON/SALE\n\nEnjoy!"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fvttru562r|matveimichkov|out|status",
+   "at": "2026-11-28T23:58:21.000Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fvttru562r",
+   "player": "Matvei Michkov",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Flyers forward Matvei Michkov (illness) is unavailable for tonight’s matchup with the Islanders."
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3fwlpkbus2q|matveimichkov|out|status",
+   "at": "2026-11-29T00:11:42.934Z",
+   "seen": "2026-11-29T00:12:40.079Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3fwlpkbus2q",
+   "player": "Matvei Michkov",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Flyers GM Daniel Briere just met with media and said Matvei Michkov is out tonight due to illness"
   }
  ]
 }

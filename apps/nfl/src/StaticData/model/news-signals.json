@@ -3,6 +3,61 @@
  "days": 2,
  "signals": [
   {
+   "team": "4",
+   "abbr": "CIN",
+   "athlete": "4368003",
+   "player": "Andrei Iosivas",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
+   "at": "2026-11-28T23:44:00.000Z"
+  },
+  {
+   "team": "14",
+   "abbr": "LAR",
+   "athlete": "4426553",
+   "player": "Davis Allen",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.3,
+   "headline": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
+   "at": "2026-11-28T19:36:49.000Z"
+  },
+  {
+   "team": "4",
+   "abbr": "CIN",
+   "athlete": "4685562",
+   "player": "Shemar Stewart",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Why Bengals' 2025 first-rounder Stewart can't crack lineup",
+   "at": "2026-11-28T15:11:48.000Z"
+  },
+  {
+   "team": "13",
+   "abbr": "LV",
+   "athlete": "4837248",
+   "player": "Fernando Mendoza",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "How has Fernando Mendoza played in his first two starts?",
+   "at": "2026-11-28T11:00:10.000Z"
+  },
+  {
+   "team": "26",
+   "abbr": "SEA",
+   "athlete": "3912547",
+   "player": "Sam Darnold",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Sam Darnold 'ready to roll' vs. 49ers as Seahawks fight to stay in NFC West race",
+   "at": "2026-11-28T05:08:22.000Z"
+  },
+  {
    "team": "25",
    "abbr": "SF",
    "athlete": "4241464",
@@ -102,5 +157,5 @@
    "at": "2026-11-27T05:17:22.000Z"
   }
  ],
- "at": "2026-11-28T23:16:13.698Z"
+ "at": "2026-11-29T00:12:40.079Z"
 }
