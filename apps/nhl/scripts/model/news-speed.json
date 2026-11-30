@@ -1,70 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892750|jonathanhuberdeau|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "3",
-   "name": "Jonathan Huberdeau",
-   "status": "out",
-   "athlete": "2562606",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-17T17:10:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-19T20:14:12.716Z",
-    "own": "2026-11-19T04:05:37.477Z"
-   }
-  },
-  "401892750|kevinbahl|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "3",
-   "name": "Kevin Bahl",
-   "status": "out",
-   "athlete": "4378686",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-08T16:17:00.000Z"
-   }
-  },
-  "401892750|connorzary|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "3",
-   "name": "Connor Zary",
-   "status": "out",
-   "athlete": "4697407",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-10-30T16:44:00.000Z"
-   }
-  },
-  "401892750|filipgustavsson|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "30",
-   "name": "Filip Gustavsson",
-   "status": "out",
-   "athlete": "4272674",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-18T04:51:00.000Z"
-   }
-  },
-  "401892750|ollimaatta|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "30",
-   "name": "Olli Maatta",
-   "status": "out",
-   "athlete": "2976850",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-16T21:33:00.000Z"
-   }
-  },
   "401892751|scottwedgewood|q": {
    "game": "401892751",
    "start": "2026-11-20T02:00Z",
@@ -261,42 +197,6 @@
     "own": "2026-09-28T17:58:00.000Z"
    }
   },
-  "401892748|connorbedard|q": {
-   "game": "401892748",
-   "start": "2026-11-20T01:00Z",
-   "team": "4",
-   "name": "Connor Bedard",
-   "status": "q",
-   "athlete": "5149125",
-   "espn": {
-    "seen": "2026-11-18T17:14:49.177Z",
-    "own": "2026-11-18T16:42:00.000Z"
-   }
-  },
-  "401892748|bowenbyram|out": {
-   "game": "401892748",
-   "start": "2026-11-20T01:00Z",
-   "team": "4",
-   "name": "Bowen Byram",
-   "status": "out",
-   "athlete": "4565225",
-   "espn": {
-    "seen": "2026-11-18T17:14:49.177Z",
-    "own": "2026-11-17T15:51:00.000Z"
-   }
-  },
-  "401892748|seanmonahan|out": {
-   "game": "401892748",
-   "start": "2026-11-20T01:00Z",
-   "team": "29",
-   "name": "Sean Monahan",
-   "status": "out",
-   "athlete": "3041996",
-   "espn": {
-    "seen": "2026-11-18T17:14:49.177Z",
-    "own": "2026-11-16T17:42:00.000Z"
-   }
-  },
   "401892753|noahhanifin|out": {
    "game": "401892753",
    "start": "2026-11-20T03:00Z",
@@ -381,27 +281,6 @@
     "own": "2026-11-18T20:37:00.000Z"
    }
   },
-  "401892748|connorbedard|out": {
-   "game": "401892748",
-   "start": "2026-11-20T01:00Z",
-   "team": "4",
-   "name": "Connor Bedard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-19T00:11:37.472Z",
-    "own": "2026-11-19T00:01:46.239Z",
-    "why": "@marklazerus.bsky.social: The Blackhawks always knew there was a risk of Connor "
-   },
-   "athlete": "5149125",
-   "espn": {
-    "seen": "2026-11-19T16:55:35.859Z",
-    "own": "2026-11-19T16:45:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-19T20:14:12.716Z",
-    "own": "2026-11-19T16:45:39.050Z"
-   }
-  },
   "401892751|gavinbrindley|q": {
    "game": "401892751",
    "start": "2026-11-20T02:00Z",
@@ -416,46 +295,6 @@
    "sleeper": {
     "seen": "2026-11-19T20:14:12.716Z",
     "own": "2026-11-19T04:45:37.512Z"
-   }
-  },
-  "401892750|yakovtrenin|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "30",
-   "name": "Yakov Trenin",
-   "status": "out",
-   "athlete": "3904188",
-   "espn": {
-    "seen": "2026-11-19T17:55:39.738Z",
-    "own": "2026-11-19T17:45:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-19T20:14:12.716Z",
-    "own": "2026-11-19T17:50:39.105Z"
-   }
-  },
-  "401892748|mariephilippoulin|out": {
-   "game": "401892748",
-   "start": "2026-11-20T01:00Z",
-   "team": "4",
-   "name": "Marie-Philip Poulin",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-19T20:16:04.215Z",
-    "own": "2026-11-19T18:43:26.000Z",
-    "why": "@dailyfaceoff.bsky.social: Victoire’s Marie-Philip Poulin out until spring for h"
-   }
-  },
-  "401892750|mariephilippoulin|out": {
-   "game": "401892750",
-   "start": "2026-11-20T01:00Z",
-   "team": "3",
-   "name": "Marie-Philip Poulin",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-19T20:16:04.215Z",
-    "own": "2026-11-19T18:43:26.000Z",
-    "why": "@dailyfaceoff.bsky.social: Victoire’s Marie-Philip Poulin out until spring for h"
    }
   },
   "401892751|mariephilippoulin|out": {
