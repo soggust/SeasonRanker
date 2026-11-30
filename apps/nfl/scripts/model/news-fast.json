@@ -1,67 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-11-29T12:42:26.807Z",
+  "adamscheftermirror.bsky.social": "2026-11-29T15:17:24.793Z",
   "rapsheet.bsky.social": "2026-11-29T15:52:39.397Z",
   "nflnewsreposterbot.bsky.social": "2026-11-25T21:41:32.820Z",
   "insidenflnews.bsky.social": "2026-11-29T18:06:19.129Z",
   "nflnewsposter.bsky.social": "2026-11-29T22:37:05.669Z",
   "rotoworld-fb.bsky.social": "2026-11-29T22:34:34.000Z",
-  "rotowirenfl.bsky.social": "2026-11-29T23:43:04.000Z"
+  "rotowirenfl.bsky.social": "2026-11-30T00:45:56.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzvnprblfy24|patrickmahomes|questionable|status",
-   "at": "2026-11-09T19:25:07.858Z",
-   "seen": "2026-11-09T20:03:48.288Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzvnprblfy24",
-   "player": "Patrick Mahomes",
-   "team": "KC",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Chiefs HC Andy Reid said Monday that quarterback Patrick Mahomes is considered day-to-day with his right elbow injury, an injury he sustained in Sunday’s win over the New York Jets. Via @ByNateTaylor:"
-  },
-  {
-   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3mzvpuz5als25|joshjacobs|out|status",
-   "at": "2026-11-09T20:03:51.444Z",
-   "seen": "2026-11-09T21:15:24.760Z",
-   "handle": "nflnewsreposterbot.bsky.social",
-   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3mzvpuz5als25",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Matt Zenitz: #Packers standout running back Josh Jacobs is set to undergo surgery on his injured finger this week and is expected to miss a maximum of three weeks, sources tell @CBSSports"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3mzvpzuzmjkk3|joshjacobs|out|status",
-   "at": "2026-11-09T20:06:34.902Z",
-   "seen": "2026-11-09T21:15:24.760Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3mzvpzuzmjkk3",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "[Zenitz] Packers standout running back Josh Jacobs is set to undergo surgery on his injured finger this week and is expected to miss a maximum of three weeks. twitter.com/mzenitz/stat..."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzvqgh7fjs2q|joshjacobs|out|status",
-   "at": "2026-11-09T20:13:36.618Z",
-   "seen": "2026-11-09T21:15:24.760Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzvqgh7fjs2q",
-   "player": "Josh Jacobs",
-   "team": "GB",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Josh Jacobs expected to miss a maximum of 3 weeks after undergoing finger surgery, per Matt Zenitz."
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3mzvqno6s3c2f|joshjacobs|out|status",
    "at": "2026-11-09T20:17:38.000Z",
