@@ -1,112 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892744|brandonhagel|q": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "20",
-   "name": "Brandon Hagel",
-   "status": "q",
-   "athlete": "4065019",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-11-18T14:37:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-18T19:14:34.869Z",
-    "own": "2026-11-18T19:08:58.000Z",
-    "why": "@dailyfaceoff.bsky.social: Lightning’s Brandon Hagel, Zemgus Girgensons day-to-d"
-   }
-  },
-  "401892744|zemgusgirgensons|q": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "20",
-   "name": "Zemgus Girgensons",
-   "status": "q",
-   "athlete": "2968829",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-11-18T02:22:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-18T19:14:34.869Z",
-    "own": "2026-11-18T19:08:58.000Z",
-    "why": "@dailyfaceoff.bsky.social: Lightning’s Brandon Hagel, Zemgus Girgensons day-to-d"
-   }
-  },
-  "401892744|conorgeekie|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "20",
-   "name": "Conor Geekie",
-   "status": "out",
-   "athlete": "5080155",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-11-17T18:19:00.000Z"
-   }
-  },
-  "401892744|ryannugenthopkins|q": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "6",
-   "name": "Ryan Nugent-Hopkins",
-   "status": "q",
-   "athlete": "2562624",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-11-18T14:37:00.000Z"
-   }
-  },
-  "401892744|alecregula|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "6",
-   "name": "Alec Regula",
-   "status": "out",
-   "athlete": "4331611",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-10-01T14:11:00.000Z"
-   }
-  },
-  "401892744|mattsavoie|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "6",
-   "name": "Matt Savoie",
-   "status": "out",
-   "athlete": "5080153",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-10-01T14:05:00.000Z"
-   }
-  },
-  "401892744|frederikandersen|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "6",
-   "name": "Frederik Andersen",
-   "status": "out",
-   "athlete": "2517899",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-09-29T17:53:00.000Z"
-   }
-  },
-  "401892744|mattiasjanmark|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "6",
-   "name": "Mattias Janmark",
-   "status": "out",
-   "athlete": "3042085",
-   "espn": {
-    "seen": "2026-11-18T15:55:41.979Z",
-    "own": "2026-09-29T17:52:00.000Z"
-   }
-  },
   "401892750|jonathanhuberdeau|out": {
    "game": "401892750",
    "start": "2026-11-20T01:00Z",
@@ -524,22 +418,6 @@
     "own": "2026-11-19T04:45:37.512Z"
    }
   },
-  "401892744|brandonhagel|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "20",
-   "name": "Brandon Hagel",
-   "status": "out",
-   "athlete": "4065019",
-   "espn": {
-    "seen": "2026-11-19T16:05:21.947Z",
-    "own": "2026-11-19T15:54:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-19T20:14:12.716Z",
-    "own": "2026-11-19T16:00:39.052Z"
-   }
-  },
   "401892750|yakovtrenin|out": {
    "game": "401892750",
    "start": "2026-11-20T01:00Z",
@@ -554,18 +432,6 @@
    "sleeper": {
     "seen": "2026-11-19T20:14:12.716Z",
     "own": "2026-11-19T17:50:39.105Z"
-   }
-  },
-  "401892744|mariephilippoulin|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "20",
-   "name": "Marie-Philip Poulin",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-19T20:16:04.215Z",
-    "own": "2026-11-19T18:43:26.000Z",
-    "why": "@dailyfaceoff.bsky.social: Victoire’s Marie-Philip Poulin out until spring for h"
    }
   },
   "401892748|mariephilippoulin|out": {
@@ -638,18 +504,6 @@
    "espn": {
     "seen": "2026-11-19T22:07:38.785Z",
     "own": "2026-11-19T21:28:00.000Z"
-   }
-  },
-  "401892744|zemgusgirgensons|out": {
-   "game": "401892744",
-   "start": "2026-11-20T00:30Z",
-   "team": "20",
-   "name": "Zemgus Girgensons",
-   "status": "out",
-   "athlete": "2968829",
-   "espn": {
-    "seen": "2026-11-20T00:00:44.722Z",
-    "own": "2026-11-19T23:24:00.000Z"
    }
   },
   "401892754|ryannugenthopkins|q": {
