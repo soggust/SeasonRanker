@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T09:21:43.077Z",
+ "at": "2026-11-30T10:59:11.378Z",
  "baseline": {
   "from": "2026-10-26",
   "to": "2026-11-23"
@@ -271,7 +271,7 @@
   },
   {
    "examples": [],
-   "headline": "Model files 2h old, 0 open bets overdue to grade; Odds API credits 52% left; 11 bets placed in a week of 0 games",
+   "headline": "Model files 3h old, 0 open bets overdue to grade; Odds API credits 52% left; 11 bets placed in a week of 0 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
@@ -279,7 +279,7 @@
    "needs": null,
    "rows": [
     {
-     "ageH": 2,
+     "ageH": 3,
      "at": "2026-11-30T07:19:23Z",
      "key": "files",
      "overdue": 0
@@ -305,7 +305,7 @@
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 2
+   "value": 3
   },
   {
    "examples": [],

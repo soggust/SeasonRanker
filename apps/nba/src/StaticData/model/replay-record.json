@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nba",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-11-30T09:09:18.197Z",
+ "at": "2026-11-30T09:43:23.882Z",
  "from": "2020-08-01T01:10:00.000Z",
  "through": "2026-06-11T00:40:00.000Z",
  "n": {
@@ -3071,7 +3071,7 @@
    }
   }
  },
- "commit": "ed4aa47f",
+ "commit": "18b54714",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
@@ -3139,7 +3139,20 @@
     "2024-05-31",
     "2025-03-28"
    ],
-   "planted": 7804.78
+   "planted": 7804.78,
+   "nulls": {
+    "fair": {
+     "mean": -161.37,
+     "sd": 51.74,
+     "z": 5.24
+    },
+    "shuffle": {
+     "mean": -42.49,
+     "sd": 59.16,
+     "z": 2.57
+    }
+   },
+   "actual": 109.62
   },
   "frozen": {
    "props": {
