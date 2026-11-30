@@ -1,102 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892751|scottwedgewood|q": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Scott Wedgewood",
-   "status": "q",
-   "athlete": "5622",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-17T19:44:00.000Z"
-   }
-  },
-  "401892751|calemakar|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Cale Makar",
-   "status": "out",
-   "athlete": "4233563",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-14T17:37:00.000Z"
-   }
-  },
-  "401892751|nathanmackinnon|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Nathan MacKinnon",
-   "status": "out",
-   "athlete": "3041969",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-14T17:30:00.000Z"
-   }
-  },
-  "401892751|joshmanson|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Josh Manson",
-   "status": "out",
-   "athlete": "2590829",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-09T22:18:00.000Z"
-   }
-  },
-  "401892751|zacharylheureux|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Zachary L'Heureux",
-   "status": "out",
-   "athlete": "4874744",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-10-23T21:39:00.000Z"
-   }
-  },
-  "401892751|beckettsennecke|q": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "25",
-   "name": "Beckett Sennecke",
-   "status": "q",
-   "athlete": "5216858",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-18T14:37:00.000Z"
-   }
-  },
-  "401892751|ryanpoehling|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "25",
-   "name": "Ryan Poehling",
-   "status": "out",
-   "athlete": "4233668",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-11T22:59:00.000Z"
-   }
-  },
-  "401892751|ajgreer|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "25",
-   "name": "A.J. Greer",
-   "status": "out",
-   "athlete": "3648015",
-   "espn": {
-    "seen": "2026-11-18T16:30:48.764Z",
-    "own": "2026-11-02T18:46:00.000Z"
-   }
-  },
   "401892752|jacobmelanson|out": {
    "game": "401892752",
    "start": "2026-11-20T02:40Z",
@@ -281,34 +185,6 @@
     "own": "2026-11-18T20:37:00.000Z"
    }
   },
-  "401892751|gavinbrindley|q": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Gavin Brindley",
-   "status": "q",
-   "athlete": "5136614",
-   "espn": {
-    "seen": "2026-11-19T05:13:42.103Z",
-    "own": "2026-11-19T04:38:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-19T20:14:12.716Z",
-    "own": "2026-11-19T04:45:37.512Z"
-   }
-  },
-  "401892751|mariephilippoulin|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Marie-Philip Poulin",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-19T20:16:04.215Z",
-    "own": "2026-11-19T18:43:26.000Z",
-    "why": "@dailyfaceoff.bsky.social: Victoire’s Marie-Philip Poulin out until spring for h"
-   }
-  },
   "401892752|mariephilippoulin|out": {
    "game": "401892752",
    "start": "2026-11-20T02:40Z",
@@ -331,18 +207,6 @@
     "seen": "2026-11-19T20:16:04.215Z",
     "own": "2026-11-19T18:43:26.000Z",
     "why": "@dailyfaceoff.bsky.social: Victoire’s Marie-Philip Poulin out until spring for h"
-   }
-  },
-  "401892751|gavinbrindley|out": {
-   "game": "401892751",
-   "start": "2026-11-20T02:00Z",
-   "team": "17",
-   "name": "Gavin Brindley",
-   "status": "out",
-   "athlete": "5136614",
-   "espn": {
-    "seen": "2026-11-19T22:07:38.785Z",
-    "own": "2026-11-19T21:28:00.000Z"
    }
   },
   "401892754|ryannugenthopkins|q": {
