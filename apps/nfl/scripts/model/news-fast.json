@@ -1,80 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-11-29T21:37:30.246Z",
+  "adamscheftermirror.bsky.social": "2026-11-30T03:02:32.302Z",
   "rapsheet.bsky.social": "2026-11-29T15:52:39.397Z",
   "nflnewsreposterbot.bsky.social": "2026-11-25T21:41:32.820Z",
   "insidenflnews.bsky.social": "2026-11-29T19:01:45.826Z",
-  "nflnewsposter.bsky.social": "2026-11-30T19:04:56.184Z",
-  "rotoworld-fb.bsky.social": "2026-11-30T01:34:05.000Z",
-  "rotowirenfl.bsky.social": "2026-11-30T04:23:24.000Z"
+  "nflnewsposter.bsky.social": "2026-11-30T22:22:46.080Z",
+  "rotoworld-fb.bsky.social": "2026-11-30T02:10:03.000Z",
+  "rotowirenfl.bsky.social": "2026-11-30T05:42:06.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzy6zpbrmk24|fernandomendoza|active|starting",
-   "at": "2026-11-10T19:40:14.483Z",
-   "seen": "2026-11-10T20:01:16.227Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3mzy6zpbrmk24",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "🚨 Schefter: Raiders n.º 1 overall pick Fernando Mendoza will now take over as the starting QB."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzy6zyemlu2l|fernandomendoza|active|starting",
-   "at": "2026-11-10T19:40:23.990Z",
-   "seen": "2026-11-10T20:01:16.227Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzy6zyemlu2l",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "Raiders No. 1 overall pick Fernando Mendoza will now take over as the starting QB following Kirk Cousins’ trade to Minnesota. Las Vegas is 4-5, and Mendoza’s first two career starts will come against "
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3mzyamwrmhm2h|kylermurray|questionable|status",
-   "at": "2026-11-10T20:08:53.000Z",
-   "seen": "2026-11-10T21:15:30.044Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3mzyamwrmhm2h",
-   "player": "Kyler Murray",
-   "team": "ARI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.45,
-   "text": "Kyler dealing with grade 2 hamstring strain"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3mzyavjqsmc2w|kylermurray|questionable|status",
-   "at": "2026-11-10T20:13:41.000Z",
-   "seen": "2026-11-10T21:15:30.044Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3mzyavjqsmc2w",
-   "player": "Kyler Murray",
-   "team": "ARI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.45,
-   "text": "Kyler Murray: Managing Grade 2 hamstring strain \n\n https://www.rotowire.com/football/player/kyler-murray-13613"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzyayhwh6q2h|fernandomendoza|none|starting",
-   "at": "2026-11-10T20:15:20.678Z",
-   "seen": "2026-11-10T21:15:30.044Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3mzyayhwh6q2h",
-   "player": "Fernando Mendoza",
-   "team": "LV",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "Repost by @AdamSchefter\n\n@fernandomendoza is happy to share that he's started a new position as QB1 for the @Raiders\n\nClick to see original repost"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3mzycpk3fgc5r|malikwillis|out|status",
    "at": "2026-11-10T20:46:08.453Z",
