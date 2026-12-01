@@ -1,8 +1,8 @@
 {
- "at": "2026-11-30T10:59:11.378Z",
+ "at": "2026-12-01T03:49:37.417Z",
  "baseline": {
-  "from": "2026-10-26",
-  "to": "2026-11-23"
+  "from": "2026-10-27",
+  "to": "2026-11-24"
  },
  "checks": [
   {
@@ -133,7 +133,7 @@
   },
   {
    "examples": [],
-   "headline": "Model files 532h old, 0 open bets overdue to grade; Odds API credits 52% left; 0 bets placed in a week of 0 games",
+   "headline": "Model files 549h old, 0 open bets overdue to grade; Odds API credits 100% left; 0 bets placed in a week of 0 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
@@ -141,17 +141,17 @@
    "needs": null,
    "rows": [
     {
-     "ageH": 532,
+     "ageH": 549,
      "at": "2026-11-08T00:06:23-06:00",
      "key": "files",
      "overdue": 0
     },
     {
-     "cycleEnd": "2026-12-01T00:02:39.102Z",
+     "cycleEnd": "2027-01-01T00:04:40.950Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 10362,
-     "share": 0.5181
+     "remaining": 19963,
+     "share": 0.9982
     },
     {
      "down": [],
@@ -167,7 +167,7 @@
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 532
+   "value": 549
   },
   {
    "examples": [],
@@ -360,7 +360,7 @@
   },
   {
    "examples": [],
-   "headline": "line moved: 0 of 0 bets placed this week (0%) against 3% before",
+   "headline": "line moved: 0 of 0 bets placed this week (0%) against 2% before",
    "how": "placed this week against the 28 days before: the bets a guard cut to a half unit, by kind",
    "id": "C8",
    "metric": "ratio",
@@ -374,15 +374,7 @@
      "n": 0,
      "ratio": 0,
      "share": 0,
-     "shareBase": 0.0323,
-     "status": "ok"
-    },
-    {
-     "key": "ml:away: the bot's own bets there u flat on",
-     "n": 0,
-     "ratio": 0,
-     "share": 0,
-     "shareBase": 0.0161,
+     "shareBase": 0.0238,
      "status": "ok"
     },
     {
@@ -390,7 +382,7 @@
      "n": 0,
      "ratio": 0,
      "share": 0,
-     "shareBase": 0.0323,
+     "shareBase": 0.0238,
      "status": "ok"
     }
    ],
@@ -549,7 +541,7 @@
   },
   {
    "examples": [],
-   "headline": "No term, param or trust dropped; 27 changelog entries this week",
+   "headline": "No term, param or trust dropped; 31 changelog entries this week",
    "how": "the day's last state.json for 35 days (git), the week's start against now; the changelog's entries this week verbatim",
    "id": "C9",
    "metric": "changes",
@@ -557,49 +549,9 @@
    "needs": null,
    "rows": [
     {
-     "at": "2026-11-29T03:09:07.190Z",
-     "from": -0.0288,
+     "at": "2026-11-29T04:05:28.171Z",
+     "from": -0.0425,
      "key": "log:0",
-     "label": "live calibration: hits|under|0.5",
-     "status": "info",
-     "to": 0,
-     "what": "changelog",
-     "why": "54 graded rows: too few rows (200 needed)"
-    },
-    {
-     "at": "2026-11-29T03:09:07.190Z",
-     "from": -0.0123,
-     "key": "log:1",
-     "label": "live calibration: k|over|>2.5",
-     "status": "info",
-     "to": -0.0449,
-     "what": "changelog",
-     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-11-29T03:09:07.190Z",
-     "from": -0.0123,
-     "key": "log:2",
-     "label": "live calibration: outs|over|>2.5",
-     "status": "info",
-     "to": -0.0449,
-     "what": "changelog",
-     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-11-29T04:05:28.171Z",
-     "from": -0.0425,
-     "key": "log:3",
-     "label": "live calibration: k|over|>2.5",
-     "status": "info",
-     "to": -0.0123,
-     "what": "changelog",
-     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-11-29T04:05:28.171Z",
-     "from": -0.0425,
-     "key": "log:4",
      "label": "live calibration: outs|over|>2.5",
      "status": "info",
      "to": -0.0123,
@@ -609,7 +561,7 @@
     {
      "at": "2026-11-29T05:38:04.299Z",
      "from": -0.015,
-     "key": "log:5",
+     "key": "log:1",
      "label": "live calibration: hits|under|1.5",
      "status": "info",
      "to": -0.0703,
@@ -619,7 +571,7 @@
     {
      "at": "2026-11-29T05:38:04.299Z",
      "from": -0.015,
-     "key": "log:6",
+     "key": "log:2",
      "label": "live calibration: tb|over|1.5",
      "status": "info",
      "to": -0.0703,
@@ -629,7 +581,7 @@
     {
      "at": "2026-11-29T05:38:04.299Z",
      "from": -0.015,
-     "key": "log:7",
+     "key": "log:3",
      "label": "live calibration: tb|under|1.5",
      "status": "info",
      "to": -0.0703,
@@ -639,7 +591,7 @@
     {
      "at": "2026-11-29T22:14:33.417Z",
      "from": -0.0123,
-     "key": "log:8",
+     "key": "log:4",
      "label": "live calibration: k|over|>2.5",
      "status": "info",
      "to": -0.0445,
@@ -649,7 +601,7 @@
     {
      "at": "2026-11-29T22:14:33.417Z",
      "from": -0.0123,
-     "key": "log:9",
+     "key": "log:5",
      "label": "live calibration: outs|over|>2.5",
      "status": "info",
      "to": -0.0445,
@@ -659,7 +611,7 @@
     {
      "at": "2026-11-30T01:23:11.258Z",
      "from": 0,
-     "key": "log:10",
+     "key": "log:6",
      "label": "live calibration: hits|over|0.5",
      "status": "info",
      "to": -0.0266,
@@ -669,12 +621,52 @@
     {
      "at": "2026-11-30T01:23:11.258Z",
      "from": 0,
-     "key": "log:11",
+     "key": "log:7",
      "label": "live calibration: hits|under|0.5",
      "status": "info",
      "to": -0.0266,
      "what": "changelog",
      "why": "54 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
+    },
+    {
+     "at": "2026-11-30T21:14:32.221Z",
+     "from": -0.0444,
+     "key": "log:8",
+     "label": "live calibration: k|over|>2.5",
+     "status": "info",
+     "to": -0.0164,
+     "what": "changelog",
+     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
+    },
+    {
+     "at": "2026-11-30T21:14:32.221Z",
+     "from": -0.0444,
+     "key": "log:9",
+     "label": "live calibration: outs|over|>2.5",
+     "status": "info",
+     "to": -0.0164,
+     "what": "changelog",
+     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
+    },
+    {
+     "at": "2026-12-01T00:09:41.625Z",
+     "from": -0.0164,
+     "key": "log:10",
+     "label": "live calibration: k|over|>2.5",
+     "status": "info",
+     "to": 0,
+     "what": "changelog",
+     "why": "2 graded rows: too few rows (200 needed)"
+    },
+    {
+     "at": "2026-12-01T00:09:41.625Z",
+     "from": -0.0164,
+     "key": "log:11",
+     "label": "live calibration: outs|over|>2.5",
+     "status": "info",
+     "to": 0,
+     "what": "changelog",
+     "why": "2 graded rows: too few rows (200 needed)"
     }
    ],
    "status": "info",
@@ -963,7 +955,7 @@
   },
   {
    "examples": [],
-   "headline": "7 of 7 spots shifted: hits|over|0.5 -0.027 (n 150, pooled only (its own rung: too few rows (200 needed))), hits|under|0.5 -0.027 (n 54, pooled only (its own rung: too few rows (200 needed))), hits|under|1.5 -0.076 (n 4, pooled only (its own rung: too few rows (200 needed))), k|over|>2.5 -0.044 (n 2, pooled only (its own rung: too few rows (200 needed))), outs|over|>2.5 -0.044 (n 2, pooled only (its own rung: too few rows (200 needed))), tb|over|1.5 -0.076 (n 8, pooled only (its own rung: too few rows (200 needed))), tb|under|1.5 -0.076 (n 23, pooled only (its own rung: too few rows (200 needed)))",
+   "headline": "5 of 7 spots shifted: hits|over|0.5 -0.032 (n 150, pooled only (its own rung: too few rows (200 needed))), hits|under|0.5 -0.032 (n 54, pooled only (its own rung: too few rows (200 needed))), hits|under|1.5 -0.078 (n 4, pooled only (its own rung: too few rows (200 needed))), tb|over|1.5 -0.078 (n 8, pooled only (its own rung: too few rows (200 needed))), tb|under|1.5 -0.078 (n 23, pooled only (its own rung: too few rows (200 needed)))",
    "how": "state.calib as the last run left it (calib.mjs fitCalib: every graded prop since MODEL_EPOCH, the tracked rows among them, by its raw model chance), each spot's shift, target and held-out gain; the week's graded props of each spot, the sum of their raw chances (said), of the chances as shifted (shifted) and their wins. Never more than the desk applies: it says where the model's been running hot or cold",
    "id": "C21",
    "metric": "spots shifted",
@@ -976,7 +968,7 @@
      "key": "hits|over|0.5",
      "n": 150,
      "said": null,
-     "shift": -0.0272,
+     "shift": -0.0315,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -989,7 +981,7 @@
      "key": "hits|under|0.5",
      "n": 54,
      "said": null,
-     "shift": -0.0272,
+     "shift": -0.0315,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -1002,7 +994,7 @@
      "key": "tb|under|1.5",
      "n": 23,
      "said": null,
-     "shift": -0.076,
+     "shift": -0.0782,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -1015,7 +1007,7 @@
      "key": "tb|over|1.5",
      "n": 8,
      "said": null,
-     "shift": -0.076,
+     "shift": -0.0782,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -1028,7 +1020,7 @@
      "key": "hits|under|1.5",
      "n": 4,
      "said": null,
-     "shift": -0.076,
+     "shift": -0.0782,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -1037,28 +1029,28 @@
     },
     {
      "gain": null,
-     "kept": true,
+     "kept": false,
      "key": "k|over|>2.5",
      "n": 2,
      "said": null,
-     "shift": -0.0444,
+     "shift": 0,
      "shifted": null,
      "target": 0,
      "week": 0,
-     "why": "pooled only (its own rung: too few rows (200 needed))",
+     "why": "too few rows (200 needed)",
      "won": 0
     },
     {
      "gain": null,
-     "kept": true,
+     "kept": false,
      "key": "outs|over|>2.5",
      "n": 2,
      "said": null,
-     "shift": -0.0444,
+     "shift": 0,
      "shifted": null,
      "target": 0,
      "week": 0,
-     "why": "pooled only (its own rung: too few rows (200 needed))",
+     "why": "too few rows (200 needed)",
      "won": 0
     }
    ],
@@ -1066,7 +1058,7 @@
    "tested": null,
    "threshold": "a report: a spot's shift is 0 under 200 graded rows, pulled toward 0 by its evidence, at most 0.25 on the log-odds and 0.03 a UTC day (toward 0 too), and kept only where the newest rows' log loss is lower with it",
    "title": "Live calibration by spot",
-   "value": 7
+   "value": 5
   }
  ],
  "notes": [
@@ -1195,8 +1187,8 @@
  },
  "v": 1,
  "window": {
-  "from": "2026-11-23",
-  "to": "2026-11-30"
+  "from": "2026-11-24",
+  "to": "2026-12-01"
  },
  "writeups": {
   "calls": 0,
