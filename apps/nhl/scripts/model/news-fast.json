@@ -3,76 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-11-30T19:36:13.902Z",
   "notfriedgehnic.bsky.social": "2026-11-30T15:32:30.580Z",
-  "dailyfaceoff.bsky.social": "2026-11-29T19:28:48.000Z",
+  "dailyfaceoff.bsky.social": "2026-11-29T22:00:46.000Z",
   "dfotoronto.bsky.social": "2026-11-29T18:07:36.000Z",
   "marklazerus.bsky.social": "2026-11-30T02:12:49.296Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzxsf2eedr2p|rielly|out|status",
-   "at": "2026-11-10T15:53:56.000Z",
-   "seen": "2026-11-10T16:04:00.408Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzxsf2eedr2p",
-   "player": "Rielly",
-   "team": "TOR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Leafs’ Rielly out day-to-day; Sissons out week-to-week"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzxsf2eedr2p|sissons|out|status",
-   "at": "2026-11-10T15:53:56.000Z",
-   "seen": "2026-11-10T16:04:00.408Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzxsf2eedr2p",
-   "player": "Sissons",
-   "team": "TOR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Leafs’ Rielly out day-to-day; Sissons out week-to-week"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzxtc7mh3o25|kirillmarchenko|out|status",
-   "at": "2026-11-10T16:10:15.000Z",
-   "seen": "2026-11-10T16:24:25.064Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzxtc7mh3o25",
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Leafs injury news: Kirill Marchenko, Colton Sissons listed as week-to-week, Morgan Rielly day-to-day"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzxtc7mh3o25|coltonsissons|out|status",
-   "at": "2026-11-10T16:10:15.000Z",
-   "seen": "2026-11-10T16:24:25.064Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzxtc7mh3o25",
-   "player": "Colton Sissons",
-   "team": "TOR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Leafs injury news: Kirill Marchenko, Colton Sissons listed as week-to-week, Morgan Rielly day-to-day"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzxtc7mh3o25|morganrielly|questionable|status",
-   "at": "2026-11-10T16:10:15.000Z",
-   "seen": "2026-11-10T16:24:25.064Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3mzxtc7mh3o25",
-   "player": "Morgan Rielly",
-   "team": "TOR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Leafs injury news: Kirill Marchenko, Colton Sissons listed as week-to-week, Morgan Rielly day-to-day"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3mzxvgwhylu2k|joshmorrissey|active|return",
    "at": "2026-11-10T16:48:40.000Z",
