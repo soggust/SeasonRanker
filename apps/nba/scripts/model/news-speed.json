@@ -15212,6 +15212,54 @@
     "seen": "2026-12-01T23:13:33.935Z",
     "own": "2026-12-01T22:09:00.000Z"
    }
+  },
+  "401910068|jamesharden|out": {
+   "game": "401910068",
+   "start": "2026-12-02T00:00Z",
+   "team": "5",
+   "name": "James Harden",
+   "status": "out",
+   "athlete": "3992",
+   "espn": {
+    "seen": "2026-12-01T23:25:19.924Z",
+    "own": "2026-12-01T23:08:00.000Z"
+   }
+  },
+  "401910071|leonardmiller|out": {
+   "game": "401910071",
+   "start": "2026-12-02T01:00Z",
+   "team": "4",
+   "name": "Leonard Miller",
+   "status": "out",
+   "athlete": "5044385",
+   "espn": {
+    "seen": "2026-12-01T23:25:19.924Z",
+    "own": "2026-12-01T23:18:00.000Z"
+   }
+  },
+  "401909451|stephoncastle|out": {
+   "game": "401909451",
+   "start": "2026-12-05T02:30Z",
+   "team": "24",
+   "name": "Stephon Castle",
+   "status": "out",
+   "athlete": "4845367",
+   "espn": {
+    "seen": "2026-12-01T23:25:19.924Z",
+    "own": "2026-12-01T23:16:00.000Z"
+   }
+  },
+  "401909451|julianchampagnie|q": {
+   "game": "401909451",
+   "start": "2026-12-05T02:30Z",
+   "team": "24",
+   "name": "Julian Champagnie",
+   "status": "q",
+   "athlete": "4592479",
+   "espn": {
+    "seen": "2026-12-01T23:25:19.924Z",
+    "own": "2026-12-01T23:15:00.000Z"
+   }
   }
  }
 }
