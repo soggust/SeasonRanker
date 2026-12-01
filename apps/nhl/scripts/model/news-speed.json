@@ -1,143 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892756|jonahgadjovich|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "26",
-   "name": "Jonah Gadjovich",
-   "status": "out",
-   "athlete": "4233890",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-19T16:20:00.000Z"
-   }
-  },
-  "401892756|bradmarchand|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "26",
-   "name": "Brad Marchand",
-   "status": "out",
-   "athlete": "3852",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-06T16:34:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T16:10:52.511Z"
-   }
-  },
-  "401892756|aleksanderbarkov|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "26",
-   "name": "Aleksander Barkov",
-   "status": "out",
-   "athlete": "3041970",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-06T16:30:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T16:00:52.495Z"
-   }
-  },
-  "401892756|konstahelenius|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "2",
-   "name": "Konsta Helenius",
-   "status": "out",
-   "athlete": "5216882",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-12T21:00:00.000Z"
-   }
-  },
-  "401892756|justindanforth|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "2",
-   "name": "Justin Danforth",
-   "status": "out",
-   "athlete": "4894355",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-10-29T22:06:00.000Z"
-   }
-  },
-  "401892756|mattgrzelcyk|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "2",
-   "name": "Matt Grzelcyk",
-   "status": "out",
-   "athlete": "3069448",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-10-13T20:51:00.000Z"
-   }
-  },
-  "401892757|nickrobertson|out": {
-   "game": "401892757",
-   "start": "2026-11-21T23:00Z",
-   "team": "16",
-   "name": "Nick Robertson",
-   "status": "out",
-   "athlete": "4565275",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-20T16:08:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-20T18:27:45.677Z",
-    "own": "2026-11-20T18:14:54.000Z",
-    "why": "@dailyfaceoff.bsky.social: Penguins place Nick Robertson on IR, Malkin day-to-da"
-   }
-  },
-  "401892757|elmersoderblom|out": {
-   "game": "401892757",
-   "start": "2026-11-21T23:00Z",
-   "team": "16",
-   "name": "Elmer Soderblom",
-   "status": "out",
-   "athlete": "5075840",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-02T15:52:00.000Z"
-   }
-  },
-  "401892757|bryanrust|out": {
-   "game": "401892757",
-   "start": "2026-11-21T23:00Z",
-   "team": "16",
-   "name": "Bryan Rust",
-   "status": "out",
-   "athlete": "2591155",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-10-22T15:54:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-20T20:03:14.367Z",
-    "own": "2026-11-20T17:00:41.844Z"
-   }
-  },
-  "401892757|ryangraves|out": {
-   "game": "401892757",
-   "start": "2026-11-21T23:00Z",
-   "team": "16",
-   "name": "Ryan Graves",
-   "status": "out",
-   "athlete": "3042122",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-09-27T15:21:00.000Z"
-   }
-  },
   "401892758|jameshagens|out": {
    "game": "401892758",
    "start": "2026-11-22T00:00Z",
@@ -1042,30 +905,6 @@
     "own": "2026-10-25T17:08:00.000Z"
    }
   },
-  "401892757|evgenimalkin|out": {
-   "game": "401892757",
-   "start": "2026-11-21T23:00Z",
-   "team": "16",
-   "name": "Evgeni Malkin",
-   "status": "out",
-   "athlete": "3124",
-   "espn": {
-    "seen": "2026-11-20T16:38:29.018Z",
-    "own": "2026-11-20T16:16:00.000Z"
-   }
-  },
-  "401892757|malkin|q": {
-   "game": "401892757",
-   "start": "2026-11-21T23:00Z",
-   "team": "16",
-   "name": "Malkin",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-11-20T18:27:45.677Z",
-    "own": "2026-11-20T18:14:54.000Z",
-    "why": "@dailyfaceoff.bsky.social: Penguins place Nick Robertson on IR, Malkin day-to-da"
-   }
-  },
   "401892763|connormcmichael|out": {
    "game": "401892763",
    "start": "2026-11-22T00:00Z",
@@ -1831,18 +1670,6 @@
    "sleeper": {
     "seen": "2026-11-21T20:06:54.721Z",
     "own": "2026-11-21T18:45:52.933Z"
-   }
-  },
-  "401892756|bobyram|out": {
-   "game": "401892756",
-   "start": "2026-11-21T23:00Z",
-   "team": "2",
-   "name": "Bo Byram",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-21T19:11:29.687Z",
-    "own": "2026-11-21T19:08:40.915Z",
-    "why": "@marklazerus.bsky.social: Connor Bedard hasn't made a decision on rehab vs. surg"
    }
   },
   "401892769|bobyram|out": {
