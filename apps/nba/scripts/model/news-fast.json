@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-11-30T04:43:36.000Z",
+  "rotowirenba.bsky.social": "2026-11-30T17:54:29.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-29T03:30:08.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw4h6ovxv24|danissjenkins|none|starting",
-   "at": "2026-11-09T23:48:46.000Z",
-   "seen": "2026-11-10T00:05:41.407Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw4h6ovxv24",
-   "player": "Daniss Jenkins",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Daniss Jenkins: Promoted to starting lineup \n\n https://www.rotowire.com/basketball/player/daniss-jenkins-6336"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw53onfaj22|brandoningram|out|status",
-   "at": "2026-11-10T00:00:13.000Z",
-   "seen": "2026-11-10T00:05:41.407Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw53onfaj22",
-   "player": "Brandon Ingram",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Brandon Ingram: Remains out for Tuesday \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw5kgzyha2h|keyontegeorge|out|status",
-   "at": "2026-11-10T00:08:29.000Z",
-   "seen": "2026-11-10T00:43:21.164Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw5kgzyha2h",
-   "player": "Keyonte George",
-   "team": "UTA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Keyonte George: Won't play Tuesday \n\n https://www.rotowire.com/basketball/player/keyonte-george-5899"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3mzw72jd2n72i|domantassabonis|questionable|status",
    "at": "2026-11-10T00:35:22.000Z",
