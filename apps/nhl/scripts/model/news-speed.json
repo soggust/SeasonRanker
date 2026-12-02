@@ -1,98 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892765|dylanguenther|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "129764",
-   "name": "Dylan Guenther",
-   "status": "out",
-   "athlete": "4874723",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-18T18:29:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-20T20:05:59.928Z"
-   }
-  },
-  "401892765|johnmarino|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "129764",
-   "name": "John Marino",
-   "status": "out",
-   "athlete": "3941974",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-18T18:29:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-20T20:05:59.945Z"
-   }
-  },
-  "401892765|nickschmaltz|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "129764",
-   "name": "Nick Schmaltz",
-   "status": "out",
-   "athlete": "3114770",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-17T22:14:00.000Z"
-   }
-  },
-  "401892765|nateschmidt|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "129764",
-   "name": "Nate Schmidt",
-   "status": "out",
-   "athlete": "3024798",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-12T19:30:00.000Z"
-   }
-  },
-  "401892765|mavericlamoureux|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "129764",
-   "name": "Maveric Lamoureux",
-   "status": "out",
-   "athlete": "5080177",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-09-28T21:02:00.000Z"
-   }
-  },
-  "401892765|ryanpoehling|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "25",
-   "name": "Ryan Poehling",
-   "status": "out",
-   "athlete": "4233668",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-20T03:31:00.000Z"
-   }
-  },
-  "401892765|ajgreer|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "25",
-   "name": "A.J. Greer",
-   "status": "out",
-   "athlete": "3648015",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-02T18:46:00.000Z"
-   }
-  },
   "401892766|brendangallagher|q": {
    "game": "401892766",
    "start": "2026-11-22T03:00Z",
@@ -892,22 +800,6 @@
     "why": "@dailyfaceoff.bsky.social: Canucks’ Elias Pettersson out with upper-body injury."
    }
   },
-  "401892765|beckettsennecke|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "25",
-   "name": "Beckett Sennecke",
-   "status": "out",
-   "athlete": "5216858",
-   "espn": {
-    "seen": "2026-11-21T18:33:35.120Z",
-    "own": "2026-11-21T18:30:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T18:35:52.841Z"
-   }
-  },
   "401892768|smits|out": {
    "game": "401892768",
    "start": "2026-11-22T17:30Z",
@@ -1047,18 +939,6 @@
    "espn": {
     "seen": "2026-11-23T00:10:25.968Z",
     "own": "2026-11-22T23:45:00.000Z"
-   }
-  },
-  "401892765|claytonkeller|out": {
-   "game": "401892765",
-   "start": "2026-11-22T02:00Z",
-   "team": "129764",
-   "name": "Clayton Keller",
-   "status": "out",
-   "athlete": "4024857",
-   "espn": {
-    "seen": "2026-11-22T01:45:37.708Z",
-    "own": "2026-11-22T01:31:00.000Z"
    }
   },
   "401892766|connorbedard|out": {
