@@ -1,198 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892766|brendangallagher|q": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Brendan Gallagher",
-   "status": "q",
-   "athlete": "5614",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-20T05:02:00.000Z"
-   }
-  },
-  "401892766|guillaumebrisebois|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Guillaume Brisebois",
-   "status": "out",
-   "athlete": "3942866",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-13T22:59:00.000Z"
-   }
-  },
-  "401892766|mackenziemaceachern|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Mackenzie MacEachern",
-   "status": "out",
-   "athlete": "3069342",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-09-29T17:03:00.000Z"
-   }
-  },
-  "401892766|thatcherdemko|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Thatcher Demko",
-   "status": "out",
-   "athlete": "3096217",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-09-28T17:58:00.000Z"
-   }
-  },
-  "401892766|yakovtrenin|q": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "30",
-   "name": "Yakov Trenin",
-   "status": "q",
-   "athlete": "3904188",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-20T14:41:00.000Z"
-   }
-  },
-  "401892766|quinnhughes|q": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "30",
-   "name": "Quinn Hughes",
-   "status": "q",
-   "athlete": "4320548",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-20T04:12:00.000Z"
-   }
-  },
-  "401892766|filipgustavsson|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "30",
-   "name": "Filip Gustavsson",
-   "status": "out",
-   "athlete": "4272674",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-19T20:31:00.000Z"
-   }
-  },
-  "401892766|ollimaatta|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "30",
-   "name": "Olli Maatta",
-   "status": "out",
-   "athlete": "2976850",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-16T21:33:00.000Z"
-   }
-  },
-  "401892767|kiefersherwood|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "18",
-   "name": "Kiefer Sherwood",
-   "status": "out",
-   "athlete": "4391255",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-17T19:39:00.000Z"
-   }
-  },
-  "401892767|igorchernyshov|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "18",
-   "name": "Igor Chernyshov",
-   "status": "out",
-   "athlete": "5216907",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892767|quentinmusty|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "18",
-   "name": "Quentin Musty",
-   "status": "out",
-   "athlete": "5149209",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892767|kylekeyser|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "18",
-   "name": "Kyle Keyser",
-   "status": "out",
-   "athlete": "4329962",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-09-28T22:10:00.000Z"
-   }
-  },
-  "401892767|jakeobrien|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "124292",
-   "name": "Jake O'Brien",
-   "status": "out",
-   "athlete": "5291944",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-19T20:30:00.000Z"
-   }
-  },
-  "401892767|nikkekokko|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "124292",
-   "name": "Nikke Kokko",
-   "status": "out",
-   "athlete": "5080225",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-07T20:12:00.000Z"
-   }
-  },
-  "401892767|curtisdouglas|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "124292",
-   "name": "Curtis Douglas",
-   "status": "out",
-   "athlete": "4331586",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-11-05T01:12:00.000Z"
-   }
-  },
-  "401892767|jaredmccann|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "124292",
-   "name": "Jared McCann",
-   "status": "out",
-   "athlete": "3114777",
-   "espn": {
-    "seen": "2026-11-20T16:17:06.991Z",
-    "own": "2026-10-25T17:08:00.000Z"
-   }
-  },
   "401892769|zemgusgirgensons|q": {
    "game": "401892769",
    "start": "2026-11-22T22:00Z",
@@ -714,22 +522,6 @@
     "own": "2026-10-12T16:46:00.000Z"
    }
   },
-  "401892766|brendangallagher|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Brendan Gallagher",
-   "status": "out",
-   "athlete": "5614",
-   "espn": {
-    "seen": "2026-11-21T17:25:20.485Z",
-    "own": "2026-11-21T17:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T17:15:52.639Z"
-   }
-  },
   "401892772|brendangallagher|out": {
    "game": "401892772",
    "start": "2026-11-23T01:00Z",
@@ -756,27 +548,6 @@
    "sleeper": {
     "seen": "2026-11-22T21:13:48.699Z",
     "own": "2026-11-21T21:30:53.170Z"
-   }
-  },
-  "401892766|eliaspettersson|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Elias Pettersson",
-   "status": "out",
-   "athlete": "4233566",
-   "espn": {
-    "seen": "2026-11-21T18:05:35.982Z",
-    "own": "2026-11-21T18:00:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-21T19:11:29.687Z",
-    "own": "2026-11-21T18:49:05.000Z",
-    "why": "@dailyfaceoff.bsky.social: Canucks’ Elias Pettersson out with lower-body injury"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T19:15:52.926Z"
    }
   },
   "401892772|eliaspettersson|out": {
@@ -824,22 +595,6 @@
     "why": "@dailyfaceoff.bsky.social: Rangers’ Šmits, Bjorkstrand to miss 2-3 months"
    }
   },
-  "401892766|quinnhughes|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "30",
-   "name": "Quinn Hughes",
-   "status": "out",
-   "athlete": "4320548",
-   "espn": {
-    "seen": "2026-11-21T18:38:40.117Z",
-    "own": "2026-11-21T18:37:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T18:45:52.933Z"
-   }
-  },
   "401892769|bobyram|out": {
    "game": "401892769",
    "start": "2026-11-22T22:00Z",
@@ -866,18 +621,6 @@
    "sleeper": {
     "seen": "2026-11-21T20:06:54.721Z",
     "own": "2026-11-21T19:20:52.935Z"
-   }
-  },
-  "401892766|hughes|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "30",
-   "name": "Hughes",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-21T20:29:00.332Z",
-    "own": "2026-11-21T20:23:08.000Z",
-    "why": "@dailyfaceoff.bsky.social: Wild’s Hughes to miss remainder of road trip with inj"
    }
   },
   "401892770|zachhyman|q": {
@@ -939,30 +682,6 @@
    "espn": {
     "seen": "2026-11-23T00:10:25.968Z",
     "own": "2026-11-22T23:45:00.000Z"
-   }
-  },
-  "401892766|connorbedard|out": {
-   "game": "401892766",
-   "start": "2026-11-22T03:00Z",
-   "team": "22",
-   "name": "Connor Bedard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-22T02:16:18.071Z",
-    "own": "2026-11-22T01:56:31.000Z",
-    "why": "@dailyfaceoff.bsky.social: Connor Bedard to undergo shoulder surgery"
-   }
-  },
-  "401892767|connorbedard|out": {
-   "game": "401892767",
-   "start": "2026-11-22T03:00Z",
-   "team": "18",
-   "name": "Connor Bedard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-22T02:16:18.071Z",
-    "own": "2026-11-22T01:56:31.000Z",
-    "why": "@dailyfaceoff.bsky.social: Connor Bedard to undergo shoulder surgery"
    }
   },
   "401892768|connorbedard|out": {
