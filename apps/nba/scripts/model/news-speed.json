@@ -15017,6 +15017,66 @@
     "seen": "2026-12-02T16:18:49.597Z",
     "own": "2026-12-02T15:47:00.000Z"
    }
+  },
+  "401910077|joelembiid|out": {
+   "game": "401910077",
+   "start": "2026-12-03T00:00Z",
+   "team": "20",
+   "name": "Joel Embiid",
+   "status": "out",
+   "athlete": "3059318",
+   "espn": {
+    "seen": "2026-12-02T18:14:54.535Z",
+    "own": "2026-12-02T18:07:00.000Z"
+   }
+  },
+  "401910077|lebronjames|q": {
+   "game": "401910077",
+   "start": "2026-12-03T00:00Z",
+   "team": "20",
+   "name": "LeBron James",
+   "status": "q",
+   "athlete": "1966",
+   "espn": {
+    "seen": "2026-12-02T18:14:54.535Z",
+    "own": "2026-12-02T18:03:00.000Z"
+   }
+  },
+  "401910088|scottiebarnes|q": {
+   "game": "401910088",
+   "start": "2026-12-03T01:00Z",
+   "team": "28",
+   "name": "Scottie Barnes",
+   "status": "q",
+   "athlete": "4433134",
+   "espn": {
+    "seen": "2026-12-02T18:14:54.535Z",
+    "own": "2026-12-02T18:13:00.000Z"
+   }
+  },
+  "401909450|joelembiid|out": {
+   "game": "401909450",
+   "start": "2026-12-05T00:00Z",
+   "team": "20",
+   "name": "Joel Embiid",
+   "status": "out",
+   "athlete": "3059318",
+   "espn": {
+    "seen": "2026-12-02T18:14:54.535Z",
+    "own": "2026-12-02T18:07:00.000Z"
+   }
+  },
+  "401909450|lebronjames|q": {
+   "game": "401909450",
+   "start": "2026-12-05T00:00Z",
+   "team": "20",
+   "name": "LeBron James",
+   "status": "q",
+   "athlete": "1966",
+   "espn": {
+    "seen": "2026-12-02T18:14:54.535Z",
+    "own": "2026-12-02T18:03:00.000Z"
+   }
   }
  }
 }
