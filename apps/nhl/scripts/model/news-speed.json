@@ -162,110 +162,6 @@
     "own": "2026-11-21T19:25:52.992Z"
    }
   },
-  "401892768|oliverbjorkstrand|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Oliver Bjorkstrand",
-   "status": "out",
-   "athlete": "3042095",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-11-21T00:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T16:40:52.563Z"
-   }
-  },
-  "401892768|seandurzi|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Sean Durzi",
-   "status": "out",
-   "athlete": "4378683",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-11-20T19:51:00.000Z"
-   }
-  },
-  "401892768|joeveleno|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Joe Veleno",
-   "status": "out",
-   "athlete": "4352804",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-11-20T16:23:00.000Z"
-   }
-  },
-  "401892768|paveldorofeyev|q": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Pavel Dorofeyev",
-   "status": "q",
-   "athlete": "4587588",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-11-17T14:23:00.000Z"
-   }
-  },
-  "401892768|albertssmits|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Alberts Smits",
-   "status": "out",
-   "athlete": "5334662",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-11-10T22:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T16:20:52.545Z"
-   }
-  },
-  "401892768|igorshesterkin|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Igor Shesterkin",
-   "status": "out",
-   "athlete": "3151297",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-10-11T21:06:00.000Z"
-   }
-  },
-  "401892768|aidanthompson|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Aidan Thompson",
-   "status": "out",
-   "athlete": "5136624",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-09-29T16:39:00.000Z"
-   }
-  },
-  "401892768|adamsykora|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Adam Sykora",
-   "status": "out",
-   "athlete": "5080232",
-   "espn": {
-    "seen": "2026-11-21T16:01:46.919Z",
-    "own": "2026-09-29T01:35:00.000Z"
-   }
-  },
   "401892770|connormcmichael|out": {
    "game": "401892770",
    "start": "2026-11-23T00:00Z",
@@ -494,22 +390,6 @@
     "own": "2026-09-27T15:21:00.000Z"
    }
   },
-  "401892768|paveldorofeyev|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Pavel Dorofeyev",
-   "status": "out",
-   "athlete": "4587588",
-   "espn": {
-    "seen": "2026-11-21T16:17:48.546Z",
-    "own": "2026-11-21T16:11:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-21T20:06:54.721Z",
-    "own": "2026-11-21T16:15:52.523Z"
-   }
-  },
   "401892771|mattduchene|out": {
    "game": "401892771",
    "start": "2026-11-23T00:00Z",
@@ -571,30 +451,6 @@
     "why": "@dailyfaceoff.bsky.social: Canucks’ Elias Pettersson out with upper-body injury."
    }
   },
-  "401892768|smits|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Šmits",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-21T18:20:52.512Z",
-    "own": "2026-11-21T17:54:47.000Z",
-    "why": "@dailyfaceoff.bsky.social: Rangers’ Šmits, Bjorkstrand to miss 2-3 months"
-   }
-  },
-  "401892768|bjorkstrand|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Bjorkstrand",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-21T18:20:52.512Z",
-    "own": "2026-11-21T17:54:47.000Z",
-    "why": "@dailyfaceoff.bsky.social: Rangers’ Šmits, Bjorkstrand to miss 2-3 months"
-   }
-  },
   "401892769|bobyram|out": {
    "game": "401892769",
    "start": "2026-11-22T22:00Z",
@@ -639,18 +495,6 @@
     "own": "2026-11-21T20:30:53.089Z"
    }
   },
-  "401892768|nikolajehlers|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "7",
-   "name": "Nikolaj Ehlers",
-   "status": "out",
-   "athlete": "3114741",
-   "espn": {
-    "seen": "2026-11-21T21:43:03.588Z",
-    "own": "2026-11-21T21:30:00.000Z"
-   }
-  },
   "401892772|antonfrondell|q": {
    "game": "401892772",
    "start": "2026-11-23T01:00Z",
@@ -682,18 +526,6 @@
    "espn": {
     "seen": "2026-11-23T00:10:25.968Z",
     "own": "2026-11-22T23:45:00.000Z"
-   }
-  },
-  "401892768|connorbedard|out": {
-   "game": "401892768",
-   "start": "2026-11-22T17:30Z",
-   "team": "13",
-   "name": "Connor Bedard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-22T02:16:18.071Z",
-    "own": "2026-11-22T01:56:31.000Z",
-    "why": "@dailyfaceoff.bsky.social: Connor Bedard to undergo shoulder surgery"
    }
   },
   "401892769|connorbedard|out": {
@@ -10131,6 +9963,18 @@
    "espn": {
     "seen": "2026-12-02T17:21:45.681Z",
     "own": "2026-12-02T17:00:00.000Z"
+   }
+  },
+  "401892841|pavelbuchnevich|q": {
+   "game": "401892841",
+   "start": "2026-12-03T01:00Z",
+   "team": "19",
+   "name": "Pavel Buchnevich",
+   "status": "q",
+   "athlete": "3042081",
+   "espn": {
+    "seen": "2026-12-02T17:42:37.722Z",
+    "own": "2026-12-02T17:28:00.000Z"
    }
   }
  }
