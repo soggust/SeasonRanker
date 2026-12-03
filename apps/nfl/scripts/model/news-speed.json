@@ -13671,6 +13671,54 @@
     "seen": "2026-12-03T02:32:48.685Z",
     "own": "2026-12-03T01:54:00.000Z"
    }
+  },
+  "401873100|kaevonmerriweather|q": {
+   "game": "401873100",
+   "start": "2026-12-06T18:00Z",
+   "team": "30",
+   "name": "Kaevon Merriweather",
+   "status": "q",
+   "athlete": "4360502",
+   "espn": {
+    "seen": "2026-12-03T03:03:49.124Z",
+    "own": "2026-12-03T02:57:00.000Z"
+   }
+  },
+  "401873100|wyattmilum|q": {
+   "game": "401873100",
+   "start": "2026-12-06T18:00Z",
+   "team": "30",
+   "name": "Wyatt Milum",
+   "status": "q",
+   "athlete": "4431463",
+   "espn": {
+    "seen": "2026-12-03T03:03:49.124Z",
+    "own": "2026-12-03T02:33:00.000Z"
+   }
+  },
+  "401873102|jacksonslater|out": {
+   "game": "401873102",
+   "start": "2026-12-06T18:00Z",
+   "team": "10",
+   "name": "Jackson Slater",
+   "status": "out",
+   "athlete": "4876319",
+   "espn": {
+    "seen": "2026-12-03T03:03:49.124Z",
+    "own": "2026-12-03T02:41:00.000Z"
+   }
+  },
+  "401873103|austinjackson|q": {
+   "game": "401873103",
+   "start": "2026-12-06T21:05Z",
+   "team": "15",
+   "name": "Austin Jackson",
+   "status": "q",
+   "athlete": "4271632",
+   "espn": {
+    "seen": "2026-12-03T03:03:49.124Z",
+    "own": "2026-12-03T02:34:00.000Z"
+   }
   }
  }
 }
