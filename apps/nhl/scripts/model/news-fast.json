@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-01T19:47:56.255Z",
   "notfriedgehnic.bsky.social": "2026-11-30T15:32:30.580Z",
-  "dailyfaceoff.bsky.social": "2026-12-02T17:04:05.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-02T17:58:45.000Z",
   "dfotoronto.bsky.social": "2026-12-01T20:49:58.623Z",
   "marklazerus.bsky.social": "2026-11-30T02:12:49.296Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25ewuba5e2a|pageau|out|status",
-   "at": "2026-11-12T21:09:20.000Z",
-   "seen": "2026-11-12T22:14:58.283Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25ewuba5e2a",
-   "player": "Pageau",
-   "team": "NYI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Islanders’ Pageau out with lower-body injury, Maccelli, Pulock returns to lineup"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25ewuba5e2a|maccelli|active|return",
-   "at": "2026-11-12T21:09:20.000Z",
-   "seen": "2026-11-12T22:14:58.283Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25ewuba5e2a",
-   "player": "Maccelli",
-   "team": "NYI",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.85,
-   "text": "Islanders’ Pageau out with lower-body injury, Maccelli, Pulock returns to lineup"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25ewuba5e2a|pulock|active|return",
-   "at": "2026-11-12T21:09:20.000Z",
-   "seen": "2026-11-12T22:14:58.283Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25ewuba5e2a",
-   "player": "Pulock",
-   "team": "NYI",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.85,
-   "text": "Islanders’ Pageau out with lower-body injury, Maccelli, Pulock returns to lineup"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n25h7skzch23|konstahelenius|out|status",
    "at": "2026-11-12T21:50:07.000Z",
