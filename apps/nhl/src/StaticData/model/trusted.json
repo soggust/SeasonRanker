@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nhl",
  "trial": true,
- "at": "2026-11-25T09:14:01.560Z",
+ "at": "2026-12-03T10:06:38.551Z",
  "epoch": "2026-10-26T15:00:00Z",
  "on": {
   "love": true,
@@ -10,12 +10,12 @@
  },
  "rule": {
   "love": {
-   "share": 0.6,
+   "share": 0.4,
    "kellyMax": null,
-   "z": 1.58,
-   "n": 794,
-   "roi": 0.033,
-   "rest": -0.0341
+   "z": 1.22,
+   "n": 700,
+   "roi": 0.0234,
+   "rest": -0.0299
   },
   "mid": 9
  },
@@ -26,12 +26,13 @@
   "context": 1,
   "fit": 1,
   "base": 1,
+  "vacated": 1,
   "opponent": 1,
   "form": 1
  },
  "record": {
-  "love": 328,
-  "like": 3660
+  "love": 165,
+  "like": 3913
  },
- "commit": "2b4e1c8d"
+ "commit": "e0e0ad61"
 }
