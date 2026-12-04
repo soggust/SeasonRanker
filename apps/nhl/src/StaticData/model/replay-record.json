@@ -2,60 +2,60 @@
  "v": 1,
  "sport": "nhl",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-03T10:06:38.551Z",
+ "at": "2026-12-04T11:01:51.661Z",
  "from": "2021-01-27T00:00:00.000Z",
  "through": "2026-10-14T01:55:00.000Z",
  "n": {
   "rows": 289937,
   "keys": 156076,
-  "bets": 4078,
+  "bets": 4079,
   "practice": 4896,
-  "pass": 147102
+  "pass": 147101
  },
  "overall": {
-  "bets": 4078,
+  "bets": 4079,
   "won": 1865,
-  "lost": 2202,
+  "lost": 2203,
   "push": 11,
-  "staked": 2450,
-  "profit": -50.1,
-  "roi": -0.0204,
+  "staked": 2450.5,
+  "profit": -50.6,
+  "roi": -0.0206,
   "beat": 0.531,
   "beatN": 678,
   "clv": 0.0039,
-  "fairProfit": 45.3677,
+  "fairProfit": 44.8677,
   "toward": 272,
   "against": 416,
   "mvN": 717
  },
  "practice": {
   "bets": 4896,
-  "won": 2610,
-  "lost": 2248,
+  "won": 2609,
+  "lost": 2249,
   "push": 38,
   "staked": 2448,
-  "profit": -64.55,
-  "roi": -0.0264,
+  "profit": -65.75,
+  "roi": -0.0269,
   "beat": null,
   "beatN": 0,
   "clv": null,
-  "fairProfit": 72.0323,
+  "fairProfit": 70.7687,
   "toward": 0,
   "against": 0,
   "mvN": 0
  },
  "pass": {
-  "bets": 147102,
-  "won": 75899,
-  "lost": 70947,
+  "bets": 147101,
+  "won": 75902,
+  "lost": 70943,
   "push": 256,
-  "staked": 147102,
-  "profit": -6397.7,
-  "roi": -0.0435,
+  "staked": 147101,
+  "profit": -6390.93,
+  "roi": -0.0434,
   "beat": null,
   "beatN": 0,
   "clv": null,
-  "fairProfit": 1924.9426,
+  "fairProfit": 1932.0572,
   "toward": 0,
   "against": 0,
   "mvN": 0
@@ -94,17 +94,17 @@
    "mvN": 0
   },
   "medium": {
-   "bets": 3913,
+   "bets": 3914,
    "won": 1782,
-   "lost": 2120,
+   "lost": 2121,
    "push": 11,
-   "staked": 2037.5,
-   "profit": -46.53,
-   "roi": -0.0228,
+   "staked": 2038,
+   "profit": -47.03,
+   "roi": -0.0231,
    "beat": 0.531,
    "beatN": 678,
    "clv": 0.0039,
-   "fairProfit": 23.3237,
+   "fairProfit": 22.8237,
    "toward": 272,
    "against": 416,
    "mvN": 717
@@ -128,17 +128,17 @@
    "mvN": 717
   },
   "props": {
-   "bets": 2608,
+   "bets": 2609,
    "won": 1221,
-   "lost": 1387,
+   "lost": 1388,
    "push": 0,
-   "staked": 1713.5,
-   "profit": -43.16,
-   "roi": -0.0252,
+   "staked": 1714,
+   "profit": -43.66,
+   "roi": -0.0255,
    "beat": null,
    "beatN": 0,
    "clv": null,
-   "fairProfit": 58.7996,
+   "fairProfit": 58.2996,
    "toward": 0,
    "against": 0,
    "mvN": 0
@@ -296,16 +296,16 @@
    "mvN": 156,
    "practice": {
     "bets": 912,
-    "won": 439,
-    "lost": 440,
+    "won": 438,
+    "lost": 441,
     "push": 33,
     "staked": 456,
-    "profit": -33.81,
-    "roi": -0.0741,
+    "profit": -35.01,
+    "roi": -0.0768,
     "beat": null,
     "beatN": 0,
     "clv": null,
-    "fairProfit": -17.4206,
+    "fairProfit": -18.6842,
     "toward": 0,
     "against": 0,
     "mvN": 0
@@ -346,17 +346,17 @@
   {
    "season": 2024,
    "context": "full",
-   "bets": 1675,
+   "bets": 1676,
    "won": 770,
-   "lost": 901,
+   "lost": 902,
    "push": 4,
-   "staked": 914.5,
-   "profit": -10.2,
-   "roi": -0.0112,
+   "staked": 915,
+   "profit": -10.7,
+   "roi": -0.0117,
    "beat": 0.5529,
    "beatN": 170,
    "clv": 0.0065,
-   "fairProfit": 34.1903,
+   "fairProfit": 33.6903,
    "toward": 80,
    "against": 90,
    "mvN": 177,
@@ -393,17 +393,17 @@
     "mvN": 177
    },
    "props": {
-    "bets": 1403,
+    "bets": 1404,
     "won": 635,
-    "lost": 768,
+    "lost": 769,
     "push": 0,
-    "staked": 778.5,
-    "profit": -17.69,
-    "roi": -0.0227,
+    "staked": 779,
+    "profit": -18.19,
+    "roi": -0.0234,
     "beat": null,
     "beatN": 0,
     "clv": null,
-    "fairProfit": 27.7532,
+    "fairProfit": 27.2532,
     "toward": 0,
     "against": 0,
     "mvN": 0
@@ -843,33 +843,33 @@
   },
   "2023": {
    "all": {
-    "bets": 899,
+    "bets": 900,
     "won": 387,
-    "lost": 508,
+    "lost": 509,
     "push": 4,
-    "staked": 529,
-    "profit": -24.19,
-    "roi": -0.0457,
+    "staked": 529.5,
+    "profit": -24.69,
+    "roi": -0.0466,
     "beat": 0.5596,
     "beatN": 193,
     "clv": 0.0017,
-    "fairProfit": -4.7898,
+    "fairProfit": -5.2898,
     "toward": 88,
     "against": 107,
     "mvN": 199
    },
    "practice": {
     "bets": 800,
-    "won": 388,
-    "lost": 384,
+    "won": 387,
+    "lost": 385,
     "push": 28,
     "staked": 400,
-    "profit": -15,
-    "roi": -0.0375,
+    "profit": -16.2,
+    "roi": -0.0405,
     "beat": null,
     "beatN": 0,
     "clv": null,
-    "fairProfit": 3.9301,
+    "fairProfit": 2.6665,
     "toward": 0,
     "against": 0,
     "mvN": 0
@@ -908,17 +908,17 @@
      "mvN": 0
     },
     "medium": {
-     "bets": 899,
+     "bets": 900,
      "won": 387,
-     "lost": 508,
+     "lost": 509,
      "push": 4,
-     "staked": 529,
-     "profit": -24.19,
-     "roi": -0.0457,
+     "staked": 529.5,
+     "profit": -24.69,
+     "roi": -0.0466,
      "beat": 0.5596,
      "beatN": 193,
      "clv": 0.0017,
-     "fairProfit": -4.7898,
+     "fairProfit": -5.2898,
      "toward": 88,
      "against": 107,
      "mvN": 199
@@ -941,17 +941,17 @@
     "mvN": 199
    },
    "props": {
-    "bets": 587,
+    "bets": 588,
     "won": 245,
-    "lost": 342,
+    "lost": 343,
     "push": 0,
-    "staked": 373,
-    "profit": -23.73,
-    "roi": -0.0636,
+    "staked": 373.5,
+    "profit": -24.23,
+    "roi": -0.0649,
     "beat": null,
     "beatN": 0,
     "clv": null,
-    "fairProfit": -2.9233,
+    "fairProfit": -3.4233,
     "toward": 0,
     "against": 0,
     "mvN": 0
@@ -2016,7 +2016,7 @@
     "2023-06": "1,0,0,0.5,0.5",
     "2023-10": "15,20,1,18,-1.72",
     "2023-11": "114,116,2,117.5,7.92",
-    "2023-12": "182,260,0,296.5,-22.05",
+    "2023-12": "182,261,0,297,-22.55",
     "2024-01": "94,122,1,108.5,-1.03",
     "2024-02": "33,56,0,44.5,-7.67",
     "2024-03": "79,101,0,90,-4.97",
@@ -2629,7 +2629,7 @@
  "flags": {
   "timing": {
    "open": 720,
-   "close": 3358,
+   "close": 3359,
    "openSeen": 134062,
    "openClean": 133737,
    "openInWindow": 131660,
@@ -2738,8 +2738,8 @@
      "sum": -4.88
     },
     "prop:sog:under": {
-     "n": 2247,
-     "sum": -51.86
+     "n": 2248,
+     "sum": -52.86
     },
     "spread:away": {
      "n": 232,
@@ -2781,10 +2781,10 @@
   },
   "leanGuard": {
    "on": false,
-   "props": 2608,
-   "against": 1275,
-   "guarded": 784,
-   "flat": -118.97,
+   "props": 2609,
+   "against": 1276,
+   "guarded": 785,
+   "flat": -119.97,
    "before": 0,
    "after": 0,
    "next": 0.02
@@ -2792,11 +2792,11 @@
   "tiers": {
    "lock": 0,
    "high": 165,
-   "medium": 3913,
+   "medium": 3914,
    "would": {
     "lock": 0,
     "high": 0,
-    "medium": 4078
+    "medium": 4079
    },
    "place": {
     "love": true,
@@ -2807,10 +2807,10 @@
     "love": {
      "share": 0.4,
      "kellyMax": null,
-     "z": 1.22,
+     "z": 1.23,
      "n": 700,
      "roi": 0.0234,
-     "rest": -0.0299
+     "rest": -0.0302
     },
     "mid": 9,
     "months": 10,
@@ -2818,7 +2818,7 @@
    }
   },
   "facts": {
-   "stamped": 4078,
+   "stamped": 4079,
    "late": 0,
    "openHeld": 112819,
    "closeHeld": 0
@@ -2840,7 +2840,7 @@
   "shop": {
    "shopped": 213,
    "better": 172,
-   "dk": 3865
+   "dk": 3866
   },
   "placement": "a clean open inside the window where the edge held to the lineup risk clears the price, else the close",
   "split": "games that start before the epoch replayed; the live ledger from the epoch on",
@@ -2881,13 +2881,13 @@
     "wins": 644
    },
    "all": {
-    "n": 4078,
-    "flat": -84.512,
+    "n": 4079,
+    "flat": -85.512,
     "beatN": 678,
     "beat": 360,
     "clv": 2.6384,
-    "pN": 4067,
-    "p": 1925.6006,
+    "pN": 4068,
+    "p": 1926.0106,
     "wins": 1865
    },
    "ml:home": {
@@ -2971,23 +2971,23 @@
     "wins": 49
    },
    "prop:sog": {
-    "n": 2361,
-    "flat": -56.7317,
+    "n": 2362,
+    "flat": -57.7317,
     "beatN": 0,
     "beat": 0,
     "clv": 0,
-    "pN": 2361,
-    "p": 1149.2776,
+    "pN": 2362,
+    "p": 1149.6872,
     "wins": 1115
    },
    "props": {
-    "n": 2608,
-    "flat": -71.0579,
+    "n": 2609,
+    "flat": -72.0579,
     "beatN": 0,
     "beat": 0,
     "clv": 0,
-    "pN": 2608,
-    "p": 1259.5219,
+    "pN": 2609,
+    "p": 1259.9319,
     "wins": 1221
    },
    "prop:pts:over": {
@@ -3007,17 +3007,17 @@
     "beat": 0,
     "clv": 0,
     "pN": 225,
-    "p": 98.4962,
+    "p": 98.4966,
     "wins": 92
    },
    "prop:sog:under": {
-    "n": 2247,
-    "flat": -51.8559,
+    "n": 2248,
+    "flat": -52.8559,
     "beatN": 0,
     "beat": 0,
     "clv": 0,
-    "pN": 2247,
-    "p": 1097.8582,
+    "pN": 2248,
+    "p": 1098.2678,
     "wins": 1066
    },
    "prop:pts:under": {
@@ -3027,7 +3027,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 220,
-    "p": 97.3774,
+    "p": 97.3778,
     "wins": 91
    },
    "prop:saves:under": {
@@ -3062,7 +3062,7 @@
    }
   }
  },
- "commit": "e0e0ad61",
+ "commit": "340623ae",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
@@ -3117,18 +3117,18 @@
   "rows": {
    "replay": 289937,
    "keys": 156076,
-   "bets": 4078
+   "bets": 4079
   },
-  "units": -50.1,
+  "units": -50.6,
   "canary": {
    "moved": 0,
-   "compared": 7132,
+   "compared": 7134,
    "cuts": [
     "2023-11-27",
     "2024-04-16",
     "2025-12-17"
    ],
-   "planted": 5816.99
+   "planted": 5816.49
   },
   "frozen": {
    "props": {
@@ -3144,6 +3144,6 @@
     "want": 229
    }
   },
-  "hash": "22add442cd612001"
+  "hash": "8a3ee186d3a80cde"
  }
 }

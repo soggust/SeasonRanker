@@ -1,12 +1,12 @@
 {
  "v": 1,
- "at": "2026-12-03T09:04:10.761Z",
+ "at": "2026-12-04T10:51:16.580Z",
  "rows": 27978,
  "pooled": {
-  "n": 11516,
+  "n": 11518,
   "rows": 27978,
-  "keptRaw": 0.9834,
-  "kept": 0.9834,
+  "keptRaw": 0.9835,
+  "kept": 0.9835,
   "moved": 0.503,
   "lead": 48.04,
   "edgeOpen": 0.0189,
@@ -72,7 +72,7 @@
   "rec": {
    "n": 2283,
    "rows": 6185,
-   "keptRaw": 1.0177,
+   "keptRaw": 1.0176,
    "kept": 1,
    "moved": 0.222,
    "lead": 48.041,
@@ -81,14 +81,14 @@
    "from": "own"
   },
   "recYds": {
-   "n": 2578,
+   "n": 2580,
    "rows": 6978,
-   "keptRaw": 0.9656,
-   "kept": 0.9656,
+   "keptRaw": 0.9659,
+   "kept": 0.9659,
    "moved": 0.753,
    "lead": 48.04,
    "edgeOpen": 0.017,
-   "edgeClose": 0.0164,
+   "edgeClose": 0.0165,
    "from": "own"
   },
   "rushAtt": {
@@ -127,5 +127,5 @@
  },
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "e0e0ad61"
+ "commit": "340623ae"
 }

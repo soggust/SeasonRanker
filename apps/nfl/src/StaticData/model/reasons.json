@@ -1,7 +1,7 @@
 {
  "v": 1,
  "sport": "nfl",
- "at": "2026-12-03T09:04:27.540Z",
+ "at": "2026-12-04T10:51:33.900Z",
  "epoch": "2026-10-26T15:00:00Z",
  "markets": {
   "ml": {
@@ -450,16 +450,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0355,
-    "rn": 503,
+    "roi": 0.034,
+    "rn": 511,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 503,
-     "rs": 17.8624,
-     "rs2": 448.109
+     "rn": 511,
+     "rs": 17.3984,
+     "rs2": 455.2444
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -578,6 +578,33 @@
     "family": "stat",
     "label": "rushYds unders"
    },
+   "stat:recYds:over": {
+    "on": false,
+    "strong": false,
+    "n": 0,
+    "ev": null,
+    "evS": null,
+    "beat": null,
+    "roi": -0.5354,
+    "rn": 12,
+    "stats": {
+     "n": 0,
+     "s": 0,
+     "s2": 0,
+     "beat": 0,
+     "rn": 12,
+     "rs": -6.4242,
+     "rs2": 11.2153
+    },
+    "why": "0 with a close, - shrunk",
+    "seasons": {
+     "lead": 0,
+     "of": 0,
+     "pos": 0
+    },
+    "family": "stat",
+    "label": "recYds overs"
+   },
    "stat:rec:over": {
     "on": false,
     "strong": false,
@@ -631,33 +658,6 @@
     },
     "family": "stat",
     "label": "rushAtt unders"
-   },
-   "stat:recYds:over": {
-    "on": false,
-    "strong": false,
-    "n": 0,
-    "ev": null,
-    "evS": null,
-    "beat": null,
-    "roi": -0.6598,
-    "rn": 11,
-    "stats": {
-     "n": 0,
-     "s": 0,
-     "s2": 0,
-     "beat": 0,
-     "rn": 11,
-     "rs": -7.2576,
-     "rs2": 10.5209
-    },
-    "why": "0 with a close, - shrunk",
-    "seasons": {
-     "lead": 0,
-     "of": 0,
-     "pos": 0
-    },
-    "family": "stat",
-    "label": "recYds overs"
    },
    "stat:passAtt:over": {
     "on": false,
@@ -828,16 +828,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": -0.1833,
-    "rn": 74,
+    "roi": -0.1942,
+    "rn": 75,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 74,
-     "rs": -13.5619,
-     "rs2": 75.653
+     "rn": 75,
+     "rs": -14.5619,
+     "rs2": 76.653
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -1073,5 +1073,5 @@
   }
  },
  "k": 100,
- "commit": "e0e0ad61"
+ "commit": "340623ae"
 }
