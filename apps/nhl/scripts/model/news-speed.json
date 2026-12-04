@@ -1,98 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892779|kiefersherwood|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "18",
-   "name": "Kiefer Sherwood",
-   "status": "out",
-   "athlete": "4391255",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-11-17T19:39:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-23T20:13:50.252Z",
-    "own": "2026-11-23T17:45:58.975Z"
-   }
-  },
-  "401892779|igorchernyshov|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "18",
-   "name": "Igor Chernyshov",
-   "status": "out",
-   "athlete": "5216907",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892779|quentinmusty|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "18",
-   "name": "Quentin Musty",
-   "status": "out",
-   "athlete": "5149209",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892779|kylekeyser|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "18",
-   "name": "Kyle Keyser",
-   "status": "out",
-   "athlete": "4329962",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-09-28T22:10:00.000Z"
-   }
-  },
-  "401892779|quinnhughes|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "30",
-   "name": "Quinn Hughes",
-   "status": "out",
-   "athlete": "4320548",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-11-21T18:43:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-23T20:13:50.252Z",
-    "own": "2026-11-23T19:45:59.252Z"
-   }
-  },
-  "401892779|filipgustavsson|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "30",
-   "name": "Filip Gustavsson",
-   "status": "out",
-   "athlete": "4272674",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-11-19T20:31:00.000Z"
-   }
-  },
-  "401892779|ollimaatta|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "30",
-   "name": "Olli Maatta",
-   "status": "out",
-   "athlete": "2976850",
-   "espn": {
-    "seen": "2026-11-22T17:43:31.687Z",
-    "own": "2026-11-16T21:33:00.000Z"
-   }
-  },
   "401892780|ryannugenthopkins|q": {
    "game": "401892780",
    "start": "2026-11-25T01:00Z",
@@ -163,39 +71,6 @@
    "espn": {
     "seen": "2026-11-23T17:11:12.996Z",
     "own": "2026-09-29T17:52:00.000Z"
-   }
-  },
-  "401892779|jacobtrouba|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "18",
-   "name": "Jacob Trouba",
-   "status": "out",
-   "athlete": "2976839",
-   "espn": {
-    "seen": "2026-11-23T19:50:48.111Z",
-    "own": "2026-11-23T19:34:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-23T20:13:50.252Z",
-    "own": "2026-11-23T19:40:59.238Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-23T23:15:11.377Z",
-    "own": "2026-11-23T22:31:06.000Z",
-    "why": "@dailyfaceoff.bsky.social: Sharks’ Jacob Trouba out a week with lower-body injur"
-   }
-  },
-  "401892779|connorbedard|out": {
-   "game": "401892779",
-   "start": "2026-11-24T03:00Z",
-   "team": "18",
-   "name": "Connor Bedard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-24T02:36:00.188Z",
-    "own": "2026-11-24T02:35:36.897Z",
-    "why": "@marklazerus.bsky.social: Connor Bedard had his shoulder surgery today. Expected"
    }
   },
   "401892780|connorbedard|out": {
