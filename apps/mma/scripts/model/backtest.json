@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T00:06:10.464Z",
+ "at": "2026-12-05T00:04:12.887Z",
  "halves": [
   {
    "from": "2024-01-01",
@@ -7,8 +7,8 @@
    "train": 9728,
    "model": {
     "n": 369,
-    "logLoss": 0.6078,
-    "acc": 0.664
+    "logLoss": 0.6081,
+    "acc": 0.6585
    },
    "rating": {
     "n": 369,
@@ -28,7 +28,7 @@
    "train": 10097,
    "model": {
     "n": 289,
-    "logLoss": 0.6281,
+    "logLoss": 0.6273,
     "acc": 0.6332
    },
    "rating": {
@@ -49,7 +49,7 @@
    "train": 10386,
    "model": {
     "n": 317,
-    "logLoss": 0.6127,
+    "logLoss": 0.613,
     "acc": 0.6309
    },
    "rating": {
@@ -70,8 +70,8 @@
    "train": 10703,
    "model": {
     "n": 285,
-    "logLoss": 0.6248,
-    "acc": 0.6912
+    "logLoss": 0.6245,
+    "acc": 0.6842
    },
    "rating": {
     "n": 285,
@@ -91,8 +91,8 @@
    "train": 10988,
    "model": {
     "n": 304,
-    "logLoss": 0.6066,
-    "acc": 0.6513
+    "logLoss": 0.606,
+    "acc": 0.6579
    },
    "rating": {
     "n": 304,
@@ -112,7 +112,7 @@
    "train": 11292,
    "model": {
     "n": 289,
-    "logLoss": 0.6576,
+    "logLoss": 0.6581,
     "acc": 0.6367
    },
    "rating": {
@@ -131,8 +131,8 @@
  "all": {
   "model": {
    "n": 1853,
-   "logLoss": 0.622,
-   "acc": 0.6514
+   "logLoss": 0.6219,
+   "acc": 0.6503
   },
   "rating": {
    "n": 1853,
@@ -150,76 +150,76 @@
    "from": 0,
    "to": 0.1,
    "n": 5,
-   "mean": 0.0835,
+   "mean": 0.0833,
    "actual": 0
   },
   {
    "from": 0.1,
    "to": 0.2,
    "n": 84,
-   "mean": 0.164,
+   "mean": 0.1639,
    "actual": 0.1429
   },
   {
    "from": 0.2,
    "to": 0.3,
    "n": 248,
-   "mean": 0.2559,
-   "actual": 0.2298
+   "mean": 0.2558,
+   "actual": 0.2339
   },
   {
    "from": 0.3,
    "to": 0.4,
-   "n": 326,
-   "mean": 0.3532,
-   "actual": 0.3098
+   "n": 327,
+   "mean": 0.3531,
+   "actual": 0.3089
   },
   {
    "from": 0.4,
    "to": 0.5,
-   "n": 452,
-   "mean": 0.4505,
-   "actual": 0.427
+   "n": 457,
+   "mean": 0.4511,
+   "actual": 0.4289
   },
   {
    "from": 0.5,
    "to": 0.6,
-   "n": 356,
-   "mean": 0.5463,
-   "actual": 0.5225
+   "n": 349,
+   "mean": 0.5468,
+   "actual": 0.5244
   },
   {
    "from": 0.6,
    "to": 0.7,
-   "n": 216,
-   "mean": 0.647,
-   "actual": 0.6389
+   "n": 218,
+   "mean": 0.6469,
+   "actual": 0.633
   },
   {
    "from": 0.7,
    "to": 0.8,
-   "n": 142,
+   "n": 141,
    "mean": 0.7404,
-   "actual": 0.7676
+   "actual": 0.766
   },
   {
    "from": 0.8,
    "to": 0.9,
    "n": 20,
-   "mean": 0.8338,
+   "mean": 0.8339,
    "actual": 1
   },
   {
    "from": 0.9,
    "to": 1,
    "n": 4,
-   "mean": 0.9057,
+   "mean": 0.9055,
    "actual": 0.5
   }
  ],
  "note": "held out: each half fit on the bouts before it alone; no odds (none kept on this plan), so it says how the model predicts, not what it would have won",
  "totals": {
-  "at": "2026-12-04T00:06:10.464Z",
+  "at": "2026-12-05T00:04:12.887Z",
   "halves": [
    {
     "from": "2024-01-01",
@@ -255,7 +255,7 @@
      "model": {
       "n": 250,
       "logLoss": 0.6627,
-      "acc": 0.588
+      "acc": 0.584
      },
      "byClass": {
       "n": 250,
@@ -370,7 +370,7 @@
    "model": {
     "n": 4130,
     "logLoss": 0.6284,
-    "acc": 0.6458
+    "acc": 0.6455
    },
    "byClass": {
     "n": 4130,
@@ -387,7 +387,7 @@
    "model": {
     "n": 1657,
     "logLoss": 0.6601,
-    "acc": 0.6011
+    "acc": 0.6005
    },
    "byClass": {
     "n": 1657,
@@ -439,7 +439,7 @@
     "model": {
      "n": 209,
      "logLoss": 0.6863,
-     "acc": 0.5455
+     "acc": 0.5407
     },
     "byClass": {
      "n": 209,
@@ -455,7 +455,7 @@
    "Flyweight": {
     "model": {
      "n": 100,
-     "logLoss": 0.6879,
+     "logLoss": 0.688,
      "acc": 0.51
     },
     "byClass": {
@@ -472,7 +472,7 @@
    "Heavyweight": {
     "model": {
      "n": 128,
-     "logLoss": 0.6443,
+     "logLoss": 0.6444,
      "acc": 0.6641
     },
     "byClass": {
@@ -523,7 +523,7 @@
    "Middleweight": {
     "model": {
      "n": 192,
-     "logLoss": 0.6659,
+     "logLoss": 0.666,
      "acc": 0.5885
     },
     "byClass": {
@@ -591,7 +591,7 @@
    "Welterweight": {
     "model": {
      "n": 187,
-     "logLoss": 0.688,
+     "logLoss": 0.6881,
      "acc": 0.5722
     },
     "byClass": {
@@ -618,36 +618,36 @@
     "from": 0.3,
     "to": 0.4,
     "n": 127,
-    "mean": 0.3639,
+    "mean": 0.3638,
     "actual": 0.3307
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 426,
+    "n": 427,
     "mean": 0.4576,
-    "actual": 0.4484
+    "actual": 0.4496
    },
    {
     "from": 0.5,
     "to": 0.6,
     "n": 598,
-    "mean": 0.5505,
+    "mean": 0.5506,
     "actual": 0.5619
    },
    {
     "from": 0.6,
     "to": 0.7,
     "n": 426,
-    "mean": 0.6435,
+    "mean": 0.6437,
     "actual": 0.6408
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 64,
-    "mean": 0.7252,
-    "actual": 0.875
+    "n": 63,
+    "mean": 0.7255,
+    "actual": 0.873
    }
   ],
   "note": "held out: each half fit on the bouts before it alone; every bout at each line its rounds carry (score's rows, unweighted); line25 the three-round bouts at 2.5, the market's usual line; base: the line's share past it, byClass: the line's share in the weight class"
