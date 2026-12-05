@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-02T20:02:50.614Z",
+  "adamscheftermirror.bsky.social": "2026-12-03T15:57:52.925Z",
   "rapsheet.bsky.social": "2026-11-29T15:52:39.397Z",
   "nflnewsreposterbot.bsky.social": "2026-12-02T21:58:33.672Z",
   "insidenflnews.bsky.social": "2026-11-30T23:22:19.373Z",
@@ -10,45 +10,6 @@
   "rotowirenfl.bsky.social": "2026-12-04T17:55:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2cfoqfx5c2n|treveyonhenderson|out|status",
-   "at": "2026-11-14T21:06:00.144Z",
-   "seen": "2026-11-14T21:15:23.425Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2cfoqfx5c2n",
-   "player": "TreVeyon Henderson",
-   "team": "NE",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Patriots RB TreVeyon Henderson placed on IR; will miss at least 4 games."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2cfyj4bcd26|travisetienne|active|return",
-   "at": "2026-11-14T21:11:27.000Z",
-   "seen": "2026-11-14T21:15:23.425Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2cfyj4bcd26",
-   "player": "Travis Etienne",
-   "team": "NO",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Travis Etienne: Activated from injured reserve \n\n https://www.rotowire.com/football/player/travis-etienne-15385"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2cg2kyswc2k|treveyonhenderson|out|status",
-   "at": "2026-11-14T21:12:37.124Z",
-   "seen": "2026-11-14T21:15:23.425Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2cg2kyswc2k",
-   "player": "TreVeyon Henderson",
-   "team": "NE",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "The Patriots placed RB TreVeyon Henderson on injured reserve."
-  },
   {
    "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2cg3uuyo22k|travisetienne|active|return",
    "at": "2026-11-14T21:13:21.040Z",
