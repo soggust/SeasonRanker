@@ -1,63 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-03T15:24:08.000Z",
+  "rotowirenba.bsky.social": "2026-12-03T15:39:06.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-29T03:30:08.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ciazwcxr2m|fredvanvleet|out|status",
-   "at": "2026-11-14T21:52:01.000Z",
-   "seen": "2026-11-14T23:14:54.463Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ciazwcxr2m",
-   "player": "Fred VanVleet",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Fred VanVleet: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/fred-vanvleet-3935"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cizzb3hv2z|joelembiid|out|status",
-   "at": "2026-11-14T22:05:59.000Z",
-   "seen": "2026-11-14T23:14:54.463Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cizzb3hv2z",
-   "player": "Joel Embiid",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Joel Embiid: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cj7fstrx2t|lebronjames|active|status",
-   "at": "2026-11-14T22:09:00.000Z",
-   "seen": "2026-11-14T23:14:54.463Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cj7fstrx2t",
-   "player": "LeBron James",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "LeBron James: Off injury report \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cjczw7ef2z|paulgeorge|active|status",
-   "at": "2026-11-14T22:11:02.000Z",
-   "seen": "2026-11-14T23:14:54.463Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cjczw7ef2z",
-   "player": "Paul George",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Paul George: Fades injury report \n\n https://www.rotowire.com/basketball/player/paul-george-3114"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2cknb7qus2z|yvesmissi|active|status",
    "at": "2026-11-14T22:34:39.000Z",
