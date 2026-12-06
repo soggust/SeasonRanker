@@ -1,78 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892794|jakeobrien|out": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "124292",
-   "name": "Jake O'Brien",
-   "status": "out",
-   "athlete": "5291944",
-   "espn": {
-    "seen": "2026-11-24T16:15:10.877Z",
-    "own": "2026-11-19T20:30:00.000Z"
-   }
-  },
-  "401892794|jaredmccann|out": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "124292",
-   "name": "Jared McCann",
-   "status": "out",
-   "athlete": "3114777",
-   "espn": {
-    "seen": "2026-11-24T16:15:10.877Z",
-    "own": "2026-10-25T17:08:00.000Z"
-   }
-  },
-  "401892794|connorbedard|out": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "4",
-   "name": "Connor Bedard",
-   "status": "out",
-   "athlete": "5149125",
-   "espn": {
-    "seen": "2026-11-24T16:15:10.877Z",
-    "own": "2026-11-24T02:56:00.000Z"
-   }
-  },
-  "401892794|antonfrondell|q": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "4",
-   "name": "Anton Frondell",
-   "status": "q",
-   "athlete": "5291935",
-   "espn": {
-    "seen": "2026-11-24T16:15:10.877Z",
-    "own": "2026-11-23T14:10:00.000Z"
-   }
-  },
-  "401892794|wyattkaiser|out": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "4",
-   "name": "Wyatt Kaiser",
-   "status": "out",
-   "athlete": "4697717",
-   "espn": {
-    "seen": "2026-11-24T16:15:10.877Z",
-    "own": "2026-11-22T18:51:00.000Z"
-   }
-  },
-  "401892794|bowenbyram|out": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "4",
-   "name": "Bowen Byram",
-   "status": "out",
-   "athlete": "4565225",
-   "espn": {
-    "seen": "2026-11-24T16:15:10.877Z",
-    "own": "2026-11-21T19:21:00.000Z"
-   }
-  },
   "401892793|leocarlsson|q": {
    "game": "401892793",
    "start": "2026-11-26T03:00Z",
@@ -203,23 +131,6 @@
    "sleeper": {
     "seen": "2026-11-25T20:13:45.268Z",
     "own": "2026-11-25T19:10:05.621Z"
-   }
-  },
-  "401892794|tylerbertuzzi|out": {
-   "game": "401892794",
-   "start": "2026-11-26T02:40Z",
-   "team": "124292",
-   "name": "Tyler Bertuzzi",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-11-26T01:34:28.417Z",
-    "own": "2026-11-26T01:18:45.121Z",
-    "why": "@marklazerus.bsky.social: Anton Frondell is in tonight. Tyler Bertuzzi is sick a"
-   },
-   "athlete": "3042056",
-   "espn": {
-    "seen": "2026-11-26T01:44:33.618Z",
-    "own": "2026-11-26T01:21:00.000Z"
    }
   },
   "401892793|tylerbertuzzi|out": {
@@ -9646,6 +9557,18 @@
    "espn": {
     "seen": "2026-12-06T02:31:56.817Z",
     "own": "2026-12-06T01:19:00.000Z"
+   }
+  },
+  "401892870|jakedebrusk|out": {
+   "game": "401892870",
+   "start": "2026-12-06T03:00Z",
+   "team": "22",
+   "name": "Jake DeBrusk",
+   "status": "out",
+   "athlete": "3900240",
+   "espn": {
+    "seen": "2026-12-06T02:43:47.997Z",
+    "own": "2026-12-06T02:36:00.000Z"
    }
   }
  }
