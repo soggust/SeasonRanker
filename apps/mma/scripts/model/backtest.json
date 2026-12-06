@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T00:04:12.887Z",
+ "at": "2026-12-06T01:14:51.036Z",
  "halves": [
   {
    "from": "2024-01-01",
@@ -111,17 +111,17 @@
    "to": "2027-01-01",
    "train": 11292,
    "model": {
-    "n": 289,
-    "logLoss": 0.6581,
-    "acc": 0.6367
+    "n": 301,
+    "logLoss": 0.6553,
+    "acc": 0.6379
    },
    "rating": {
-    "n": 289,
-    "logLoss": 0.7007,
-    "acc": 0.5242
+    "n": 301,
+    "logLoss": 0.6985,
+    "acc": 0.5266
    },
    "coin": {
-    "n": 289,
+    "n": 301,
     "logLoss": 0.6931,
     "acc": 0.5
    },
@@ -130,17 +130,17 @@
  ],
  "all": {
   "model": {
-   "n": 1853,
-   "logLoss": 0.6219,
-   "acc": 0.6503
+   "n": 1865,
+   "logLoss": 0.6217,
+   "acc": 0.6504
   },
   "rating": {
-   "n": 1853,
+   "n": 1865,
    "logLoss": 0.6578,
-   "acc": 0.6004
+   "acc": 0.6003
   },
   "coin": {
-   "n": 1853,
+   "n": 1865,
    "logLoss": 0.6931,
    "acc": 0.5
   }
@@ -163,23 +163,23 @@
   {
    "from": 0.2,
    "to": 0.3,
-   "n": 248,
-   "mean": 0.2558,
-   "actual": 0.2339
+   "n": 250,
+   "mean": 0.2557,
+   "actual": 0.236
   },
   {
    "from": 0.3,
    "to": 0.4,
-   "n": 327,
-   "mean": 0.3531,
-   "actual": 0.3089
+   "n": 330,
+   "mean": 0.353,
+   "actual": 0.3061
   },
   {
    "from": 0.4,
    "to": 0.5,
-   "n": 457,
-   "mean": 0.4511,
-   "actual": 0.4289
+   "n": 463,
+   "mean": 0.451,
+   "actual": 0.4298
   },
   {
    "from": 0.5,
@@ -198,9 +198,9 @@
   {
    "from": 0.7,
    "to": 0.8,
-   "n": 141,
-   "mean": 0.7404,
-   "actual": 0.766
+   "n": 142,
+   "mean": 0.7403,
+   "actual": 0.7676
   },
   {
    "from": 0.8,
@@ -219,7 +219,7 @@
  ],
  "note": "held out: each half fit on the bouts before it alone; no odds (none kept on this plan), so it says how the model predicts, not what it would have won",
  "totals": {
-  "at": "2026-12-05T00:04:12.887Z",
+  "at": "2026-12-06T01:14:51.036Z",
   "halves": [
    {
     "from": "2024-01-01",
@@ -345,77 +345,77 @@
     "from": "2026-07-01",
     "to": "2027-01-01",
     "train": 11035,
-    "bouts": 291,
+    "bouts": 303,
     "kept": 6,
     "line25": {
      "model": {
-      "n": 259,
-      "logLoss": 0.6639,
-      "acc": 0.6062
+      "n": 269,
+      "logLoss": 0.6671,
+      "acc": 0.5948
      },
      "byClass": {
-      "n": 259,
-      "logLoss": 0.6858,
-      "acc": 0.5521
+      "n": 269,
+      "logLoss": 0.6868,
+      "acc": 0.5465
      },
      "base": {
-      "n": 259,
-      "logLoss": 0.6992,
-      "acc": 0.4672
+      "n": 269,
+      "logLoss": 0.6981,
+      "acc": 0.4758
      }
     }
    }
   ],
   "all": {
    "model": {
-    "n": 4130,
-    "logLoss": 0.6284,
+    "n": 4158,
+    "logLoss": 0.6282,
     "acc": 0.6455
    },
    "byClass": {
-    "n": 4130,
-    "logLoss": 0.6492,
-    "acc": 0.6218
+    "n": 4158,
+    "logLoss": 0.6491,
+    "acc": 0.6219
    },
    "base": {
-    "n": 4130,
-    "logLoss": 0.6593,
-    "acc": 0.6099
+    "n": 4158,
+    "logLoss": 0.6589,
+    "acc": 0.6106
    }
   },
   "line25": {
    "model": {
-    "n": 1657,
-    "logLoss": 0.6601,
-    "acc": 0.6005
+    "n": 1667,
+    "logLoss": 0.6606,
+    "acc": 0.5987
    },
    "byClass": {
-    "n": 1657,
-    "logLoss": 0.6785,
-    "acc": 0.5763
+    "n": 1667,
+    "logLoss": 0.6788,
+    "acc": 0.5753
    },
    "base": {
-    "n": 1657,
-    "logLoss": 0.6898,
-    "acc": 0.545
+    "n": 1667,
+    "logLoss": 0.6897,
+    "acc": 0.5459
    }
   },
   "byDivision": {
    "Bantamweight": {
     "model": {
-     "n": 187,
-     "logLoss": 0.6485,
-     "acc": 0.6364
+     "n": 189,
+     "logLoss": 0.6481,
+     "acc": 0.6349
     },
     "byClass": {
-     "n": 187,
-     "logLoss": 0.6541,
-     "acc": 0.6578
+     "n": 189,
+     "logLoss": 0.6526,
+     "acc": 0.6614
     },
     "base": {
-     "n": 187,
-     "logLoss": 0.6763,
-     "acc": 0.6578
+     "n": 189,
+     "logLoss": 0.6758,
+     "acc": 0.6614
     }
    },
    "Catch Weight": {
@@ -437,36 +437,36 @@
    },
    "Featherweight": {
     "model": {
-     "n": 209,
-     "logLoss": 0.6863,
-     "acc": 0.5407
+     "n": 210,
+     "logLoss": 0.6865,
+     "acc": 0.5381
     },
     "byClass": {
-     "n": 209,
-     "logLoss": 0.7025,
-     "acc": 0.5072
+     "n": 210,
+     "logLoss": 0.7018,
+     "acc": 0.5095
     },
     "base": {
-     "n": 209,
-     "logLoss": 0.6942,
-     "acc": 0.5072
+     "n": 210,
+     "logLoss": 0.6939,
+     "acc": 0.5095
     }
    },
    "Flyweight": {
     "model": {
-     "n": 100,
-     "logLoss": 0.688,
-     "acc": 0.51
+     "n": 101,
+     "logLoss": 0.6893,
+     "acc": 0.505
     },
     "byClass": {
-     "n": 100,
-     "logLoss": 0.6657,
-     "acc": 0.62
+     "n": 101,
+     "logLoss": 0.6683,
+     "acc": 0.6139
     },
     "base": {
-     "n": 100,
-     "logLoss": 0.6804,
-     "acc": 0.62
+     "n": 101,
+     "logLoss": 0.6812,
+     "acc": 0.6139
     }
    },
    "Heavyweight": {
@@ -488,53 +488,53 @@
    },
    "Light Heavyweight": {
     "model": {
-     "n": 126,
-     "logLoss": 0.6764,
-     "acc": 0.5476
+     "n": 127,
+     "logLoss": 0.6762,
+     "acc": 0.5512
     },
     "byClass": {
-     "n": 126,
-     "logLoss": 0.6754,
-     "acc": 0.6032
+     "n": 127,
+     "logLoss": 0.6767,
+     "acc": 0.5984
     },
     "base": {
-     "n": 126,
-     "logLoss": 0.708,
-     "acc": 0.3968
+     "n": 127,
+     "logLoss": 0.7075,
+     "acc": 0.4016
     }
    },
    "Lightweight": {
     "model": {
-     "n": 237,
-     "logLoss": 0.6592,
-     "acc": 0.6203
+     "n": 239,
+     "logLoss": 0.6611,
+     "acc": 0.6151
     },
     "byClass": {
-     "n": 237,
-     "logLoss": 0.6898,
-     "acc": 0.5443
+     "n": 239,
+     "logLoss": 0.6906,
+     "acc": 0.5397
     },
     "base": {
-     "n": 237,
-     "logLoss": 0.6901,
-     "acc": 0.5443
+     "n": 239,
+     "logLoss": 0.6907,
+     "acc": 0.5397
     }
    },
    "Middleweight": {
     "model": {
-     "n": 192,
-     "logLoss": 0.666,
-     "acc": 0.5885
+     "n": 194,
+     "logLoss": 0.6667,
+     "acc": 0.5876
     },
     "byClass": {
-     "n": 192,
-     "logLoss": 0.6886,
-     "acc": 0.5521
+     "n": 194,
+     "logLoss": 0.6896,
+     "acc": 0.5464
     },
     "base": {
-     "n": 192,
-     "logLoss": 0.7011,
-     "acc": 0.4479
+     "n": 194,
+     "logLoss": 0.7004,
+     "acc": 0.4536
     }
    },
    "W Bantamweight": {
@@ -590,19 +590,19 @@
    },
    "Welterweight": {
     "model": {
-     "n": 187,
-     "logLoss": 0.6881,
-     "acc": 0.5722
+     "n": 188,
+     "logLoss": 0.6888,
+     "acc": 0.5691
     },
     "byClass": {
-     "n": 187,
-     "logLoss": 0.6928,
-     "acc": 0.5187
+     "n": 188,
+     "logLoss": 0.6926,
+     "acc": 0.5213
     },
     "base": {
-     "n": 187,
-     "logLoss": 0.6931,
-     "acc": 0.5187
+     "n": 188,
+     "logLoss": 0.6928,
+     "acc": 0.5213
     }
    }
   },
@@ -617,30 +617,30 @@
    {
     "from": 0.3,
     "to": 0.4,
-    "n": 127,
-    "mean": 0.3638,
-    "actual": 0.3307
+    "n": 128,
+    "mean": 0.364,
+    "actual": 0.3359
    },
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 427,
-    "mean": 0.4576,
-    "actual": 0.4496
+    "n": 430,
+    "mean": 0.4577,
+    "actual": 0.4535
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 598,
+    "n": 602,
     "mean": 0.5506,
-    "actual": 0.5619
+    "actual": 0.5615
    },
    {
     "from": 0.6,
     "to": 0.7,
-    "n": 426,
-    "mean": 0.6437,
-    "actual": 0.6408
+    "n": 428,
+    "mean": 0.6436,
+    "actual": 0.6402
    },
    {
     "from": 0.7,
