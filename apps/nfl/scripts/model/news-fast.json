@@ -11,45 +11,6 @@
  },
  "claims": [
   {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2epbl7ask23|traviskelce|active|return",
-   "at": "2026-11-15T19:02:55.370Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2epbl7ask23",
-   "player": "Travis Kelce",
-   "team": "KC",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.95,
-   "text": "Status alert: Travis Kelce (ankle) has returned to Sunday's game."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ephpoes62a|aidanhutchinson|out|status",
-   "at": "2026-11-15T19:06:21.000Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ephpoes62a",
-   "player": "Aidan Hutchinson",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Hutchinson (knee) out for the foreseeable future"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ephqrfpl2b|traviskelce|active|return",
-   "at": "2026-11-15T19:06:22.000Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ephqrfpl2b",
-   "player": "Travis Kelce",
-   "team": "KC",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.95,
-   "text": "Travis Kelce (ankle) returns in second quarter"
-  },
-  {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2erp72ojs22|genosmith|out|status",
    "at": "2026-11-15T19:46:19.882Z",
    "seen": "2026-11-15T20:14:52.438Z",
