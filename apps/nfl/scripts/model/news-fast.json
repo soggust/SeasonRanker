@@ -1,67 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-04T18:48:02.330Z",
+  "adamscheftermirror.bsky.social": "2026-12-04T21:03:02.401Z",
   "rapsheet.bsky.social": "2026-11-29T15:52:39.397Z",
   "nflnewsreposterbot.bsky.social": "2026-12-02T21:58:33.672Z",
   "insidenflnews.bsky.social": "2026-12-02T13:44:24.184Z",
   "nflnewsposter.bsky.social": "2026-12-04T03:39:19.974Z",
-  "rotoworld-fb.bsky.social": "2026-12-04T19:48:08.000Z",
-  "rotowirenfl.bsky.social": "2026-12-04T21:30:52.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-05T03:04:08.000Z",
+  "rotowirenfl.bsky.social": "2026-12-05T00:17:44.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2ep2gmub223|aidanhutchinson|out|status",
-   "at": "2026-11-15T18:58:55.692Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2ep2gmub223",
-   "player": "Aidan Hutchinson",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "🚨 BREAKING NEWS \n\nRap: Aidan Hutchinson feared to have suffered significant knee injury that knocks him out for foreseeable future."
-  },
-  {
-   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n2ep2h74ak2f|aidanhutchinson|out|status",
-   "at": "2026-11-15T18:58:56.281Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "nflnewsreposterbot.bsky.social",
-   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n2ep2h74ak2f",
-   "player": "Aidan Hutchinson",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Ian Rapoport: #Lions star Aidan Hutchinson is feared to have suffered a significant knee injury that knocks him out for the foreseeable future, per me and @MikeGarafolo.\n\nMore details coming. But Detr"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2ep32falk2u|aidanhutchinson|out|status",
-   "at": "2026-11-15T18:59:16.411Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2ep32falk2u",
-   "player": "Aidan Hutchinson",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Lions star Aidan Hutchinson is feared to have suffered a significant knee injury that knocks him out for the foreseeable future, per me and Mike Garafolo.\n\nMore details coming. But Detroit is not expe"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2ep5jlzuk7x|aidanhutchinson|out|status",
-   "at": "2026-11-15T19:00:39.473Z",
-   "seen": "2026-11-15T19:14:56.611Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2ep5jlzuk7x",
-   "player": "Aidan Hutchinson",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "[Rapoport] Hutchinson immediately went for an MRI during the game to learn the severity of his injury. But second opinions are coming.\n\nThere does not appear hope that he returns this season. twitter."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2epbl7ask23|traviskelce|active|return",
    "at": "2026-11-15T19:02:55.370Z",
