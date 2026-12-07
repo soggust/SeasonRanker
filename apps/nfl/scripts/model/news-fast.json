@@ -2,7 +2,7 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-06T15:33:13.626Z",
-  "rapsheet.bsky.social": "2026-11-29T23:48:33.182Z",
+  "rapsheet.bsky.social": "2026-12-01T20:59:27.241Z",
   "nflnewsreposterbot.bsky.social": "2026-12-02T21:58:33.672Z",
   "insidenflnews.bsky.social": "2026-12-04T03:28:42.347Z",
   "nflnewsposter.bsky.social": "2026-12-07T00:10:48.250Z",
@@ -10,84 +10,6 @@
   "rotowirenfl.bsky.social": "2026-12-07T01:08:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n2h66h5mks2e|jordanaddison|out|status",
-   "at": "2026-11-16T18:34:56.054Z",
-   "seen": "2026-11-16T20:15:12.364Z",
-   "handle": "nflnewsreposterbot.bsky.social",
-   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n2h66h5mks2e",
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Ian Rapoport: #Vikings WR Jordan Addison has a thumb injury that requires surgery and he's a candidate for IR, coach Kevin O'Connell told reporters. This should be right around the four-week window."
-  },
-  {
-   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n2h66y33pk2e|jordanaddison|out|status",
-   "at": "2026-11-16T18:35:13.806Z",
-   "seen": "2026-11-16T20:15:12.364Z",
-   "handle": "nflnewsreposterbot.bsky.social",
-   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n2h66y33pk2e",
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Ian Rapoport: #Vikings WR Jordan Addison has a thumb injury that requires surgery and he's a candidate for IR, coach Kevin O'Connell told reporters. This should be right around the four-week window."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2h6jb2nic2d|jordanaddison|out|status",
-   "at": "2026-11-16T18:40:58.000Z",
-   "seen": "2026-11-16T20:15:12.364Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2h6jb2nic2d",
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "KOC: Jordan Addison (thumb) will miss few weeks"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2h6qrk2242f|jordanaddison|out|status",
-   "at": "2026-11-16T18:45:10.000Z",
-   "seen": "2026-11-16T20:15:12.364Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2h6qrk2242f",
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "Jordan Addison: Needs thumb surgery, IR possible \n\n https://www.rotowire.com/football/player/jordan-addison-16895"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2h6whcx422h|georgeholani|out|status",
-   "at": "2026-11-16T18:48:21.543Z",
-   "seen": "2026-11-16T20:15:12.364Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2h6whcx422h",
-   "player": "George Holani",
-   "team": "SEA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Seahawks RB George Holani (MCL) is considered week-to-week after suffering a sprain, per Rap."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2h7b3zsqk2p|georgeholani|out|status",
-   "at": "2026-11-16T18:54:18.000Z",
-   "seen": "2026-11-16T20:15:12.364Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2h7b3zsqk2p",
-   "player": "George Holani",
-   "team": "SEA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "RapSheet: Holani has MCL sprain, week-to-week"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2hcshosrj2w|kylemonangai|out|status",
    "at": "2026-11-16T19:57:42.000Z",
