@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nba",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-06T09:09:43.214Z",
+ "at": "2026-12-07T09:43:16.103Z",
  "from": "2020-08-01T01:10:00.000Z",
  "through": "2026-06-11T00:40:00.000Z",
  "n": {
@@ -46,16 +46,16 @@
  },
  "pass": {
   "bets": 242031,
-  "won": 124263,
-  "lost": 117598,
+  "won": 124264,
+  "lost": 117597,
   "push": 170,
   "staked": 242031,
-  "profit": -9875.15,
+  "profit": -9873.32,
   "roi": -0.0408,
   "beat": null,
   "beatN": 0,
   "clv": null,
-  "fairProfit": 4631.3934,
+  "fairProfit": 4633.3536,
   "toward": 0,
   "against": 0,
   "mvN": 0
@@ -2839,7 +2839,7 @@
     "beat": 199,
     "clv": 5.5261,
     "pN": 6508,
-    "p": 3169.0176,
+    "p": 3169.0173,
     "wins": 3194
    },
    "spread:home": {
@@ -2939,7 +2939,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 5283,
-    "p": 2748.9438,
+    "p": 2748.9435,
     "wins": 2784
    },
    "prop:pts:over": {
@@ -2979,7 +2979,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 3778,
-    "p": 2010.3959,
+    "p": 2010.3955,
     "wins": 2062
    },
    "prop:reb": {
@@ -2989,7 +2989,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 4395,
-    "p": 2326.5427,
+    "p": 2326.5424,
     "wins": 2340
    },
    "prop:pra:over": {
@@ -3069,12 +3069,12 @@
     "beat": 0,
     "clv": 0,
     "pN": 617,
-    "p": 316.1468,
+    "p": 316.1469,
     "wins": 278
    }
   }
  },
- "commit": "cff7c282",
+ "commit": "65aac7f0",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
@@ -3142,7 +3142,20 @@
     "2024-06-07",
     "2025-03-29"
    ],
-   "planted": 7807.67
+   "planted": 7807.67,
+   "nulls": {
+    "fair": {
+     "mean": -167.28,
+     "sd": 37.76,
+     "z": 7.41
+    },
+    "shuffle": {
+     "mean": -36.19,
+     "sd": 56.78,
+     "z": 2.62
+    }
+   },
+   "actual": 112.51
   },
   "frozen": {
    "props": {

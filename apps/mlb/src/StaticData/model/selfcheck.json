@@ -1,8 +1,8 @@
 {
- "at": "2026-12-06T09:22:16.115Z",
+ "at": "2026-12-07T10:58:07.002Z",
  "baseline": {
-  "from": "2026-11-01",
-  "to": "2026-11-29"
+  "from": "2026-11-02",
+  "to": "2026-11-30"
  },
  "checks": [
   {
@@ -133,7 +133,7 @@
   },
   {
    "examples": [],
-   "headline": "Model files 675h old, 0 open bets overdue to grade; Odds API credits 89% left; 0 bets placed in a week of 0 games",
+   "headline": "Model files 700h old, 0 open bets overdue to grade; Odds API credits 86% left; 0 bets placed in a week of 0 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
@@ -141,7 +141,7 @@
    "needs": null,
    "rows": [
     {
-     "ageH": 675,
+     "ageH": 700,
      "at": "2026-11-08T00:06:23-06:00",
      "key": "files",
      "overdue": 0
@@ -150,8 +150,8 @@
      "cycleEnd": "2027-01-01T00:04:40.950Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 17760,
-     "share": 0.888
+     "remaining": 17144,
+     "share": 0.8572
     },
     {
      "down": [],
@@ -167,11 +167,11 @@
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 675
+   "value": 700
   },
   {
    "examples": [],
-   "headline": "13 segments tested on 285 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-12-06): none of 37 segments losing on 276507 rows.",
+   "headline": "13 segments tested on 285 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-12-07): none of 37 segments losing on 276507 rows.",
    "how": "each graded row's log loss gain over the Book (its priced chance against the Book's no-vig: on the result and against the close, half each), a game's rows sharing their weight; a segment's mean, its standard error by game, z; the leaks ranked by the units staked into them in the last 28 days. Each leak's fix a candidate only: it ships when the replay gate passes it (node libs/ranker/scripts/model/gate.mjs --candidate <the fix>)",
    "id": "C23",
    "metric": "leaks",
@@ -524,7 +524,7 @@
   },
   {
    "examples": [],
-   "headline": "No term, param or trust dropped; 8 changelog entries this week",
+   "headline": "No term, param or trust dropped; 4 changelog entries this week",
    "how": "the day's last state.json for 35 days (git), the week's start against now; the changelog's entries this week verbatim",
    "id": "C9",
    "metric": "changes",
@@ -532,49 +532,9 @@
    "needs": null,
    "rows": [
     {
-     "at": "2026-11-29T22:14:33.417Z",
-     "from": -0.0123,
-     "key": "log:0",
-     "label": "live calibration: k|over|>2.5",
-     "status": "info",
-     "to": -0.0445,
-     "what": "changelog",
-     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-11-29T22:14:33.417Z",
-     "from": -0.0123,
-     "key": "log:1",
-     "label": "live calibration: outs|over|>2.5",
-     "status": "info",
-     "to": -0.0445,
-     "what": "changelog",
-     "why": "2 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-11-30T01:23:11.258Z",
-     "from": 0,
-     "key": "log:2",
-     "label": "live calibration: hits|over|0.5",
-     "status": "info",
-     "to": -0.0266,
-     "what": "changelog",
-     "why": "150 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-11-30T01:23:11.258Z",
-     "from": 0,
-     "key": "log:3",
-     "label": "live calibration: hits|under|0.5",
-     "status": "info",
-     "to": -0.0266,
-     "what": "changelog",
-     "why": "54 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
      "at": "2026-11-30T21:14:32.221Z",
      "from": -0.0444,
-     "key": "log:4",
+     "key": "log:0",
      "label": "live calibration: k|over|>2.5",
      "status": "info",
      "to": -0.0164,
@@ -584,7 +544,7 @@
     {
      "at": "2026-11-30T21:14:32.221Z",
      "from": -0.0444,
-     "key": "log:5",
+     "key": "log:1",
      "label": "live calibration: outs|over|>2.5",
      "status": "info",
      "to": -0.0164,
@@ -594,7 +554,7 @@
     {
      "at": "2026-12-01T00:09:41.625Z",
      "from": -0.0164,
-     "key": "log:6",
+     "key": "log:2",
      "label": "live calibration: k|over|>2.5",
      "status": "info",
      "to": 0,
@@ -604,7 +564,7 @@
     {
      "at": "2026-12-01T00:09:41.625Z",
      "from": -0.0164,
-     "key": "log:7",
+     "key": "log:3",
      "label": "live calibration: outs|over|>2.5",
      "status": "info",
      "to": 0,
@@ -898,7 +858,7 @@
   },
   {
    "examples": [],
-   "headline": "5 of 7 spots shifted: hits|over|0.5 -0.034 (n 150, pooled only (its own rung: too few rows (200 needed))), hits|under|0.5 -0.034 (n 54, pooled only (its own rung: too few rows (200 needed))), hits|under|1.5 -0.080 (n 4, pooled only (its own rung: too few rows (200 needed))), tb|over|1.5 -0.080 (n 8, pooled only (its own rung: too few rows (200 needed))), tb|under|1.5 -0.080 (n 23, pooled only (its own rung: too few rows (200 needed)))",
+   "headline": "5 of 7 spots shifted: hits|over|0.5 -0.029 (n 150, pooled only (its own rung: too few rows (200 needed))), hits|under|0.5 -0.029 (n 54, pooled only (its own rung: too few rows (200 needed))), hits|under|1.5 -0.076 (n 4, pooled only (its own rung: too few rows (200 needed))), tb|over|1.5 -0.076 (n 8, pooled only (its own rung: too few rows (200 needed))), tb|under|1.5 -0.076 (n 23, pooled only (its own rung: too few rows (200 needed)))",
    "how": "state.calib as the last run left it (calib.mjs fitCalib: every graded prop since MODEL_EPOCH, the tracked rows among them, by its raw model chance), each spot's shift, target and held-out gain; the week's graded props of each spot, the sum of their raw chances (said), of the chances as shifted (shifted) and their wins. Never more than the desk applies: it says where the model's been running hot or cold",
    "id": "C21",
    "metric": "spots shifted",
@@ -911,7 +871,7 @@
      "key": "hits|over|0.5",
      "n": 150,
      "said": null,
-     "shift": -0.0339,
+     "shift": -0.029,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -924,7 +884,7 @@
      "key": "hits|under|0.5",
      "n": 54,
      "said": null,
-     "shift": -0.0339,
+     "shift": -0.029,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -937,7 +897,7 @@
      "key": "tb|under|1.5",
      "n": 23,
      "said": null,
-     "shift": -0.0798,
+     "shift": -0.0764,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -950,7 +910,7 @@
      "key": "tb|over|1.5",
      "n": 8,
      "said": null,
-     "shift": -0.0798,
+     "shift": -0.0764,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -963,7 +923,7 @@
      "key": "hits|under|1.5",
      "n": 4,
      "said": null,
-     "shift": -0.0798,
+     "shift": -0.0764,
      "shifted": null,
      "target": 0,
      "week": 0,
@@ -1130,8 +1090,8 @@
  },
  "v": 1,
  "window": {
-  "from": "2026-11-29",
-  "to": "2026-12-06"
+  "from": "2026-11-30",
+  "to": "2026-12-07"
  },
  "writeups": {
   "calls": 0,

@@ -591,39 +591,39 @@
    "text": "Self-tune: NHL held, nothing tried (no fresh held-out days since 2026-11-02 (the earlier weeks' holdouts consumed))"
   },
   {
-   "date": "2026-11-30",
-   "group": "watching",
-   "sport": "nfl",
-   "ref": "D88",
-   "text": "Self-tune: NFL held, nothing tried (no fresh held-out days since 2026-11-23 (the earlier weeks' holdouts consumed))"
-  },
-  {
-   "date": "2026-11-30",
-   "group": "watching",
-   "sport": "nba",
-   "ref": "D88",
-   "text": "Self-tune: NBA held, nothing tried (no fresh held-out days since 2026-11-23 (the earlier weeks' holdouts consumed))"
-  },
-  {
-   "date": "2026-11-30",
-   "group": "watching",
-   "sport": "mlb",
-   "ref": "D88",
-   "text": "Self-tune: MLB held, nothing tried (no fresh held-out days since 2026-11-23 (the earlier weeks' holdouts consumed))"
-  },
-  {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "group": "watching",
    "sport": "nhl",
    "ref": "D86",
-   "text": "History audit: 2026-12-06 nightly re-record held. the record guard refused: held: inputs changed, not the model: the replay moved -50.6u to "
+   "text": "History audit: 2026-12-07 weekly re-record held. the record guard refused: held: inputs changed, not the model: the replay moved -50.6u to -"
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "group": "watching",
    "sport": "mma",
    "ref": "D86",
-   "text": "History audit: 2026-12-06 nightly re-record held. the record guard refused: held: inputs shrank since the last record (its fingerprint): rep"
+   "text": "History audit: 2026-12-07 weekly re-record held. the record guard refused: held: inputs shrank since the last record (its fingerprint): repl"
+  },
+  {
+   "date": "2026-12-07",
+   "group": "watching",
+   "sport": "nfl",
+   "ref": "D88",
+   "text": "Self-tune: NFL held, nothing tried (no fresh held-out days since 2026-11-30 (the earlier weeks' holdouts consumed))"
+  },
+  {
+   "date": "2026-12-07",
+   "group": "watching",
+   "sport": "nba",
+   "ref": "D88",
+   "text": "Self-tune: NBA held, nothing tried (no fresh held-out days since 2026-11-30 (the earlier weeks' holdouts consumed))"
+  },
+  {
+   "date": "2026-12-07",
+   "group": "watching",
+   "sport": "mlb",
+   "ref": "D88",
+   "text": "Self-tune: MLB held, nothing tried (no fresh held-out days since 2026-11-30 (the earlier weeks' holdouts consumed))"
   }
  ]
 }
