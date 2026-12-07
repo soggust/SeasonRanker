@@ -1,138 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892806|tylerbertuzzi|q": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "4",
-   "name": "Tyler Bertuzzi",
-   "status": "q",
-   "athlete": "3042056",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-26T14:08:00.000Z"
-   }
-  },
-  "401892806|connorbedard|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "4",
-   "name": "Connor Bedard",
-   "status": "out",
-   "athlete": "5149125",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-24T02:56:00.000Z"
-   }
-  },
-  "401892806|wyattkaiser|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "4",
-   "name": "Wyatt Kaiser",
-   "status": "out",
-   "athlete": "4697717",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-22T18:51:00.000Z"
-   }
-  },
-  "401892806|bowenbyram|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "4",
-   "name": "Bowen Byram",
-   "status": "out",
-   "athlete": "4565225",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-21T19:21:00.000Z"
-   }
-  },
-  "401892806|paveldorofeyev|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Pavel Dorofeyev",
-   "status": "out",
-   "athlete": "4587588",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-24T18:03:00.000Z"
-   }
-  },
-  "401892806|oliverbjorkstrand|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Oliver Bjorkstrand",
-   "status": "out",
-   "athlete": "3042095",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-21T16:33:00.000Z"
-   }
-  },
-  "401892806|albertssmits|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Alberts Smits",
-   "status": "out",
-   "athlete": "5334662",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-21T16:18:00.000Z"
-   }
-  },
-  "401892806|joeveleno|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Joe Veleno",
-   "status": "out",
-   "athlete": "4352804",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-11-20T16:23:00.000Z"
-   }
-  },
-  "401892806|igorshesterkin|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Igor Shesterkin",
-   "status": "out",
-   "athlete": "3151297",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-10-11T21:06:00.000Z"
-   }
-  },
-  "401892806|aidanthompson|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Aidan Thompson",
-   "status": "out",
-   "athlete": "5136624",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-09-29T16:39:00.000Z"
-   }
-  },
-  "401892806|adamsykora|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Adam Sykora",
-   "status": "out",
-   "athlete": "5080232",
-   "espn": {
-    "seen": "2026-11-26T16:13:47.658Z",
-    "own": "2026-09-29T01:35:00.000Z"
-   }
-  },
   "401892807|kylepalmieri|out": {
    "game": "401892807",
    "start": "2026-11-28T00:30Z",
@@ -424,22 +292,6 @@
    "espn": {
     "seen": "2026-11-26T16:13:47.658Z",
     "own": "2026-10-25T17:08:00.000Z"
-   }
-  },
-  "401892806|gabeperreault|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "13",
-   "name": "Gabe Perreault",
-   "status": "out",
-   "athlete": "5149204",
-   "espn": {
-    "seen": "2026-11-26T18:15:38.784Z",
-    "own": "2026-11-26T18:02:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-26T20:09:52.726Z",
-    "own": "2026-11-26T19:40:07.865Z"
    }
   },
   "401892810|marcgatcomb|q": {
@@ -1811,27 +1663,6 @@
     "own": "2026-11-27T18:38:00.000Z"
    }
   },
-  "401892806|patrickkane|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "4",
-   "name": "Patrick Kane",
-   "status": "out",
-   "athlete": "3735",
-   "espn": {
-    "seen": "2026-11-27T19:13:36.492Z",
-    "own": "2026-11-27T18:55:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-27T20:08:48.475Z",
-    "own": "2026-11-27T19:00:10.440Z"
-   },
-   "bluesky": {
-    "seen": "2026-11-27T20:52:39.887Z",
-    "own": "2026-11-27T20:40:34.000Z",
-    "why": "@dailyfaceoff.bsky.social: Blackhawks place Patrick Kane on injured reserve"
-   }
-  },
   "401892809|filiphallander|out": {
    "game": "401892809",
    "start": "2026-11-28T01:00Z",
@@ -1930,18 +1761,6 @@
    "espn": {
     "seen": "2026-11-27T20:51:03.782Z",
     "own": "2026-11-27T20:20:00.000Z"
-   }
-  },
-  "401892806|tylerbertuzzi|out": {
-   "game": "401892806",
-   "start": "2026-11-27T22:30Z",
-   "team": "4",
-   "name": "Tyler Bertuzzi",
-   "status": "out",
-   "athlete": "3042056",
-   "espn": {
-    "seen": "2026-11-27T21:33:10.742Z",
-    "own": "2026-11-27T21:13:00.000Z"
    }
   },
   "401892818|owentippett|out": {

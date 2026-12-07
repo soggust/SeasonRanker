@@ -10440,6 +10440,42 @@
     "seen": "2026-12-07T21:47:19.521Z",
     "own": "2026-12-06T22:15:42.691Z"
    }
+  },
+  "401937103|giannisantetokounmpo|out": {
+   "game": "401937103",
+   "start": "2026-12-08T00:00Z",
+   "team": "14",
+   "name": "Giannis Antetokounmpo",
+   "status": "out",
+   "athlete": "3032977",
+   "espn": {
+    "seen": "2026-12-07T23:15:04.773Z",
+    "own": "2026-12-07T23:03:00.000Z"
+   }
+  },
+  "401937105|joshgiddey|q": {
+   "game": "401937105",
+   "start": "2026-12-08T01:00Z",
+   "team": "4",
+   "name": "Josh Giddey",
+   "status": "q",
+   "athlete": "4871145",
+   "espn": {
+    "seen": "2026-12-07T23:15:04.773Z",
+    "own": "2026-12-07T23:03:00.000Z"
+   }
+  },
+  "401937080|tyjerome|q": {
+   "game": "401937080",
+   "start": "2026-12-09T02:30Z",
+   "team": "29",
+   "name": "Ty Jerome",
+   "status": "q",
+   "athlete": "4065733",
+   "espn": {
+    "seen": "2026-12-07T23:15:04.773Z",
+    "own": "2026-12-07T23:07:00.000Z"
+   }
   }
  }
 }
