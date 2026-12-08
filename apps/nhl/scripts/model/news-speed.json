@@ -1,90 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892810|marcgatcomb|q": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "37",
-   "name": "Marc Gatcomb",
-   "status": "q",
-   "athlete": "5103547",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-11-25T05:18:00.000Z"
-   }
-  },
-  "401892810|kaidenguhle|q": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Kaiden Guhle",
-   "status": "q",
-   "athlete": "4697399",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-11-26T04:38:00.000Z"
-   }
-  },
-  "401892810|ivandemidov|out": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Ivan Demidov",
-   "status": "out",
-   "athlete": "5216860",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-11-26T03:33:00.000Z"
-   }
-  },
-  "401892810|mikematheson|out": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Mike Matheson",
-   "status": "out",
-   "athlete": "2976851",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-11-24T14:59:00.000Z"
-   }
-  },
-  "401892810|joshanderson|out": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Josh Anderson",
-   "status": "out",
-   "athlete": "3069687",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-11-15T22:15:00.000Z"
-   }
-  },
-  "401892810|chriskreider|out": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Chris Kreider",
-   "status": "out",
-   "athlete": "5833",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-11-15T18:04:00.000Z"
-   }
-  },
-  "401892810|lucascondotta|out": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Lucas Condotta",
-   "status": "out",
-   "athlete": "4997129",
-   "espn": {
-    "seen": "2026-11-27T15:51:17.870Z",
-    "own": "2026-09-29T16:38:00.000Z"
-   }
-  },
   "401892811|jonahgadjovich|out": {
    "game": "401892811",
    "start": "2026-11-28T23:00Z",
@@ -1316,22 +1232,6 @@
     "own": "2026-11-27T18:38:00.000Z"
    }
   },
-  "401892810|kaidenguhle|out": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "10",
-   "name": "Kaiden Guhle",
-   "status": "out",
-   "athlete": "4697399",
-   "espn": {
-    "seen": "2026-11-27T19:13:36.492Z",
-    "own": "2026-11-27T19:07:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-27T20:08:48.475Z",
-    "own": "2026-11-27T19:15:10.563Z"
-   }
-  },
   "401892822|filiphallander|out": {
    "game": "401892822",
    "start": "2026-11-29T03:00Z",
@@ -1406,18 +1306,6 @@
    "espn": {
     "seen": "2026-11-27T21:33:10.742Z",
     "own": "2026-11-27T21:01:00.000Z"
-   }
-  },
-  "401892810|markstone|q": {
-   "game": "401892810",
-   "start": "2026-11-28T21:00Z",
-   "team": "37",
-   "name": "Mark Stone",
-   "status": "q",
-   "athlete": "5545",
-   "espn": {
-    "seen": "2026-11-28T00:08:38.825Z",
-    "own": "2026-11-28T00:05:00.000Z"
    }
   },
   "401892811|garnethathaway|out": {

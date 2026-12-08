@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-07T01:55:56.000Z",
+  "rotowirenba.bsky.social": "2026-12-07T04:40:03.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-29T03:30:08.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jwln5ruo23|jalensmith|active|status",
-   "at": "2026-11-17T20:57:07.000Z",
-   "seen": "2026-11-17T21:02:57.334Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jwln5ruo23",
-   "player": "Jalen Smith",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Jalen Smith: Fades injury report \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jx7ttgvh2k|cjmccollum|out|status",
-   "at": "2026-11-17T21:08:25.000Z",
-   "seen": "2026-11-17T21:27:02.601Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jx7ttgvh2k",
-   "player": "CJ McCollum",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "CJ McCollum: Out four weeks with calf strain \n\n https://www.rotowire.com/basketball/player/cj-mccollum-3437"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2k2k7luqf2b|tyjerome|out|status",
    "at": "2026-11-17T22:07:54.000Z",
