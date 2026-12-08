@@ -8534,6 +8534,10 @@
    "espn": {
     "seen": "2026-12-07T17:41:37.149Z",
     "own": "2026-12-07T14:11:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T17:30:32.722Z"
    }
   },
   "401892881|kaidenguhle|q": {
@@ -8546,6 +8550,10 @@
    "espn": {
     "seen": "2026-12-07T17:41:37.149Z",
     "own": "2026-12-07T14:11:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T17:55:32.811Z"
    }
   },
   "401892881|zackbolduc|out": {
@@ -8618,6 +8626,10 @@
    "espn": {
     "seen": "2026-12-07T17:41:37.149Z",
     "own": "2026-12-06T22:16:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-07T22:15:44.462Z"
    }
   },
   "401892882|williameklund|out": {
@@ -8894,6 +8906,10 @@
    "espn": {
     "seen": "2026-12-07T17:41:37.149Z",
     "own": "2026-12-07T14:11:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T17:25:32.703Z"
    }
   },
   "401892884|elmersoderblom|out": {
@@ -9094,6 +9110,10 @@
    "espn": {
     "seen": "2026-12-07T17:41:37.149Z",
     "own": "2026-12-01T17:38:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:55:32.982Z"
    }
   },
   "401892886|nathanmackinnon|out": {
@@ -9202,6 +9222,10 @@
    "espn": {
     "seen": "2026-12-07T17:41:37.149Z",
     "own": "2026-12-03T16:14:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T17:55:32.815Z"
    }
   },
   "401892889|mattiasjanmark|out": {
@@ -9437,6 +9461,438 @@
    "espn": {
     "seen": "2026-12-08T07:38:19.816Z",
     "own": "2026-12-08T02:33:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:55:32.982Z"
+   }
+  },
+  "401892882|artemzub|out": {
+   "game": "401892882",
+   "start": "2026-12-09T00:00Z",
+   "team": "14",
+   "name": "Artem Zub",
+   "status": "out",
+   "athlete": "4712021",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T16:50:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T16:50:32.718Z"
+   }
+  },
+  "401892885|mikazibanejad|out": {
+   "game": "401892885",
+   "start": "2026-12-09T00:00Z",
+   "team": "13",
+   "name": "Mika Zibanejad",
+   "status": "out",
+   "athlete": "2562637",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T20:33:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T20:35:33.487Z"
+   }
+  },
+  "401892889|yakovtrenin|out": {
+   "game": "401892889",
+   "start": "2026-12-09T01:00Z",
+   "team": "30",
+   "name": "Yakov Trenin",
+   "status": "out",
+   "athlete": "3904188",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:48:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:50:32.973Z"
+   }
+  },
+  "401892890|masonmarchment|out": {
+   "game": "401892890",
+   "start": "2026-12-09T03:00Z",
+   "team": "18",
+   "name": "Mason Marchment",
+   "status": "out",
+   "athlete": "4272192",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T20:02:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T20:05:33.429Z"
+   }
+  },
+  "401892891|codyglass|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Cody Glass",
+   "status": "out",
+   "athlete": "4233568",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:28:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:30:32.918Z"
+   }
+  },
+  "401892891|brettpesce|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Brett Pesce",
+   "status": "out",
+   "athlete": "3025535",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:17:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:20:32.859Z"
+   }
+  },
+  "401892891|evanrodrigues|q": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Evan Rodrigues",
+   "status": "q",
+   "athlete": "3648008",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:03:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:10:32.808Z"
+   }
+  },
+  "401892891|amadeuslombardi|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Amadeus Lombardi",
+   "status": "out",
+   "athlete": "5173500",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-05T19:20:00.000Z"
+   }
+  },
+  "401892891|jesperbratt|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Jesper Bratt",
+   "status": "out",
+   "athlete": "4268771",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-04T17:07:00.000Z"
+   }
+  },
+  "401892891|johnathankovacevic|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Johnathan Kovacevic",
+   "status": "out",
+   "athlete": "4587933",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-04T17:06:00.000Z"
+   }
+  },
+  "401892891|anthonymantha|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "11",
+   "name": "Anthony Mantha",
+   "status": "out",
+   "athlete": "3042037",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-11-17T18:07:00.000Z"
+   }
+  },
+  "401892891|michaelrasmussen|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "5",
+   "name": "Michael Rasmussen",
+   "status": "out",
+   "athlete": "4233576",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-07T17:30:00.000Z"
+   }
+  },
+  "401892891|masonappleton|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "5",
+   "name": "Mason Appleton",
+   "status": "out",
+   "athlete": "3942043",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-05T03:26:00.000Z"
+   }
+  },
+  "401892891|sammontembeault|out": {
+   "game": "401892891",
+   "start": "2026-12-10T00:00Z",
+   "team": "5",
+   "name": "Sam Montembeault",
+   "status": "out",
+   "athlete": "3942714",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-11-23T02:02:00.000Z"
+   }
+  },
+  "401892892|kylecapobianco|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "9",
+   "name": "Kyle Capobianco",
+   "status": "out",
+   "athlete": "3939716",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:41:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T18:45:32.957Z"
+   }
+  },
+  "401892892|radekfaksa|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "9",
+   "name": "Radek Faksa",
+   "status": "out",
+   "athlete": "2976842",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-07T18:34:00.000Z"
+   }
+  },
+  "401892892|mattduchene|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "9",
+   "name": "Matt Duchene",
+   "status": "out",
+   "athlete": "5161",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-07T18:34:00.000Z"
+   }
+  },
+  "401892892|lianbichsel|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "9",
+   "name": "Lian Bichsel",
+   "status": "out",
+   "athlete": "5080162",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-07T18:32:00.000Z"
+   }
+  },
+  "401892892|colemcward|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Cole McWard",
+   "status": "out",
+   "athlete": "5136696",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T17:43:00.000Z"
+   }
+  },
+  "401892892|oliverekmanlarsson|q": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Oliver Ekman-Larsson",
+   "status": "q",
+   "athlete": "5488",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T15:45:00.000Z"
+   }
+  },
+  "401892892|gavinmckenna|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Gavin McKenna",
+   "status": "out",
+   "athlete": "5342529",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T15:43:00.000Z"
+   }
+  },
+  "401892892|christanev|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Chris Tanev",
+   "status": "out",
+   "athlete": "5592",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-11-30T16:35:00.000Z"
+   }
+  },
+  "401892892|mileswood|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Miles Wood",
+   "status": "out",
+   "athlete": "3042110",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-10-29T00:11:00.000Z"
+   }
+  },
+  "401892892|marshallrifai|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Marshall Rifai",
+   "status": "out",
+   "athlete": "4419778",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-10-23T02:22:00.000Z"
+   }
+  },
+  "401892892|maxdomi|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Max Domi",
+   "status": "out",
+   "athlete": "3042014",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-09-30T18:51:00.000Z"
+   }
+  },
+  "401892892|cadewebber|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Cade Webber",
+   "status": "out",
+   "athlete": "4781709",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-09-29T14:55:00.000Z"
+   }
+  },
+  "401892892|elvismerzlikins|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "Elvis Merzlikins",
+   "status": "out",
+   "athlete": "3151038",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-09-29T14:24:00.000Z"
+   }
+  },
+  "401892892|williamvilleneuve|out": {
+   "game": "401892892",
+   "start": "2026-12-10T00:30Z",
+   "team": "21",
+   "name": "William Villeneuve",
+   "status": "out",
+   "athlete": "4697767",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-09-29T04:30:00.000Z"
+   }
+  },
+  "401892893|erikgustafsson|out": {
+   "game": "401892893",
+   "start": "2026-12-10T02:30Z",
+   "team": "8",
+   "name": "Erik Gustafsson",
+   "status": "out",
+   "athlete": "3891922",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-11-23T22:00:00.000Z"
+   }
+  },
+  "401892893|masonmarchment|out": {
+   "game": "401892893",
+   "start": "2026-12-10T02:30Z",
+   "team": "18",
+   "name": "Mason Marchment",
+   "status": "out",
+   "athlete": "4272192",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-12-08T20:02:00.000Z"
+   }
+  },
+  "401892893|igorchernyshov|out": {
+   "game": "401892893",
+   "start": "2026-12-10T02:30Z",
+   "team": "18",
+   "name": "Igor Chernyshov",
+   "status": "out",
+   "athlete": "5216907",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-11-15T23:51:00.000Z"
+   }
+  },
+  "401892893|quentinmusty|out": {
+   "game": "401892893",
+   "start": "2026-12-10T02:30Z",
+   "team": "18",
+   "name": "Quentin Musty",
+   "status": "out",
+   "athlete": "5149209",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-11-15T23:51:00.000Z"
+   }
+  },
+  "401892893|kylekeyser|out": {
+   "game": "401892893",
+   "start": "2026-12-10T02:30Z",
+   "team": "18",
+   "name": "Kyle Keyser",
+   "status": "out",
+   "athlete": "4329962",
+   "espn": {
+    "seen": "2026-12-08T20:43:50.866Z",
+    "own": "2026-09-28T22:10:00.000Z"
    }
   }
  }

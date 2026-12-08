@@ -1,63 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-06T22:22:54.000Z",
+  "rotowirenba.bsky.social": "2026-12-07T01:55:56.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-29T03:30:08.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jkxk5c5q2b|scottiebarnes|questionable|status",
-   "at": "2026-11-17T17:29:02.000Z",
-   "seen": "2026-11-17T17:36:51.995Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jkxk5c5q2b",
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.35,
-   "text": "Scottie Barnes: Late addition to injury report \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jpbmwhr32r|tyresehaliburton|out|status",
-   "at": "2026-11-17T18:46:15.000Z",
-   "seen": "2026-11-17T18:56:06.644Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jpbmwhr32r",
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Tyrese Haliburton: Still without firm timetable for return \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jq7ok2ke2t|jonathankuminga|out|status",
-   "at": "2026-11-17T19:03:04.000Z",
-   "seen": "2026-11-17T19:32:32.244Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jq7ok2ke2t",
-   "player": "Jonathan Kuminga",
-   "team": "GSW",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Jonathan Kuminga: Sitting out Tuesday \n\n https://www.rotowire.com/basketball/player/jonathan-kuminga-5287"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jr66di3q2m|deniavdija|questionable|status",
-   "at": "2026-11-17T19:20:07.000Z",
-   "seen": "2026-11-17T19:32:32.244Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jr66di3q2m",
-   "player": "Deni Avdija",
-   "team": "WAS",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Deni Avdija: Listed as questionable \n\n https://www.rotowire.com/basketball/player/deni-avdija-5152"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2jwln5ruo23|jalensmith|active|status",
    "at": "2026-11-17T20:57:07.000Z",
