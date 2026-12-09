@@ -1,7 +1,7 @@
 {
  "v": 1,
  "sport": "nba",
- "at": "2026-12-07T09:43:16.103Z",
+ "at": "2026-12-09T09:10:04.141Z",
  "epoch": "2026-10-26T15:00:00Z",
  "markets": {
   "spread": {
@@ -720,16 +720,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": -0.0081,
-    "rn": 47,
+    "roi": -0.0302,
+    "rn": 46,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 47,
-     "rs": -0.3801,
-     "rs2": 45.136
+     "rn": 46,
+     "rs": -1.3901,
+     "rs2": 44.1159
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -775,15 +775,15 @@
     "evS": null,
     "beat": null,
     "roi": 0.0403,
-    "rn": 3778,
+    "rn": 3774,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 3778,
-     "rs": 152.4282,
-     "rs2": 3472.1175
+     "rn": 3774,
+     "rs": 152.2782,
+     "rs2": 3467.805
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -882,16 +882,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0711,
-    "rn": 561,
+    "roi": 0.0662,
+    "rn": 553,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 561,
-     "rs": 39.915,
-     "rs2": 648.3567
+     "rn": 553,
+     "rs": 36.5858,
+     "rs2": 636.9072
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -936,16 +936,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": -0.1122,
-    "rn": 617,
+    "roi": -0.1136,
+    "rn": 616,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 617,
-     "rs": -69.2396,
-     "rs2": 611.2193
+     "rn": 616,
+     "rs": -69.9539,
+     "rs2": 610.7091
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -990,16 +990,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0111,
-    "rn": 1607,
+    "roi": 0.0117,
+    "rn": 1606,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 1607,
-     "rs": 17.7726,
-     "rs2": 1517.2307
+     "rn": 1606,
+     "rs": 18.7726,
+     "rs2": 1516.2307
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -1044,16 +1044,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.1287,
-    "rn": 45,
+    "roi": 0.0946,
+    "rn": 43,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 45,
-     "rs": 5.7915,
-     "rs2": 33.073
+     "rn": 43,
+     "rs": 4.0672,
+     "rs2": 31.5427
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -1100,5 +1100,5 @@
   }
  },
  "k": 100,
- "commit": "65aac7f0"
+ "commit": "14489b0a"
 }

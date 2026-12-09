@@ -1,21 +1,21 @@
 {
  "v": 1,
- "at": "2026-12-04T11:01:01.934Z",
+ "at": "2026-12-09T09:14:12.416Z",
  "rows": 111624,
  "pooled": {
-  "n": 29240,
+  "n": 29063,
   "rows": 111624,
-  "keptRaw": 0.9721,
-  "kept": 0.9721,
+  "keptRaw": 0.9726,
+  "kept": 0.9726,
   "moved": 0.022,
   "lead": 12.072,
-  "edgeOpen": 0.0184,
-  "edgeClose": 0.0179,
+  "edgeOpen": 0.0183,
+  "edgeClose": 0.0178,
   "ok": true
  },
  "stats": {
   "pts": {
-   "n": 8078,
+   "n": 8079,
    "rows": 58483,
    "keptRaw": 0.9937,
    "kept": 0.9937,
@@ -28,27 +28,27 @@
   "saves": {
    "n": 26,
    "rows": 319,
-   "keptRaw": 0.9721,
-   "kept": 0.9721,
+   "keptRaw": 0.9726,
+   "kept": 0.9726,
    "moved": 0.169,
    "lead": 12.07,
-   "edgeOpen": 0.0146,
+   "edgeOpen": 0.0147,
    "edgeClose": 0.0155,
    "from": "pooled"
   },
   "sog": {
-   "n": 21136,
+   "n": 20958,
    "rows": 52822,
-   "keptRaw": 0.9648,
-   "kept": 0.9648,
+   "keptRaw": 0.9653,
+   "kept": 0.9653,
    "moved": 0.035,
    "lead": 12.072,
-   "edgeOpen": 0.019,
-   "edgeClose": 0.0184,
+   "edgeOpen": 0.0189,
+   "edgeClose": 0.0182,
    "from": "own"
   }
  },
  "sport": "nhl",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "340623ae"
+ "commit": "14489b0a"
 }
