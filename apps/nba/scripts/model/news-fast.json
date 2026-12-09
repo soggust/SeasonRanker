@@ -1,89 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-07T23:41:15.000Z",
+  "rotowirenba.bsky.social": "2026-12-08T02:12:02.000Z",
   "insidenbanews.bsky.social": "2026-11-27T15:03:25.671Z",
   "shamsbot.bsky.social": "2026-11-29T03:30:08.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnklwklh2k|amenthompson|active|status",
-   "at": "2026-11-18T22:53:28.000Z",
-   "seen": "2026-11-18T23:17:52.439Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnklwklh2k",
-   "player": "Amen Thompson",
-   "team": "HOU",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Amen Thompson: Will play Wendesday \n\n https://www.rotowire.com/basketball/player/amen-thompson-5931"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnle2kny2r|toumanicamara|questionable|status",
-   "at": "2026-11-18T22:53:53.000Z",
-   "seen": "2026-11-18T23:17:52.439Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnle2kny2r",
-   "player": "Toumani Camara",
-   "team": "POR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Toumani Camara: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/toumani-camara-5987"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnmvkppv2r|deniavdija|questionable|status",
-   "at": "2026-11-18T22:54:45.000Z",
-   "seen": "2026-11-18T23:17:52.439Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnmvkppv2r",
-   "player": "Deni Avdija",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Deni Avdija: Questionable versus Bucks \n\n https://www.rotowire.com/basketball/player/deni-avdija-5152"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnot56pi2r|rjbarrett|out|status",
-   "at": "2026-11-18T22:55:50.000Z",
-   "seen": "2026-11-18T23:17:52.439Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnot56pi2r",
-   "player": "RJ Barrett",
-   "team": "TOR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "RJ Barrett: Won't play Wednesday \n\n https://www.rotowire.com/basketball/player/rj-barrett-4767"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnusrqvi2r|tyresemaxey|questionable|status",
-   "at": "2026-11-18T22:59:11.000Z",
-   "seen": "2026-11-18T23:17:52.439Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mnusrqvi2r",
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Tyrese Maxey: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/tyrese-maxey-5158"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mo5ni6aq2r|jonathankuminga|questionable|status",
-   "at": "2026-11-18T23:04:07.000Z",
-   "seen": "2026-11-18T23:17:52.439Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mo5ni6aq2r",
-   "player": "Jonathan Kuminga",
-   "team": "GSW",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Jonathan Kuminga: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/jonathan-kuminga-5287"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2mol55ho22k|brandoningram|out|status",
    "at": "2026-11-18T23:11:39.000Z",
