@@ -1,6 +1,40 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [],
- "at": "2026-11-29T21:14:47.973Z"
+ "signals": [
+  {
+   "team": "21",
+   "abbr": "PHX",
+   "athlete": "3907497",
+   "player": "Dejounte Murray",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.7,
+   "headline": "Dejounte Murray to make Suns debut Thursday vs. Thunder",
+   "at": "2026-12-09T23:07:38.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "TOR",
+   "athlete": "6450",
+   "player": "Kawhi Leonard",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Kawhi Leonard assigned to G League for practice amid knee rehab",
+   "at": "2026-12-09T22:25:51.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "TOR",
+   "athlete": "6450",
+   "player": "Kawhi Leonard",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "Raptors' Kawhi Leonard (knee) says not playing is 'frustrating'",
+   "at": "2026-12-09T19:52:47.000Z"
+  }
+ ],
+ "at": "2026-12-10T18:13:13.352Z"
 }
