@@ -6,23 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-09T22:24:41.502Z",
   "nflnewsposter.bsky.social": "2026-12-10T17:53:25.510Z",
-  "rotoworld-fb.bsky.social": "2026-12-10T18:15:24.000Z",
-  "rotowirenfl.bsky.social": "2026-12-10T18:18:26.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-10T18:55:35.000Z",
+  "rotowirenfl.bsky.social": "2026-12-10T18:54:30.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2opq5yjff2y|bakermayfield|limited|status",
-   "at": "2026-11-19T18:37:42.000Z",
-   "seen": "2026-11-19T20:16:04.215Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2opq5yjff2y",
-   "player": "Baker Mayfield",
-   "team": null,
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Baker Mayfield: Calls himself 'limited' Thursday \n\n https://www.rotowire.com/football/player/baker-mayfield-12619"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2osmc64742p|brockbowers|limited|return",
    "at": "2026-11-19T19:29:13.000Z",
@@ -9603,6 +9590,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Harold Fannin (groin) resumes practicing on Thu."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4djrvilwj26|camskattebo|limited|return",
+   "at": "2026-12-10T18:42:23.000Z",
+   "seen": "2026-12-10T18:55:51.431Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4djrvilwj26",
+   "player": "Cam Skattebo",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Cam Skattebo (calf) resumes practicing on Thursday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dk34e5we2b|camskattebo|limited|return",
+   "at": "2026-12-10T18:47:33.000Z",
+   "seen": "2026-12-10T18:55:51.431Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dk34e5we2b",
+   "player": "Cam Skattebo",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Cam Skattebo: Returns to practice Thursday \n\n https://www.rotowire.com/football/player/cam-skattebo-18514"
   }
  ]
 }
