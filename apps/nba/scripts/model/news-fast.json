@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-10T20:24:47.000Z",
+  "rotowirenba.bsky.social": "2026-12-10T21:45:28.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ozv46fk62q|scottiebarnes|active|status",
-   "at": "2026-11-19T21:39:25.000Z",
-   "seen": "2026-11-19T22:27:37.624Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ozv46fk62q",
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Scottie Barnes: Removed from injury report \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ozy2fd3k2n|collinmurrayboyles|questionable|status",
-   "at": "2026-11-19T21:41:04.000Z",
-   "seen": "2026-11-19T22:27:37.624Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ozy2fd3k2n",
-   "player": "Collin Murray-Boyles",
-   "team": "TOR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Collin Murray-Boyles: Lands in concussion protocol \n\n https://www.rotowire.com/basketball/player/collin-murray-boyles-6585"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2p376oczf2g|graysonallen|out|status",
-   "at": "2026-11-19T22:02:57.000Z",
-   "seen": "2026-11-19T22:27:37.624Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2p376oczf2g",
-   "player": "Grayson Allen",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Grayson Allen: Out for Friday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2p7f6pbga2q|alperensengun|questionable|status",
    "at": "2026-11-19T23:17:53.000Z",
@@ -3008,6 +2969,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Cade Cunningham: To miss at least two more weeks \n\n https://www.rotowire.com/basketball/player/cade-cunningham-5336"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dtzayo3g26|oganunoby|out|status",
+   "at": "2026-12-10T21:45:28.000Z",
+   "seen": "2026-12-10T22:16:41.821Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dtzayo3g26",
+   "player": "OG Anunoby",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "OG Anunoby: Downgraded to out \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
   }
  ]
 }

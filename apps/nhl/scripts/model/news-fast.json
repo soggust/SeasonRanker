@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T19:02:31.096Z",
   "notfriedgehnic.bsky.social": "2026-12-10T19:19:43.921Z",
-  "dailyfaceoff.bsky.social": "2026-12-10T21:15:51.000Z",
-  "dfotoronto.bsky.social": "2026-12-10T20:48:15.000Z",
-  "marklazerus.bsky.social": "2026-12-10T20:15:19.006Z"
+  "dailyfaceoff.bsky.social": "2026-12-10T22:06:56.000Z",
+  "dfotoronto.bsky.social": "2026-12-10T21:30:06.350Z",
+  "marklazerus.bsky.social": "2026-12-10T22:06:53.534Z"
  },
  "claims": [
   {
@@ -1840,6 +1840,19 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Ducks’ Troy Terry out week-to-week with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4dsfelvqcdq|artyomlevshunov|none|benched",
+   "at": "2026-12-10T21:16:27.405Z",
+   "seen": "2026-12-10T22:16:41.821Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4dsfelvqcdq",
+   "player": "Artyom Levshunov",
+   "team": "CHI",
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.35,
+   "text": "Earlier this week, Evan Bouchard told me how critical Duncan Keith's one season in Edmonton was to his leap to stardom. \n\nOn this Blackhawks roster, who does Artyom Levshunov have as a mentor, as some"
   }
  ]
 }
