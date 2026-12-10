@@ -1,10 +1,10 @@
 {
  "sport": "nhl",
  "cursor": {
-  "johnston-bot.bsky.social": "2026-12-08T15:37:00.792Z",
-  "notfriedgehnic.bsky.social": "2026-12-10T13:58:54.646Z",
-  "dailyfaceoff.bsky.social": "2026-12-10T18:30:55.000Z",
-  "dfotoronto.bsky.social": "2026-12-10T18:33:00.000Z",
+  "johnston-bot.bsky.social": "2026-12-10T19:02:31.096Z",
+  "notfriedgehnic.bsky.social": "2026-12-10T19:19:43.921Z",
+  "dailyfaceoff.bsky.social": "2026-12-10T19:23:00.000Z",
+  "dfotoronto.bsky.social": "2026-12-10T19:07:11.659Z",
   "marklazerus.bsky.social": "2026-12-10T18:08:38.969Z"
  },
  "claims": [
@@ -1775,6 +1775,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Kraken’s Mackie Samoskevich out week-to-week with upper-body injury"
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4dlunppy326|pulkkinen|active|status",
+   "at": "2026-12-10T19:19:43.921Z",
+   "seen": "2026-12-10T19:26:32.102Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4dlunppy326",
+   "player": "Pulkkinen",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Pulkkinen cleared\n\nArseni Koromyslov (STL) on unconditional waivers for contract termination.\n\nThat's four days in a row a player filing for termination. Has to be some kind of record"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dm2jfouw2i|eelitolvanen|out|status",
+   "at": "2026-12-10T19:23:00.000Z",
+   "seen": "2026-12-10T19:26:32.102Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dm2jfouw2i",
+   "player": "Eeli Tolvanen",
+   "team": "NYR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Rangers’ Eeli Tolvanen out 3-4 months with lower-body injury"
   }
  ]
 }

@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-10T18:08:26.000Z",
+  "rotowirenba.bsky.social": "2026-12-10T19:22:23.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T17:27:55.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2oriqqnph2m|zachedey|out|status",
-   "at": "2026-11-19T19:09:20.000Z",
-   "seen": "2026-11-19T20:16:04.215Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2oriqqnph2m",
-   "player": "Zach Edey",
-   "team": "MEM",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Zach Edey: Sitting out Thursdday \n\n https://www.rotowire.com/basketball/player/zach-edey-6263"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2orne6dtm2r|isaiahstewart|questionable|status",
-   "at": "2026-11-19T19:11:55.000Z",
-   "seen": "2026-11-19T20:16:04.215Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2orne6dtm2r",
-   "player": "Isaiah Stewart",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Isaiah Stewart: Questionable with illness \n\n https://www.rotowire.com/basketball/player/isaiah-stewart-5137"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2orzjtglf2r|ryanrollins|active|status",
-   "at": "2026-11-19T19:18:44.000Z",
-   "seen": "2026-11-19T20:16:04.215Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2orzjtglf2r",
-   "player": "Ryan Rollins",
-   "team": "MIL",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.92,
-   "text": "Ryan Rollins: Cleared from injury report \n\n https://www.rotowire.com/basketball/player/ryan-rollins-5668"
-  },
   {
    "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n2oumls5ns2i|dylanharper|out|status",
    "at": "2026-11-19T20:03:07.000Z",
@@ -3047,6 +3008,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Tobias Harris: Won't play Friday \n\n https://www.rotowire.com/basketball/player/tobias-harris-3211"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dlzfq5dg2u|tyjerome|out|status",
+   "at": "2026-12-10T19:22:23.000Z",
+   "seen": "2026-12-10T19:26:32.102Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dlzfq5dg2u",
+   "player": "Ty Jerome",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Ty Jerome: Will miss at least three weeks \n\n https://www.rotowire.com/basketball/player/ty-jerome-4774"
   }
  ]
 }
