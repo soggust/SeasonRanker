@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-10T19:22:23.000Z",
+  "rotowirenba.bsky.social": "2026-12-10T20:24:47.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
-  "shamsbot.bsky.social": "2026-12-10T17:27:55.000Z"
+  "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n2oumls5ns2i|dylanharper|out|status",
-   "at": "2026-11-19T20:03:07.000Z",
-   "seen": "2026-11-19T20:16:04.215Z",
-   "handle": "shamsbot.bsky.social",
-   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n2oumls5ns2i",
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "San Antonio Spurs guard Dylan Harper has been diagnosed with a left hip rotator strain, avoiding any major injury, sources tell ESPN. This type of strain will carry a 1-to-3 week timetable for  Harper"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ouqlzglz2q|dylanharper|out|status",
-   "at": "2026-11-19T20:07:25.000Z",
-   "seen": "2026-11-19T20:16:04.215Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ouqlzglz2q",
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Dylan Harper: Out multiple weeks with hip strain \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ozv46fk62q|scottiebarnes|active|status",
    "at": "2026-11-19T21:39:25.000Z",
@@ -3021,6 +2995,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Ty Jerome: Will miss at least three weeks \n\n https://www.rotowire.com/basketball/player/ty-jerome-4774"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dpiyhwn62y|cadecunningham|out|status",
+   "at": "2026-12-10T20:24:47.000Z",
+   "seen": "2026-12-10T21:16:17.546Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dpiyhwn62y",
+   "player": "Cade Cunningham",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Cade Cunningham: To miss at least two more weeks \n\n https://www.rotowire.com/basketball/player/cade-cunningham-5336"
   }
  ]
 }

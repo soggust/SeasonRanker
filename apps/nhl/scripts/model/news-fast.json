@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T19:02:31.096Z",
   "notfriedgehnic.bsky.social": "2026-12-10T19:19:43.921Z",
-  "dailyfaceoff.bsky.social": "2026-12-10T19:23:00.000Z",
-  "dfotoronto.bsky.social": "2026-12-10T19:07:11.659Z",
-  "marklazerus.bsky.social": "2026-12-10T18:08:38.969Z"
+  "dailyfaceoff.bsky.social": "2026-12-10T21:15:51.000Z",
+  "dfotoronto.bsky.social": "2026-12-10T20:48:15.000Z",
+  "marklazerus.bsky.social": "2026-12-10T20:15:19.006Z"
  },
  "claims": [
   {
@@ -1801,6 +1801,45 @@
    "kind": "status",
    "confidence": 0.97,
    "text": "Rangers’ Eeli Tolvanen out 3-4 months with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dotopioq2b|eelitolvanen|out|status",
+   "at": "2026-12-10T20:12:52.000Z",
+   "seen": "2026-12-10T21:16:17.546Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dotopioq2b",
+   "player": "Eeli Tolvanen",
+   "team": "NYR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Rangers’ Eeli Tolvanen out 3-4 months with lower-body injury."
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4doy25atkdq|artyomlevshunov|out|benched",
+   "at": "2026-12-10T20:15:19.006Z",
+   "seen": "2026-12-10T21:16:17.546Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4doy25atkdq",
+   "player": "Artyom Levshunov",
+   "team": "CHI",
+   "status": "out",
+   "kind": "benched",
+   "confidence": 0.9,
+   "text": "NEW: Artyom Levshunov knows he made too many mistakes in Pittsburgh, and that's why he's a scratch tonight. But he pushed back on the idea that he's playing timidly. \n\n\"I'm not afraid.\"\n\nThat and much"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dsecchxz2z|troyterry|out|status",
+   "at": "2026-12-10T21:15:51.000Z",
+   "seen": "2026-12-10T21:16:17.546Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dsecchxz2z",
+   "player": "Troy Terry",
+   "team": "ANA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Ducks’ Troy Terry out week-to-week with lower-body injury"
   }
  ]
 }
