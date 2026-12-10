@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-10T21:45:28.000Z",
+  "rotowirenba.bsky.social": "2026-12-10T23:15:35.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
@@ -2982,6 +2982,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "OG Anunoby: Downgraded to out \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dxcmc53n2g|konknueppel|out|status",
+   "at": "2026-12-10T22:44:23.000Z",
+   "seen": "2026-12-10T23:15:56.225Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dxcmc53n2g",
+   "player": "Kon Knueppel",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Kon Knueppel: Without timetable for return \n\n https://www.rotowire.com/basketball/player/kon-knueppel-6540"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dy3e76tk26|ajdybantsa|active|status",
+   "at": "2026-12-10T22:58:13.000Z",
+   "seen": "2026-12-10T23:15:56.225Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dy3e76tk26",
+   "player": "AJ Dybantsa",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "AJ Dybantsa: Cleared to play Thursday \n\n https://www.rotowire.com/basketball/player/aj-dybantsa-6925"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dz2falwk2t|evanmobley|limited|status",
+   "at": "2026-12-10T23:15:35.000Z",
+   "seen": "2026-12-10T23:15:56.225Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dz2falwk2t",
+   "player": "Evan Mobley",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Evan Mobley: Will be limited Thursday \n\n https://www.rotowire.com/basketball/player/evan-mobley-5355"
   }
  ]
 }
