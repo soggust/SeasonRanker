@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-11T00:42:20.282Z",
+  "adamscheftermirror.bsky.social": "2026-12-11T14:02:25.205Z",
   "rapsheet.bsky.social": "2026-12-11T03:13:10.367Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-11T13:09:33.971Z",
+  "insidenflnews.bsky.social": "2026-12-11T13:54:38.246Z",
   "nflnewsposter.bsky.social": "2026-12-11T04:31:41.991Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T06:00:14.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-11T13:59:46.000Z",
   "rotowirenfl.bsky.social": "2026-12-11T05:20:48.000Z"
  },
  "claims": [
@@ -9746,6 +9746,32 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Status alert: T.J. Hockenson has returned to Thursday's game."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4fk5pf4w22j|joeburrow|active|status",
+   "at": "2026-12-11T13:54:19.823Z",
+   "seen": "2026-12-11T14:06:10.193Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4fk5pf4w22j",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Rap: Joe Burrow (ankle, ribs) expected to play Week 14."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4fk6axc6c2j|jaydendaniels|active|status",
+   "at": "2026-12-11T13:54:38.246Z",
+   "seen": "2026-12-11T14:06:10.193Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4fk6axc6c2j",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Rap: Jayden Daniels (ankle, left hand, left elbow) will play Week 14."
   }
  ]
 }
