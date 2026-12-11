@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T22:06:37.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T23:40:35.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-11T20:54:19.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rqmiore42l|nicclaxton|none|starting",
-   "at": "2026-11-20T23:31:32.000Z",
-   "seen": "2026-11-21T00:18:55.425Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rqmiore42l",
-   "player": "Nic Claxton",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Nic Claxton: Starting versus Wizards \n\n https://www.rotowire.com/basketball/player/nic-claxton-4827"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rswacats2u|dannywolf|none|starting",
    "at": "2026-11-21T00:12:46.000Z",
@@ -2774,6 +2761,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jaylen Brown: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gkvzaufc2f|lameloball|out|status",
+   "at": "2026-12-11T23:40:35.000Z",
+   "seen": "2026-12-11T23:46:18.399Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gkvzaufc2f",
+   "player": "LaMelo Ball",
+   "team": "CHA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "LaMelo Ball: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
   }
  ]
 }

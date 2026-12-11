@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-11T20:57:25.904Z",
+  "adamscheftermirror.bsky.social": "2026-12-11T23:32:25.865Z",
   "rapsheet.bsky.social": "2026-12-11T22:38:13.551Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-11T21:14:39.224Z",
   "nflnewsposter.bsky.social": "2026-12-11T23:15:07.216Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T22:42:27.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-11T23:40:51.000Z",
   "rotowirenfl.bsky.social": "2026-12-11T22:25:45.000Z"
  },
  "claims": [
@@ -9850,6 +9850,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Kyren Williams (toe) cleared after full practice"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gkwiwpe52f|jaydendaniels|active|status",
+   "at": "2026-12-11T23:40:51.000Z",
+   "seen": "2026-12-11T23:46:18.399Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gkwiwpe52f",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jayden Daniels (ankle) good to go for Week 14"
   }
  ]
 }
