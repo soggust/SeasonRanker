@@ -6,88 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-11T17:24:08.265Z",
   "nflnewsposter.bsky.social": "2026-12-11T16:51:33.318Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T17:36:23.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T17:34:56.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-11T18:02:35.000Z",
+  "rotowirenfl.bsky.social": "2026-12-11T18:00:33.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2r4x66mkn2p|bakermayfield|questionable|starting",
-   "at": "2026-11-20T17:39:35.000Z",
-   "seen": "2026-11-20T17:46:31.995Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2r4x66mkn2p",
-   "player": "Baker Mayfield",
-   "team": null,
-   "status": "questionable",
-   "kind": "starting",
-   "confidence": 0.6,
-   "text": "Mayfield (foot) 'trending' to start vs. Lions"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2r55ne3pk2k|carsonbeck|questionable|status",
-   "at": "2026-11-20T17:43:12.654Z",
-   "seen": "2026-11-20T17:46:31.995Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2r55ne3pk2k",
-   "player": "Carson Beck",
-   "team": "ARI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Carson Beck (back) won't practice Friday.\n\nCardinals will proceed as if Josh Johnson will start in Week 11 but won't close the door on Beck yet, per HC LaFleur."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2r55ne3pk2k|joshjohnson|none|starting",
-   "at": "2026-11-20T17:43:12.654Z",
-   "seen": "2026-11-20T17:46:31.995Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2r55ne3pk2k",
-   "player": "Josh Johnson",
-   "team": "ARI",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.6,
-   "text": "Carson Beck (back) won't practice Friday.\n\nCardinals will proceed as if Josh Johnson will start in Week 11 but won't close the door on Beck yet, per HC LaFleur."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2r56srbbs2k|pukanacua|out|status",
-   "at": "2026-11-20T17:43:51.884Z",
-   "seen": "2026-11-20T17:46:31.995Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2r56srbbs2k",
-   "player": "Puka Nacua",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "‼️ McVay: Puka Nacua will miss \"a couple of months\" after undergoing knee surgery."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2r666ppaj2d|carsonbeck|out|status",
-   "at": "2026-11-20T18:01:24.517Z",
-   "seen": "2026-11-20T18:06:37.087Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2r666ppaj2d",
-   "player": "Carson Beck",
-   "team": "ARI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Cardinals HC Mike LaFleur said rookie QB Carson Beck is experiencing back spasms, and the team is now preparing to start veteran QB Josh Johnson on Sunday at Kansas City.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2r666ppaj2d|joshjohnson|none|starting",
-   "at": "2026-11-20T18:01:24.517Z",
-   "seen": "2026-11-20T18:06:37.087Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2r666ppaj2d",
-   "player": "Josh Johnson",
-   "team": "ARI",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.85,
-   "text": "Cardinals HC Mike LaFleur said rookie QB Carson Beck is experiencing back spasms, and the team is now preparing to start veteran QB Josh Johnson on Sunday at Kansas City.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2r6qwwsfn2j|jonathonbrooks|questionable|status",
    "at": "2026-11-20T18:11:53.000Z",
@@ -9798,6 +9720,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Darren Waller (knee) questionable vs. Saints"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fx7idhpq2f|joeburrow|active|status",
+   "at": "2026-12-11T17:47:58.000Z",
+   "seen": "2026-12-11T18:03:26.316Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fx7idhpq2f",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Joe Burrow: Will play Sunday \n\n https://www.rotowire.com/football/player/joe-burrow-14442"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fxzmthpx2r|chrisgodwin|questionable|status",
+   "at": "2026-12-11T18:02:35.000Z",
+   "seen": "2026-12-11T18:03:26.316Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fxzmthpx2r",
+   "player": "Chris Godwin",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Chris Godwin (shoulder) questionable vs. Ravens"
   }
  ]
 }
