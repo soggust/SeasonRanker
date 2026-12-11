@@ -1,138 +1,6 @@
 {
  "sport": "nba",
  "entries": {
-  "401910063|moritzwagner|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "17",
-   "name": "Moritz Wagner",
-   "status": "out",
-   "athlete": "3150844",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-29T22:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-30T20:13:28.993Z",
-    "own": "2026-11-30T04:50:42.351Z"
-   }
-  },
-  "401910063|nolantraore|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "17",
-   "name": "Nolan Traore",
-   "status": "out",
-   "athlete": "5279130",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-23T15:22:00.000Z"
-   }
-  },
-  "401910063|jaylinwilliams|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Jaylin Williams",
-   "status": "out",
-   "athlete": "4432823",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-29T22:21:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-30T20:13:28.993Z",
-    "own": "2026-11-30T04:50:42.371Z"
-   }
-  },
-  "401910063|adaymara|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Aday Mara",
-   "status": "out",
-   "athlete": "5174983",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-29T22:18:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-30T20:13:28.993Z",
-    "own": "2026-11-30T04:45:42.874Z"
-   }
-  },
-  "401910063|nikolatopic|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Nikola Topic",
-   "status": "out",
-   "athlete": "5159925",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-27T23:49:00.000Z"
-   }
-  },
-  "401910063|jalenwilliams|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Jalen Williams",
-   "status": "out",
-   "athlete": "4593803",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-23T18:43:00.000Z"
-   }
-  },
-  "401910063|thomassorber|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Thomas Sorber",
-   "status": "out",
-   "athlete": "5061603",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-11-18T00:01:00.000Z"
-   }
-  },
-  "401910063|casonwallace|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Cason Wallace",
-   "status": "out",
-   "athlete": "4683692",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-10-31T01:16:00.000Z"
-   }
-  },
-  "401910063|chetholmgren|out": {
-   "game": "401910063",
-   "start": "2026-12-01T00:30Z",
-   "team": "25",
-   "name": "Chet Holmgren",
-   "status": "out",
-   "athlete": "4433255",
-   "espn": {
-    "seen": "2026-11-30T02:26:46.020Z",
-    "own": "2026-10-31T01:02:00.000Z"
-   }
-  },
-  "401910064|stevenadams|out": {
-   "game": "401910064",
-   "start": "2026-12-01T00:30Z",
-   "team": "10",
-   "name": "Steven Adams",
-   "status": "out",
-   "athlete": "2991235",
-   "espn": {
-    "seen": "2026-11-30T03:23:35.005Z",
-    "own": "2026-11-29T22:26:00.000Z"
-   }
-  },
   "401910065|danielgafford|q": {
    "game": "401910065",
    "start": "2026-12-01T01:00Z",
@@ -402,22 +270,6 @@
    "sleeper": {
     "seen": "2026-11-30T20:13:28.993Z",
     "own": "2026-11-29T22:30:40.815Z"
-   }
-  },
-  "401910064|isaiahcrawford|out": {
-   "game": "401910064",
-   "start": "2026-12-01T00:30Z",
-   "team": "10",
-   "name": "Isaiah Crawford",
-   "status": "out",
-   "athlete": "4592857",
-   "espn": {
-    "seen": "2026-11-30T19:35:36.071Z",
-    "own": "2026-11-30T19:10:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-30T20:13:28.993Z",
-    "own": "2026-11-30T19:15:46.533Z"
    }
   },
   "401910066|keldonjohnson|q": {
@@ -7607,6 +7459,18 @@
     "seen": "2026-12-10T23:15:56.225Z",
     "own": "2026-12-10T23:15:35.000Z",
     "why": "@rotowirenba.bsky.social: Evan Mobley: Will be limited Thursday \n\n https://www.r"
+   }
+  },
+  "401937113|lukekennard|out": {
+   "game": "401937113",
+   "start": "2026-12-11T02:00Z",
+   "team": "21",
+   "name": "Luke Kennard",
+   "status": "out",
+   "athlete": "3913174",
+   "espn": {
+    "seen": "2026-12-11T00:36:56.732Z",
+    "own": "2026-12-11T00:19:00.000Z"
    }
   }
  }
