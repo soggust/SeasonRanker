@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-10T23:09:14.541Z",
-  "dailyfaceoff.bsky.social": "2026-12-10T22:49:42.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-11T00:02:40.000Z",
   "dfotoronto.bsky.social": "2026-12-10T22:32:13.000Z",
-  "marklazerus.bsky.social": "2026-12-10T23:00:26.593Z"
+  "marklazerus.bsky.social": "2026-12-11T00:02:00.062Z"
  },
  "claims": [
   {
@@ -1853,6 +1853,45 @@
    "kind": "benched",
    "confidence": 0.35,
    "text": "Earlier this week, Evan Bouchard told me how critical Duncan Keith's one season in Edmonton was to his leap to stardom. \n\nOn this Blackhawks roster, who does Artyom Levshunov have as a mentor, as some"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt|levshunov|out|status",
+   "at": "2026-12-10T23:36:57.761Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt",
+   "player": "Levshunov",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Blackhawks in warmups:\n\nFrondell-Kantserov-Bertuzzi\nTeräväinen-Nazar-Donato\nGreenway-Greene-Boucher\nSmith-Glendening-Mangiapane \n\nVlasic-Rinzel\nKaiser-Cole\nDel Mastro-Mackey\n\nCommesso\nKnight\n\nScratche"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt|moore|out|status",
+   "at": "2026-12-10T23:36:57.761Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt",
+   "player": "Moore",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Blackhawks in warmups:\n\nFrondell-Kantserov-Bertuzzi\nTeräväinen-Nazar-Donato\nGreenway-Greene-Boucher\nSmith-Glendening-Mangiapane \n\nVlasic-Rinzel\nKaiser-Cole\nDel Mastro-Mackey\n\nCommesso\nKnight\n\nScratche"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt|slaggert|out|status",
+   "at": "2026-12-10T23:36:57.761Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt",
+   "player": "Slaggert",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Blackhawks in warmups:\n\nFrondell-Kantserov-Bertuzzi\nTeräväinen-Nazar-Donato\nGreenway-Greene-Boucher\nSmith-Glendening-Mangiapane \n\nVlasic-Rinzel\nKaiser-Cole\nDel Mastro-Mackey\n\nCommesso\nKnight\n\nScratche"
   }
  ]
 }

@@ -3,6 +3,39 @@
  "days": 2,
  "signals": [
   {
+   "team": "259",
+   "abbr": "259",
+   "athlete": null,
+   "player": "Scott Symons",
+   "kind": "coaching",
+   "direction": "none",
+   "confidence": 0.8,
+   "headline": "Sources: Virginia Tech hiring Cowboys' Scott Symons as defensive coordinator",
+   "at": "2026-12-10T23:34:39.000Z"
+  },
+  {
+   "team": "4",
+   "abbr": "CIN",
+   "athlete": "4239993",
+   "player": "Tee Higgins",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+   "at": "2026-12-10T23:27:45.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "WSH",
+   "athlete": "4426348",
+   "player": "Jayden Daniels",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.7,
+   "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
+   "at": "2026-12-10T21:50:26.000Z"
+  },
+  {
    "team": "6",
    "abbr": "DAL",
    "athlete": null,
@@ -135,5 +168,5 @@
    "at": "2026-12-09T11:36:31.000Z"
   }
  ],
- "at": "2026-12-10T18:13:13.352Z"
+ "at": "2026-12-11T00:07:46.418Z"
 }

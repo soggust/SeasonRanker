@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-10T23:15:35.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T00:00:59.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2p7f6pbga2q|alperensengun|questionable|status",
-   "at": "2026-11-19T23:17:53.000Z",
-   "seen": "2026-11-20T00:15:25.760Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2p7f6pbga2q",
-   "player": "Alperen Sengun",
-   "team": "HOU",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Alperen Sengun: Tagged questionable for Friday \n\n https://www.rotowire.com/basketball/player/alperen-sengun-5404"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2pbzwywux24|jusufnurkic|out|status",
-   "at": "2026-11-20T00:05:17.000Z",
-   "seen": "2026-11-20T00:15:25.760Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2pbzwywux24",
-   "player": "Jusuf Nurkic",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Jusuf Nurkic: Not ready to return Friday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2pcx5wn3q22|deniavdija|out|status",
    "at": "2026-11-20T00:21:38.000Z",
@@ -3021,6 +2995,45 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Evan Mobley: Will be limited Thursday \n\n https://www.rotowire.com/basketball/player/evan-mobley-5355"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzj2b4nm2u|giannisantetokounmpo|active|status",
+   "at": "2026-12-10T23:23:46.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzj2b4nm2u",
+   "player": "Giannis Antetokounmpo",
+   "team": "MIL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Giannis Antetokounmpo: Upgraded to probable \n\n https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u|landryshamet|none|starting",
+   "at": "2026-12-10T23:27:05.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u",
+   "player": "Landry Shamet",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Landry Shamet: Starting sans Anunoby \n\n https://www.rotowire.com/basketball/player/landry-shamet-4414"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u|oganunoby|out|status",
+   "at": "2026-12-10T23:27:05.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u",
+   "player": "OG Anunoby",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Landry Shamet: Starting sans Anunoby \n\n https://www.rotowire.com/basketball/player/landry-shamet-4414"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T00:10:21.463Z",
+ "at": "2026-12-11T00:07:37.216Z",
  "halves": [
   {
    "from": "2024-01-01",
@@ -29,7 +29,7 @@
    "model": {
     "n": 289,
     "logLoss": 0.6273,
-    "acc": 0.6332
+    "acc": 0.6298
    },
    "rating": {
     "n": 289,
@@ -71,7 +71,7 @@
    "model": {
     "n": 285,
     "logLoss": 0.6245,
-    "acc": 0.6842
+    "acc": 0.6877
    },
    "rating": {
     "n": 285,
@@ -91,7 +91,7 @@
    "train": 10988,
    "model": {
     "n": 304,
-    "logLoss": 0.606,
+    "logLoss": 0.6058,
     "acc": 0.6579
    },
    "rating": {
@@ -131,7 +131,7 @@
  "all": {
   "model": {
    "n": 1865,
-   "logLoss": 0.6217,
+   "logLoss": 0.6216,
    "acc": 0.6504
   },
   "rating": {
@@ -150,76 +150,76 @@
    "from": 0,
    "to": 0.1,
    "n": 5,
-   "mean": 0.0833,
+   "mean": 0.0832,
    "actual": 0
   },
   {
    "from": 0.1,
    "to": 0.2,
    "n": 84,
-   "mean": 0.1639,
+   "mean": 0.1638,
    "actual": 0.1429
   },
   {
    "from": 0.2,
    "to": 0.3,
    "n": 250,
-   "mean": 0.2557,
+   "mean": 0.2556,
    "actual": 0.236
   },
   {
    "from": 0.3,
    "to": 0.4,
-   "n": 330,
+   "n": 331,
    "mean": 0.353,
-   "actual": 0.3061
+   "actual": 0.3051
   },
   {
    "from": 0.4,
    "to": 0.5,
-   "n": 463,
-   "mean": 0.451,
-   "actual": 0.4298
+   "n": 464,
+   "mean": 0.4512,
+   "actual": 0.431
   },
   {
    "from": 0.5,
    "to": 0.6,
-   "n": 349,
-   "mean": 0.5468,
-   "actual": 0.5244
+   "n": 347,
+   "mean": 0.547,
+   "actual": 0.5245
   },
   {
    "from": 0.6,
    "to": 0.7,
-   "n": 218,
-   "mean": 0.6469,
-   "actual": 0.633
+   "n": 217,
+   "mean": 0.6468,
+   "actual": 0.6313
   },
   {
    "from": 0.7,
    "to": 0.8,
    "n": 142,
-   "mean": 0.7403,
+   "mean": 0.7396,
    "actual": 0.7676
   },
   {
    "from": 0.8,
    "to": 0.9,
-   "n": 20,
-   "mean": 0.8339,
+   "n": 21,
+   "mean": 0.8324,
    "actual": 1
   },
   {
    "from": 0.9,
    "to": 1,
    "n": 4,
-   "mean": 0.9055,
+   "mean": 0.9056,
    "actual": 0.5
   }
  ],
  "note": "held out: each half fit on the bouts before it alone; no odds (none kept on this plan), so it says how the model predicts, not what it would have won",
  "totals": {
-  "at": "2026-12-10T00:10:21.463Z",
+  "at": "2026-12-11T00:07:37.216Z",
   "halves": [
    {
     "from": "2024-01-01",

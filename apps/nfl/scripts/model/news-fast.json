@@ -6,49 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-09T22:24:41.502Z",
   "nflnewsposter.bsky.social": "2026-12-10T23:10:51.663Z",
-  "rotoworld-fb.bsky.social": "2026-12-10T23:02:25.000Z",
-  "rotowirenfl.bsky.social": "2026-12-10T23:10:56.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-10T23:38:08.000Z",
+  "rotowirenfl.bsky.social": "2026-12-10T23:41:39.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2p7gmnhcq2y|mikeevans|limited|status",
-   "at": "2026-11-19T23:18:41.000Z",
-   "seen": "2026-11-20T00:15:25.760Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2p7gmnhcq2y",
-   "player": "Mike Evans",
-   "team": "TB",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Mike Evans: Officially limited Thursday \n\n https://www.rotowire.com/football/player/mike-evans-9253"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2p7hg52jq2p|mikeevans|limited|status",
-   "at": "2026-11-19T23:19:08.000Z",
-   "seen": "2026-11-20T00:15:25.760Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2p7hg52jq2p",
-   "player": "Mike Evans",
-   "team": "TB",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Mike Evans (Achilles) returns, limited on Thurs."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2p7y44ult2j|laddmcconkey|limited|status",
-   "at": "2026-11-19T23:28:28.000Z",
-   "seen": "2026-11-20T00:15:25.760Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2p7y44ult2j",
-   "player": "Ladd McConkey",
-   "team": "LAC",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Ladd McConkey (back) limited again on Thursday"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2pimridds2o|trentbrown|questionable|status",
    "at": "2026-11-20T02:03:11.987Z",
@@ -9720,6 +9681,110 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jakobi Meyers: Limited to begin Week 14 \n\n https://www.rotowire.com/football/player/jakobi-meyers-13517"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dzcj5wwn2o|denzelboston|limited|status",
+   "at": "2026-12-10T23:20:07.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dzcj5wwn2o",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Denzel Boston: Another limited session Thursday \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dzd4wf4x2d|bhayshultuten|limited|status",
+   "at": "2026-12-10T23:20:28.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dzd4wf4x2d",
+   "player": "Bhayshul Tuten",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Update: Bhayshul Tuten (foot/ankle) limited"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dzn3oott2c|kcconcepcion|limited|status",
+   "at": "2026-12-10T23:26:02.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dzn3oott2c",
+   "player": "KC Concepcion",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "KC Concepcion: Another limited practice \n\n https://www.rotowire.com/football/player/kc-concepcion-19242"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dzsr45xz2z|brockbowers|limited|status",
+   "at": "2026-12-10T23:29:12.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dzsr45xz2z",
+   "player": "Brock Bowers",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Brock Bowers (ankle) limited again on Thursday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f|mikeevans|questionable|status",
+   "at": "2026-12-10T23:33:43.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f",
+   "player": "Mike Evans",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Mike Evans absent, Deebo Samuel limited in Wk 14"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f|deebosamuel|limited|status",
+   "at": "2026-12-10T23:33:43.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f",
+   "player": "Deebo Samuel",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Mike Evans absent, Deebo Samuel limited in Wk 14"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e2cpnogx2r|kyrenwilliams|limited|status",
+   "at": "2026-12-10T23:38:08.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e2cpnogx2r",
+   "player": "Kyren Williams",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyren Williams (toe) resumes practicing, limited"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4e2iyxjaf2o|kyrenwilliams|limited|status",
+   "at": "2026-12-10T23:41:39.000Z",
+   "seen": "2026-12-11T00:07:46.418Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4e2iyxjaf2o",
+   "player": "Kyren Williams",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyren Williams: Progresses to limited practice Thursday \n\n https://www.rotowire.com/football/player/kyren-williams-15807"
   }
  ]
 }
