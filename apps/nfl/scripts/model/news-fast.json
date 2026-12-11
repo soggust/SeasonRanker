@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-11T15:02:22.211Z",
+  "adamscheftermirror.bsky.social": "2026-12-11T17:07:24.463Z",
   "rapsheet.bsky.social": "2026-12-11T03:13:10.367Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-11T13:54:38.246Z",
-  "nflnewsposter.bsky.social": "2026-12-11T04:31:41.991Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T15:25:35.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T05:20:48.000Z"
+  "insidenflnews.bsky.social": "2026-12-11T16:25:26.308Z",
+  "nflnewsposter.bsky.social": "2026-12-11T16:51:33.318Z",
+  "rotoworld-fb.bsky.social": "2026-12-11T17:13:32.000Z",
+  "rotowirenfl.bsky.social": "2026-12-11T17:06:33.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2r3bjkctg2u|pukanacua|out|status",
-   "at": "2026-11-20T17:09:35.000Z",
-   "seen": "2026-11-20T17:24:26.691Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2r3bjkctg2u",
-   "player": "Puka Nacua",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Puka Nacua: Set to miss a \"couple months, \" per coach \n\n https://www.rotowire.com/football/player/puka-nacua-16790"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2r3gfbyem2b|pukanacua|out|status",
-   "at": "2026-11-20T17:12:18.000Z",
-   "seen": "2026-11-20T17:24:26.691Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2r3gfbyem2b",
-   "player": "Puka Nacua",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Nacua to have MCL surgery, likely out rest of season"
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2r3nqhtok2o|pukanacua|out|status",
    "at": "2026-11-20T17:16:25.080Z",
@@ -9720,6 +9694,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Rap: Jayden Daniels (ankle, left hand, left elbow) will play Week 14."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fqr25fez2x|olliegordon|doubtful|status",
+   "at": "2026-12-11T15:52:31.000Z",
+   "seen": "2026-12-11T17:15:10.954Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fqr25fez2x",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Ollie Gordon (ankle) doubtful vs. Bears"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fscm5yez24|olliegordon|doubtful|status",
+   "at": "2026-12-11T16:20:14.000Z",
+   "seen": "2026-12-11T17:15:10.954Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fscm5yez24",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Ollie Gordon: Appears doubtful for Sunday \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4ftzgj6i2qb|jaylenharrell|out|status",
+   "at": "2026-12-11T16:50:53.720Z",
+   "seen": "2026-12-11T17:15:10.954Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4ftzgj6i2qb",
+   "player": "Jaylen Harrell",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Davenport] Titans Jaylen Harrell is out ICU and doing well. Robert Saleh said he hands movement with his hands and fingers and making progress. twitter.com/TDavenport_N..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fufyuwtz2o|jahmyrgibbs|limited|return",
+   "at": "2026-12-11T16:57:55.000Z",
+   "seen": "2026-12-11T17:15:10.954Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fufyuwtz2o",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.75,
+   "text": "Jahmyr Gibbs: Returning to practice Friday \n\n https://www.rotowire.com/football/player/jahmyr-gibbs-16808"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fuixhtal2d|jahmyrgibbs|limited|status",
+   "at": "2026-12-11T16:59:34.000Z",
+   "seen": "2026-12-11T17:15:10.954Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fuixhtal2d",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Jahmyr Gibbs (ankle) will practice on Friday"
   }
  ]
 }
