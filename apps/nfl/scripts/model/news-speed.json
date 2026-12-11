@@ -9708,6 +9708,11 @@
    "sleeper": {
     "seen": "2026-12-11T20:11:53.892Z",
     "own": "2026-12-11T19:10:46.764Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-11T20:14:14.669Z",
+    "own": "2026-12-11T20:09:39.000Z",
+    "why": "@rotowirenfl.bsky.social: Brock Bowers: Listed as questionable, should play \n\n h"
    }
   },
   "401873118|logantaylor|q": {
@@ -12897,6 +12902,30 @@
    "sleeper": {
     "seen": "2026-12-11T20:11:53.892Z",
     "own": "2026-12-11T19:40:47.291Z"
+   }
+  },
+  "401873116|rashodbateman|out": {
+   "game": "401873116",
+   "start": "2026-12-13T18:00Z",
+   "team": "33",
+   "name": "Rashod Bateman",
+   "status": "out",
+   "athlete": "4360939",
+   "espn": {
+    "seen": "2026-12-11T20:33:03.642Z",
+    "own": "2026-12-11T18:22:00.000Z"
+   }
+  },
+  "401873116|justinskule|out": {
+   "game": "401873116",
+   "start": "2026-12-13T18:00Z",
+   "team": "27",
+   "name": "Justin Skule",
+   "status": "out",
+   "athlete": "3915777",
+   "espn": {
+    "seen": "2026-12-11T20:33:03.642Z",
+    "own": "2026-12-11T20:13:00.000Z"
    }
   }
  }
