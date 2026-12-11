@@ -6,23 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-11T21:14:39.224Z",
   "nflnewsposter.bsky.social": "2026-12-11T20:48:28.242Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T21:25:44.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T21:10:54.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-11T21:34:57.000Z",
+  "rotowirenfl.bsky.social": "2026-12-11T21:44:22.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rk2rkhqc2l|laddmcconkey|questionable|status",
-   "at": "2026-11-20T21:34:14.000Z",
-   "seen": "2026-11-20T23:15:19.336Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rk2rkhqc2l",
-   "player": "Ladd McConkey",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Ladd McConkey: Listed questionable for Week 11 \n\n https://www.rotowire.com/football/player/ladd-mcconkey-17724"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2tfmm6on226|bakermayfield|active|status",
    "at": "2026-11-21T15:20:04.151Z",
@@ -9694,6 +9681,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Josh Jacobs (finger/ankle) questionable vs. Bills"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gdnx6xxz2a|parkerwashington|limited|status",
+   "at": "2026-12-11T21:30:48.000Z",
+   "seen": "2026-12-11T21:48:37.071Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gdnx6xxz2a",
+   "player": "Parker Washington",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Parker Washington (shoulder) limited again Friday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gdvewwxs2w|christianwatson|active|status",
+   "at": "2026-12-11T21:34:57.000Z",
+   "seen": "2026-12-11T21:48:37.071Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gdvewwxs2w",
+   "player": "Christian Watson",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Christian Watson, Matthew Golden will play Week 14"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gdvewwxs2w|matthewgolden|active|status",
+   "at": "2026-12-11T21:34:57.000Z",
+   "seen": "2026-12-11T21:48:37.071Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gdvewwxs2w",
+   "player": "Matthew Golden",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Christian Watson, Matthew Golden will play Week 14"
   }
  ]
 }
