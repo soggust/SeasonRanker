@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-11T17:27:52.853Z",
-  "dailyfaceoff.bsky.social": "2026-12-11T17:33:57.000Z",
-  "dfotoronto.bsky.social": "2026-12-11T18:01:05.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-11T18:14:47.000Z",
+  "dfotoronto.bsky.social": "2026-12-11T18:37:17.000Z",
   "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2r6wbwopw24|albertjohansson|active|return",
-   "at": "2026-11-20T18:14:53.000Z",
-   "seen": "2026-11-20T18:27:45.677Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2r6wbwopw24",
-   "player": "Albert Johansson",
-   "team": "DET",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.93,
-   "text": "Red Wings’ Albert Johansson to return after 11-game absence"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2r6wdmntn2t|nickrobertson|out|status",
-   "at": "2026-11-20T18:14:54.000Z",
-   "seen": "2026-11-20T18:27:45.677Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2r6wdmntn2t",
-   "player": "Nick Robertson",
-   "team": "PIT",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Penguins place Nick Robertson on IR, Malkin day-to-day with upper-body injury"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2r6wdmntn2t|malkin|questionable|status",
-   "at": "2026-11-20T18:14:54.000Z",
-   "seen": "2026-11-20T18:27:45.677Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2r6wdmntn2t",
-   "player": "Malkin",
-   "team": "PIT",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Penguins place Nick Robertson on IR, Malkin day-to-day with upper-body injury"
-  },
   {
    "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tkyzmhqf2e|kirillmarchenko|limited|return",
    "at": "2026-11-21T16:56:29.000Z",
@@ -2100,6 +2061,32 @@
    "kind": "role",
    "confidence": 0.6,
    "text": "Maple Leafs lineup news: Easton Cowan joins 1st line, Gavin McKenna placed with Kirill Marchenko"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4fyphhuix2o|anthonymantha|active|return",
+   "at": "2026-12-11T18:14:47.000Z",
+   "seen": "2026-12-11T18:41:29.355Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4fyphhuix2o",
+   "player": "Anthony Mantha",
+   "team": "NJ",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Devils’ Anthony Mantha, Amadeus Lombardi to return to lineup vs. Bruins"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4fyphhuix2o|amadeuslombardi|active|return",
+   "at": "2026-12-11T18:14:47.000Z",
+   "seen": "2026-12-11T18:41:29.355Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4fyphhuix2o",
+   "player": "Amadeus Lombardi",
+   "team": "NJ",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Devils’ Anthony Mantha, Amadeus Lombardi to return to lineup vs. Bruins"
   }
  ]
 }
