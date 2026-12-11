@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T20:19:59.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T22:06:37.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-11T20:54:19.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rlwennle2e|tyresemaxey|questionable|status",
-   "at": "2026-11-20T22:07:34.000Z",
-   "seen": "2026-11-20T23:15:19.336Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rlwennle2e",
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Tyrese Maxey: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/tyrese-maxey-5158"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rm3ojfpq2l|oganunoby|questionable|status",
    "at": "2026-11-20T22:10:32.000Z",
@@ -2878,6 +2865,32 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Jalen Duren: Cleared for on-court activity \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gepivwjt2f|oganunoby|questionable|status",
+   "at": "2026-12-11T21:49:34.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gepivwjt2f",
+   "player": "OG Anunoby",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "OG Anunoby: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gfnyh5wo2u|jaylenbrown|out|status",
+   "at": "2026-12-11T22:06:37.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gfnyh5wo2u",
+   "player": "Jaylen Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaylen Brown: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
   }
  ]
 }

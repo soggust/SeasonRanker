@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-11T18:47:17.185Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-11T21:14:39.224Z",
-  "nflnewsposter.bsky.social": "2026-12-11T20:48:28.242Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T21:34:57.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T21:44:22.000Z"
+  "nflnewsposter.bsky.social": "2026-12-11T21:50:40.601Z",
+  "rotoworld-fb.bsky.social": "2026-12-11T22:06:55.000Z",
+  "rotowirenfl.bsky.social": "2026-12-11T22:06:56.000Z"
  },
  "claims": [
   {
@@ -9720,6 +9720,97 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Christian Watson, Matthew Golden will play Week 14"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4geri57xcqb|nabers|active|status",
+   "at": "2026-12-11T21:50:40.601Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4geri57xcqb",
+   "player": "Nabers",
+   "team": "NYG",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Leonard] That Nabers finger injury was added to the report today, and likely responsible for him taking the day. But he’s slated to play Sunday. Most importantly, Abdul Carter is back for Giants twit"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4geri57xcqb|abdulcarter|active|return",
+   "at": "2026-12-11T21:50:40.601Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4geri57xcqb",
+   "player": "Abdul Carter",
+   "team": "NYG",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "[Leonard] That Nabers finger injury was added to the report today, and likely responsible for him taking the day. But he’s slated to play Sunday. Most importantly, Abdul Carter is back for Giants twit"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4geymtwdk25|jakobimeyers|limited|status",
+   "at": "2026-12-11T21:54:40.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4geymtwdk25",
+   "player": "Jakobi Meyers",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Jakobi Meyers: Logs another limited session \n\n https://www.rotowire.com/football/player/jakobi-meyers-13517"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gfgvode42z|mikeevans|questionable|status",
+   "at": "2026-12-11T22:02:39.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gfgvode42z",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Mike Evans: Listed as questionable \n\n https://www.rotowire.com/football/player/mike-evans-9253"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gfiaabbe2o|jaxsondart|out|status",
+   "at": "2026-12-11T22:03:24.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gfiaabbe2o",
+   "player": "Jaxson Dart",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Jaxson Dart: Unlikely to return for playoffs \n\n https://www.rotowire.com/football/player/jaxson-dart-18574"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gfojkcjy26|mikeevans|questionable|status",
+   "at": "2026-12-11T22:06:55.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gfojkcjy26",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Mike Evans again questionable for Week 14"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gfolbtau2f|deebosamuel|questionable|status",
+   "at": "2026-12-11T22:06:56.000Z",
+   "seen": "2026-12-11T22:09:23.639Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gfolbtau2f",
+   "player": "Deebo Samuel",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Deebo Samuel: Questionable for Week 14 \n\n https://www.rotowire.com/football/player/deebo-samuel-13429"
   }
  ]
 }
