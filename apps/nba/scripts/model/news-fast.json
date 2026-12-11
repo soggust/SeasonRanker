@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T00:00:59.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T00:16:26.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2pcx5wn3q22|deniavdija|out|status",
-   "at": "2026-11-20T00:21:38.000Z",
-   "seen": "2026-11-20T00:36:31.808Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2pcx5wn3q22",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Deni Avdija: Remains sidelined Thursday \n\n https://www.rotowire.com/basketball/player/deni-avdija-5152"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2pffdxs2m24|austinreaves|out|status",
    "at": "2026-11-20T01:05:21.000Z",
@@ -3034,6 +3021,19 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Landry Shamet: Starting sans Anunoby \n\n https://www.rotowire.com/basketball/player/landry-shamet-4414"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e4h7j4ar24|evanmobley|active|return",
+   "at": "2026-12-11T00:16:26.000Z",
+   "seen": "2026-12-11T00:28:05.049Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e4h7j4ar24",
+   "player": "Evan Mobley",
+   "team": "CLE",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Evan Mobley: Starting in return Thursday \n\n https://www.rotowire.com/basketball/player/evan-mobley-5355"
   }
  ]
 }
