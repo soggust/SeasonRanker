@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T00:16:26.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T00:36:52.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
@@ -3034,6 +3034,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Evan Mobley: Starting in return Thursday \n\n https://www.rotowire.com/basketball/player/evan-mobley-5355"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e5lr55uy2b|rjbarrett|active|starting",
+   "at": "2026-12-11T00:36:52.000Z",
+   "seen": "2026-12-11T00:49:34.762Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e5lr55uy2b",
+   "player": "RJ Barrett",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "RJ Barrett: Returning to starting five \n\n https://www.rotowire.com/basketball/player/rj-barrett-4767"
   }
  ]
 }
