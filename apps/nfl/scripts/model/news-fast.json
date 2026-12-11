@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-11T20:27:25.400Z",
+  "adamscheftermirror.bsky.social": "2026-12-11T20:42:25.298Z",
   "rapsheet.bsky.social": "2026-12-11T18:47:17.185Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-11T18:14:46.307Z",
-  "nflnewsposter.bsky.social": "2026-12-11T20:16:50.576Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T20:22:15.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T20:29:59.000Z"
+  "insidenflnews.bsky.social": "2026-12-11T20:46:13.626Z",
+  "nflnewsposter.bsky.social": "2026-12-11T20:46:43.242Z",
+  "rotoworld-fb.bsky.social": "2026-12-11T20:45:07.000Z",
+  "rotowirenfl.bsky.social": "2026-12-11T20:43:17.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2rh6x4hqx24|carnelltate|questionable|status",
-   "at": "2026-11-20T20:42:53.000Z",
-   "seen": "2026-11-20T21:15:09.553Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2rh6x4hqx24",
-   "player": "Carnell Tate",
-   "team": "TEN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Tate (shoulder) practices in full, questionable"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rhbmiiig26|carnelltate|questionable|status",
-   "at": "2026-11-20T20:44:23.000Z",
-   "seen": "2026-11-20T21:15:09.553Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rhbmiiig26",
-   "player": "Carnell Tate",
-   "team": "TEN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Carnell Tate: Full practice, but questionable for Sunday \n\n https://www.rotowire.com/football/player/carnell-tate-19268"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rhnqetvj2w|bakermayfield|questionable|status",
    "at": "2026-11-20T20:51:10.000Z",
@@ -9486,6 +9460,136 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Malik Willis: Questionable for Sunday's game \n\n https://www.rotowire.com/football/player/malik-willis-15872"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4galet7mj2c|olliegordon|doubtful|status",
+   "at": "2026-12-11T20:35:40.000Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4galet7mj2c",
+   "player": "Ollie Gordon",
+   "team": "MIA",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Ollie Gordon: Doubtful for Week 14 \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gao46jgq2o|haroldfannin|active|status",
+   "at": "2026-12-11T20:37:12.000Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gao46jgq2o",
+   "player": "Harold Fannin",
+   "team": "CLE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Harold Fannin: Dodges injury designation \n\n https://www.rotowire.com/football/player/harold-fannin-18472"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb|skyymoore|out|status",
+   "at": "2026-12-11T20:46:10.091Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb",
+   "player": "Skyy Moore",
+   "team": "GB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "[Schneidman] Packers WR Skyy Moore is OUT for Sunday night's game against the Bills.\n\nJosh Jacobs, Sean Rhyan, Aaron Banks and Jonathan Ford are QUESTIONABLE.\n\nRhyan was added to the injury report tod"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb|joshjacobs|questionable|status",
+   "at": "2026-12-11T20:46:10.091Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schneidman] Packers WR Skyy Moore is OUT for Sunday night's game against the Bills.\n\nJosh Jacobs, Sean Rhyan, Aaron Banks and Jonathan Ford are QUESTIONABLE.\n\nRhyan was added to the injury report tod"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb|seanrhyan|questionable|status",
+   "at": "2026-12-11T20:46:10.091Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb",
+   "player": "Sean Rhyan",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schneidman] Packers WR Skyy Moore is OUT for Sunday night's game against the Bills.\n\nJosh Jacobs, Sean Rhyan, Aaron Banks and Jonathan Ford are QUESTIONABLE.\n\nRhyan was added to the injury report tod"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb|aaronbanks|questionable|status",
+   "at": "2026-12-11T20:46:10.091Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb",
+   "player": "Aaron Banks",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schneidman] Packers WR Skyy Moore is OUT for Sunday night's game against the Bills.\n\nJosh Jacobs, Sean Rhyan, Aaron Banks and Jonathan Ford are QUESTIONABLE.\n\nRhyan was added to the injury report tod"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb|jonathanford|questionable|status",
+   "at": "2026-12-11T20:46:10.091Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb64wmzsqb",
+   "player": "Jonathan Ford",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schneidman] Packers WR Skyy Moore is OUT for Sunday night's game against the Bills.\n\nJosh Jacobs, Sean Rhyan, Aaron Banks and Jonathan Ford are QUESTIONABLE.\n\nRhyan was added to the injury report tod"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4gb6aci7c23|dallasgoedert|out|status",
+   "at": "2026-12-11T20:46:13.626Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4gb6aci7c23",
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Dallas Goedert (shoulder) listed out for Week 14."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb74kd2kqb|parkerwashington|limited|status",
+   "at": "2026-12-11T20:46:43.242Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb74kd2kqb",
+   "player": "Parker Washington",
+   "team": "JAX",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[DiRocco] Limited participation for WR Parker Washington and RB Bhayshul Tuten again on Friday. Game status report released on Saturday. twitter.com/ESPNdirocco/..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb74kd2kqb|bhayshultuten|limited|status",
+   "at": "2026-12-11T20:46:43.242Z",
+   "seen": "2026-12-11T20:46:45.917Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4gb74kd2kqb",
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[DiRocco] Limited participation for WR Parker Washington and RB Bhayshul Tuten again on Friday. Game status report released on Saturday. twitter.com/ESPNdirocco/..."
   }
  ]
 }
