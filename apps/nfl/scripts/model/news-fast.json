@@ -4,38 +4,12 @@
   "adamscheftermirror.bsky.social": "2026-12-11T00:42:20.282Z",
   "rapsheet.bsky.social": "2026-12-11T03:13:10.367Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-11T03:22:51.916Z",
-  "nflnewsposter.bsky.social": "2026-12-11T03:09:58.158Z",
+  "insidenflnews.bsky.social": "2026-12-11T03:34:58.859Z",
+  "nflnewsposter.bsky.social": "2026-12-11T03:36:15.516Z",
   "rotoworld-fb.bsky.social": "2026-12-11T01:12:38.000Z",
   "rotowirenfl.bsky.social": "2026-12-11T02:33:44.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2pnbhldp22d|sethmcgowan|out|status",
-   "at": "2026-11-20T03:26:21.124Z",
-   "seen": "2026-11-20T03:44:55.817Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2pnbhldp22d",
-   "player": "Seth McGowan",
-   "team": "IND",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Colts RB Seth McGowan has been downgraded to out for tonight’s game due to a hamstring injury.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2pnemnhpl2e|sethmcgowan|out|status",
-   "at": "2026-11-20T03:28:07.000Z",
-   "seen": "2026-11-20T03:44:55.817Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2pnemnhpl2e",
-   "player": "Seth McGowan",
-   "team": "IND",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "Seth McGowan: Won't return to Thursday Night Football \n\n https://www.rotowire.com/football/player/seth-mcgowan-19303"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2qv2lnaad25|omarcooper|out|status",
    "at": "2026-11-20T15:18:20.000Z",
@@ -9759,6 +9733,19 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Rhamondre Stevenson: Returns after brief exit \n\n https://www.rotowire.com/football/player/rhamondre-stevenson-15372"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4eh3kf4j22v|tjhockenson|active|return",
+   "at": "2026-12-11T03:26:46.500Z",
+   "seen": "2026-12-11T03:54:43.158Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4eh3kf4j22v",
+   "player": "T.J. Hockenson",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Status alert: T.J. Hockenson has returned to Thursday's game."
   }
  ]
 }
