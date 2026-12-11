@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T03:11:29.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T03:22:53.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
@@ -3047,6 +3047,19 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Quentin Grimes: Starting Thursday \n\n https://www.rotowire.com/basketball/player/quentin-grimes-5391"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ego464kc2b|draymondgreen|out|status",
+   "at": "2026-12-11T03:19:15.000Z",
+   "seen": "2026-12-11T03:24:08.370Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ego464kc2b",
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Draymond Green: Late scratch Thursday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
   }
  ]
 }
