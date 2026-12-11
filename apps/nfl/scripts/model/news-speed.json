@@ -10880,6 +10880,11 @@
    "espn": {
     "seen": "2026-12-09T22:39:54.609Z",
     "own": "2026-12-09T22:23:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-11T20:46:45.917Z",
+    "own": "2026-12-11T20:46:10.091Z",
+    "why": "@nflnewsposter.bsky.social: [Schneidman] Packers WR Skyy Moore is OUT for Sunday"
    }
   },
   "401873122|christianwatson|q": {
@@ -11856,6 +11861,11 @@
    "espn": {
     "seen": "2026-12-11T03:09:45.798Z",
     "own": "2026-12-11T02:13:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-11T20:46:45.917Z",
+    "own": "2026-12-11T20:46:10.091Z",
+    "why": "@nflnewsposter.bsky.social: [Schneidman] Packers WR Skyy Moore is OUT for Sunday"
    }
   },
   "401873111|olliegordon|out": {
@@ -13226,6 +13236,42 @@
     "seen": "2026-12-11T20:35:18.517Z",
     "own": "2026-12-11T20:29:59.000Z",
     "why": "@rotowirenfl.bsky.social: Malik Willis: Questionable for Sunday's game \n\n https:"
+   }
+  },
+  "401873122|skyymoore|out": {
+   "game": "401873122",
+   "start": "2026-12-14T01:20Z",
+   "team": "9",
+   "name": "Skyy Moore",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-11T20:46:45.917Z",
+    "own": "2026-12-11T20:46:10.091Z",
+    "why": "@nflnewsposter.bsky.social: [Schneidman] Packers WR Skyy Moore is OUT for Sunday"
+   }
+  },
+  "401873122|seanrhyan|q": {
+   "game": "401873122",
+   "start": "2026-12-14T01:20Z",
+   "team": "9",
+   "name": "Sean Rhyan",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-11T20:46:45.917Z",
+    "own": "2026-12-11T20:46:10.091Z",
+    "why": "@nflnewsposter.bsky.social: [Schneidman] Packers WR Skyy Moore is OUT for Sunday"
+   }
+  },
+  "401873122|jonathanford|q": {
+   "game": "401873122",
+   "start": "2026-12-14T01:20Z",
+   "team": "9",
+   "name": "Jonathan Ford",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-11T20:46:45.917Z",
+    "own": "2026-12-11T20:46:10.091Z",
+    "why": "@nflnewsposter.bsky.social: [Schneidman] Packers WR Skyy Moore is OUT for Sunday"
    }
   }
  }
