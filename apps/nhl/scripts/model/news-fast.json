@@ -2,10 +2,10 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
-  "notfriedgehnic.bsky.social": "2026-12-10T23:09:14.541Z",
-  "dailyfaceoff.bsky.social": "2026-12-11T02:10:34.000Z",
-  "dfotoronto.bsky.social": "2026-12-10T22:32:13.000Z",
-  "marklazerus.bsky.social": "2026-12-11T02:11:26.823Z"
+  "notfriedgehnic.bsky.social": "2026-12-11T03:07:06.218Z",
+  "dailyfaceoff.bsky.social": "2026-12-11T02:58:13.000Z",
+  "dfotoronto.bsky.social": "2026-12-11T03:11:18.000Z",
+  "marklazerus.bsky.social": "2026-12-11T03:05:35.098Z"
  },
  "claims": [
   {
@@ -1983,6 +1983,32 @@
    "kind": "benched",
    "confidence": 0.8,
    "text": "Bedard: Hurt\nKane: Hurt\nByram: Hurt\nBertuzzi: Hurt\nMoore: Benched\nLevshunov: Benched\n\nGoals are gonna be hard to come by for the Blackhawks."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4eehr4fxu2d|nikitazadorov|none|status",
+   "at": "2026-12-11T02:39:54.000Z",
+   "seen": "2026-12-11T03:12:17.044Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4eehr4fxu2d",
+   "player": "Nikita Zadorov",
+   "team": "BOS",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Bruins’ Nikita Zadorov leaves game with upper-body injury"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4efbanc2c2n|tylerbertuzzi|questionable|status",
+   "at": "2026-12-11T02:54:10.133Z",
+   "seen": "2026-12-11T03:12:17.044Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4efbanc2c2n",
+   "player": "Tyler Bertuzzi",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Tyler Bertuzzi walked out of the arena without any sort of limp or anything. Blashill said he's day to day; if he wakes up feeling good tomorrow, he could play Saturday. Said it was not from a blocked"
   }
  ]
 }

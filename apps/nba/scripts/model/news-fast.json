@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T01:38:53.000Z",
+  "rotowirenba.bsky.social": "2026-12-11T03:11:29.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-10T20:49:06.000Z"
  },
@@ -3034,6 +3034,19 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Lauri Markkanen: Cleared for return \n\n https://www.rotowire.com/basketball/player/lauri-markkanen-4119"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4eet5vxe722|quentingrimes|none|starting",
+   "at": "2026-12-11T02:46:17.000Z",
+   "seen": "2026-12-11T03:12:17.044Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4eet5vxe722",
+   "player": "Quentin Grimes",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Quentin Grimes: Starting Thursday \n\n https://www.rotowire.com/basketball/player/quentin-grimes-5391"
   }
  ]
 }

@@ -4,38 +4,12 @@
   "adamscheftermirror.bsky.social": "2026-12-11T00:42:20.282Z",
   "rapsheet.bsky.social": "2026-12-11T00:40:04.925Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-11T02:12:06.552Z",
-  "nflnewsposter.bsky.social": "2026-12-11T02:05:37.889Z",
+  "insidenflnews.bsky.social": "2026-12-11T02:22:48.464Z",
+  "nflnewsposter.bsky.social": "2026-12-11T03:09:58.158Z",
   "rotoworld-fb.bsky.social": "2026-12-11T01:12:38.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T00:14:49.000Z"
+  "rotowirenfl.bsky.social": "2026-12-11T02:33:44.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2pm3e6pbk22|sethmcgowan|questionable|status",
-   "at": "2026-11-20T03:05:02.583Z",
-   "seen": "2026-11-20T03:13:32.560Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2pm3e6pbk22",
-   "player": "Seth McGowan",
-   "team": "IND",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "🚨 Status alert: Seth McGowan (hamstring) questionable to return."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2pmgazo4k2o|sethmcgowan|questionable|status",
-   "at": "2026-11-20T03:11:08.371Z",
-   "seen": "2026-11-20T03:13:32.560Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2pmgazo4k2o",
-   "player": "Seth McGowan",
-   "team": "IND",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Colts] RB Seth McGowan is Questionable (hamstring) for return twitter.com/Colts/status..."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2pmtehn2c22|sethmcgowan|out|status",
    "at": "2026-11-20T03:18:28.181Z",
@@ -9785,6 +9759,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Deebo Samuel: Officially limited Thursday \n\n https://www.rotowire.com/football/player/deebo-samuel-13429"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4edj65emk2l|romeodoubs|active|return",
+   "at": "2026-12-11T02:22:48.464Z",
+   "seen": "2026-12-11T03:12:17.044Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4edj65emk2l",
+   "player": "Romeo Doubs",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "🚨 Status alert: Romeo Doubs has returned to Thursday's game."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ee4pq4br2k|rhamondrestevenson|active|return",
+   "at": "2026-12-11T02:33:44.000Z",
+   "seen": "2026-12-11T03:12:17.044Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ee4pq4br2k",
+   "player": "Rhamondre Stevenson",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Rhamondre Stevenson: Returns after brief exit \n\n https://www.rotowire.com/football/player/rhamondre-stevenson-15372"
   }
  ]
 }
