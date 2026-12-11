@@ -1,7 +1,7 @@
 {
  "v": 1,
  "sport": "nfl",
- "at": "2026-12-10T09:04:51.224Z",
+ "at": "2026-12-11T10:57:53.143Z",
  "epoch": "2026-10-26T15:00:00Z",
  "markets": {
   "ml": {
@@ -423,16 +423,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0586,
-    "rn": 476,
+    "roi": 0.0608,
+    "rn": 475,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 476,
-     "rs": 27.8974,
-     "rs2": 479.7818
+     "rn": 475,
+     "rs": 28.8974,
+     "rs2": 478.7818
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -450,16 +450,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0323,
-    "rn": 543,
+    "roi": 0.0326,
+    "rn": 541,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 543,
-     "rs": 17.5523,
-     "rs2": 483.7594
+     "rn": 541,
+     "rs": 17.6264,
+     "rs2": 481.9021
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -747,16 +747,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": -0.007,
-    "rn": 495,
+    "roi": -0.0088,
+    "rn": 494,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 495,
-     "rs": -3.4635,
-     "rs2": 470.1766
+     "rn": 494,
+     "rs": -4.3331,
+     "rs2": 469.4204
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -1073,5 +1073,5 @@
   }
  },
  "k": 100,
- "commit": "18ade2aa"
+ "commit": "e7507c47"
 }
