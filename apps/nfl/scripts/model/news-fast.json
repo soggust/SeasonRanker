@@ -1,93 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-11T19:22:24.136Z",
+  "adamscheftermirror.bsky.social": "2026-12-11T20:12:25.408Z",
   "rapsheet.bsky.social": "2026-12-11T18:47:17.185Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-11T18:14:46.307Z",
-  "nflnewsposter.bsky.social": "2026-12-11T16:51:33.318Z",
+  "nflnewsposter.bsky.social": "2026-12-11T20:04:23.089Z",
   "rotoworld-fb.bsky.social": "2026-12-11T19:28:11.000Z",
-  "rotowirenfl.bsky.social": "2026-12-11T19:37:26.000Z"
+  "rotowirenfl.bsky.social": "2026-12-11T20:09:39.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ren6jdax2d|pittman|questionable|status",
-   "at": "2026-11-20T19:57:10.000Z",
-   "seen": "2026-11-20T20:04:51.081Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ren6jdax2d",
-   "player": "Pittman",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Pittman questionable after two full sessions"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2reqljjpk2a|mikeevans|questionable|status",
-   "at": "2026-11-20T19:59:04.462Z",
-   "seen": "2026-11-20T20:04:51.081Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2reqljjpk2a",
-   "player": "Mike Evans",
-   "team": "SF",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Injury updates:\n-- 49ers WR Mike Evans (Achilles) is questionable with a real chance to go.\n-- Bears RB Kyle Monangai is good to go, as is WR Luther Burden."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2reqljjpk2a|kylemonangai|active|status",
-   "at": "2026-11-20T19:59:04.462Z",
-   "seen": "2026-11-20T20:04:51.081Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2reqljjpk2a",
-   "player": "Kyle Monangai",
-   "team": "CHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Injury updates:\n-- 49ers WR Mike Evans (Achilles) is questionable with a real chance to go.\n-- Bears RB Kyle Monangai is good to go, as is WR Luther Burden."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2reqljjpk2a|lutherburden|active|status",
-   "at": "2026-11-20T19:59:04.462Z",
-   "seen": "2026-11-20T20:04:51.081Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2reqljjpk2a",
-   "player": "Luther Burden",
-   "team": "CHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Injury updates:\n-- 49ers WR Mike Evans (Achilles) is questionable with a real chance to go.\n-- Bears RB Kyle Monangai is good to go, as is WR Luther Burden."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2rf5qfkbkpf|kennethwalker|out|status",
-   "at": "2026-11-20T20:06:25.782Z",
-   "seen": "2026-11-20T21:15:09.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2rf5qfkbkpf",
-   "player": "Kenneth Walker",
-   "team": "KC",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "[Schefter] Chiefs ruled out RB Kenneth Walker for Sunday’s game vs. the Cardinals due to his groin injury. It will be the second straight game he missed with rookie RB Emmett Johnson starting again. t"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rfkznvkw2x|kennethwalker|out|status",
-   "at": "2026-11-20T20:13:51.000Z",
-   "seen": "2026-11-20T21:15:09.553Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2rfkznvkw2x",
-   "player": "Kenneth Walker",
-   "team": "KC",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.96,
-   "text": "Kenneth Walker: Ruled out for Sunday's game \n\n https://www.rotowire.com/football/player/kenneth-walker-15909"
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2rfplkb2a2w|kennethwalker|out|status",
    "at": "2026-11-20T20:16:24.586Z",
@@ -9629,6 +9551,84 @@
    "kind": "status",
    "confidence": 0.88,
    "text": "D'Andre Swift (knee) questionable for Week 14"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb|brockbowers|questionable|status",
+   "at": "2026-12-11T19:59:47.137Z",
+   "seen": "2026-12-11T20:14:14.669Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[McFadden] Raiders TE Brock Bowers (ankle) is questionable for Sunday, but HC Klint Kubiak still expects him to play. \n\nKubiak said Bowers was a full participant in practice on Friday. twitter.com/rya"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb|brockbowers|active|status",
+   "at": "2026-12-11T19:59:47.137Z",
+   "seen": "2026-12-11T20:14:14.669Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[McFadden] Raiders TE Brock Bowers (ankle) is questionable for Sunday, but HC Klint Kubiak still expects him to play. \n\nKubiak said Bowers was a full participant in practice on Friday. twitter.com/rya"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6tg2zukqb|quinshonjudkins|out|status",
+   "at": "2026-12-11T20:04:23.089Z",
+   "seen": "2026-12-11T20:14:14.669Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6tg2zukqb",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schefter] Browns ruled out RB Quinshon Judkins for Sunday’s game against the Falcons due to his concussion. twitter.com/AdamSchefter..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g73lutux2k|colstonloveland|out|status",
+   "at": "2026-12-11T20:08:57.000Z",
+   "seen": "2026-12-11T20:14:14.669Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g73lutux2k",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Colston Loveland: Out for Week 14 \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g74txllc24|brockbowers|questionable|status",
+   "at": "2026-12-11T20:09:39.000Z",
+   "seen": "2026-12-11T20:14:14.669Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g74txllc24",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Brock Bowers: Listed as questionable, should play \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g7bs7dny2b|quinshonjudkins|out|status",
+   "at": "2026-12-11T20:12:25.408Z",
+   "seen": "2026-12-11T20:14:14.669Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g7bs7dny2b",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Browns ruled out RB Quinshon Judkins for Sunday’s game against the Falcons due to his concussion.\n\nOriginal post"
   }
  ]
 }
