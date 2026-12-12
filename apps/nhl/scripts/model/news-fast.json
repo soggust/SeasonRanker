@@ -3,37 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-12T19:09:37.323Z",
-  "dailyfaceoff.bsky.social": "2026-12-12T18:52:55.000Z",
-  "dfotoronto.bsky.social": "2026-12-12T18:07:41.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-12T20:00:29.000Z",
+  "dfotoronto.bsky.social": "2026-12-12T20:00:09.538Z",
   "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tu37siv22h|kirillmarchenko|limited|return",
-   "at": "2026-11-21T19:38:46.859Z",
-   "seen": "2026-11-21T19:49:13.612Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tu37siv22h",
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.6,
-   "text": "John Tavares is thrilled to welcome Kirill Marchenko back to practice after his injury\n\nRead More Here 💻 | theleafsnation.com/news/john-ta..."
-  },
-  {
-   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n2tvowp56sue|commesso|none|starting",
-   "at": "2026-11-21T20:07:42.159Z",
-   "seen": "2026-11-21T20:08:28.831Z",
-   "handle": "marklazerus.bsky.social",
-   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n2tvowp56sue",
-   "player": "Commesso",
-   "team": "CHI",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.6,
-   "text": "Blackhawks in warmups:\n\nDonato-Kantserov-Bertuzzi\nMoore-Nazar-Kane\nSmith-Frondell-Teräväinen\nMangiapane-Greene-Boucher\n\nVlasic-Rinzel\nCole-Levshunov\nKaiser-Del Mastro\n\nKnight\nCommesso (he'll surely st"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2twkjsiat22|hughes|out|status",
    "at": "2026-11-21T20:23:08.000Z",
@@ -2100,6 +2074,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Wild’s Kirill Kaprizov out at least a week with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ip3ffjnm2x|kirillkaprizov|out|status",
+   "at": "2026-12-12T20:00:29.000Z",
+   "seen": "2026-12-12T20:15:04.067Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ip3ffjnm2x",
+   "player": "Kirill Kaprizov",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Minnesota Wild superstar Kirill Kaprizov will miss at least a week with a lower-body injury."
   }
  ]
 }
