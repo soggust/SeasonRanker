@@ -3,6 +3,39 @@
  "days": 2,
  "signals": [
   {
+   "team": "26",
+   "abbr": "SEA",
+   "athlete": "3129308",
+   "player": "Quenton Nelson",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.8,
+   "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
+   "at": "2026-12-11T23:27:34.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "14979",
+   "player": "Bobby Wagner",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
+   "at": "2026-12-11T18:00:39.000Z"
+  },
+  {
+   "team": "24",
+   "abbr": "LAC",
+   "athlete": null,
+   "player": "Shane Day",
+   "kind": "coaching",
+   "direction": "none",
+   "confidence": 0.9,
+   "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
+   "at": "2026-12-11T01:08:49.000Z"
+  },
+  {
    "team": "259",
    "abbr": "259",
    "athlete": null,
@@ -56,18 +89,7 @@
    "confidence": 0.3,
    "headline": "Saints' Kellen Moore backs Jalen Kitna after workout, cites growth since arrest",
    "at": "2026-12-10T14:08:41.000Z"
-  },
-  {
-   "team": "13",
-   "abbr": "LV",
-   "athlete": "4432665",
-   "player": "Brock Bowers",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.6,
-   "headline": "Raiders' Brock Bowers (ankle) expected to play vs. Chargers, Klint Kubiak says",
-   "at": "2026-12-09T23:54:57.000Z"
   }
  ],
- "at": "2026-12-11T23:05:50.259Z"
+ "at": "2026-12-12T00:08:56.515Z"
 }
