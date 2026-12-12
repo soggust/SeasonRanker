@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-12T16:13:41.061Z",
-  "dailyfaceoff.bsky.social": "2026-12-12T18:03:48.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-12T18:52:55.000Z",
   "dfotoronto.bsky.social": "2026-12-12T18:07:41.000Z",
   "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2trce7ztm2q|eliaspettersson|out|status",
-   "at": "2026-11-21T18:49:05.000Z",
-   "seen": "2026-11-21T19:11:29.687Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2trce7ztm2q",
-   "player": "Elias Pettersson",
-   "team": "VAN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Canucks’ Elias Pettersson out with lower-body injury"
-  },
   {
    "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n2tsffix3sue|bobyram|out|status",
    "at": "2026-11-21T19:08:40.915Z",
@@ -2113,6 +2100,19 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Morgan Rielly is thrilled that Gavin McKenna is set to return to the Leafs lineup\n\nRead More Here 💻 | theleafsnation.com/news/toronto..."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ilckeycj2b|kirillkaprizov|out|status",
+   "at": "2026-12-12T18:52:55.000Z",
+   "seen": "2026-12-12T18:57:31.334Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ilckeycj2b",
+   "player": "Kirill Kaprizov",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Wild’s Kirill Kaprizov out at least a week with lower-body injury"
   }
  ]
 }
