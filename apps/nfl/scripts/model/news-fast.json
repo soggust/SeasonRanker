@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-12T15:37:30.284Z",
+  "adamscheftermirror.bsky.social": "2026-12-12T15:52:30.577Z",
   "rapsheet.bsky.social": "2026-12-12T00:16:26.859Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-12T15:47:45.905Z",
   "nflnewsposter.bsky.social": "2026-12-12T00:15:54.488Z",
   "rotoworld-fb.bsky.social": "2026-12-12T15:45:19.000Z",
-  "rotowirenfl.bsky.social": "2026-12-12T15:46:25.000Z"
+  "rotowirenfl.bsky.social": "2026-12-12T16:03:01.000Z"
  },
  "claims": [
   {
@@ -9928,6 +9928,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Schefter: Brandon Aiyuk won’t be activated from practice squad by the Commanders for Week 14."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ibfjlucj2i|bhayshultuten|none|return",
+   "at": "2026-12-12T15:55:37.000Z",
+   "seen": "2026-12-12T16:12:10.258Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ibfjlucj2i",
+   "player": "Bhayshul Tuten",
+   "team": null,
+   "status": "none",
+   "kind": "return",
+   "confidence": 0.35,
+   "text": "Bhayshul Tuten: Nearing return, but MNF status TBD \n\n https://www.rotowire.com/football/player/bhayshul-tuten-18524"
   }
  ]
 }
