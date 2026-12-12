@@ -1,8 +1,8 @@
 {
- "at": "2026-12-11T11:18:26.879Z",
+ "at": "2026-12-12T09:23:28.503Z",
  "baseline": {
-  "from": "2026-11-06",
-  "to": "2026-12-04"
+  "from": "2026-11-07",
+  "to": "2026-12-05"
  },
  "checks": [
   {
@@ -349,7 +349,7 @@
   },
   {
    "examples": [],
-   "headline": "Model files 37h old, 0 open bets overdue to grade; Odds API credits 80% left; 21 bets placed in a week of 16 games",
+   "headline": "Model files 60h old, 0 open bets overdue to grade; Odds API credits 77% left; 21 bets placed in a week of 16 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
@@ -357,7 +357,7 @@
    "needs": null,
    "rows": [
     {
-     "ageH": 37,
+     "ageH": 60,
      "at": "2026-12-09T21:18:53Z",
      "key": "files",
      "overdue": 0
@@ -366,8 +366,8 @@
      "cycleEnd": "2027-01-01T00:04:40.950Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 15974,
-     "share": 0.7987
+     "remaining": 15495,
+     "share": 0.7748
     },
     {
      "down": [],
@@ -383,7 +383,7 @@
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 37
+   "value": 60
   },
   {
    "examples": [
@@ -751,8 +751,8 @@
  },
  "v": 1,
  "window": {
-  "from": "2026-12-04",
-  "to": "2026-12-11"
+  "from": "2026-12-05",
+  "to": "2026-12-12"
  },
  "writeups": {
   "calls": 0,
