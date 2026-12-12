@@ -1,82 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892832|brendendillon|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "11",
-   "name": "Brenden Dillon",
-   "status": "out",
-   "athlete": "2554903",
-   "espn": {
-    "seen": "2026-11-30T16:57:08.616Z",
-    "own": "2026-11-26T19:20:00.000Z"
-   }
-  },
-  "401892832|jacobtrouba|q": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "18",
-   "name": "Jacob Trouba",
-   "status": "q",
-   "athlete": "2976839",
-   "espn": {
-    "seen": "2026-11-30T16:57:08.616Z",
-    "own": "2026-11-29T14:03:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-11-30T20:13:41.228Z",
-    "own": "2026-11-30T18:55:18.984Z"
-   }
-  },
-  "401892832|kiefersherwood|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "18",
-   "name": "Kiefer Sherwood",
-   "status": "out",
-   "athlete": "4391255",
-   "espn": {
-    "seen": "2026-11-30T16:57:08.616Z",
-    "own": "2026-11-23T17:45:00.000Z"
-   }
-  },
-  "401892832|igorchernyshov|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "18",
-   "name": "Igor Chernyshov",
-   "status": "out",
-   "athlete": "5216907",
-   "espn": {
-    "seen": "2026-11-30T16:57:08.616Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892832|quentinmusty|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "18",
-   "name": "Quentin Musty",
-   "status": "out",
-   "athlete": "5149209",
-   "espn": {
-    "seen": "2026-11-30T16:57:08.616Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892832|kylekeyser|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "18",
-   "name": "Kyle Keyser",
-   "status": "out",
-   "athlete": "4329962",
-   "espn": {
-    "seen": "2026-11-30T16:57:08.616Z",
-    "own": "2026-09-28T22:10:00.000Z"
-   }
-  },
   "401892836|coltondach|q": {
    "game": "401892836",
    "start": "2026-12-02T01:00Z",
@@ -183,30 +107,6 @@
    "espn": {
     "seen": "2026-11-30T16:57:08.616Z",
     "own": "2026-11-12T21:00:00.000Z"
-   }
-  },
-  "401892832|anthonymantha|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "11",
-   "name": "Anthony Mantha",
-   "status": "out",
-   "athlete": "3042037",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-17T18:07:00.000Z"
-   }
-  },
-  "401892832|johnathankovacevic|out": {
-   "game": "401892832",
-   "start": "2026-12-02T00:30Z",
-   "team": "11",
-   "name": "Johnathan Kovacevic",
-   "status": "out",
-   "athlete": "4587933",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-17T17:39:00.000Z"
    }
   },
   "401892835|eliaslindholm|out": {
