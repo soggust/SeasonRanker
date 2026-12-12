@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-12T16:13:41.061Z",
-  "dailyfaceoff.bsky.social": "2026-12-12T16:02:37.000Z",
-  "dfotoronto.bsky.social": "2026-12-12T16:47:50.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-12T17:12:27.000Z",
+  "dfotoronto.bsky.social": "2026-12-12T17:18:51.000Z",
   "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v|oliverekmanlarsson|none|benched",
-   "at": "2026-11-21T17:05:41.000Z",
-   "seen": "2026-11-21T17:07:02.748Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v",
-   "player": "Oliver Ekman-Larsson",
-   "team": "TOR",
-   "status": "none",
-   "kind": "benched",
-   "confidence": 0.6,
-   "text": "Leafs lineup news: Dakota Mermis replaces Oliver Ekman-Larsson, Anthony Stolarz starts vs. Blue Jackets"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v|dakotamermis|active|starting",
-   "at": "2026-11-21T17:05:41.000Z",
-   "seen": "2026-11-21T17:07:02.748Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v",
-   "player": "Dakota Mermis",
-   "team": "TOR",
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.6,
-   "text": "Leafs lineup news: Dakota Mermis replaces Oliver Ekman-Larsson, Anthony Stolarz starts vs. Blue Jackets"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v|anthonystolarz|active|starting",
-   "at": "2026-11-21T17:05:41.000Z",
-   "seen": "2026-11-21T17:07:02.748Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v",
-   "player": "Anthony Stolarz",
-   "team": "TOR",
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.85,
-   "text": "Leafs lineup news: Dakota Mermis replaces Oliver Ekman-Larsson, Anthony Stolarz starts vs. Blue Jackets"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2tobbao2r2o|smits|out|status",
    "at": "2026-11-21T17:54:47.000Z",
@@ -2165,6 +2126,32 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Leafs lineup news: Stolarz to start vs. Golden Knights, Jim Hiller doesn’t confirm plan for Ben Danford"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ifowcqd323|kaidenguhle|out|status",
+   "at": "2026-12-12T17:12:27.000Z",
+   "seen": "2026-12-12T17:26:47.066Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ifowcqd323",
+   "player": "Kaiden Guhle",
+   "team": "MTL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Canadiens place Kaiden Guhle on IR, activate Zack Bolduc"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ifowcqd323|zackbolduc|active|status",
+   "at": "2026-12-12T17:12:27.000Z",
+   "seen": "2026-12-12T17:26:47.066Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4ifowcqd323",
+   "player": "Zack Bolduc",
+   "team": "MTL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Canadiens place Kaiden Guhle on IR, activate Zack Bolduc"
   }
  ]
 }
