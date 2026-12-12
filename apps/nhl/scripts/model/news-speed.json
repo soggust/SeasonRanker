@@ -9236,6 +9236,42 @@
     "own": "2026-12-12T02:55:00.000Z",
     "why": "@dailyfaceoff.bsky.social: Kings’ Byfield out vs. Sharks, activate Gustafsson of"
    }
+  },
+  "401892909|nikitazadorov|out": {
+   "game": "401892909",
+   "start": "2026-12-12T18:00Z",
+   "team": "1",
+   "name": "Nikita Zadorov",
+   "status": "out",
+   "athlete": "3042021",
+   "espn": {
+    "seen": "2026-12-12T15:18:35.836Z",
+    "own": "2026-12-12T15:07:00.000Z"
+   }
+  },
+  "401892916|garnethathaway|out": {
+   "game": "401892916",
+   "start": "2026-12-13T00:00Z",
+   "team": "26",
+   "name": "Garnet Hathaway",
+   "status": "out",
+   "athlete": "3149633",
+   "espn": {
+    "seen": "2026-12-12T15:18:35.836Z",
+    "own": "2026-12-12T15:00:00.000Z"
+   }
+  },
+  "401892920|quintonbyfield|q": {
+   "game": "401892920",
+   "start": "2026-12-13T03:00Z",
+   "team": "8",
+   "name": "Quinton Byfield",
+   "status": "q",
+   "athlete": "4697383",
+   "espn": {
+    "seen": "2026-12-12T15:18:35.836Z",
+    "own": "2026-12-12T14:53:00.000Z"
+   }
   }
  }
 }
