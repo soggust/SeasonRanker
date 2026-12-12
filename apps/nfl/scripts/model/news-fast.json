@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-11T21:14:39.224Z",
   "nflnewsposter.bsky.social": "2026-12-12T00:15:54.488Z",
-  "rotoworld-fb.bsky.social": "2026-12-11T23:40:51.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-12T00:52:22.000Z",
   "rotowirenfl.bsky.social": "2026-12-11T22:25:45.000Z"
  },
  "claims": [
@@ -9889,6 +9889,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Vikings TE Gavin Bartholomew suffered an MCL sprain and will miss time over the next few weeks, sources say. Bartholomew was carted off with a knee injury on Thursday."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gowfdvkj2w|gibbs|questionable|status",
+   "at": "2026-12-12T00:52:22.000Z",
+   "seen": "2026-12-12T01:12:12.525Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gowfdvkj2w",
+   "player": "Gibbs",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Fowler: 'Some optimism' for Gibbs (ankle) in Wk 14"
   }
  ]
 }
