@@ -1,118 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892838|ajgreer|out": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "25",
-   "name": "A.J. Greer",
-   "status": "out",
-   "athlete": "3648015",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-28T20:09:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-01T20:13:56.151Z",
-    "own": "2026-12-01T18:20:47.249Z"
-   }
-  },
-  "401892838|leocarlsson|out": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "25",
-   "name": "Leo Carlsson",
-   "status": "out",
-   "athlete": "5149153",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-27T17:05:00.000Z"
-   }
-  },
-  "401892838|danilayurov|out": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "30",
-   "name": "Danila Yurov",
-   "status": "out",
-   "athlete": "5080172",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-30T16:28:00.000Z"
-   }
-  },
-  "401892838|ollimaatta|out": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "30",
-   "name": "Olli Maatta",
-   "status": "out",
-   "athlete": "2976850",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-28T17:38:00.000Z"
-   }
-  },
-  "401892838|quinnhughes|out": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "30",
-   "name": "Quinn Hughes",
-   "status": "out",
-   "athlete": "4320548",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-26T04:22:00.000Z"
-   }
-  },
-  "401892839|erikgustafsson|out": {
-   "game": "401892839",
-   "start": "2026-12-02T03:00Z",
-   "team": "8",
-   "name": "Erik Gustafsson",
-   "status": "out",
-   "athlete": "3891922",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-23T22:00:00.000Z"
-   }
-  },
-  "401892839|jakubdvorak|out": {
-   "game": "401892839",
-   "start": "2026-12-02T03:00Z",
-   "team": "8",
-   "name": "Jakub Dvorak",
-   "status": "out",
-   "athlete": "5149241",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-09-24T19:49:00.000Z"
-   }
-  },
-  "401892839|markstone|q": {
-   "game": "401892839",
-   "start": "2026-12-02T03:00Z",
-   "team": "37",
-   "name": "Mark Stone",
-   "status": "q",
-   "athlete": "5545",
-   "espn": {
-    "seen": "2026-11-30T17:17:29.544Z",
-    "own": "2026-11-29T14:03:00.000Z"
-   }
-  },
-  "401892838|laurentbrossoit|q": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "25",
-   "name": "Laurent Brossoit",
-   "status": "q",
-   "athlete": "3026526",
-   "espn": {
-    "seen": "2026-11-30T19:04:09.891Z",
-    "own": "2026-11-30T18:49:00.000Z"
-   }
-  },
   "401892842|logancooley|q": {
    "game": "401892842",
    "start": "2026-12-03T02:30Z",
@@ -539,34 +427,6 @@
    "sleeper": {
     "seen": "2026-12-02T20:13:31.984Z",
     "own": "2026-12-02T15:50:49.942Z"
-   }
-  },
-  "401892838|rogermcqueen|out": {
-   "game": "401892838",
-   "start": "2026-12-02T03:00Z",
-   "team": "25",
-   "name": "Roger McQueen",
-   "status": "out",
-   "athlete": "5291946",
-   "espn": {
-    "seen": "2026-12-01T19:13:50.529Z",
-    "own": "2026-12-01T18:57:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-01T20:13:56.151Z",
-    "own": "2026-12-01T19:00:47.291Z"
-   }
-  },
-  "401892839|markstone|out": {
-   "game": "401892839",
-   "start": "2026-12-02T03:00Z",
-   "team": "37",
-   "name": "Mark Stone",
-   "status": "out",
-   "athlete": "5545",
-   "espn": {
-    "seen": "2026-12-02T02:53:54.748Z",
-    "own": "2026-12-02T02:45:00.000Z"
    }
   },
   "401892844|warrenfoegele|out": {
@@ -9363,6 +9223,18 @@
    "espn": {
     "seen": "2026-12-12T02:57:00.925Z",
     "own": "2026-12-12T02:48:00.000Z"
+   }
+  },
+  "401892920|byfield|out": {
+   "game": "401892920",
+   "start": "2026-12-13T03:00Z",
+   "team": "8",
+   "name": "Byfield",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-12T02:58:48.149Z",
+    "own": "2026-12-12T02:55:00.000Z",
+    "why": "@dailyfaceoff.bsky.social: Kings’ Byfield out vs. Sharks, activate Gustafsson of"
    }
   }
  }
