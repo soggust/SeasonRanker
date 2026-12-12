@@ -245,54 +245,6 @@
     "own": "2026-12-03T23:25:57.477Z"
    }
   },
-  "401910073|markwilliams|out": {
-   "game": "401910073",
-   "start": "2026-12-02T02:00Z",
-   "team": "21",
-   "name": "Mark Williams",
-   "status": "out",
-   "athlete": "4701232",
-   "espn": {
-    "seen": "2026-12-01T01:58:48.978Z",
-    "own": "2026-09-11T16:03:00.000Z"
-   }
-  },
-  "401910073|yanickonanniederhauser|q": {
-   "game": "401910073",
-   "start": "2026-12-02T02:00Z",
-   "team": "12",
-   "name": "Yanic Konan Niederhauser",
-   "status": "q",
-   "athlete": "5108024",
-   "espn": {
-    "seen": "2026-12-01T01:58:48.978Z",
-    "own": "2026-12-01T00:03:00.000Z"
-   }
-  },
-  "401910073|bradleybeal|out": {
-   "game": "401910073",
-   "start": "2026-12-02T02:00Z",
-   "team": "12",
-   "name": "Bradley Beal",
-   "status": "out",
-   "athlete": "6580",
-   "espn": {
-    "seen": "2026-12-01T01:58:48.978Z",
-    "own": "2026-10-15T01:03:00.000Z"
-   }
-  },
-  "401910073|jordanmiller|out": {
-   "game": "401910073",
-   "start": "2026-12-02T02:00Z",
-   "team": "12",
-   "name": "Jordan Miller",
-   "status": "out",
-   "athlete": "4396818",
-   "espn": {
-    "seen": "2026-12-01T01:58:48.978Z",
-    "own": "2026-08-26T20:04:00.000Z"
-   }
-  },
   "401910074|chrisyoungblood|out": {
    "game": "401910074",
    "start": "2026-12-02T04:00Z",
@@ -631,22 +583,6 @@
    "espn": {
     "seen": "2026-12-01T18:43:46.174Z",
     "own": "2026-12-01T18:09:00.000Z"
-   }
-  },
-  "401910073|yanickonanniederhauser|out": {
-   "game": "401910073",
-   "start": "2026-12-02T02:00Z",
-   "team": "12",
-   "name": "Yanic Konan Niederhauser",
-   "status": "out",
-   "athlete": "5108024",
-   "espn": {
-    "seen": "2026-12-01T19:13:37.207Z",
-    "own": "2026-12-01T19:05:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-01T20:13:37.554Z",
-    "own": "2026-12-01T19:10:51.486Z"
    }
   },
   "401910074|chrisyoungblood|q": {
