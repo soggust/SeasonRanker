@@ -1,63 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-12T18:41:05.000Z",
+  "rotowirenba.bsky.social": "2026-12-12T20:37:56.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-12T18:19:02.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tx5hlhvk2n|giannisantetokounmpo|none|status",
-   "at": "2026-11-21T20:33:43.000Z",
-   "seen": "2026-11-21T21:02:41.157Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tx5hlhvk2n",
-   "player": "Giannis Antetokounmpo",
-   "team": null,
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Giannis Antetokounmpo: Dealing with groin injury \n\n https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ty5wfjuj2y|jaysontatum|out|status",
-   "at": "2026-11-21T20:51:52.000Z",
-   "seen": "2026-11-21T21:02:41.157Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ty5wfjuj2y",
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Jayson Tatum: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tyb3vens2n|derrickwhite|out|status",
-   "at": "2026-11-21T20:53:39.000Z",
-   "seen": "2026-11-21T21:02:41.157Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tyb3vens2n",
-   "player": "Derrick White",
-   "team": "BOS",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Derrick White: Ruled out Saturday \n\n https://www.rotowire.com/basketball/player/derrick-white-4195"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tydrx5nj2q|mitchellrobinson|out|status",
-   "at": "2026-11-21T20:55:09.000Z",
-   "seen": "2026-11-21T21:02:41.157Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tydrx5nj2q",
-   "player": "Mitchell Robinson",
-   "team": "NYK",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Mitchell Robinson: Under the weather, won't play Saturday \n\n https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2u3fgriyp2l|oganunoby|out|status",
    "at": "2026-11-21T21:49:45.000Z",
@@ -2631,6 +2579,19 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Draymond Green: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ir6e2uki2y|normanpowell|out|status",
+   "at": "2026-12-12T20:37:56.000Z",
+   "seen": "2026-12-12T21:15:46.029Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ir6e2uki2y",
+   "player": "Norman Powell",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Norman Powell: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
   }
  ]
 }

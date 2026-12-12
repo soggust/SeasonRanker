@@ -2,38 +2,12 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
-  "notfriedgehnic.bsky.social": "2026-12-12T19:09:37.323Z",
-  "dailyfaceoff.bsky.social": "2026-12-12T20:00:29.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-12T20:26:43.288Z",
+  "dailyfaceoff.bsky.social": "2026-12-12T21:01:05.000Z",
   "dfotoronto.bsky.social": "2026-12-12T20:00:09.538Z",
   "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2twkjsiat22|hughes|out|status",
-   "at": "2026-11-21T20:23:08.000Z",
-   "seen": "2026-11-21T20:29:00.332Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2twkjsiat22",
-   "player": "Hughes",
-   "team": "MIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Wild’s Hughes to miss remainder of road trip with injury"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2tyq557bg2q|nathanmackinnon|out|status",
-   "at": "2026-11-21T21:02:03.000Z",
-   "seen": "2026-11-21T21:02:41.157Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2tyq557bg2q",
-   "player": "Nathan MacKinnon",
-   "team": "COL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Avalanche head coach Jared Bednar has announced that Nathan MacKinnon is expected to miss 12 weeks."
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2u3dpi2r62y|nathanmackinnon|out|status",
    "at": "2026-11-21T21:48:47.000Z",
@@ -2087,6 +2061,19 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Minnesota Wild superstar Kirill Kaprizov will miss at least a week with a lower-body injury."
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4iqkbqghb2m|kirillkaprizov|out|status",
+   "at": "2026-12-12T20:26:43.288Z",
+   "seen": "2026-12-12T21:15:46.029Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4iqkbqghb2m",
+   "player": "Kirill Kaprizov",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "We have bonus afternoon hockey in 6 minutes on /Sportsnet…streaming on Sportsnet+\n\nWIG/MISA\n\nGood game, although per /RussoHockey: Kirill Kaprizov out 7-14 days with a lower-body-injury"
   }
  ]
 }
