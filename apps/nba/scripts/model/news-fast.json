@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-12T00:34:09.000Z",
+  "rotowirenba.bsky.social": "2026-12-12T01:16:43.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-11T20:54:19.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rwzyy7mv2e|austinreaves|out|return",
-   "at": "2026-11-21T01:26:27.000Z",
-   "seen": "2026-11-21T01:28:39.184Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rwzyy7mv2e",
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "status": "out",
-   "kind": "return",
-   "confidence": 0.6,
-   "text": "Austin Reaves: Expected to return Monday or Friday \n\n https://www.rotowire.com/basketball/player/austin-reaves-5334"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rzlewlst2y|jaxsonhayes|none|starting",
    "at": "2026-11-21T02:11:58.000Z",
@@ -2722,6 +2709,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jusuf Nurkic: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gqbwq5xy2u|damianlillard|doubtful|status",
+   "at": "2026-12-12T01:16:43.000Z",
+   "seen": "2026-12-12T01:33:16.108Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gqbwq5xy2u",
+   "player": "Damian Lillard",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Damian Lillard: Doubtful for Saturday \n\n https://www.rotowire.com/basketball/player/damian-lillard-3304"
   }
  ]
 }

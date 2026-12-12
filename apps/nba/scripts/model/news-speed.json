@@ -581,62 +581,6 @@
     "own": "2026-10-27T19:25:00.000Z"
    }
   },
-  "401910072|isaiahcrawford|out": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "10",
-   "name": "Isaiah Crawford",
-   "status": "out",
-   "athlete": "4592857",
-   "espn": {
-    "seen": "2026-12-01T04:13:38.441Z",
-    "own": "2026-11-30T19:10:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-01T20:13:37.554Z",
-    "own": "2026-12-01T19:10:51.483Z"
-   }
-  },
-  "401910072|allengraves|q": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "28",
-   "name": "Allen Graves",
-   "status": "q",
-   "athlete": "5149115",
-   "espn": {
-    "seen": "2026-12-01T04:13:38.441Z",
-    "own": "2026-11-30T21:25:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-01T20:13:37.554Z",
-    "own": "2026-11-30T21:35:45.483Z"
-   }
-  },
-  "401910072|kawhileonard|out": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "28",
-   "name": "Kawhi Leonard",
-   "status": "out",
-   "athlete": "6450",
-   "espn": {
-    "seen": "2026-12-01T04:13:38.441Z",
-    "own": "2026-11-24T21:15:00.000Z"
-   }
-  },
-  "401910072|rjbarrett|out": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "28",
-   "name": "RJ Barrett",
-   "status": "out",
-   "athlete": "4395625",
-   "espn": {
-    "seen": "2026-12-01T04:13:38.441Z",
-    "own": "2026-11-19T21:13:00.000Z"
-   }
-  },
   "401909451|calebmartin|q": {
    "game": "401909451",
    "start": "2026-12-05T02:30Z",
@@ -677,30 +621,6 @@
     "own": "2026-12-01T04:22:00.000Z"
    }
   },
-  "401910072|isaiahcrawford|q": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "10",
-   "name": "Isaiah Crawford",
-   "status": "q",
-   "athlete": "4592857",
-   "espn": {
-    "seen": "2026-12-01T06:27:39.289Z",
-    "own": "2026-12-01T06:07:00.000Z"
-   }
-  },
-  "401910072|fredvanvleet|q": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "10",
-   "name": "Fred VanVleet",
-   "status": "q",
-   "athlete": "2991230",
-   "espn": {
-    "seen": "2026-12-01T15:06:47.049Z",
-    "own": "2026-12-01T14:42:00.000Z"
-   }
-  },
   "401909450|nickeilalexanderwalker|q": {
    "game": "401909450",
    "start": "2026-12-05T00:00Z",
@@ -727,22 +647,6 @@
    "sleeper": {
     "seen": "2026-12-01T20:13:37.554Z",
     "own": "2026-12-01T19:10:51.486Z"
-   }
-  },
-  "401910072|fredvanvleet|out": {
-   "game": "401910072",
-   "start": "2026-12-02T01:30Z",
-   "team": "10",
-   "name": "Fred VanVleet",
-   "status": "out",
-   "athlete": "2991230",
-   "espn": {
-    "seen": "2026-12-01T19:23:37.767Z",
-    "own": "2026-12-01T19:02:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-01T20:13:37.554Z",
-    "own": "2026-12-01T19:05:52.008Z"
    }
   },
   "401910074|chrisyoungblood|q": {
@@ -7502,6 +7406,18 @@
     "seen": "2026-12-12T00:29:01.839Z",
     "own": "2026-12-12T00:10:38.000Z",
     "why": "@rotowirenba.bsky.social: Jusuf Nurkic: Questionable for Saturday \n\n https://www"
+   }
+  },
+  "401910097|jrueholiday|out": {
+   "game": "401910097",
+   "start": "2026-12-13T03:00Z",
+   "team": "22",
+   "name": "Jrue Holiday",
+   "status": "out",
+   "athlete": "3995",
+   "espn": {
+    "seen": "2026-12-12T01:31:45.487Z",
+    "own": "2026-12-12T01:18:00.000Z"
    }
   }
  }
