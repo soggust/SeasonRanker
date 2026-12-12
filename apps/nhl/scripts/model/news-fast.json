@@ -4,23 +4,10 @@
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-12T16:13:41.061Z",
   "dailyfaceoff.bsky.social": "2026-12-12T16:02:37.000Z",
-  "dfotoronto.bsky.social": "2026-12-12T16:25:13.000Z",
+  "dfotoronto.bsky.social": "2026-12-12T16:47:50.000Z",
   "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tkyzmhqf2e|kirillmarchenko|limited|return",
-   "at": "2026-11-21T16:56:29.000Z",
-   "seen": "2026-11-21T17:07:02.748Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tkyzmhqf2e",
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.6,
-   "text": "John Tavares thrilled to welcome Kirill Marchenko back to practice after injury: ‘You can see he’s been craving it’"
-  },
   {
    "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n2tljierzd2v|oliverekmanlarsson|none|benched",
    "at": "2026-11-21T17:05:41.000Z",
@@ -2165,6 +2152,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Kings’ Byfield out vs. Sharks, activate Gustafsson off IR"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4iecux47q26|stolarz|none|starting",
+   "at": "2026-12-12T16:47:50.000Z",
+   "seen": "2026-12-12T17:03:44.154Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4iecux47q26",
+   "player": "Stolarz",
+   "team": "TOR",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Leafs lineup news: Stolarz to start vs. Golden Knights, Jim Hiller doesn’t confirm plan for Ben Danford"
   }
  ]
 }
