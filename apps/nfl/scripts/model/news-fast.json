@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-12T13:47:29.678Z",
+  "adamscheftermirror.bsky.social": "2026-12-12T15:37:30.284Z",
   "rapsheet.bsky.social": "2026-12-12T00:16:26.859Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-12T13:31:15.741Z",
+  "insidenflnews.bsky.social": "2026-12-12T15:47:45.905Z",
   "nflnewsposter.bsky.social": "2026-12-12T00:15:54.488Z",
-  "rotoworld-fb.bsky.social": "2026-12-12T15:09:37.000Z",
-  "rotowirenfl.bsky.social": "2026-12-12T14:57:43.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-12T15:45:19.000Z",
+  "rotowirenfl.bsky.social": "2026-12-12T15:46:25.000Z"
  },
  "claims": [
   {
@@ -9902,6 +9902,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Bills OLB Greg Rousseau, the NFL’s leader in quarterback hits who ranks second in the league in sacks, is out for Sunday night’s game vs. the Packers due to his knee injury. More via @nicksuss:\n\nOrigi"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4iav2yzlv24|parkerwashington|questionable|status",
+   "at": "2026-12-12T15:46:25.000Z",
+   "seen": "2026-12-12T15:51:03.021Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4iav2yzlv24",
+   "player": "Parker Washington",
+   "team": "JAX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Parker Washington: Close to returning, but MNF status TBD \n\n https://www.rotowire.com/football/player/parker-washington-16690"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4iawzsq2c2x|brandonaiyuk|out|status",
+   "at": "2026-12-12T15:47:31.411Z",
+   "seen": "2026-12-12T15:51:03.021Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4iawzsq2c2x",
+   "player": "Brandon Aiyuk",
+   "team": "WAS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Schefter: Brandon Aiyuk won’t be activated from practice squad by the Commanders for Week 14."
   }
  ]
 }
