@@ -2,38 +2,12 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
-  "notfriedgehnic.bsky.social": "2026-12-12T20:26:43.288Z",
+  "notfriedgehnic.bsky.social": "2026-12-12T21:25:37.160Z",
   "dailyfaceoff.bsky.social": "2026-12-12T21:01:05.000Z",
   "dfotoronto.bsky.social": "2026-12-12T20:00:09.538Z",
-  "marklazerus.bsky.social": "2026-12-11T16:31:54.231Z"
+  "marklazerus.bsky.social": "2026-12-12T21:49:43.558Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2u3dpi2r62y|nathanmackinnon|out|status",
-   "at": "2026-11-21T21:48:47.000Z",
-   "seen": "2026-11-21T22:05:33.976Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2u3dpi2r62y",
-   "player": "Nathan MacKinnon",
-   "team": "COL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Avalanche’s Nathan MacKinnon to miss at least three months"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2u3zfnor42i|eliaspettersson|out|status",
-   "at": "2026-11-21T22:00:55.000Z",
-   "seen": "2026-11-21T22:05:33.976Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2u3zfnor42i",
-   "player": "Elias Pettersson",
-   "team": "VAN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Canucks’ Elias Pettersson out with upper-body injury."
-  },
   {
    "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n2u5zxosjkue|antonfrondell|out|status",
    "at": "2026-11-21T22:37:02.230Z",
@@ -2074,6 +2048,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "We have bonus afternoon hockey in 6 minutes on /Sportsnet…streaming on Sportsnet+\n\nWIG/MISA\n\nGood game, although per /RussoHockey: Kirill Kaprizov out 7-14 days with a lower-body-injury"
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4ittmps3s2y|eliaspettersson|active|return",
+   "at": "2026-12-12T21:25:37.160Z",
+   "seen": "2026-12-12T22:15:28.280Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4ittmps3s2y",
+   "player": "Elias Pettersson",
+   "team": "VAN",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "EP40 returns tonight for Canucks\n\n[Response to a quoted post] [Vancouver Canucks (@Canucks) on X]"
   }
  ]
 }

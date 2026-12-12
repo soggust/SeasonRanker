@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-12T20:37:56.000Z",
+  "rotowirenba.bsky.social": "2026-12-12T22:11:13.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-12T18:19:02.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2u3fgriyp2l|oganunoby|out|status",
-   "at": "2026-11-21T21:49:45.000Z",
-   "seen": "2026-11-21T22:05:33.976Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2u3fgriyp2l",
-   "player": "OG Anunoby",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "OG Anunoby: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2u4vw7yh62u|kingstonflemings|questionable|status",
    "at": "2026-11-21T22:16:52.000Z",
@@ -2592,6 +2579,58 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Norman Powell: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4itcyqly32y|neemiasqueta|questionable|status",
+   "at": "2026-12-12T21:16:20.000Z",
+   "seen": "2026-12-12T22:15:28.280Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4itcyqly32y",
+   "player": "Neemias Queta",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Neemias Queta: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/neemias-queta-5333"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4iunfmdk526|jalenduren|out|status",
+   "at": "2026-12-12T21:40:03.000Z",
+   "seen": "2026-12-12T22:15:28.280Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4iunfmdk526",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Jalen Duren: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ivciwd4n2g|treymurphy|questionable|status",
+   "at": "2026-12-12T21:51:51.000Z",
+   "seen": "2026-12-12T22:15:28.280Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ivciwd4n2g",
+   "player": "Trey Murphy",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Trey Murphy: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4iwf5s6u22w|tyresehaliburton|questionable|status",
+   "at": "2026-12-12T22:11:13.000Z",
+   "seen": "2026-12-12T22:15:28.280Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4iwf5s6u22w",
+   "player": "Tyrese Haliburton",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyrese Haliburton: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
   }
  ]
 }
