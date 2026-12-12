@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-12T17:10:15.000Z",
+  "rotowirenba.bsky.social": "2026-12-12T17:43:52.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-11T20:54:19.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tne4hidw24|ryanrollins|none|starting",
-   "at": "2026-11-21T17:38:29.000Z",
-   "seen": "2026-11-21T17:46:44.462Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tne4hidw24",
-   "player": "Ryan Rollins",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Ryan Rollins: Moving to starting role \n\n https://www.rotowire.com/basketball/player/ryan-rollins-5668"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2tpsdl4t724|treymurphy|out|status",
    "at": "2026-11-21T18:22:13.000Z",
@@ -2657,6 +2644,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Kawhi Leonard: Limited to individual workouts Saturday \n\n https://www.rotowire.com/basketball/player/kawhi-leonard-3195"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ihh3wc3p2f|draymondgreen|out|status",
+   "at": "2026-12-12T17:43:52.000Z",
+   "seen": "2026-12-12T17:50:05.857Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ihh3wc3p2f",
+   "player": "Draymond Green",
+   "team": "GS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Draymond Green: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
   }
  ]
 }
