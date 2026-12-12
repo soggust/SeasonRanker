@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-11T23:40:35.000Z",
+  "rotowirenba.bsky.social": "2026-12-12T00:10:38.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-11T20:54:19.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rswacats2u|dannywolf|none|starting",
-   "at": "2026-11-21T00:12:46.000Z",
-   "seen": "2026-11-21T00:18:55.425Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rswacats2u",
-   "player": "Danny Wolf",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Danny Wolf: Starting Friday \n\n https://www.rotowire.com/basketball/player/danny-wolf-6560"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rtdss2md25|cadecunningham|active|status",
-   "at": "2026-11-21T00:20:21.000Z",
-   "seen": "2026-11-21T00:36:31.250Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rtdss2md25",
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Cade Cunningham: Will play Friday \n\n https://www.rotowire.com/basketball/player/cade-cunningham-5336"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rthyvqoa2v|allengraves|none|starting",
-   "at": "2026-11-21T00:22:42.000Z",
-   "seen": "2026-11-21T00:36:31.250Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rthyvqoa2v",
-   "player": "Allen Graves",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.85,
-   "text": "Allen Graves: Earns first career start Friday \n\n https://www.rotowire.com/basketball/player/allen-graves-6975"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2rvhx6ffq2l|adaymara|none|starting",
    "at": "2026-11-21T00:58:28.000Z",
@@ -2774,6 +2735,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "LaMelo Ball: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gmlqrmtq2b|jusufnurkic|questionable|status",
+   "at": "2026-12-12T00:10:38.000Z",
+   "seen": "2026-12-12T00:29:01.839Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gmlqrmtq2b",
+   "player": "Jusuf Nurkic",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jusuf Nurkic: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
   }
  ]
 }
