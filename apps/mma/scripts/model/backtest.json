@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T00:08:47.040Z",
+ "at": "2026-12-13T00:09:52.298Z",
  "halves": [
   {
    "from": "2024-01-01",
@@ -7,7 +7,7 @@
    "train": 9728,
    "model": {
     "n": 369,
-    "logLoss": 0.6081,
+    "logLoss": 0.6076,
     "acc": 0.6585
    },
    "rating": {
@@ -28,8 +28,8 @@
    "train": 10097,
    "model": {
     "n": 289,
-    "logLoss": 0.6273,
-    "acc": 0.6298
+    "logLoss": 0.6271,
+    "acc": 0.6332
    },
    "rating": {
     "n": 289,
@@ -49,7 +49,7 @@
    "train": 10386,
    "model": {
     "n": 317,
-    "logLoss": 0.613,
+    "logLoss": 0.6135,
     "acc": 0.6309
    },
    "rating": {
@@ -70,8 +70,8 @@
    "train": 10703,
    "model": {
     "n": 285,
-    "logLoss": 0.6245,
-    "acc": 0.6877
+    "logLoss": 0.6239,
+    "acc": 0.6842
    },
    "rating": {
     "n": 285,
@@ -112,8 +112,8 @@
    "train": 11292,
    "model": {
     "n": 301,
-    "logLoss": 0.6553,
-    "acc": 0.6379
+    "logLoss": 0.6555,
+    "acc": 0.6346
    },
    "rating": {
     "n": 301,
@@ -132,7 +132,7 @@
   "model": {
    "n": 1865,
    "logLoss": 0.6216,
-   "acc": 0.6504
+   "acc": 0.6499
   },
   "rating": {
    "n": 1865,
@@ -150,63 +150,63 @@
    "from": 0,
    "to": 0.1,
    "n": 5,
-   "mean": 0.0832,
+   "mean": 0.0831,
    "actual": 0
   },
   {
    "from": 0.1,
    "to": 0.2,
    "n": 84,
-   "mean": 0.1638,
-   "actual": 0.1429
+   "mean": 0.1639,
+   "actual": 0.1548
   },
   {
    "from": 0.2,
    "to": 0.3,
-   "n": 250,
-   "mean": 0.2556,
-   "actual": 0.236
+   "n": 251,
+   "mean": 0.256,
+   "actual": 0.2311
   },
   {
    "from": 0.3,
    "to": 0.4,
-   "n": 331,
-   "mean": 0.353,
-   "actual": 0.3051
+   "n": 330,
+   "mean": 0.3531,
+   "actual": 0.3061
   },
   {
    "from": 0.4,
    "to": 0.5,
-   "n": 464,
+   "n": 463,
    "mean": 0.4512,
-   "actual": 0.431
+   "actual": 0.432
   },
   {
    "from": 0.5,
    "to": 0.6,
    "n": 347,
    "mean": 0.547,
-   "actual": 0.5245
+   "actual": 0.5216
   },
   {
    "from": 0.6,
    "to": 0.7,
-   "n": 217,
-   "mean": 0.6468,
-   "actual": 0.6313
+   "n": 219,
+   "mean": 0.6469,
+   "actual": 0.6301
   },
   {
    "from": 0.7,
    "to": 0.8,
-   "n": 142,
-   "mean": 0.7396,
-   "actual": 0.7676
+   "n": 141,
+   "mean": 0.7398,
+   "actual": 0.773
   },
   {
    "from": 0.8,
    "to": 0.9,
    "n": 21,
-   "mean": 0.8324,
+   "mean": 0.8322,
    "actual": 1
   },
   {
@@ -219,7 +219,7 @@
  ],
  "note": "held out: each half fit on the bouts before it alone; no odds (none kept on this plan), so it says how the model predicts, not what it would have won",
  "totals": {
-  "at": "2026-12-12T00:08:47.040Z",
+  "at": "2026-12-13T00:09:52.298Z",
   "halves": [
    {
     "from": "2024-01-01",
@@ -255,7 +255,7 @@
      "model": {
       "n": 250,
       "logLoss": 0.6627,
-      "acc": 0.584
+      "acc": 0.588
      },
      "byClass": {
       "n": 250,
@@ -370,7 +370,7 @@
    "model": {
     "n": 4158,
     "logLoss": 0.6282,
-    "acc": 0.6455
+    "acc": 0.6457
    },
    "byClass": {
     "n": 4158,
@@ -387,7 +387,7 @@
    "model": {
     "n": 1667,
     "logLoss": 0.6606,
-    "acc": 0.5987
+    "acc": 0.5993
    },
    "byClass": {
     "n": 1667,
@@ -439,7 +439,7 @@
     "model": {
      "n": 210,
      "logLoss": 0.6865,
-     "acc": 0.5381
+     "acc": 0.5429
     },
     "byClass": {
      "n": 210,
@@ -624,30 +624,30 @@
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 430,
-    "mean": 0.4577,
-    "actual": 0.4535
+    "n": 429,
+    "mean": 0.4576,
+    "actual": 0.4522
    },
    {
     "from": 0.5,
     "to": 0.6,
     "n": 602,
-    "mean": 0.5506,
+    "mean": 0.5504,
     "actual": 0.5615
    },
    {
     "from": 0.6,
     "to": 0.7,
     "n": 428,
-    "mean": 0.6436,
+    "mean": 0.6434,
     "actual": 0.6402
    },
    {
     "from": 0.7,
     "to": 0.8,
-    "n": 63,
-    "mean": 0.7255,
-    "actual": 0.873
+    "n": 64,
+    "mean": 0.7252,
+    "actual": 0.875
    }
   ],
   "note": "held out: each half fit on the bouts before it alone; every bout at each line its rounds carry (score's rows, unweighted); line25 the three-round bouts at 2.5, the market's usual line; base: the line's share past it, byClass: the line's share in the weight class"

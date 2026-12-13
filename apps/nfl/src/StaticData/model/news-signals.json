@@ -3,6 +3,39 @@
  "days": 2,
  "signals": [
   {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4361529",
+   "player": "Isiah Pacheco",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+   "at": "2026-12-12T23:32:28.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4373825",
+   "player": "Penei Sewell",
+   "kind": "return",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+   "at": "2026-12-12T23:32:28.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "WSH",
+   "athlete": "4360438",
+   "player": "Brandon Aiyuk",
+   "kind": "return",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+   "at": "2026-12-12T21:04:26.000Z"
+  },
+  {
    "team": "26",
    "abbr": "SEA",
    "athlete": "3129308",
@@ -34,29 +67,7 @@
    "confidence": 0.9,
    "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
    "at": "2026-12-11T01:08:49.000Z"
-  },
-  {
-   "team": "259",
-   "abbr": "259",
-   "athlete": null,
-   "player": "Scott Symons",
-   "kind": "coaching",
-   "direction": "none",
-   "confidence": 0.8,
-   "headline": "Sources: Virginia Tech hiring Cowboys' Scott Symons as defensive coordinator",
-   "at": "2026-12-10T23:34:39.000Z"
-  },
-  {
-   "team": "4",
-   "abbr": "CIN",
-   "athlete": "4239993",
-   "player": "Tee Higgins",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.6,
-   "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-   "at": "2026-12-10T23:27:45.000Z"
   }
  ],
- "at": "2026-12-12T22:15:28.280Z"
+ "at": "2026-12-13T00:10:24.200Z"
 }

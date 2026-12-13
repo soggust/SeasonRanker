@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-12T23:10:51.000Z",
+  "rotowirenba.bsky.social": "2026-12-12T23:57:24.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-12T22:59:01.000Z"
  },
@@ -2553,6 +2553,58 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "San Antonio Spurs forward Tobias Harris (calf) is expected to make his season debut on Sunday against the LA Clippers, sources tell ESPN."
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j2n5xgfh2b|victorwembanyama|questionable|status",
+   "at": "2026-12-12T23:27:17.000Z",
+   "seen": "2026-12-13T00:10:24.200Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j2n5xgfh2b",
+   "player": "Victor Wembanyama",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Victor Wembanyama: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/victor-wembanyama-5809"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j2t3s3fs26|dylanharper|questionable|status",
+   "at": "2026-12-12T23:30:36.000Z",
+   "seen": "2026-12-13T00:10:24.200Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j2t3s3fs26",
+   "player": "Dylan Harper",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Dylan Harper: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j2ttoyye2g|deaaronfox|out|status",
+   "at": "2026-12-12T23:31:01.000Z",
+   "seen": "2026-12-13T00:10:24.200Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j2ttoyye2g",
+   "player": "De'Aaron Fox",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "De'Aaron Fox: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/deaaron-fox-4116"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j3o6a3v72y|terrenceshannon|out|status",
+   "at": "2026-12-12T23:45:45.000Z",
+   "seen": "2026-12-13T00:10:24.200Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j3o6a3v72y",
+   "player": "Terrence Shannon",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Terrence Shannon: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/terrence-shannon-6278"
   }
  ]
 }
