@@ -5,37 +5,11 @@
   "rapsheet.bsky.social": "2026-12-13T16:31:44.941Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T15:07:13.584Z",
-  "nflnewsposter.bsky.social": "2026-12-13T18:06:37.733Z",
+  "nflnewsposter.bsky.social": "2026-12-13T18:32:24.491Z",
   "rotoworld-fb.bsky.social": "2026-12-13T18:09:24.000Z",
   "rotowirenfl.bsky.social": "2026-12-13T17:57:56.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2waoedmm22u|roschonjohnson|doubtful|status",
-   "at": "2026-11-22T18:29:33.542Z",
-   "seen": "2026-11-22T18:48:19.131Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2waoedmm22u",
-   "player": "Roschon Johnson",
-   "team": "CHI",
-   "status": "doubtful",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Bears] Bears RB Roschon Johnson (Ankle) is Doubtful to return. twitter.com/BearsPR/stat..."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2waoiqkek2a|alexhighsmith|questionable|status",
-   "at": "2026-11-22T18:29:38.161Z",
-   "seen": "2026-11-22T18:48:19.131Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2waoiqkek2a",
-   "player": "Alex Highsmith",
-   "team": "PIT",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Steelers edge Alex Highsmith, already with two sacks, has an ankle injury and is questionable to return."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wdpvefcs2b|djmoore|questionable|status",
    "at": "2026-11-22T19:24:06.176Z",
@@ -10149,6 +10123,45 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Tuten (ankle/foot) expected to play vs. PIT on MNF"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4kzq6aopk2q|stephencarlson|doubtful|status",
+   "at": "2026-12-13T18:16:24.202Z",
+   "seen": "2026-12-13T18:32:40.879Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4kzq6aopk2q",
+   "player": "Stephen Carlson",
+   "team": "CHI",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Bears] Bears TE Stephen Carlson (Knee) is Doubtful to return. twitter.com/BearsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l2glcp6c2q|jalyxhunt|questionable|status",
+   "at": "2026-12-13T18:28:56.102Z",
+   "seen": "2026-12-13T18:32:40.879Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l2glcp6c2q",
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Eagles] Injury Update: OLB Jalyx Hunt (hand) is questionable to return. twitter.com/Eagles/statu..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l2ms2a2k2q|dyamibrown|questionable|status",
+   "at": "2026-12-13T18:32:24.491Z",
+   "seen": "2026-12-13T18:32:40.879Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l2ms2a2k2q",
+   "player": "Dyami Brown",
+   "team": "WAS",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "[Garafolo] Commanders WR Dyami Brown (knee) is questionable to return as G Sam Cosmi limps to the locker room. twitter.com/MikeGarafolo..."
   }
  ]
 }
