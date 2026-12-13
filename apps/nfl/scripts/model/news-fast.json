@@ -5,24 +5,11 @@
   "rapsheet.bsky.social": "2026-12-13T20:15:24.759Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T18:56:19.218Z",
-  "nflnewsposter.bsky.social": "2026-12-13T20:24:56.657Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T20:24:50.000Z",
+  "nflnewsposter.bsky.social": "2026-12-13T20:41:46.967Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T20:29:18.000Z",
   "rotowirenfl.bsky.social": "2026-12-13T20:26:52.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2whnrunp2u2|rogerrosengarten|active|return",
-   "at": "2026-11-22T20:34:30.372Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2whnrunp2u2",
-   "player": "Roger Rosengarten",
-   "team": "BAL",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.8,
-   "text": "[Ravens] Roger Rosengarten has returned to the game. twitter.com/Ravens/statu..."
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wipohxicu2|quinyonmitchell|out|status",
    "at": "2026-11-22T20:53:27.661Z",
@@ -10175,6 +10162,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "[Louis-Jacques] Dolphins WR Caleb Douglas is questionable to return with a quad injury. twitter.com/Marcel_LJ/st..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4lb5tmnvy2w|calebdouglas|questionable|status",
+   "at": "2026-12-13T20:29:18.000Z",
+   "seen": "2026-12-13T20:42:57.018Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4lb5tmnvy2w",
+   "player": "Caleb Douglas",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Caleb Douglas (quad) questionable to return vs CHI"
   }
  ]
 }
