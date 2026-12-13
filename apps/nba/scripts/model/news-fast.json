@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-13T19:41:38.000Z",
+  "rotowirenba.bsky.social": "2026-12-13T20:27:52.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-12T22:59:01.000Z"
  },
@@ -2579,6 +2579,19 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Trey Murphy: Starting in Nets' debut \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lb3bhgc22y|tyresehaliburton|out|status",
+   "at": "2026-12-13T20:27:52.000Z",
+   "seen": "2026-12-13T20:28:39.287Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lb3bhgc22y",
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Tyrese Haliburton: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
   }
  ]
 }
