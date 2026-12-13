@@ -3,63 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-12T23:30:57.961Z",
-  "dailyfaceoff.bsky.social": "2026-12-13T00:54:12.000Z",
-  "dfotoronto.bsky.social": "2026-12-13T01:22:13.174Z",
+  "dailyfaceoff.bsky.social": "2026-12-13T01:42:05.000Z",
+  "dfotoronto.bsky.social": "2026-12-13T01:37:05.639Z",
   "marklazerus.bsky.social": "2026-12-12T21:49:43.558Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n2uityubmc2x|connorbedard|out|status",
-   "at": "2026-11-22T01:50:33.177Z",
-   "seen": "2026-11-22T01:55:12.389Z",
-   "handle": "notfriedgehnic.bsky.social",
-   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n2uityubmc2x",
-   "player": "Connor Bedard",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Injury notes today:\n\nConnor Bedard shoulder surgery on Monday. Timeline to be delivered post-op\n\nNathan MacKinnon updated to out 12 weeks\n\nQuinn Hughes sent home from road trip to be evaluated in Minn"
-  },
-  {
-   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n2uityubmc2x|nathanmackinnon|out|status",
-   "at": "2026-11-22T01:50:33.177Z",
-   "seen": "2026-11-22T01:55:12.389Z",
-   "handle": "notfriedgehnic.bsky.social",
-   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n2uityubmc2x",
-   "player": "Nathan MacKinnon",
-   "team": "COL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Injury notes today:\n\nConnor Bedard shoulder surgery on Monday. Timeline to be delivered post-op\n\nNathan MacKinnon updated to out 12 weeks\n\nQuinn Hughes sent home from road trip to be evaluated in Minn"
-  },
-  {
-   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n2uityubmc2x|eliaspettersson|out|status",
-   "at": "2026-11-22T01:50:33.177Z",
-   "seen": "2026-11-22T01:55:12.389Z",
-   "handle": "notfriedgehnic.bsky.social",
-   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n2uityubmc2x",
-   "player": "Elias Pettersson",
-   "team": "VAN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Injury notes today:\n\nConnor Bedard shoulder surgery on Monday. Timeline to be delivered post-op\n\nNathan MacKinnon updated to out 12 weeks\n\nQuinn Hughes sent home from road trip to be evaluated in Minn"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2uj6ocgdk2s|connorbedard|out|status",
-   "at": "2026-11-22T01:56:31.000Z",
-   "seen": "2026-11-22T02:16:18.071Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2uj6ocgdk2s",
-   "player": "Connor Bedard",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Connor Bedard to undergo shoulder surgery"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2wfvayyvq2f|kaiser|out|status",
    "at": "2026-11-22T20:02:53.000Z",
