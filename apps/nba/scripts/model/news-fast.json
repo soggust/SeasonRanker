@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-13T02:10:30.000Z",
+  "rotowirenba.bsky.social": "2026-12-13T02:49:25.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-12T22:59:01.000Z"
  },
@@ -2618,6 +2618,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Damian Lillard: Remains out Saturday \n\n https://www.rotowire.com/basketball/player/damian-lillard-3304"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4jf2d5u522y|franzwagner|out|status",
+   "at": "2026-12-13T02:33:36.000Z",
+   "seen": "2026-12-13T02:52:54.129Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4jf2d5u522y",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Franz Wagner: Won't return Saturday \n\n https://www.rotowire.com/basketball/player/franz-wagner-5370"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4jfwlxclp2t|treymurphy|active|return",
+   "at": "2026-12-13T02:49:25.000Z",
+   "seen": "2026-12-13T02:52:54.129Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4jfwlxclp2t",
+   "player": "Trey Murphy",
+   "team": "BKN",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Trey Murphy: Cleared to make Nets' debut on Sunday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
   }
  ]
 }
