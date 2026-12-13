@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-13T17:12:36.275Z",
-  "rapsheet.bsky.social": "2026-12-13T19:20:46.234Z",
+  "adamscheftermirror.bsky.social": "2026-12-13T19:47:38.295Z",
+  "rapsheet.bsky.social": "2026-12-13T19:46:29.346Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T18:56:19.218Z",
-  "nflnewsposter.bsky.social": "2026-12-13T19:34:11.874Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T19:08:16.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T19:23:58.000Z"
+  "nflnewsposter.bsky.social": "2026-12-13T19:55:56.810Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T19:52:50.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T19:44:00.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wejokpbc2b|chrisbell|questionable|status",
-   "at": "2026-11-22T19:38:31.458Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wejokpbc2b",
-   "player": "Chris Bell",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "🚨 Status alert: Chris Bell (chest) questionable to return."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wek3qywstj|chrisbell|questionable|status",
-   "at": "2026-11-22T19:38:45.295Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wek3qywstj",
-   "player": "Chris Bell",
-   "team": "MIA",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Dolphins] Chris Bell has a chest injury and is questionable to return. twitter.com/MiamiDolphin..."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wekmdki2tj|alexhighsmith|out|status",
-   "at": "2026-11-22T19:39:02.680Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wekmdki2tj",
-   "player": "Alex Highsmith",
-   "team": "PIT",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "[Lauten] Steelers LB Alex Highsmith (ankle) has been downgraded to OUT for the rest of today's game. twitter.com/SteelersPRBu..."
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wfko5j5c2q|brockbowers|out|status",
    "at": "2026-11-22T19:56:58.317Z",
@@ -10201,6 +10162,110 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Keim] Dyami Brown now downgraded to out with a knee injury twitter.com/john_keim/st..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4l6fvngsh2b|brockbowers|active|return",
+   "at": "2026-12-13T19:40:08.000Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4l6fvngsh2b",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Brock Bowers: Returns to lineup Sunday \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4l6mtgrw22m|treharris|out|status",
+   "at": "2026-12-13T19:44:00.000Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4l6mtgrw22m",
+   "player": "Tre' Harris",
+   "team": "LAC",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tre' Harris: Inactive Sunday \n\n https://www.rotowire.com/football/player/tre-harris-18478"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6qwaxkkbh|saucegardner|out|status",
+   "at": "2026-12-13T19:46:18.090Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6qwaxkkbh",
+   "player": "Sauce Gardner",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[Boyd] Colts CB Sauce Gardner (neck) is OUT for the rest game. twitter.com/RomeovilleKi..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6ui4r4k2i|blakemiller|out|status",
+   "at": "2026-12-13T19:48:17.490Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6ui4r4k2i",
+   "player": "Blake Miller",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Lions] Lions Injury Update: T Blake Miller (Knee) has been downgraded to Out. twitter.com/LionsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l6ukhcj22y|brockbowers|active|status",
+   "at": "2026-12-13T19:48:19.000Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l6ukhcj22y",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Brock Bowers (ankle) officially active for Week 14"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6xvjlic2i|jalencarter|questionable|status",
+   "at": "2026-12-13T19:50:12.206Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6xvjlic2i",
+   "player": "Jalen Carter",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Eagles] Injury Updates: DT Jalen Carter (neck) is questionable to return. DB Michael Carter II (ribs) has been downgraded to out. twitter.com/Eagles/statu..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6xvjlic2i|michaelcarter|out|status",
+   "at": "2026-12-13T19:50:12.206Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l6xvjlic2i",
+   "player": "Michael Carter II",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Eagles] Injury Updates: DT Jalen Carter (neck) is questionable to return. DB Michael Carter II (ribs) has been downgraded to out. twitter.com/Eagles/statu..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l74mpz6u2d|denzelboston|out|status",
+   "at": "2026-12-13T19:52:50.000Z",
+   "seen": "2026-12-13T19:56:34.369Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l74mpz6u2d",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Denzel Boston (concussion) ruled out Week 14"
   }
  ]
 }
