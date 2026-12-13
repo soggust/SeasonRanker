@@ -1,76 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-13T20:27:52.000Z",
+  "rotowirenba.bsky.social": "2026-12-13T22:14:52.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
-  "shamsbot.bsky.social": "2026-12-12T22:59:01.000Z"
+  "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wl22ib5a2p|shaigilgeousalexander|out|status",
-   "at": "2026-11-22T21:35:03.000Z",
-   "seen": "2026-11-22T22:15:08.066Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wl22ib5a2p",
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Shai Gilgeous-Alexander: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/shai-gilgeous-alexander-4387"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wlxxwzlv25|jaylontyson|questionable|status",
-   "at": "2026-11-22T21:51:47.000Z",
-   "seen": "2026-11-22T22:15:08.066Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wlxxwzlv25",
-   "player": "Jaylon Tyson",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Jaylon Tyson: Upgraded to probable Monday \n\n https://www.rotowire.com/basketball/player/jaylon-tyson-6277"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wmvsqakv2u|graysonallen|out|status",
-   "at": "2026-11-22T22:08:28.000Z",
-   "seen": "2026-11-22T22:15:08.066Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wmvsqakv2u",
-   "player": "Grayson Allen",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Grayson Allen: Missing third straight game Monday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wmx5b2ro2q|giannisantetokounmpo|out|status",
-   "at": "2026-11-22T22:09:12.000Z",
-   "seen": "2026-11-22T22:15:08.066Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wmx5b2ro2q",
-   "player": "Giannis Antetokounmpo",
-   "team": "MIL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Giannis Antetokounmpo: Sidelined versus Thunder \n\n https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wn43urcv2u|jalensmith|active|return",
-   "at": "2026-11-22T22:11:59.000Z",
-   "seen": "2026-11-22T22:15:08.066Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wn43urcv2u",
-   "player": "Jalen Smith",
-   "team": null,
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Jalen Smith: Returning Sunday \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wnfildmi2v|jaylenbrown|active|status",
    "at": "2026-11-22T22:17:14.000Z",
@@ -2527,6 +2462,71 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Tyrese Haliburton: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4ledhuw7y27|franzwagner|out|status",
+   "at": "2026-12-13T21:25:02.000Z",
+   "seen": "2026-12-13T22:16:22.495Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4ledhuw7y27",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Orlando Magic star Franz Wagner will be reevaluated in 7-to-10 days with a left ankle sprain, sources tell ESPN. MRI showed no major injury for Wagner, who is averaging 24.7 points, 7.7 assists and 6."
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4leikyp4a2u|keeganmurray|out|status",
+   "at": "2026-12-13T21:29:00.000Z",
+   "seen": "2026-12-13T22:16:22.495Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4leikyp4a2u",
+   "player": "Keegan Murray",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Keegan Murray: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/keegan-murray-5699"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lfxpe3t62w|kyshawngeorge|questionable|status",
+   "at": "2026-12-13T21:55:21.000Z",
+   "seen": "2026-12-13T22:16:22.495Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lfxpe3t62w",
+   "player": "Kyshawn George",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyshawn George: Questionable for Monday \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4lgg556po26|deaaronfox|out|status",
+   "at": "2026-12-13T21:58:36.000Z",
+   "seen": "2026-12-13T22:16:22.495Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4lgg556po26",
+   "player": "De'Aaron Fox",
+   "team": "SAS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "San Antonio Spurs guard De'Aaron Fox has sustained a right hamstring strain and will miss several weeks, sources tell ESPN."
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lh2lkac62w|jaylenbrown|out|status",
+   "at": "2026-12-13T22:14:52.000Z",
+   "seen": "2026-12-13T22:16:22.495Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lh2lkac62w",
+   "player": "Jaylen Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaylen Brown: Remains out Monday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
   }
  ]
 }
