@@ -4,7 +4,7 @@
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-13T05:02:00.773Z",
   "dailyfaceoff.bsky.social": "2026-12-13T22:04:13.000Z",
-  "dfotoronto.bsky.social": "2026-12-13T22:00:51.527Z",
+  "dfotoronto.bsky.social": "2026-12-13T22:24:21.000Z",
   "marklazerus.bsky.social": "2026-12-13T16:02:01.838Z"
  },
  "claims": [
@@ -2022,6 +2022,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "The Leafs announced they have called up Artur Akhtyamov and placed Oliver Ekman-Larsson on IR\n\nRead More Here 💻 | theleafsnation.com/news/toronto..."
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4lhlkpdob2r|bendanford|none|role",
+   "at": "2026-12-13T22:24:21.000Z",
+   "seen": "2026-12-13T23:15:49.696Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4lhlkpdob2r",
+   "player": "Ben Danford",
+   "team": "TOR",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.85,
+   "text": "Jim Hiller confirms Ben Danford will make NHL debut vs. Ducks, Sergei Bobrovsky to start"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4lhlkpdob2r|sergeibobrovsky|none|starting",
+   "at": "2026-12-13T22:24:21.000Z",
+   "seen": "2026-12-13T23:15:49.696Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4lhlkpdob2r",
+   "player": "Sergei Bobrovsky",
+   "team": "TOR",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Jim Hiller confirms Ben Danford will make NHL debut vs. Ducks, Sergei Bobrovsky to start"
   }
  ]
 }

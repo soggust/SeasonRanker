@@ -5,24 +5,11 @@
   "rapsheet.bsky.social": "2026-12-13T21:39:30.495Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T21:51:29.007Z",
-  "nflnewsposter.bsky.social": "2026-12-13T22:15:37.871Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T22:13:20.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T22:14:44.000Z"
+  "nflnewsposter.bsky.social": "2026-12-13T23:14:13.905Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T22:58:20.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T23:13:52.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2woqi7adz2w|saquonbarkley|questionable|status",
-   "at": "2026-11-22T22:41:17.000Z",
-   "seen": "2026-11-22T22:48:17.276Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2woqi7adz2w",
-   "player": "Saquon Barkley",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.4,
-   "text": "Saquon Barkley: Dealing with apparent arm injury \n\n https://www.rotowire.com/football/player/saquon-barkley-12507"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wsc23uvn26|kyrenwilliams|limited|status",
    "at": "2026-11-22T23:44:47.000Z",
@@ -10149,6 +10136,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Sione Vaki: Set to have tests to check rib injury \n\n https://www.rotowire.com/football/player/sione-vaki-17760"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4lh5md6fs2a|patrickmahomes|active|status",
+   "at": "2026-12-13T22:16:33.820Z",
+   "seen": "2026-12-13T23:15:49.696Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4lh5md6fs2a",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Derrick] Patrick Mahomes said he doesn't expect the hamstring issue that flared up midway through 4Q to be a problem.\n\n\"We've already got some work on it now, and we'll continue to work on it. We'll "
   }
  ]
 }
