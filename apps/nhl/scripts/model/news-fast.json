@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
-  "notfriedgehnic.bsky.social": "2026-12-12T23:30:57.961Z",
-  "dailyfaceoff.bsky.social": "2026-12-13T02:31:20.000Z",
-  "dfotoronto.bsky.social": "2026-12-13T02:48:38.849Z",
+  "notfriedgehnic.bsky.social": "2026-12-13T03:05:27.037Z",
+  "dailyfaceoff.bsky.social": "2026-12-13T02:57:51.000Z",
+  "dfotoronto.bsky.social": "2026-12-13T03:09:14.577Z",
   "marklazerus.bsky.social": "2026-12-13T02:33:45.562Z"
  },
  "claims": [
@@ -1970,6 +1970,19 @@
    "kind": "return",
    "confidence": 0.93,
    "text": "Canucks’ Elias Pettersson to return after 10-game absence"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4jgfogrci2z|matthewtkachuk|none|status",
+   "at": "2026-12-13T02:57:51.000Z",
+   "seen": "2026-12-13T03:10:29.310Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4jgfogrci2z",
+   "player": "Matthew Tkachuk",
+   "team": "FLA",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Panthers’ Matthew Tkachuk leaves game with upper-body injury"
   }
  ]
 }
