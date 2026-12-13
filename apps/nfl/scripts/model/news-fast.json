@@ -2,27 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-13T20:17:36.275Z",
-  "rapsheet.bsky.social": "2026-12-13T20:15:24.759Z",
+  "rapsheet.bsky.social": "2026-12-13T20:47:51.802Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T18:56:19.218Z",
-  "nflnewsposter.bsky.social": "2026-12-13T20:41:46.967Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T20:29:18.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T20:26:52.000Z"
+  "nflnewsposter.bsky.social": "2026-12-13T21:03:25.021Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T20:56:18.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T21:01:22.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wipohxicu2|quinyonmitchell|out|status",
-   "at": "2026-11-22T20:53:27.661Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wipohxicu2",
-   "player": "Quinyon Mitchell",
-   "team": "PHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Eagles] Injury Update: CB Quinyon Mitchell (hamstring) is out. twitter.com/Eagles/statu..."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wkkt63p22x|keatonmitchell|questionable|status",
    "at": "2026-11-22T21:26:32.289Z",
@@ -10175,6 +10162,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Caleb Douglas (quad) questionable to return vs CHI"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4lcrcmrbsbh|sionevaki|out|status",
+   "at": "2026-12-13T20:58:06.027Z",
+   "seen": "2026-12-13T21:03:47.798Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4lcrcmrbsbh",
+   "player": "Sione Vaki",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Rapoport] Lions RB Sione Vaki (ribs/neck) has been downgraded to out. He had been filling in for Jahmyr Gibbs. twitter.com/RapSheet/sta..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4lcx62mgy2b|sionevaki|out|status",
+   "at": "2026-12-13T21:01:22.000Z",
+   "seen": "2026-12-13T21:03:47.798Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4lcx62mgy2b",
+   "player": "Sione Vaki",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Sione Vaki: Won't return Sunday \n\n https://www.rotowire.com/football/player/sione-vaki-17760"
   }
  ]
 }
