@@ -5,7 +5,7 @@
   "notfriedgehnic.bsky.social": "2026-12-13T05:02:00.773Z",
   "dailyfaceoff.bsky.social": "2026-12-13T14:09:58.000Z",
   "dfotoronto.bsky.social": "2026-12-13T15:07:55.027Z",
-  "marklazerus.bsky.social": "2026-12-13T02:33:45.562Z"
+  "marklazerus.bsky.social": "2026-12-13T16:02:01.838Z"
  },
  "claims": [
   {
@@ -1983,6 +1983,32 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Panthers’ Matthew Tkachuk leaves game with upper-body injury"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4ks7vetfc2a|kevinkorchinski|active|return",
+   "at": "2026-12-13T16:02:01.838Z",
+   "seen": "2026-12-13T16:04:50.317Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4ks7vetfc2a",
+   "player": "Kevin Korchinski",
+   "team": "CHI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Kevin Korchinski activated from IR, Connor Mackey sent back to Rockford."
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4ks7vetfc2a|connormackey|out|status",
+   "at": "2026-12-13T16:02:01.838Z",
+   "seen": "2026-12-13T16:04:50.317Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4ks7vetfc2a",
+   "player": "Connor Mackey",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Kevin Korchinski activated from IR, Connor Mackey sent back to Rockford."
   }
  ]
 }
