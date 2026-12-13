@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-13T13:07:36.906Z",
+  "adamscheftermirror.bsky.social": "2026-12-13T13:22:37.311Z",
   "rapsheet.bsky.social": "2026-12-12T21:01:05.163Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-12T17:51:28.965Z",
+  "insidenflnews.bsky.social": "2026-12-13T13:21:30.990Z",
   "nflnewsposter.bsky.social": "2026-12-12T21:05:21.227Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T12:55:13.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T13:18:22.000Z",
   "rotowirenfl.bsky.social": "2026-12-13T13:12:16.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2voymatlj2b|evans|active|status",
-   "at": "2026-11-22T13:13:09.000Z",
-   "seen": "2026-11-22T13:30:42.989Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2voymatlj2b",
-   "player": "Evans",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Evans (Achilles) will play in Week 11 vs. Vikings"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2vp7sftqq2p|mayfield|active|status",
-   "at": "2026-11-22T13:17:11.000Z",
-   "seen": "2026-11-22T13:30:42.989Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2vp7sftqq2p",
-   "player": "Mayfield",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Rapoport: Mayfield (foot) will play vs. the Lions"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2vtjgygue26|parsons|active|status",
    "at": "2026-11-22T14:34:09.000Z",
@@ -9902,6 +9876,32 @@
    "kind": "starting",
    "confidence": 0.6,
    "text": "Kyle Monangai: Trending toward Sunday start \n\n https://www.rotowire.com/football/player/kyle-monangai-18520"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kisp4k742z|brockbowers|active|status",
+   "at": "2026-12-13T13:13:35.000Z",
+   "seen": "2026-12-13T13:27:59.593Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kisp4k742z",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Pelissero: Brock Bowers (ankle) expected to play"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kj3bgwhh2r|mylesgarrett|active|status",
+   "at": "2026-12-13T13:18:22.000Z",
+   "seen": "2026-12-13T13:27:59.593Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kj3bgwhh2r",
+   "player": "Myles Garrett",
+   "team": "CLE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Myles Garrett (hamstring/knee) is expected to play"
   }
  ]
 }
