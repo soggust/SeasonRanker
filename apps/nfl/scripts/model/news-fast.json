@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-13T12:37:37.981Z",
+  "adamscheftermirror.bsky.social": "2026-12-13T13:07:36.906Z",
   "rapsheet.bsky.social": "2026-12-12T21:01:05.163Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-12T17:51:28.965Z",
   "nflnewsposter.bsky.social": "2026-12-12T21:05:21.227Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T12:41:34.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T12:31:14.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-13T12:55:13.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T13:12:16.000Z"
  },
  "claims": [
   {
@@ -9876,6 +9876,32 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "D'Andre Swift (knee) not expected to play vs. MIA"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4khbkntxb2z|joshjacobs|active|status",
+   "at": "2026-12-13T12:46:06.000Z",
+   "seen": "2026-12-13T13:12:59.587Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4khbkntxb2z",
+   "player": "Josh Jacobs",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Jacobs (ankle/finger) expected to play vs. Bills"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4kiqeeh4l24|kylemonangai|none|starting",
+   "at": "2026-12-13T13:12:16.000Z",
+   "seen": "2026-12-13T13:12:59.587Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4kiqeeh4l24",
+   "player": "Kyle Monangai",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.6,
+   "text": "Kyle Monangai: Trending toward Sunday start \n\n https://www.rotowire.com/football/player/kyle-monangai-18520"
   }
  ]
 }
