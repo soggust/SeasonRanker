@@ -2,118 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-13T19:47:38.295Z",
-  "rapsheet.bsky.social": "2026-12-13T19:46:29.346Z",
+  "rapsheet.bsky.social": "2026-12-13T20:15:24.759Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T18:56:19.218Z",
-  "nflnewsposter.bsky.social": "2026-12-13T19:55:56.810Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T19:52:50.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T19:44:00.000Z"
+  "nflnewsposter.bsky.social": "2026-12-13T20:16:19.930Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T20:15:42.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T20:13:38.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wfko5j5c2q|brockbowers|out|status",
-   "at": "2026-11-22T19:56:58.317Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wfko5j5c2q",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Schefter] Brock Bowers is inactive. twitter.com/AdamSchefter..."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wfoas5s52y|brockbowers|out|status",
-   "at": "2026-11-22T19:58:58.000Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wfoas5s52y",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Brock Bowers: Inactive Sunday \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wftrt5vk2b|buckyirving|active|return",
-   "at": "2026-11-22T20:02:04.167Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wftrt5vk2b",
-   "player": "Bucky Irving",
-   "team": "TB",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.7,
-   "text": "Status alert: Bucky Irving has returned to Sunday's game."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2wfyrgplx2b|brockbowers|out|status",
-   "at": "2026-11-22T20:04:51.000Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2wfyrgplx2b",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Bowers (ankle/quad) inactive for Week 11 vs. DEN"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wg25i5ts2q|treyhendrickson|questionable|status",
-   "at": "2026-11-22T20:05:37.716Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wg25i5ts2q",
-   "player": "Trey Hendrickson",
-   "team": "BAL",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Ravens] Trey Hendrickson, knee, is questionable to return. twitter.com/Ravens/statu..."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2wg3xl5422n|brockbowers|out|status",
-   "at": "2026-11-22T20:06:38.598Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2wg3xl5422n",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Brock Bowers is inactive.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wgd57jlk2q|dkmetcalf|out|status",
-   "at": "2026-11-22T20:10:39.423Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wgd57jlk2q",
-   "player": "DK Metcalf",
-   "team": "SEA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "[Pryor] DK Metcalf is incensed and there's two flags on the field. Crowd is chanting \"DK sucks\" -- hard to know which group of fans started that one. \n\nMetcalf called for taunting after the play and i"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wgkcy4xj2y|michaelmayer|none|role",
-   "at": "2026-11-22T20:14:40.000Z",
-   "seen": "2026-11-22T21:15:00.553Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wgkcy4xj2y",
-   "player": "Michael Mayer",
-   "team": "LV",
-   "status": "none",
-   "kind": "role",
-   "confidence": 0.6,
-   "text": "Michael Mayer: Added opportunities with Bowers out \n\n https://www.rotowire.com/football/player/michael-mayer-16666"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wgqpteek2b|juwanjohnson|questionable|status",
    "at": "2026-11-22T20:18:15.155Z",
@@ -10266,6 +10162,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Denzel Boston (concussion) ruled out Week 14"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l7vgm2ca2z|tyronetracy|active|status",
+   "at": "2026-12-13T20:06:43.000Z",
+   "seen": "2026-12-13T20:17:02.274Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l7vgm2ca2z",
+   "player": "Tyrone Tracy",
+   "team": "NYG",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Tyrone Tracy (hamstring) active vs. Seahawks"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l7vhwkbf26|deebosamuel|active|status",
+   "at": "2026-12-13T20:06:44.000Z",
+   "seen": "2026-12-13T20:17:02.274Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4l7vhwkbf26",
+   "player": "Deebo Samuel",
+   "team": "WAS",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Deebo (shoulder) officially active vs. Rams"
   }
  ]
 }
