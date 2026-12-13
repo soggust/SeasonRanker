@@ -2,53 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-13T17:12:36.275Z",
-  "rapsheet.bsky.social": "2026-12-13T19:01:10.102Z",
+  "rapsheet.bsky.social": "2026-12-13T19:20:46.234Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T18:56:19.218Z",
-  "nflnewsposter.bsky.social": "2026-12-13T19:13:12.958Z",
+  "nflnewsposter.bsky.social": "2026-12-13T19:34:11.874Z",
   "rotoworld-fb.bsky.social": "2026-12-13T19:08:16.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T19:00:38.000Z"
+  "rotowirenfl.bsky.social": "2026-12-13T19:23:58.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wdpvefcs2b|djmoore|questionable|status",
-   "at": "2026-11-22T19:24:06.176Z",
-   "seen": "2026-11-22T19:31:30.112Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wdpvefcs2b",
-   "player": "DJ Moore",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "🚨 Status alert: DJ Moore (knee) questionable to return."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wdvzxbvs2b|djmoore|active|return",
-   "at": "2026-11-22T19:27:32.316Z",
-   "seen": "2026-11-22T19:31:30.112Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wdvzxbvs2b",
-   "player": "DJ Moore",
-   "team": null,
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.75,
-   "text": "Status alert: DJ Moore (knee) has returned to Sunday's game."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wdwqlwcy2x|djmoore|questionable|status",
-   "at": "2026-11-22T19:27:56.000Z",
-   "seen": "2026-11-22T19:31:30.112Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wdwqlwcy2x",
-   "player": "DJ Moore",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "DJ Moore: Questionable to return Sunday \n\n https://www.rotowire.com/football/player/dj-moore-12477"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wejokpbc2b|chrisbell|questionable|status",
    "at": "2026-11-22T19:38:31.458Z",
@@ -10188,6 +10149,58 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Denzel Boston (head) questionable to return"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l56qizgc2q|denzelboston|out|status",
+   "at": "2026-12-13T19:18:14.341Z",
+   "seen": "2026-12-13T19:35:32.111Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l56qizgc2q",
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Browns] WR Denzel Boston has been ruled out with a concussion twitter.com/Browns/statu..."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4l5dbehfs2x|denzelboston|out|status",
+   "at": "2026-12-13T19:20:46.234Z",
+   "seen": "2026-12-13T19:35:32.111Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4l5dbehfs2x",
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Browns WR Denzel Boston has been ruled out with a concussion."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4l5iz4jzz2g|denzelboston|out|status",
+   "at": "2026-12-13T19:23:58.000Z",
+   "seen": "2026-12-13T19:35:32.111Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4l5iz4jzz2g",
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Denzel Boston: Won't return to Sunday's game \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l5z5v2hkbh|dyamibrown|out|status",
+   "at": "2026-12-13T19:33:00.782Z",
+   "seen": "2026-12-13T19:35:32.111Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4l5z5v2hkbh",
+   "player": "Dyami Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Keim] Dyami Brown now downgraded to out with a knee injury twitter.com/john_keim/st..."
   }
  ]
 }
