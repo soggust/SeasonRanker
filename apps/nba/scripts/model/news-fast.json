@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-12T23:57:24.000Z",
+  "rotowirenba.bsky.social": "2026-12-13T00:48:36.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-12T22:59:01.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2uexiz2wm2u|derikqueen|none|starting",
-   "at": "2026-11-22T00:40:55.000Z",
-   "seen": "2026-11-22T00:45:53.548Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2uexiz2wm2u",
-   "player": "Derik Queen",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "Derik Queen: Starting Saturday \n\n https://www.rotowire.com/basketball/player/derik-queen-6541"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ufamdmcd2n|jahmaimashack|none|starting",
-   "at": "2026-11-22T00:46:01.000Z",
-   "seen": "2026-11-22T01:05:20.281Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2ufamdmcd2n",
-   "player": "Jahmai Mashack",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "Jahmai Mashack: Starting Saturday \n\n https://www.rotowire.com/basketball/player/jahmai-mashack-6647"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2uxisj76c2l|draymondgreen|active|status",
    "at": "2026-11-22T06:12:43.000Z",
@@ -2592,6 +2566,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Terrence Shannon: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/terrence-shannon-6278"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j6n2vrqc2b|meleekthomas|none|starting",
+   "at": "2026-12-13T00:38:49.000Z",
+   "seen": "2026-12-13T00:55:19.183Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j6n2vrqc2b",
+   "player": "Meleek Thomas",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Meleek Thomas: Starting Saturday \n\n https://www.rotowire.com/basketball/player/meleek-thomas-6989"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j6seyowd24|charlesbassey|none|starting",
+   "at": "2026-12-13T00:41:47.000Z",
+   "seen": "2026-12-13T00:55:19.183Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4j6seyowd24",
+   "player": "Charles Bassey",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Charles Bassey: Starting Saturday \n\n https://www.rotowire.com/basketball/player/charles-bassey-4833"
   }
  ]
 }
