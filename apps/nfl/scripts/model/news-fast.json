@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-13T15:12:38.107Z",
-  "rapsheet.bsky.social": "2026-12-13T15:44:22.721Z",
+  "adamscheftermirror.bsky.social": "2026-12-13T16:27:37.080Z",
+  "rapsheet.bsky.social": "2026-12-13T16:27:27.945Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T15:07:13.584Z",
   "nflnewsposter.bsky.social": "2026-12-12T21:05:21.227Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T15:50:43.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T15:59:55.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-13T16:26:47.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T16:25:03.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2vynsmbvs2o|jalencarter|questionable|status",
-   "at": "2026-11-22T16:06:05.019Z",
-   "seen": "2026-11-22T16:25:09.493Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2vynsmbvs2o",
-   "player": "Jalen Carter",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "The Eagles added DT Jalen Carter (quadriceps) to the injury report and he is questionable for the game."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2vyquwma624|drakemaye|out|status",
-   "at": "2026-11-22T16:07:48.000Z",
-   "seen": "2026-11-22T16:25:09.493Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2vyquwma624",
-   "player": "Drake Maye",
-   "team": "NE",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Rap: Drake Maye (fibula) out at least six weeks"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2w2aikwyg2u|daltonkincaid|out|status",
    "at": "2026-11-22T16:34:25.000Z",
@@ -9928,6 +9902,71 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Lions RB Jahmyr Gibbs is unlikely to play today against the Titans, sources tell Adam Schefter and me. \n\nGibbs’ ankle was sore Saturday after a limited practice Friday. The Lions are holding out hope "
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ksv2wiey2o|dandreswift|out|status",
+   "at": "2026-12-13T16:13:52.000Z",
+   "seen": "2026-12-13T16:29:08.511Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ksv2wiey2o",
+   "player": "D'Andre Swift",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "D'Andre Swift: In line to be inactive Sunday \n\n https://www.rotowire.com/football/player/dandre-swift-14394"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ktj2y4mg2o|tommydevito|questionable|status",
+   "at": "2026-12-13T16:25:03.000Z",
+   "seen": "2026-12-13T16:29:08.511Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4ktj2y4mg2o",
+   "player": "Tommy DeVito",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Tommy DeVito: Managing rib injury, uncertain for Week 15 \n\n https://www.rotowire.com/football/player/tommy-devito-16797"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ktm677cw2w|penix|doubtful|status",
+   "at": "2026-12-13T16:26:47.000Z",
+   "seen": "2026-12-13T16:29:08.511Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ktm677cw2w",
+   "player": "Penix",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Rap: Penix (shoulder) unlikely to play in Week 18"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ktnerwb22w|tommydevito|doubtful|status",
+   "at": "2026-12-13T16:27:27.945Z",
+   "seen": "2026-12-13T16:29:08.511Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ktnerwb22w",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Patriots QB Tommy DeVito suffered a painful injury to his ribs, sources tell me and Mike Garafolo, putting his status for next Monday’s game against the Chiefs in some doubt. The extra time should hel"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4ktnnlo2y25|tommydevito|doubtful|status",
+   "at": "2026-12-13T16:27:37.080Z",
+   "seen": "2026-12-13T16:29:08.511Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4ktnnlo2y25",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Repost by @AdamSchefter\n\n#Patriots QB Tommy DeVito suffered a painful injury to his ribs, sources tell me and @MikeGarafolo, putting his status for next Monday’s game against the #Chiefs in some doubt"
   }
  ]
 }
