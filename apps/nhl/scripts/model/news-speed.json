@@ -9727,6 +9727,78 @@
     "seen": "2026-12-13T17:31:15.622Z",
     "own": "2026-09-29T17:03:00.000Z"
    }
+  },
+  "401892926|mattgrzelcyk|out": {
+   "game": "401892926",
+   "start": "2026-12-14T19:00Z",
+   "team": "2",
+   "name": "Matt Grzelcyk",
+   "status": "out",
+   "athlete": "3069448",
+   "espn": {
+    "seen": "2026-12-13T18:10:04.122Z",
+    "own": "2026-10-13T20:51:00.000Z"
+   }
+  },
+  "401892927|traviskonecny|q": {
+   "game": "401892927",
+   "start": "2026-12-15T00:00Z",
+   "team": "15",
+   "name": "Travis Konecny",
+   "status": "q",
+   "athlete": "3900169",
+   "espn": {
+    "seen": "2026-12-13T18:10:04.122Z",
+    "own": "2026-12-13T18:00:00.000Z"
+   }
+  },
+  "401892927|camyork|q": {
+   "game": "401892927",
+   "start": "2026-12-15T00:00Z",
+   "team": "15",
+   "name": "Cam York",
+   "status": "q",
+   "athlete": "4565235",
+   "espn": {
+    "seen": "2026-12-13T18:10:04.122Z",
+    "own": "2026-12-13T17:54:00.000Z"
+   }
+  },
+  "401892927|nikitagrebenkin|out": {
+   "game": "401892927",
+   "start": "2026-12-15T00:00Z",
+   "team": "15",
+   "name": "Nikita Grebenkin",
+   "status": "out",
+   "athlete": "5188490",
+   "espn": {
+    "seen": "2026-12-13T18:10:04.122Z",
+    "own": "2026-10-10T16:58:00.000Z"
+   }
+  },
+  "401892927|jonahgadjovich|out": {
+   "game": "401892927",
+   "start": "2026-12-15T00:00Z",
+   "team": "26",
+   "name": "Jonah Gadjovich",
+   "status": "out",
+   "athlete": "4233890",
+   "espn": {
+    "seen": "2026-12-13T18:10:04.122Z",
+    "own": "2026-11-19T16:20:00.000Z"
+   }
+  },
+  "401892930|thatcherdemko|out": {
+   "game": "401892930",
+   "start": "2026-12-15T03:00Z",
+   "team": "22",
+   "name": "Thatcher Demko",
+   "status": "out",
+   "athlete": "3096217",
+   "espn": {
+    "seen": "2026-12-13T18:10:04.122Z",
+    "own": "2026-09-28T17:58:00.000Z"
+   }
   }
  }
 }

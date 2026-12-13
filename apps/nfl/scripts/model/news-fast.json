@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-13T16:31:44.941Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-13T15:07:13.584Z",
-  "nflnewsposter.bsky.social": "2026-12-13T17:41:51.675Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T16:44:50.000Z",
-  "rotowirenfl.bsky.social": "2026-12-13T17:46:35.000Z"
+  "nflnewsposter.bsky.social": "2026-12-13T18:06:37.733Z",
+  "rotoworld-fb.bsky.social": "2026-12-13T18:09:24.000Z",
+  "rotowirenfl.bsky.social": "2026-12-13T17:57:56.000Z"
  },
  "claims": [
   {
@@ -10123,6 +10123,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "[Rapoport] Rams QB Matthew Stafford is playing through a UCL sprain in his throwing elbow, one that could require surgery if it worsens. He hasn’t missed a snap. www.espn.com/nfl/story/_/... [Sources:"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kz3mf35o26|parkerwashington|active|return",
+   "at": "2026-12-13T18:04:54.000Z",
+   "seen": "2026-12-13T18:11:36.428Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kz3mf35o26",
+   "player": "Parker Washington",
+   "team": "JAX",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Garafolo: Parker Washington to return Week 15"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kz3nm45o2j|tuten|active|status",
+   "at": "2026-12-13T18:04:55.000Z",
+   "seen": "2026-12-13T18:11:36.428Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4kz3nm45o2j",
+   "player": "Tuten",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Tuten (ankle/foot) expected to play vs. PIT on MNF"
   }
  ]
 }
