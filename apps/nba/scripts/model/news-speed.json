@@ -661,58 +661,6 @@
     "own": "2026-12-02T22:14:00.000Z"
    }
   },
-  "401910086|tristanvukcevic|out": {
-   "game": "401910086",
-   "start": "2026-12-04T00:30Z",
-   "team": "27",
-   "name": "Tristan Vukcevic",
-   "status": "out",
-   "athlete": "4997537",
-   "espn": {
-    "seen": "2026-12-03T00:01:45.752Z",
-    "own": "2026-12-02T20:48:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-03T20:05:47.211Z",
-    "own": "2026-12-02T20:55:00.737Z"
-   }
-  },
-  "401910086|felixokpara|out": {
-   "game": "401910086",
-   "start": "2026-12-04T00:30Z",
-   "team": "27",
-   "name": "Felix Okpara",
-   "status": "out",
-   "athlete": "5105841",
-   "espn": {
-    "seen": "2026-12-03T00:01:45.752Z",
-    "own": "2026-11-29T22:24:00.000Z"
-   }
-  },
-  "401910086|justinchampagnie|out": {
-   "game": "401910086",
-   "start": "2026-12-04T00:30Z",
-   "team": "27",
-   "name": "Justin Champagnie",
-   "status": "out",
-   "athlete": "4432907",
-   "espn": {
-    "seen": "2026-12-03T00:01:45.752Z",
-    "own": "2026-10-28T18:38:00.000Z"
-   }
-  },
-  "401910086|jamirwatkins|out": {
-   "game": "401910086",
-   "start": "2026-12-04T00:30Z",
-   "team": "27",
-   "name": "Jamir Watkins",
-   "status": "out",
-   "athlete": "4606840",
-   "espn": {
-    "seen": "2026-12-03T00:01:45.752Z",
-    "own": "2026-07-30T20:11:00.000Z"
-   }
-  },
   "401910087|leonardmiller|q": {
    "game": "401910087",
    "start": "2026-12-04T01:00Z",
@@ -8501,6 +8449,54 @@
     "seen": "2026-12-14T00:04:13.581Z",
     "own": "2026-12-13T23:55:50.000Z",
     "why": "@rotowirenba.bsky.social: LaMelo Ball: Listed questionable for Monday \n\n https:/"
+   }
+  },
+  "401910103|jalenjohnson|out": {
+   "game": "401910103",
+   "start": "2026-12-14T02:00Z",
+   "team": "23",
+   "name": "Jalen Johnson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-14T00:30:02.095Z",
+    "own": "2026-12-14T00:06:47.000Z",
+    "why": "@rotowirenba.bsky.social: Jalen Johnson: Ruled out for Monday \n\n https://www.rot"
+   }
+  },
+  "401910103|jarenjackson|q": {
+   "game": "401910103",
+   "start": "2026-12-14T02:00Z",
+   "team": "23",
+   "name": "Jaren Jackson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T00:30:02.095Z",
+    "own": "2026-12-14T00:08:36.000Z",
+    "why": "@rotowirenba.bsky.social: Jaren Jackson: Upgraded to questionable \n\n https://www"
+   }
+  },
+  "401910106|jalenjohnson|out": {
+   "game": "401910106",
+   "start": "2026-12-15T00:00Z",
+   "team": "19",
+   "name": "Jalen Johnson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-14T00:30:02.095Z",
+    "own": "2026-12-14T00:06:47.000Z",
+    "why": "@rotowirenba.bsky.social: Jalen Johnson: Ruled out for Monday \n\n https://www.rot"
+   }
+  },
+  "401910106|jarenjackson|q": {
+   "game": "401910106",
+   "start": "2026-12-15T00:00Z",
+   "team": "19",
+   "name": "Jaren Jackson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T00:30:02.095Z",
+    "own": "2026-12-14T00:08:36.000Z",
+    "why": "@rotowirenba.bsky.social: Jaren Jackson: Upgraded to questionable \n\n https://www"
    }
   }
  }
