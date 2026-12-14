@@ -1,80 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T19:17:45.880Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T21:07:48.231Z",
   "rapsheet.bsky.social": "2026-12-14T19:14:56.762Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-14T17:44:53.798Z",
-  "nflnewsposter.bsky.social": "2026-12-14T19:49:41.602Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T19:30:12.000Z",
+  "insidenflnews.bsky.social": "2026-12-14T21:01:45.504Z",
+  "nflnewsposter.bsky.social": "2026-12-14T21:02:03.042Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T21:07:57.000Z",
   "rotowirenfl.bsky.social": "2026-12-14T19:26:57.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2ywderbjf2t|sethmcgowan|out|status",
-   "at": "2026-11-23T20:02:26.000Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2ywderbjf2t",
-   "player": "Seth McGowan",
-   "team": "IND",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Seth McGowan: Will miss time with hamstring injury \n\n https://www.rotowire.com/football/player/seth-mcgowan-19303"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yxnkmkh726|drakemaye|out|status",
-   "at": "2026-11-23T20:26:02.000Z",
-   "seen": "2026-11-23T21:15:24.958Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yxnkmkh726",
-   "player": "Drake Maye",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Drake Maye: Remains on active roster, but out indefinitely \n\n https://www.rotowire.com/football/player/drake-maye-17673"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yxvnfwad2c|jordanaddison|out|status",
-   "at": "2026-11-23T20:30:33.000Z",
-   "seen": "2026-11-23T21:15:24.958Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yxvnfwad2c",
-   "player": "Jordan Addison",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Jordan Addison: 'Progressing really well,' but likely out Week 12 \n\n https://www.rotowire.com/football/player/jordan-addison-16895"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yzrhlhee2w|jordanaddison|doubtful|status",
-   "at": "2026-11-23T21:04:00.000Z",
-   "seen": "2026-11-23T21:15:24.958Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yzrhlhee2w",
-   "player": "Jordan Addison",
-   "team": null,
-   "status": "doubtful",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Jordan Addison (thumb) may not return vs. Falcons"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2z27gcdva2n|jacorycroskeymerritt|active|return",
-   "at": "2026-11-23T21:11:48.937Z",
-   "seen": "2026-11-23T21:15:24.958Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2z27gcdva2n",
-   "player": "Jacory Croskey-Merritt",
-   "team": "WAS",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.95,
-   "text": "Commanders activated RB Jacory Croskey-Merritt from injured reserve and he will play tonight vs. the Bengals.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2z2pe3gig2x|jacorycroskeymerritt|active|status",
    "at": "2026-11-23T21:20:43.000Z",
@@ -10123,6 +10058,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Rapoport] Commanders WR Dyami Brown suffered a knee sprain that knocks him out a few weeks, sources say. He’s almost certainly done for the regular season. twitter.com/RapSheet/sta..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nrsike5kw3|chuckclark|out|status",
+   "at": "2026-12-14T20:32:31.398Z",
+   "seen": "2026-12-14T21:15:51.128Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nrsike5kw3",
+   "player": "Chuck Clark",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Rapoport]  NFL is suspending Lions S Chuck Clark one game for thr actions that led to an ejection on Sunday. Clark came back onto the field after his ejection for an exchange with Titans OT JC Latham"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4ns3txrp52d|chuckclark|out|status",
+   "at": "2026-12-14T20:37:45.251Z",
+   "seen": "2026-12-14T21:15:51.128Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4ns3txrp52d",
+   "player": "Chuck Clark",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "NFL is suspending Lions safety Chuck Clark one game for his actions during Sunday’s win over the Titans.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4nszcndnz2q|judkins|questionable|status",
+   "at": "2026-12-14T20:54:13.000Z",
+   "seen": "2026-12-14T21:15:51.128Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4nszcndnz2q",
+   "player": "Judkins",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Monken: Judkins still in concussion protocol"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4nteikme22k|chuckclark|out|status",
+   "at": "2026-12-14T21:00:29.129Z",
+   "seen": "2026-12-14T21:15:51.128Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4nteikme22k",
+   "player": "Chuck Clark",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Lions S Chuck Clark suspended 1 game for unsportsmanlike conduct."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ntrugbag2c|calebdouglas|questionable|status",
+   "at": "2026-12-14T21:07:57.000Z",
+   "seen": "2026-12-14T21:15:51.128Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ntrugbag2c",
+   "player": "Caleb Douglas",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Hafley: Caleb Douglas (quad) is day-to-day"
   }
  ]
 }
