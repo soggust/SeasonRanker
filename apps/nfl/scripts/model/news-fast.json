@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T12:57:44.620Z",
-  "rapsheet.bsky.social": "2026-12-14T04:17:49.382Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T16:32:45.741Z",
+  "rapsheet.bsky.social": "2026-12-14T16:22:24.528Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-14T14:40:16.586Z",
   "nflnewsposter.bsky.social": "2026-12-14T15:53:21.571Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T15:54:33.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T16:26:23.000Z",
   "rotowirenfl.bsky.social": "2026-12-14T16:15:38.000Z"
  },
  "claims": [
@@ -10162,6 +10162,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "[Rapoport] Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF.\n\nLomu’s recovery time is on the cusp of being placed on IR, and it’s possible "
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ndtav5l227|caleblomu|out|status",
+   "at": "2026-12-14T16:22:24.528Z",
+   "seen": "2026-12-14T16:39:11.065Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ndtav5l227",
+   "player": "Caleb Lomu",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF, sources say.\n\nLomu’s recovery time is on the cusp of being placed on Injured Reserve, and"
   }
  ]
 }
