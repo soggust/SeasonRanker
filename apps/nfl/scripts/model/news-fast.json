@@ -2,12 +2,12 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-14T02:57:37.718Z",
-  "rapsheet.bsky.social": "2026-12-14T00:07:22.769Z",
+  "rapsheet.bsky.social": "2026-12-14T04:17:49.382Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-14T03:17:29.226Z",
-  "nflnewsposter.bsky.social": "2026-12-14T03:49:02.176Z",
+  "nflnewsposter.bsky.social": "2026-12-14T04:08:15.381Z",
   "rotoworld-fb.bsky.social": "2026-12-14T02:47:14.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T03:20:48.000Z"
+  "rotowirenfl.bsky.social": "2026-12-14T04:20:44.000Z"
  },
  "claims": [
   {
@@ -10097,6 +10097,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Tucker Kraft: Won't return Sunday \n\n https://www.rotowire.com/football/player/tucker-kraft-16649"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4m3iswtd32j|mikeevans|limited|restriction",
+   "at": "2026-12-14T04:20:44.000Z",
+   "seen": "2026-12-14T04:24:32.604Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4m3iswtd32j",
+   "player": "Mike Evans",
+   "team": null,
+   "status": "limited",
+   "kind": "restriction",
+   "confidence": 0.6,
+   "text": "Mike Evans: Limited to one catch Sunday \n\n https://www.rotowire.com/football/player/mike-evans-9253"
   }
  ]
 }
