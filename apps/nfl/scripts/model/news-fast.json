@@ -5,24 +5,11 @@
   "rapsheet.bsky.social": "2026-12-14T19:14:56.762Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T17:44:53.798Z",
-  "nflnewsposter.bsky.social": "2026-12-14T19:15:19.395Z",
+  "nflnewsposter.bsky.social": "2026-12-14T19:49:41.602Z",
   "rotoworld-fb.bsky.social": "2026-12-14T19:30:12.000Z",
   "rotowirenfl.bsky.social": "2026-12-14T19:26:57.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yvrk7nj62v|bhayshultuten|limited|status",
-   "at": "2026-11-23T19:52:28.000Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yvrk7nj62v",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Tuten re-aggravated ankle, to be limited in practice as usual"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2ywderbjf2t|sethmcgowan|out|status",
    "at": "2026-11-23T20:02:26.000Z",
@@ -10123,6 +10110,19 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Dan Campbell: Sione Vaki in concussion protocol"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4npfvsfqkw3|dyamibrown|out|status",
+   "at": "2026-12-14T19:49:41.602Z",
+   "seen": "2026-12-14T20:02:01.467Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4npfvsfqkw3",
+   "player": "Dyami Brown",
+   "team": "WASH",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Rapoport] Commanders WR Dyami Brown suffered a knee sprain that knocks him out a few weeks, sources say. He’s almost certainly done for the regular season. twitter.com/RapSheet/sta..."
   }
  ]
 }
