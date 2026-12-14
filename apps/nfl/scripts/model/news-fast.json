@@ -6,114 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T17:44:53.798Z",
   "nflnewsposter.bsky.social": "2026-12-14T19:15:19.395Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T18:36:30.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T19:16:26.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-14T19:30:12.000Z",
+  "rotowirenfl.bsky.social": "2026-12-14T19:26:57.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2yu5et5scnl|alecpierce|limited|restriction",
-   "at": "2026-11-23T19:23:17.941Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2yu5et5scnl",
-   "player": "Alec Pierce",
-   "team": "IND",
-   "status": "limited",
-   "kind": "restriction",
-   "confidence": 0.4,
-   "text": "[Boyd] Colts HC Shane Steichen says the team has NOT ruled out WR Alec Pierce for the season. However, he adds \"the only way we'll put him out there, obviously, if he's 100%. We gotta be really smart "
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yugelk7v2p|bhayshultuten|active|status",
-   "at": "2026-11-23T19:28:19.000Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yugelk7v2p",
-   "player": "Bhayshul Tuten",
-   "team": "JAX",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Bhayshul Tuten: Avoids significant injury to ankle in Week 11 \n\n https://www.rotowire.com/football/player/bhayshul-tuten-18524"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yujv26ed2p|terranceferguson|out|status",
-   "at": "2026-11-23T19:30:17.000Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yujv26ed2p",
-   "player": "Terrance Ferguson",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Ferguson (ankle) to have season-ending surgery"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2yuk5cb6s2x|terranceferguson|out|status",
-   "at": "2026-11-23T19:30:26.244Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2yuk5cb6s2x",
-   "player": "Terrance Ferguson",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "The Rams will keep TE Terrance Ferguson on Injured Reserve to end his season, coach Sean McVay said. He’ll have surgery, as his ankle was not improving."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yummxs5k2r|terranceferguson|out|status",
-   "at": "2026-11-23T19:31:49.797Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yummxs5k2r",
-   "player": "Terrance Ferguson",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Terrance Ferguson (ankle) will miss rest of season.\n\nWon't be activated from IR and may need surgery."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yusnepxr24|terranceferguson|out|status",
-   "at": "2026-11-23T19:35:11.000Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yusnepxr24",
-   "player": "Terrance Ferguson",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Terrance Ferguson: Could need surgery, won't return from IR \n\n https://www.rotowire.com/football/player/terrance-ferguson-18497"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2yuvjkjnm24|terranceferguson|out|status",
-   "at": "2026-11-23T19:36:48.116Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2yuvjkjnm24",
-   "player": "Terrance Ferguson",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Rams TE Terrance Ferguson will undergo season-ending ankle surgery, per HC Sean McVay.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yv2arkc22a|sethmcgowan|out|status",
-   "at": "2026-11-23T19:39:26.000Z",
-   "seen": "2026-11-23T20:15:07.207Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yv2arkc22a",
-   "player": "Seth McGowan",
-   "team": "IND",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Steichen: McGowan (hammy) 'will miss some time'"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yvrk7nj62v|bhayshultuten|limited|status",
    "at": "2026-11-23T19:52:28.000Z",
@@ -10214,6 +10110,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "More about the knee injury that Green Bay Packers tight end Tucker Kraft sustained in Sunday night’s loss to the Buffalo Bills being expected to end his 2026 season, via @RobDemovsky:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4nod2noo42o|sionevaki|questionable|status",
+   "at": "2026-12-14T19:30:12.000Z",
+   "seen": "2026-12-14T19:41:39.709Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4nod2noo42o",
+   "player": "Sione Vaki",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Dan Campbell: Sione Vaki in concussion protocol"
   }
  ]
 }
