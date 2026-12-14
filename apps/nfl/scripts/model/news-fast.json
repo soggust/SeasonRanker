@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-14T04:17:49.382Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-14T03:17:29.226Z",
-  "nflnewsposter.bsky.social": "2026-12-14T04:08:15.381Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T02:47:14.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T04:20:44.000Z"
+  "nflnewsposter.bsky.social": "2026-12-14T04:41:36.916Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T04:56:34.000Z",
+  "rotowirenfl.bsky.social": "2026-12-14T04:57:07.000Z"
  },
  "claims": [
   {
@@ -10110,6 +10110,19 @@
    "kind": "restriction",
    "confidence": 0.6,
    "text": "Mike Evans: Limited to one catch Sunday \n\n https://www.rotowire.com/football/player/mike-evans-9253"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4m56tn54c25|kyrenwilliams|limited|restriction",
+   "at": "2026-12-14T04:50:57.000Z",
+   "seen": "2026-12-14T04:57:14.996Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4m56tn54c25",
+   "player": "Kyren Williams",
+   "team": "LAR",
+   "status": "limited",
+   "kind": "restriction",
+   "confidence": 0.4,
+   "text": "Kyren Williams: Limited to six touches in loss \n\n https://www.rotowire.com/football/player/kyren-williams-15807"
   }
  ]
 }
