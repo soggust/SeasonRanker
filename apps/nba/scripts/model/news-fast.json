@@ -1,102 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T20:35:35.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T23:04:19.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-14T20:32:48.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2z7onyear2l|joelembiid|out|status",
-   "at": "2026-11-23T22:49:49.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2z7onyear2l",
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Joel Embiid: Out sick Monday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2z7wyqw4q2l|pascalsiakam|active|status",
-   "at": "2026-11-23T22:54:28.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2z7wyqw4q2l",
-   "player": "Pascal Siakam",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Pascal Siakam: Will play Monday \n\n https://www.rotowire.com/basketball/player/pascal-siakam-3922"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2z7x7yy5w2n|collinmurrayboyles|active|status",
-   "at": "2026-11-23T22:54:36.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2z7x7yy5w2n",
-   "player": "Collin Murray-Boyles",
-   "team": "TOR",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Collin Murray-Boyles: Cleared to play Monday \n\n https://www.rotowire.com/basketball/player/collin-murray-boyles-6585"
-  },
-  {
-   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n2zakuhhxo2t|cameronboozer|out|status",
-   "at": "2026-11-23T23:02:11.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "shamsbot.bsky.social",
-   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n2zakuhhxo2t",
-   "player": "Cameron Boozer",
-   "team": "MEM",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Memphis Grizzlies rookie Cameron Boozer will be re-evaluated in four weeks due to a right ankle injury."
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zaoq6w7o22|cameronboozer|out|status",
-   "at": "2026-11-23T23:07:45.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zaoq6w7o22",
-   "player": "Cameron Boozer",
-   "team": "MEM",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Cameron Boozer: To miss at least four weeks \n\n https://www.rotowire.com/basketball/player/cameron-boozer-6923"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zax6jbqz2l|mikelbrown|none|starting",
-   "at": "2026-11-23T23:12:28.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zax6jbqz2l",
-   "player": "Mikel Brown",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.85,
-   "text": "Mikel Brown: Making first NBA start Monday \n\n https://www.rotowire.com/basketball/player/mikel-brown-6929"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zb2vgak725|jaylenbrown|active|status",
-   "at": "2026-11-23T23:14:33.000Z",
-   "seen": "2026-11-23T23:15:11.377Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zb2vgak725",
-   "player": "Jaylen Brown",
-   "team": "BOS",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Jaylen Brown: Will play Monday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zcq57uw222|krismurray|none|starting",
    "at": "2026-11-23T23:44:19.000Z",
@@ -2566,6 +2475,45 @@
    "kind": "return",
    "confidence": 0.5,
    "text": "Jaylen Brown: Eyeing Thursday return \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nyigjjls2x|dylanharper|questionable|status",
+   "at": "2026-12-14T22:32:09.000Z",
+   "seen": "2026-12-14T23:18:46.742Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nyigjjls2x",
+   "player": "Dylan Harper",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Dylan Harper: Questionable for Tuesday \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nyuxutwc2x|jalenduren|out|status",
+   "at": "2026-12-14T22:39:10.000Z",
+   "seen": "2026-12-14T23:18:46.742Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nyuxutwc2x",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Duren: Ruled out against Nets \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o2bwob4n24|kyrieirving|out|status",
+   "at": "2026-12-14T23:04:19.000Z",
+   "seen": "2026-12-14T23:18:46.742Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o2bwob4n24",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyrie Irving: Ruled out Monday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
   }
  ]
 }
