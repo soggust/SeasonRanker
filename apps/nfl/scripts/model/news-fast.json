@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-14T04:17:49.382Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-14T14:40:16.586Z",
-  "nflnewsposter.bsky.social": "2026-12-14T15:12:14.535Z",
+  "nflnewsposter.bsky.social": "2026-12-14T15:26:53.907Z",
   "rotoworld-fb.bsky.social": "2026-12-14T13:44:32.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T14:38:51.000Z"
+  "rotowirenfl.bsky.social": "2026-12-14T15:18:43.000Z"
  },
  "claims": [
   {
@@ -10123,6 +10123,45 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Tucker Kraft: Set for tests on knee, likely to miss time \n\n https://www.rotowire.com/football/player/tucker-kraft-16649"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nalpxquc2l|devinbush|out|status",
+   "at": "2026-12-14T15:24:30.683Z",
+   "seen": "2026-12-14T15:34:37.132Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nalpxquc2l",
+   "player": "Devin Bush",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Rapoport] Bears LB Devin Bush is feared to have suffered an MCL sprain and there is some concern about his ACL, as well, sources say. \n\nBush will have an MRI this morning and that will determine how "
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4naoaztm22l|tuckerkraft|out|status",
+   "at": "2026-12-14T15:25:55.689Z",
+   "seen": "2026-12-14T15:34:37.132Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4naoaztm22l",
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "[Rapoport] Packers TE Tucker Kraft suffered a knee injury that could end his season given there is only four regular season games left. But coach Matt LaFleur said it’s not an ACL, and “I don't think "
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4napykk3s2l|caleblomu|out|status",
+   "at": "2026-12-14T15:26:53.907Z",
+   "seen": "2026-12-14T15:34:37.132Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4napykk3s2l",
+   "player": "Caleb Lomu",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[Rapoport] Patriots OT Caleb Lomu, their first-round pick, is going to miss time with the knee injury he suffered on TNF.\n\nLomu’s recovery time is on the cusp of being placed on IR, and it’s possible "
   }
  ]
 }
