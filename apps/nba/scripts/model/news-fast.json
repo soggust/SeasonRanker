@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T16:56:32.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T17:18:26.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
@@ -2514,6 +2514,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Norman Powell: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ngszxzw62f|alexcaruso|none|starting",
+   "at": "2026-12-14T17:15:58.000Z",
+   "seen": "2026-12-14T17:20:31.677Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ngszxzw62f",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.5,
+   "text": "Alex Caruso: Logs 30 minutes in third straight start \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ngxhkofl26|joelembiid|active|status",
+   "at": "2026-12-14T17:18:26.000Z",
+   "seen": "2026-12-14T17:20:31.677Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ngxhkofl26",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Joel Embiid: Now probable Monday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
   }
  ]
 }
