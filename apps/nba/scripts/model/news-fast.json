@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-13T23:03:19.000Z",
+  "rotowirenba.bsky.social": "2026-12-13T23:55:50.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wqqhkpzp2u|brandoningram|active|status",
-   "at": "2026-11-22T23:17:03.000Z",
-   "seen": "2026-11-23T00:00:19.600Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wqqhkpzp2u",
-   "player": "Brandon Ingram",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Brandon Ingram: Removed from injury report \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wuasook42q|karlanthonytowns|active|status",
    "at": "2026-11-23T00:19:53.000Z",
@@ -2488,6 +2475,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jaylen Brown: Remains out Monday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ll6py7sj2f|kyrieirving|doubtful|status",
+   "at": "2026-12-13T23:28:46.000Z",
+   "seen": "2026-12-14T00:04:13.581Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ll6py7sj2f",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyrie Irving: Doubtful to play Monday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lmp4r3ke2r|lameloball|questionable|status",
+   "at": "2026-12-13T23:55:50.000Z",
+   "seen": "2026-12-14T00:04:13.581Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lmp4r3ke2r",
+   "player": "LaMelo Ball",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "LaMelo Ball: Listed questionable for Monday \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
   }
  ]
 }

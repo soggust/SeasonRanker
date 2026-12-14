@@ -3,6 +3,28 @@
  "days": 2,
  "signals": [
   {
+   "team": "1",
+   "abbr": "ATL",
+   "athlete": "14012",
+   "player": "Andy Dalton",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.7,
+   "headline": "Andy Dalton to remain Falcons' starter despite loss, another playoff-less year",
+   "at": "2026-12-13T23:56:22.000Z"
+  },
+  {
+   "team": "20",
+   "abbr": "NYJ",
+   "athlete": "4685247",
+   "player": "Braelon Allen",
+   "kind": "role",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "How long will Breece Hall remain Jets' RB1 with Braelon Allen's production?",
+   "at": "2026-12-13T11:00:10.000Z"
+  },
+  {
    "team": "8",
    "abbr": "DET",
    "athlete": "4361529",
@@ -34,18 +56,7 @@
    "confidence": 0.6,
    "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
    "at": "2026-12-12T21:04:26.000Z"
-  },
-  {
-   "team": "26",
-   "abbr": "SEA",
-   "athlete": "3129308",
-   "player": "Quenton Nelson",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.8,
-   "headline": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
-   "at": "2026-12-11T23:27:34.000Z"
   }
  ],
- "at": "2026-12-13T18:11:36.428Z"
+ "at": "2026-12-14T00:04:13.581Z"
 }

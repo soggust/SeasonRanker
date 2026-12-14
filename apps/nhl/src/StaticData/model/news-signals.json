@@ -1,6 +1,18 @@
 {
  "sport": "nhl",
  "days": 2,
- "signals": [],
- "at": "2026-12-12T12:49:48.944Z"
+ "signals": [
+  {
+   "team": "20",
+   "abbr": "TB",
+   "athlete": "5157",
+   "player": "Victor Hedman",
+   "kind": "role",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Victor Hedman embraces move to right wing with six Lightning forwards injured",
+   "at": "2026-12-13T02:52:03.000Z"
+  }
+ ],
+ "at": "2026-12-14T00:04:13.581Z"
 }

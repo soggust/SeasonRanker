@@ -1,6 +1,18 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [],
- "at": "2026-12-11T23:26:22.882Z"
+ "signals": [
+  {
+   "team": "24",
+   "abbr": "SA",
+   "athlete": "6440",
+   "player": "Tobias Harris",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+   "at": "2026-12-13T06:20:58.000Z"
+  }
+ ],
+ "at": "2026-12-14T00:04:13.581Z"
 }
