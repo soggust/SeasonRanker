@@ -1,80 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T00:22:38.161Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T00:52:37.535Z",
   "rapsheet.bsky.social": "2026-12-14T00:07:22.769Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-14T00:20:44.280Z",
-  "nflnewsposter.bsky.social": "2026-12-14T00:24:41.316Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T00:28:11.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T00:29:55.000Z"
+  "nflnewsposter.bsky.social": "2026-12-14T01:26:14.600Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T01:30:54.000Z",
+  "rotowirenfl.bsky.social": "2026-12-14T01:30:23.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wuwlysnr26|justinherbert|none|status",
-   "at": "2026-11-23T00:32:04.000Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wuwlysnr26",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Justin Herbert: In concussion protocol \n\n https://www.rotowire.com/football/player/justin-herbert-14446"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2wvbmd4q62d|justinherbert|questionable|status",
-   "at": "2026-11-23T00:38:14.000Z",
-   "seen": "2026-11-23T00:49:44.316Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2wvbmd4q62d",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Herbert enters concussion protocol after loss"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2wvevktc22b|justinherbert|questionable|status",
-   "at": "2026-11-23T00:40:04.629Z",
-   "seen": "2026-11-23T00:49:44.316Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n2wvevktc22b",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Chargers QB Justin Herbert is now in the NFL’s concussion protocol, per a team official."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2wvhpqncz2n|justinherbert|questionable|status",
-   "at": "2026-11-23T00:41:39.105Z",
-   "seen": "2026-11-23T00:49:44.316Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2wvhpqncz2n",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Chargers QB Justin Herbert is now in concussion protocol.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2wxkdv4762w|bowers|questionable|status",
-   "at": "2026-11-23T01:18:54.000Z",
-   "seen": "2026-11-23T01:42:02.814Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2wxkdv4762w",
-   "player": "Bowers",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.3,
-   "text": "Kubiak optimistic about Bowers (ankle/quad) Wk 12"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2x374sxnsu2|coltonmckivitz|out|status",
    "at": "2026-11-23T02:24:13.370Z",
@@ -10123,6 +10058,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "[Salomone] Injury Updates: Giants WR Darnell Mooney (knee) and safety Jevón Holland (shoulder) are questionable to return. twitter.com/Dan_Salomone..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4lpxrqccj23|brockbowers|active|return",
+   "at": "2026-12-14T00:54:21.000Z",
+   "seen": "2026-12-14T01:33:01.485Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4lpxrqccj23",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.35,
+   "text": "Brock Bowers: Musters three catches in return \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
   }
  ]
 }
