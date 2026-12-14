@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T01:57:38.646Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T02:57:37.718Z",
   "rapsheet.bsky.social": "2026-12-14T00:07:22.769Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-14T01:41:34.590Z",
-  "nflnewsposter.bsky.social": "2026-12-14T02:02:02.681Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T01:48:31.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T02:02:04.000Z"
+  "insidenflnews.bsky.social": "2026-12-14T02:47:06.556Z",
+  "nflnewsposter.bsky.social": "2026-12-14T02:50:55.821Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T02:47:14.000Z",
+  "rotowirenfl.bsky.social": "2026-12-14T03:08:32.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2x374sxnsu2|coltonmckivitz|out|status",
-   "at": "2026-11-23T02:24:13.370Z",
-   "seen": "2026-11-23T02:27:23.228Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2x374sxnsu2",
-   "player": "Colton McKivitz",
-   "team": "SF",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.45,
-   "text": "[Inman] 49ers right tackle Colton McKivitz right lower leg is severly injured and getting put into aircast twitter.com/CamInman/sta..."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2x3zobii2u2|christiandarrisaw|questionable|status",
-   "at": "2026-11-23T02:39:04.088Z",
-   "seen": "2026-11-23T02:52:52.810Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2x3zobii2u2",
-   "player": "Christian Darrisaw",
-   "team": "MIN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "[Vikings] T Christian Darrisaw (shoulder) is questionable to return twitter.com/Vikings/stat..."
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2x67gelhs22|darrisaw|active|return",
    "at": "2026-11-23T03:18:04.612Z",
@@ -10071,6 +10045,19 @@
    "kind": "return",
    "confidence": 0.35,
    "text": "Brock Bowers: Musters three catches in return \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4lu2a3bxk24|tuckerkraft|questionable|status",
+   "at": "2026-12-14T02:07:18.958Z",
+   "seen": "2026-12-14T03:15:00.529Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4lu2a3bxk24",
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "🚨 Status alert: Tucker Kraft (knee) questionable to return."
   }
  ]
 }
