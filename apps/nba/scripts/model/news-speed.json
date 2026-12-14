@@ -10689,6 +10689,11 @@
    "espn": {
     "seen": "2026-12-14T19:12:41.066Z",
     "own": "2026-12-14T19:04:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-14T19:19:35.985Z",
+    "own": "2026-12-14T19:12:30.000Z",
+    "why": "@rotowirenba.bsky.social: Fred VanVleet: Sitting out Monday's contest \n\n https:/"
    }
   },
   "401910111|terrenceshannon|out": {
@@ -10725,6 +10730,42 @@
     "seen": "2026-12-14T18:53:39.495Z",
     "own": "2026-12-14T18:46:18.000Z",
     "why": "@rotowirenba.bsky.social: Terrence Shannon: Remaining out Monday \n\n https://www."
+   }
+  },
+  "401910108|jaimejaquez|out": {
+   "game": "401910108",
+   "start": "2026-12-15T01:00Z",
+   "team": "14",
+   "name": "Jaime Jaquez",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-14T19:19:35.985Z",
+    "own": "2026-12-14T19:12:05.000Z",
+    "why": "@rotowirenba.bsky.social: Jaime Jaquez: Out Monday \n\n https://www.rotowire.com/b"
+   }
+  },
+  "401910109|kylekuzma|out": {
+   "game": "401910109",
+   "start": "2026-12-15T01:00Z",
+   "team": "15",
+   "name": "Kyle Kuzma",
+   "status": "out",
+   "athlete": "3134907",
+   "espn": {
+    "seen": "2026-12-14T19:30:55.213Z",
+    "own": "2026-12-14T19:15:00.000Z"
+   }
+  },
+  "401910109|jaimejaquez|out": {
+   "game": "401910109",
+   "start": "2026-12-15T01:00Z",
+   "team": "15",
+   "name": "Jaime Jaquez Jr.",
+   "status": "out",
+   "athlete": "4432848",
+   "espn": {
+    "seen": "2026-12-14T19:30:55.213Z",
+    "own": "2026-12-14T19:12:00.000Z"
    }
   }
  }
