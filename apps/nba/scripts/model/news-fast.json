@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T17:18:26.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T17:40:38.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
@@ -2540,6 +2540,45 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Joel Embiid: Now probable Monday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nhj65c3j2n|deaaronfox|out|status",
+   "at": "2026-12-14T17:28:21.000Z",
+   "seen": "2026-12-14T17:48:31.298Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nhj65c3j2n",
+   "player": "De'Aaron Fox",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "De'Aaron Fox: Set to miss several weeks \n\n https://www.rotowire.com/basketball/player/deaaron-fox-4116"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nhug3l332x|jaysontatum|out|status",
+   "at": "2026-12-14T17:34:38.000Z",
+   "seen": "2026-12-14T17:48:31.298Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nhug3l332x",
+   "player": "Jayson Tatum",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jayson Tatum: Out Monday \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nhzqh3br26|paulgeorge|active|status",
+   "at": "2026-12-14T17:37:37.000Z",
+   "seen": "2026-12-14T17:48:31.298Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nhzqh3br26",
+   "player": "Paul George",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Paul George: Fades injury report Monday \n\n https://www.rotowire.com/basketball/player/paul-george-3114"
   }
  ]
 }
