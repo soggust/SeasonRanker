@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T20:34:53.024Z",
-  "dailyfaceoff.bsky.social": "2026-12-14T21:07:31.000Z",
-  "dfotoronto.bsky.social": "2026-12-14T20:35:01.997Z",
+  "dailyfaceoff.bsky.social": "2026-12-14T22:06:19.000Z",
+  "dfotoronto.bsky.social": "2026-12-14T21:30:14.243Z",
   "marklazerus.bsky.social": "2026-12-14T17:58:48.761Z"
  },
  "claims": [
@@ -2022,6 +2022,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Avalanche’s Zach L’Heureux to return after 29-game absence"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4nx2aczui2n|bretthowden|out|status",
+   "at": "2026-12-14T22:06:19.000Z",
+   "seen": "2026-12-14T22:15:30.171Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4nx2aczui2n",
+   "player": "Brett Howden",
+   "team": "VGK",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Golden Knights’ Brett Howden out week-to-week with upper-body injury"
   }
  ]
 }
