@@ -1,80 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-13T21:52:35.701Z",
-  "rapsheet.bsky.social": "2026-12-13T23:54:48.376Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T00:22:38.161Z",
+  "rapsheet.bsky.social": "2026-12-14T00:07:22.769Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
-  "insidenflnews.bsky.social": "2026-12-13T23:50:00.305Z",
-  "nflnewsposter.bsky.social": "2026-12-14T00:03:18.056Z",
-  "rotoworld-fb.bsky.social": "2026-12-13T23:56:29.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T00:01:58.000Z"
+  "insidenflnews.bsky.social": "2026-12-14T00:20:44.280Z",
+  "nflnewsposter.bsky.social": "2026-12-14T00:24:41.316Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T00:28:11.000Z",
+  "rotowirenfl.bsky.social": "2026-12-14T00:29:55.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wtox7aek22|walkerlittle|questionable|status",
-   "at": "2026-11-23T00:09:54.419Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wtox7aek22",
-   "player": "Walker Little",
-   "team": "JAX",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Jaguars] OL Walker Little is questionable to return with a knee injury. twitter.com/JaguarsPR/st..."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wtzt6z3s2q|justinherbert|none|status",
-   "at": "2026-11-23T00:15:59.316Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wtzt6z3s2q",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Justin Herbert is in concussion protocol, via Hayley Elwood."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wu2fsax22q|michaelmayer|questionable|status",
-   "at": "2026-11-23T00:16:18.820Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2wu2fsax22q",
-   "player": "Michael Mayer",
-   "team": "LV",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "🚨 Status alert: Michael Mayer (back) questionable to return."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wu3wzzqsu2|justinherbert|none|status",
-   "at": "2026-11-23T00:17:10.455Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wu3wzzqsu2",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "[Furtado] Justin Herbert is in concussion protocol. twitter.com/bynoahfurtad..."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wu5mbiik22|michaelmayer|questionable|status",
-   "at": "2026-11-23T00:18:06.275Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2wu5mbiik22",
-   "player": "Michael Mayer",
-   "team": "LV",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Raiders] Injury Update: TE Michael Mayer (back) is questionable twitter.com/Raiders/stat..."
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2wuwlysnr26|justinherbert|none|status",
    "at": "2026-11-23T00:32:04.000Z",
@@ -10136,6 +10071,58 @@
    "kind": "status",
    "confidence": 0.35,
    "text": "[Seahawks] Seahawks injury update: S Ty Okada will not return to the game (knee). twitter.com/seahawksPR/s..."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4lns7s3gk24|jalenmilroe|none|starting",
+   "at": "2026-12-14T00:15:27.770Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4lns7s3gk24",
+   "player": "Jalen Milroe",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "🚨 Lineup alert: Jalen Milroe enters game in place of Sam Darnold on Sunday."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4lns7s3gk24|samdarnold|none|benched",
+   "at": "2026-12-14T00:15:27.770Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4lns7s3gk24",
+   "player": "Sam Darnold",
+   "team": null,
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.8,
+   "text": "🚨 Lineup alert: Jalen Milroe enters game in place of Sam Darnold on Sunday."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4locpowps2q|darnellmooney|questionable|status",
+   "at": "2026-12-14T00:24:41.316Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4locpowps2q",
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Salomone] Injury Updates: Giants WR Darnell Mooney (knee) and safety Jevón Holland (shoulder) are questionable to return. twitter.com/Dan_Salomone..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4locpowps2q|jevonholland|questionable|status",
+   "at": "2026-12-14T00:24:41.316Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4locpowps2q",
+   "player": "Jevón Holland",
+   "team": "NYG",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "[Salomone] Injury Updates: Giants WR Darnell Mooney (knee) and safety Jevón Holland (shoulder) are questionable to return. twitter.com/Dan_Salomone..."
   }
  ]
 }

@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-13T23:55:50.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T00:28:52.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wuasook42q|karlanthonytowns|active|status",
-   "at": "2026-11-23T00:19:53.000Z",
-   "seen": "2026-11-23T00:33:12.472Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wuasook42q",
-   "player": "Karl-Anthony Towns",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Karl-Anthony Towns: Cleared to play Sunday \n\n https://www.rotowire.com/basketball/player/karl-anthony-towns-3741"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2wwqyew2u2e|jaxsonhayes|questionable|status",
    "at": "2026-11-23T01:04:43.000Z",
@@ -2501,6 +2488,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "LaMelo Ball: Listed questionable for Monday \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lncpfyub26|jalenjohnson|out|status",
+   "at": "2026-12-14T00:06:47.000Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lncpfyub26",
+   "player": "Jalen Johnson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Johnson: Ruled out for Monday \n\n https://www.rotowire.com/basketball/player/jalen-johnson-5329"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lnfxmd3z26|jarenjackson|questionable|status",
+   "at": "2026-12-14T00:08:36.000Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lnfxmd3z26",
+   "player": "Jaren Jackson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaren Jackson: Upgraded to questionable \n\n https://www.rotowire.com/basketball/player/jaren-jackson-4384"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lok7bajh2b|zachlavine|none|starting",
+   "at": "2026-12-14T00:28:52.000Z",
+   "seen": "2026-12-14T00:30:02.095Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4lok7bajh2b",
+   "player": "Zach LaVine",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Zach LaVine: Will start vs. Pels \n\n https://www.rotowire.com/basketball/player/zach-lavine-3597"
   }
  ]
 }
