@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T18:32:47.099Z",
-  "rapsheet.bsky.social": "2026-12-14T18:29:55.109Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T19:17:45.880Z",
+  "rapsheet.bsky.social": "2026-12-14T19:14:56.762Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T17:44:53.798Z",
-  "nflnewsposter.bsky.social": "2026-12-14T18:14:56.316Z",
+  "nflnewsposter.bsky.social": "2026-12-14T19:15:19.395Z",
   "rotoworld-fb.bsky.social": "2026-12-14T18:36:30.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T18:12:36.000Z"
+  "rotowirenfl.bsky.social": "2026-12-14T19:16:26.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yss7djtt2v|kennethwalker|none|starting",
-   "at": "2026-11-23T18:59:09.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yss7djtt2v",
-   "player": "Kenneth Walker",
-   "team": "SEA",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "Bieniemy: Kenneth Walker will remain starting RB"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n2yu5et5scnl|alecpierce|limited|restriction",
    "at": "2026-11-23T19:23:17.941Z",
@@ -10188,6 +10175,45 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "[Rapoport] Eagles LB Jalyx Hunt suffered a broken hand in the team’s loss to the Colts that puts his status in question going forward.\n\nHunt left the game with the hand injury, then returned to the si"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nmz2rtksw3|blakemiller|out|status",
+   "at": "2026-12-14T19:06:43.135Z",
+   "seen": "2026-12-14T19:19:35.985Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nmz2rtksw3",
+   "player": "Blake Miller",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "[Twentyman] Dan Campbell said RT Blake Miller will likely miss the next six weeks with the knee injury he suffered Sunday. No surgery needed. twitter.com/ttwentyman/s..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4nnkhj5gm2o|sionevaki|questionable|status",
+   "at": "2026-12-14T19:16:26.000Z",
+   "seen": "2026-12-14T19:19:35.985Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4nnkhj5gm2o",
+   "player": "Sione Vaki",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Sione Vaki: Enters concussion protocol \n\n https://www.rotowire.com/football/player/sione-vaki-17760"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4nnmsts362h|tuckerkraft|out|status",
+   "at": "2026-12-14T19:17:45.880Z",
+   "seen": "2026-12-14T19:19:35.985Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4nnmsts362h",
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "More about the knee injury that Green Bay Packers tight end Tucker Kraft sustained in Sunday night’s loss to the Buffalo Bills being expected to end his 2026 season, via @RobDemovsky:\n\nOriginal post"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T18:52:48.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T19:15:47.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
@@ -2566,6 +2566,32 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Terrence Shannon: Remaining out Monday \n\n https://www.rotowire.com/basketball/player/terrence-shannon-6278"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nnco4ohg2t|jaimejaquez|out|status",
+   "at": "2026-12-14T19:12:05.000Z",
+   "seen": "2026-12-14T19:19:35.985Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nnco4ohg2t",
+   "player": "Jaime Jaquez",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaime Jaquez: Out Monday \n\n https://www.rotowire.com/basketball/player/jaime-jaquez-5960"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nndfumu524|fredvanvleet|out|status",
+   "at": "2026-12-14T19:12:30.000Z",
+   "seen": "2026-12-14T19:19:35.985Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nndfumu524",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Fred VanVleet: Sitting out Monday's contest \n\n https://www.rotowire.com/basketball/player/fred-vanvleet-3935"
   }
  ]
 }
