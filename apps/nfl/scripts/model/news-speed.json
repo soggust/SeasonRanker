@@ -18299,6 +18299,54 @@
     "seen": "2026-12-14T21:12:38.319Z",
     "own": "2026-12-14T20:32:00.000Z"
    }
+  },
+  "401873123|judkins|q": {
+   "game": "401873123",
+   "start": "2026-12-15T01:15Z",
+   "team": "30",
+   "name": "Judkins",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T21:15:51.128Z",
+    "own": "2026-12-14T20:54:13.000Z",
+    "why": "@rotoworld-fb.bsky.social: Monken: Judkins still in concussion protocol"
+   }
+  },
+  "401873124|denzelperryman|out": {
+   "game": "401873124",
+   "start": "2026-12-18T01:15Z",
+   "team": "24",
+   "name": "Denzel Perryman",
+   "status": "out",
+   "athlete": "2579621",
+   "espn": {
+    "seen": "2026-12-14T22:06:45.132Z",
+    "own": "2026-12-14T21:50:00.000Z"
+   }
+  },
+  "401873125|tyokada|out": {
+   "game": "401873125",
+   "start": "2026-12-19T22:00Z",
+   "team": "26",
+   "name": "Ty Okada",
+   "status": "out",
+   "athlete": "4247808",
+   "espn": {
+    "seen": "2026-12-14T22:06:45.132Z",
+    "own": "2026-12-14T21:03:00.000Z"
+   }
+  },
+  "401873126|camlewis|out": {
+   "game": "401873126",
+   "start": "2026-12-20T01:20Z",
+   "team": "3",
+   "name": "Cam Lewis",
+   "status": "out",
+   "athlete": "3916577",
+   "espn": {
+    "seen": "2026-12-14T22:06:45.132Z",
+    "own": "2026-12-14T21:08:00.000Z"
+   }
   }
  }
 }
