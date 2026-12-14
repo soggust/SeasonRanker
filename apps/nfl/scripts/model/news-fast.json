@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T18:17:45.243Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T18:32:47.099Z",
   "rapsheet.bsky.social": "2026-12-14T18:29:55.109Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T17:44:53.798Z",
   "nflnewsposter.bsky.social": "2026-12-14T18:14:56.316Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T18:09:56.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-14T18:36:30.000Z",
   "rotowirenfl.bsky.social": "2026-12-14T18:12:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yrswwq3k2u|jalencoker|active|status",
-   "at": "2026-11-23T18:41:40.348Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yrswwq3k2u",
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "‼️ Jalen Coker cleared concussion protocol."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yrup2ibu24|jalencoker|active|status",
-   "at": "2026-11-23T18:42:38.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2yrup2ibu24",
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Jalen Coker: Avoids concussion \n\n https://www.rotowire.com/football/player/jalen-coker-17976"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ys2nkjym2t|jalencoker|active|status",
-   "at": "2026-11-23T18:45:58.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2ys2nkjym2t",
-   "player": "Jalen Coker",
-   "team": "CAR",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Canales: Jalen Coker cleared concussion protocol"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n2yss7djtt2v|kennethwalker|none|starting",
    "at": "2026-11-23T18:59:09.000Z",

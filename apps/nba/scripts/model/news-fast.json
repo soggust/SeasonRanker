@@ -1,63 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T18:30:15.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T18:52:48.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yrhygxr22u|nicclaxton|questionable|status",
-   "at": "2026-11-23T18:35:32.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yrhygxr22u",
-   "player": "Nic Claxton",
-   "team": "BKN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Nic Claxton: Listed as questionable \n\n https://www.rotowire.com/basketball/player/nic-claxton-4827"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yruvafus22|shaigilgeousalexander|active|status",
-   "at": "2026-11-23T18:42:45.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yruvafus22",
-   "player": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Shai Gilgeous-Alexander: Off injury report \n\n https://www.rotowire.com/basketball/player/shai-gilgeous-alexander-4387"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yrwbwdos22|treymurphy|active|status",
-   "at": "2026-11-23T18:43:32.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yrwbwdos22",
-   "player": "Trey Murphy",
-   "team": "NOP",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Trey Murphy: Will play Monday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yrzhtbga2u|adaymara|out|status",
-   "at": "2026-11-23T18:45:19.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yrzhtbga2u",
-   "player": "Aday Mara",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Aday Mara: Remaining out Monday \n\n https://www.rotowire.com/basketball/player/aday-mara-6932"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2yzs2erdz2l|jaxsonhayes|out|status",
    "at": "2026-11-23T21:04:20.000Z",
@@ -2605,6 +2553,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jalen Duren: Doubtful for Monday's matchup \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nlul3orv26|terrenceshannon|out|status",
+   "at": "2026-12-14T18:46:18.000Z",
+   "seen": "2026-12-14T18:53:39.495Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nlul3orv26",
+   "player": "Terrence Shannon",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Terrence Shannon: Remaining out Monday \n\n https://www.rotowire.com/basketball/player/terrence-shannon-6278"
   }
  ]
 }

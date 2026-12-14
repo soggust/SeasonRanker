@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T02:11:58.892Z",
-  "dailyfaceoff.bsky.social": "2026-12-14T18:06:55.000Z",
-  "dfotoronto.bsky.social": "2026-12-14T17:39:50.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-14T18:33:28.000Z",
+  "dfotoronto.bsky.social": "2026-12-14T18:42:50.000Z",
   "marklazerus.bsky.social": "2026-12-14T17:58:48.761Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2ysdlqxj62b|keller|active|return",
-   "at": "2026-11-23T18:50:58.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2ysdlqxj62b",
-   "player": "Keller",
-   "team": "UTA",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Mammoth’s Keller, Guenther to return to lineup; Carcone out 3-4 months"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2ysdlqxj62b|guenther|active|return",
-   "at": "2026-11-23T18:50:58.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2ysdlqxj62b",
-   "player": "Guenther",
-   "team": "UTA",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Mammoth’s Keller, Guenther to return to lineup; Carcone out 3-4 months"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2ysdlqxj62b|carcone|out|status",
-   "at": "2026-11-23T18:50:58.000Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2ysdlqxj62b",
-   "player": "Carcone",
-   "team": "UTA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Mammoth’s Keller, Guenther to return to lineup; Carcone out 3-4 months"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2yzl5zshx24|jordankyrou|out|status",
    "at": "2026-11-23T21:00:29.000Z",
@@ -2035,6 +1996,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "USA’s Will Horcoff to miss 2027 World Juniors"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4nl5mgmrh2o|matthewtkachuk|out|status",
+   "at": "2026-12-14T18:33:28.000Z",
+   "seen": "2026-12-14T18:53:39.495Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4nl5mgmrh2o",
+   "player": "Matthew Tkachuk",
+   "team": "FLA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Panthers’ Matthew Tkachuk to miss two games with upper-body injury"
   }
  ]
 }
