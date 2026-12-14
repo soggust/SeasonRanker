@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T02:57:37.718Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T11:07:44.113Z",
   "rapsheet.bsky.social": "2026-12-14T04:17:49.382Z",
   "nflnewsreposterbot.bsky.social": "2026-12-09T00:42:49.382Z",
   "insidenflnews.bsky.social": "2026-12-14T03:17:29.226Z",
@@ -10,19 +10,6 @@
   "rotowirenfl.bsky.social": "2026-12-14T06:22:53.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2xyoforao2o|coltonmckivitz|out|status",
-   "at": "2026-11-23T11:11:44.178Z",
-   "seen": "2026-11-23T11:25:47.640Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n2xyoforao2o",
-   "player": "Colton McKivitz",
-   "team": "SF",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "49ers RT Colton McKivitz suffered what is believed to be a season-ending fractured and dislocated left ankle. “We think it’s broken and dislocated, similar probably to Fred [Warner]’s last year,” said"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n2y6jiy7pt2e|bhayshultuten|none|status",
    "at": "2026-11-23T12:56:22.000Z",
@@ -10110,6 +10097,19 @@
    "kind": "restriction",
    "confidence": 0.4,
    "text": "Kyren Williams: Limited to six touches in loss \n\n https://www.rotowire.com/football/player/kyren-williams-15807"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4msal7wqi2u|tuckerkraft|questionable|status",
+   "at": "2026-12-14T11:07:44.113Z",
+   "seen": "2026-12-14T11:49:42.186Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4msal7wqi2u",
+   "player": "Tucker Kraft",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Packers HC Matt LaFleur said Tucker Kraft’s knee injury was not to his ACL, but he was uncertain whether the Green Bay tight end would be able to play again this season. Via @RobDemovsky:\n\nOriginal po"
   }
  ]
 }
