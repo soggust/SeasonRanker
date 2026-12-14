@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T02:11:58.892Z",
-  "dailyfaceoff.bsky.social": "2026-12-14T13:54:02.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-14T15:03:36.000Z",
   "dfotoronto.bsky.social": "2026-12-14T13:08:30.000Z",
   "marklazerus.bsky.social": "2026-12-14T14:05:02.328Z"
  },
@@ -2035,6 +2035,19 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Jim Hiller confirms Ben Danford will make NHL debut vs. Ducks, Sergei Bobrovsky to start"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4n6sugkqf2o|willhorcoff|out|status",
+   "at": "2026-12-14T14:52:42.000Z",
+   "seen": "2026-12-14T15:13:34.099Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4n6sugkqf2o",
+   "player": "Will Horcoff",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "USA’s Will Horcoff to miss 2027 World Juniors"
   }
  ]
 }
