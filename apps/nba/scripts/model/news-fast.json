@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T17:40:38.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T18:06:02.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
@@ -2579,6 +2579,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Paul George: Fades injury report Monday \n\n https://www.rotowire.com/basketball/player/paul-george-3114"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4njmkt4hl2a|treymurphy|out|status",
+   "at": "2026-12-14T18:06:02.000Z",
+   "seen": "2026-12-14T18:10:35.023Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4njmkt4hl2a",
+   "player": "Trey Murphy",
+   "team": "NO",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Trey Murphy: Out Monday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
   }
  ]
 }
