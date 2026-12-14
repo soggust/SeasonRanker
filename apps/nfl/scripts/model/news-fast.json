@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T17:32:44.564Z",
-  "rapsheet.bsky.social": "2026-12-14T17:31:10.802Z",
-  "nflnewsreposterbot.bsky.social": "2026-12-14T18:04:16.275Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T18:17:45.243Z",
+  "rapsheet.bsky.social": "2026-12-14T18:29:55.109Z",
+  "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T17:44:53.798Z",
-  "nflnewsposter.bsky.social": "2026-12-14T17:43:07.503Z",
+  "nflnewsposter.bsky.social": "2026-12-14T18:14:56.316Z",
   "rotoworld-fb.bsky.social": "2026-12-14T18:09:56.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T17:19:15.000Z"
+  "rotowirenfl.bsky.social": "2026-12-14T18:12:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yqtfgfsk2k|tommy|none|starting",
-   "at": "2026-11-23T18:24:01.803Z",
-   "seen": "2026-11-23T19:15:26.553Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yqtfgfsk2k",
-   "player": "Tommy",
-   "team": "NE",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.6,
-   "text": "Mike Vrabel on whether the Patriots could sign Daniel Jones:\n\n“Tommy’s our starter.”"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n2yrswwq3k2u|jalencoker|active|status",
    "at": "2026-11-23T18:41:40.348Z",
@@ -10214,6 +10201,32 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Repost by @AdamSchefter\n\nAnother TE injury for Chicago: #Bears TE Stephen Carlson suffered a torn ACL in Sunday’s win, sources say. The latest Bears tight end to suffer an injury, joining Cole Kmet (A"
+  },
+  {
+   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n4njyi3jk22c|jalyxhunt|questionable|status",
+   "at": "2026-12-14T18:12:42.301Z",
+   "seen": "2026-12-14T18:32:45.518Z",
+   "handle": "nflnewsreposterbot.bsky.social",
+   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n4njyi3jk22c",
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Ian Rapoport: #Eagles LB Jalyx Hunt suffered a broken hand in the team’s loss to the #Colts that puts his status in question going forward, per me and @MikeGarafolo.\n\nHunt left the game with the hand "
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nk3sxwo2w3|jalyxhunt|questionable|status",
+   "at": "2026-12-14T18:14:34.384Z",
+   "seen": "2026-12-14T18:32:45.518Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4nk3sxwo2w3",
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[Rapoport] Eagles LB Jalyx Hunt suffered a broken hand in the team’s loss to the Colts that puts his status in question going forward.\n\nHunt left the game with the hand injury, then returned to the si"
   }
  ]
 }

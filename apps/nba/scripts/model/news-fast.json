@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T18:06:02.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T18:30:15.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-13T21:58:36.000Z"
  },
@@ -2592,6 +2592,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Trey Murphy: Out Monday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nkgts3un2t|jalenduren|doubtful|status",
+   "at": "2026-12-14T18:20:44.000Z",
+   "seen": "2026-12-14T18:32:45.518Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4nkgts3un2t",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Duren: Doubtful for Monday's matchup \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
   }
  ]
 }
