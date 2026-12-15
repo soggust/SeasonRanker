@@ -2,25 +2,12 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
-  "notfriedgehnic.bsky.social": "2026-12-14T20:34:53.024Z",
-  "dailyfaceoff.bsky.social": "2026-12-15T18:06:21.000Z",
-  "dfotoronto.bsky.social": "2026-12-15T18:31:26.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-15T19:06:11.941Z",
+  "dailyfaceoff.bsky.social": "2026-12-15T19:02:51.000Z",
+  "dfotoronto.bsky.social": "2026-12-15T18:35:26.000Z",
   "marklazerus.bsky.social": "2026-12-15T18:33:18.289Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n33dybl27p2i|ryanpulock|out|status",
-   "at": "2026-11-24T19:12:05.000Z",
-   "seen": "2026-11-24T19:23:39.628Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n33dybl27p2i",
-   "player": "Ryan Pulock",
-   "team": "NYI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Islanders’ Ryan Pulock out 1-2 weeks with upper-body injury"
-  },
   {
    "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n33ejebod52l|ryantverberg|none|role",
    "at": "2026-11-24T19:21:39.000Z",
@@ -1983,6 +1970,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Bruins’ Hampus Lindholm out ‘at least a few weeks’; David Pastrnak day-to-day"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4q5b237ri23|oliverekmanlarsson|active|return",
+   "at": "2026-12-15T19:02:50.000Z",
+   "seen": "2026-12-15T19:14:34.677Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4q5b237ri23",
+   "player": "Oliver Ekman-Larsson",
+   "team": "TOR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Leafs’ Oliver Ekman-Larsson returns to lineup after three-game absence"
   }
  ]
 }
