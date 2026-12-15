@@ -1,90 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892856|toreykrug|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "19",
-   "name": "Torey Krug",
-   "status": "out",
-   "athlete": "2952729",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-10-13T01:42:00.000Z"
-   }
-  },
-  "401892856|dillondube|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "19",
-   "name": "Dillon Dube",
-   "status": "out",
-   "athlete": "4063268",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-10-10T21:13:00.000Z"
-   }
-  },
-  "401892856|tylertucker|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "19",
-   "name": "Tyler Tucker",
-   "status": "out",
-   "athlete": "4587904",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-09-30T19:39:00.000Z"
-   }
-  },
-  "401892856|tylerbertuzzi|q": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "4",
-   "name": "Tyler Bertuzzi",
-   "status": "q",
-   "athlete": "3042056",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-12-02T20:19:00.000Z"
-   }
-  },
-  "401892856|patrickkane|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "4",
-   "name": "Patrick Kane",
-   "status": "out",
-   "athlete": "3735",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-11-27T18:55:00.000Z"
-   }
-  },
-  "401892856|connorbedard|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "4",
-   "name": "Connor Bedard",
-   "status": "out",
-   "athlete": "5149125",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-11-24T02:56:00.000Z"
-   }
-  },
-  "401892856|bowenbyram|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "4",
-   "name": "Bowen Byram",
-   "status": "out",
-   "athlete": "4565225",
-   "espn": {
-    "seen": "2026-12-03T16:13:53.307Z",
-    "own": "2026-11-21T19:21:00.000Z"
-   }
-  },
   "401892857|eliasnpettersson|q": {
    "game": "401892857",
    "start": "2026-12-05T02:00Z",
@@ -1531,18 +1447,6 @@
    "sleeper": {
     "seen": "2026-12-05T20:22:16.435Z",
     "own": "2026-12-04T21:15:10.446Z"
-   }
-  },
-  "401892856|pavelbuchnevich|out": {
-   "game": "401892856",
-   "start": "2026-12-05T01:00Z",
-   "team": "19",
-   "name": "Pavel Buchnevich",
-   "status": "out",
-   "athlete": "3042081",
-   "espn": {
-    "seen": "2026-12-05T00:02:36.735Z",
-    "own": "2026-12-04T23:50:00.000Z"
    }
   },
   "401892857|mattiassamuelsson|q": {

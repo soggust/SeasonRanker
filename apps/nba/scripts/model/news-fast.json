@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T00:39:12.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T01:06:55.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-14T20:32:48.000Z"
  },
@@ -2501,6 +2501,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Alperen Sengun: Sidelined verus Knicks \n\n https://www.rotowire.com/basketball/player/alperen-sengun-5404"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ob56beqe2c|damianlillard|doubtful|status",
+   "at": "2026-12-15T01:06:55.000Z",
+   "seen": "2026-12-15T01:07:54.421Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ob56beqe2c",
+   "player": "Damian Lillard",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Damian Lillard: Doubtful for Tuesday \n\n https://www.rotowire.com/basketball/player/damian-lillard-3304"
   }
  ]
 }
