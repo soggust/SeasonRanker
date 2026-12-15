@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-14T22:37:45.975Z",
+  "adamscheftermirror.bsky.social": "2026-12-14T23:57:44.854Z",
   "rapsheet.bsky.social": "2026-12-14T21:48:48.328Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T21:56:26.897Z",
   "nflnewsposter.bsky.social": "2026-12-14T22:16:44.310Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T22:50:44.000Z",
-  "rotowirenfl.bsky.social": "2026-12-14T22:57:51.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-14T23:53:04.000Z",
+  "rotowirenfl.bsky.social": "2026-12-14T23:55:43.000Z"
  },
  "claims": [
   {
@@ -9993,6 +9993,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Deebo Samuel: Limited on Monday practice estimate \n\n https://www.rotowire.com/football/player/deebo-samuel-13429"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4o52mkwj72m|chrisrodriguez|out|status",
+   "at": "2026-12-14T23:53:54.000Z",
+   "seen": "2026-12-15T00:04:12.191Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4o52mkwj72m",
+   "player": "Chris Rodriguez",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Chris Rodriguez: Inactive in Week 14 \n\n https://www.rotowire.com/football/player/chris-rodriguez-16933"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4o5bhodad2e|bhayshultuten|active|status",
+   "at": "2026-12-14T23:57:44.854Z",
+   "seen": "2026-12-15T00:04:12.191Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4o5bhodad2e",
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaguars RB Bhayshul Tuten, who was listed as questionable for tonight’s game vs. the Steelers, is active.\n\nOriginal post"
   }
  ]
 }

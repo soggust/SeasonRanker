@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-14T23:04:19.000Z",
+  "rotowirenba.bsky.social": "2026-12-14T23:37:36.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-14T20:32:48.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zcq57uw222|krismurray|none|starting",
-   "at": "2026-11-23T23:44:19.000Z",
-   "seen": "2026-11-24T00:03:48.082Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zcq57uw222",
-   "player": "Kris Murray",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.6,
-   "text": "Kris Murray: Starting Monday \n\n https://www.rotowire.com/basketball/player/kris-murray-5943"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zegs6qek22|collinmurrayboyles|active|return",
    "at": "2026-11-24T00:14:53.000Z",
@@ -2514,6 +2501,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Kyrie Irving: Ruled out Monday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o3g3ysja2t|jalenjohnson|out|status",
+   "at": "2026-12-14T23:24:32.000Z",
+   "seen": "2026-12-15T00:04:12.191Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o3g3ysja2t",
+   "player": "Jalen Johnson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Johnson: Expected to miss at least 10 days \n\n https://www.rotowire.com/basketball/player/jalen-johnson-5329"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o3ph4ekj2a|normanpowell|limited|status",
+   "at": "2026-12-14T23:29:46.000Z",
+   "seen": "2026-12-15T00:04:12.191Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o3ph4ekj2a",
+   "player": "Norman Powell",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Norman Powell: Will be limited Monday \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
   }
  ]
 }

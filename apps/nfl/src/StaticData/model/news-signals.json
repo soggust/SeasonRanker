@@ -3,6 +3,39 @@
  "days": 2,
  "signals": [
   {
+   "team": "28",
+   "abbr": "WSH",
+   "athlete": "4360438",
+   "player": "Brandon Aiyuk",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "Commanders encouraged by WR Brandon Aiyuk's progress; he 'on the cusp'",
+   "at": "2026-12-14T22:59:41.000Z"
+  },
+  {
+   "team": "26",
+   "abbr": "SEA",
+   "athlete": "4247808",
+   "player": "Ty Okada",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season",
+   "at": "2026-12-14T20:21:52.000Z"
+  },
+  {
+   "team": "24",
+   "abbr": "LAC",
+   "athlete": null,
+   "player": "Mike McDaniel",
+   "kind": "coaching",
+   "direction": "none",
+   "confidence": 0.9,
+   "headline": "QB Justin Herbert has best game of season in Chargers' rout of Raiders",
+   "at": "2026-12-14T03:44:50.000Z"
+  },
+  {
    "team": "1",
    "abbr": "ATL",
    "athlete": "14012",
@@ -23,29 +56,7 @@
    "confidence": 0.3,
    "headline": "How long will Breece Hall remain Jets' RB1 with Braelon Allen's production?",
    "at": "2026-12-13T11:00:10.000Z"
-  },
-  {
-   "team": "8",
-   "abbr": "DET",
-   "athlete": "4361529",
-   "player": "Isiah Pacheco",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.9,
-   "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
-   "at": "2026-12-12T23:32:28.000Z"
-  },
-  {
-   "team": "8",
-   "abbr": "DET",
-   "athlete": "4373825",
-   "player": "Penei Sewell",
-   "kind": "return",
-   "direction": "down",
-   "confidence": 0.9,
-   "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
-   "at": "2026-12-12T23:32:28.000Z"
   }
  ],
- "at": "2026-12-14T21:15:51.128Z"
+ "at": "2026-12-15T00:04:12.191Z"
 }

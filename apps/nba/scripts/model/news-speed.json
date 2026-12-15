@@ -1,122 +1,6 @@
 {
  "sport": "nba",
  "entries": {
-  "401909450|jocklandale|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "1",
-   "name": "Jock Landale",
-   "status": "out",
-   "athlete": "3146557",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-30T22:13:00.000Z"
-   }
-  },
-  "401909450|asanewell|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "1",
-   "name": "Asa Newell",
-   "status": "out",
-   "athlete": "4873201",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-17T21:16:00.000Z"
-   }
-  },
-  "401909450|cjmccollum|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "1",
-   "name": "CJ McCollum",
-   "status": "out",
-   "athlete": "2490149",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-17T21:08:00.000Z"
-   }
-  },
-  "401909450|mouhamedgueye|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "1",
-   "name": "Mouhamed Gueye",
-   "status": "out",
-   "athlete": "4712863",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-13T00:06:00.000Z"
-   }
-  },
-  "401909450|henriveesaar|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "1",
-   "name": "Henri Veesaar",
-   "status": "out",
-   "athlete": "5105571",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-09-21T19:50:00.000Z"
-   }
-  },
-  "401909450|deanwade|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Dean Wade",
-   "status": "out",
-   "athlete": "3912848",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-30T22:29:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:20:47.777Z",
-    "own": "2026-12-04T00:00:58.253Z"
-   }
-  },
-  "401909450|dominickbarlow|q": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Dominick Barlow",
-   "status": "q",
-   "athlete": "4870562",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-30T22:15:00.000Z"
-   }
-  },
-  "401909450|jaylenbrown|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Jaylen Brown",
-   "status": "out",
-   "athlete": "3917376",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-11-30T22:07:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:20:47.777Z",
-    "own": "2026-12-03T22:10:57.002Z"
-   }
-  },
-  "401909450|arielhukporti|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Ariel Hukporti",
-   "status": "out",
-   "athlete": "4871141",
-   "espn": {
-    "seen": "2026-12-01T00:08:56.213Z",
-    "own": "2026-10-06T19:17:00.000Z"
-   }
-  },
   "401909451|calebmartin|out": {
    "game": "401909451",
    "start": "2026-12-05T02:30Z",
@@ -283,18 +167,6 @@
    "espn": {
     "seen": "2026-12-01T04:55:38.311Z",
     "own": "2026-12-01T04:22:00.000Z"
-   }
-  },
-  "401909450|nickeilalexanderwalker|q": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "1",
-   "name": "Nickeil Alexander-Walker",
-   "status": "q",
-   "athlete": "4278039",
-   "espn": {
-    "seen": "2026-12-01T18:43:46.174Z",
-    "own": "2026-12-01T18:09:00.000Z"
    }
   },
   "401909451|stephoncastle|out": {
@@ -611,66 +483,6 @@
    "espn": {
     "seen": "2026-12-02T15:11:40.135Z",
     "own": "2026-12-02T14:55:00.000Z"
-   }
-  },
-  "401909450|joelembiid|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Joel Embiid",
-   "status": "out",
-   "athlete": "3059318",
-   "espn": {
-    "seen": "2026-12-02T18:14:54.535Z",
-    "own": "2026-12-02T18:07:00.000Z"
-   }
-  },
-  "401909450|lebronjames|q": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "LeBron James",
-   "status": "q",
-   "athlete": "1966",
-   "espn": {
-    "seen": "2026-12-02T18:14:54.535Z",
-    "own": "2026-12-02T18:03:00.000Z"
-   }
-  },
-  "401909450|dominickbarlow|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Dominick Barlow",
-   "status": "out",
-   "athlete": "4870562",
-   "espn": {
-    "seen": "2026-12-02T18:24:45.981Z",
-    "own": "2026-12-02T18:12:00.000Z"
-   }
-  },
-  "401909450|lebronjames|out": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "LeBron James",
-   "status": "out",
-   "athlete": "1966",
-   "espn": {
-    "seen": "2026-12-02T22:25:19.615Z",
-    "own": "2026-12-02T22:14:00.000Z"
-   }
-  },
-  "401909450|joelembiid|q": {
-   "game": "401909450",
-   "start": "2026-12-05T00:00Z",
-   "team": "20",
-   "name": "Joel Embiid",
-   "status": "q",
-   "athlete": "3059318",
-   "espn": {
-    "seen": "2026-12-03T06:02:55.804Z",
-    "own": "2026-12-03T05:37:00.000Z"
    }
   },
   "401909451|marcussasser|q": {
@@ -8935,6 +8747,11 @@
     "seen": "2026-12-14T00:04:13.581Z",
     "own": "2026-12-13T23:28:46.000Z",
     "why": "@rotowirenba.bsky.social: Kyrie Irving: Doubtful to play Monday \n\n https://www.r"
+   },
+   "athlete": "6442",
+   "espn": {
+    "seen": "2026-12-15T00:01:53.737Z",
+    "own": "2026-12-14T23:04:00.000Z"
    }
   },
   "401910109|lameloball|q": {
@@ -10990,6 +10807,102 @@
    "espn": {
     "seen": "2026-12-14T21:13:52.291Z",
     "own": "2026-12-14T21:04:00.000Z"
+   }
+  },
+  "401910107|dylanharper|q": {
+   "game": "401910107",
+   "start": "2026-12-15T00:30Z",
+   "team": "2",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910108|dylanharper|q": {
+   "game": "401910108",
+   "start": "2026-12-15T01:00Z",
+   "team": "4",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910109|dylanharper|q": {
+   "game": "401910109",
+   "start": "2026-12-15T01:00Z",
+   "team": "6",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910110|dylanharper|q": {
+   "game": "401910110",
+   "start": "2026-12-15T01:00Z",
+   "team": "29",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910111|dylanharper|q": {
+   "game": "401910111",
+   "start": "2026-12-15T01:30Z",
+   "team": "10",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910112|dylanharper|q": {
+   "game": "401910112",
+   "start": "2026-12-15T02:00Z",
+   "team": "21",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910113|dylanharper|q": {
+   "game": "401910113",
+   "start": "2026-12-15T02:00Z",
+   "team": "26",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
+   }
+  },
+  "401910114|dylanharper|q": {
+   "game": "401910114",
+   "start": "2026-12-15T03:00Z",
+   "team": "13",
+   "name": "Dylan Harper",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-14T23:18:46.742Z",
+    "own": "2026-12-14T22:32:09.000Z",
+    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Tuesday \n\n https://www."
    }
   }
  }

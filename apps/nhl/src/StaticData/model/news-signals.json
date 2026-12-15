@@ -3,6 +3,17 @@
  "days": 2,
  "signals": [
   {
+   "team": "4",
+   "abbr": "CHI",
+   "athlete": "4565225",
+   "player": "Bowen Byram",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
+   "at": "2026-12-14T23:04:11.000Z"
+  },
+  {
    "team": "20",
    "abbr": "TB",
    "athlete": "5157",
@@ -14,5 +25,5 @@
    "at": "2026-12-13T02:52:03.000Z"
   }
  ],
- "at": "2026-12-14T00:04:13.581Z"
+ "at": "2026-12-15T00:04:12.191Z"
 }

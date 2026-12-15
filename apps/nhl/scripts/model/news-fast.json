@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T20:34:53.024Z",
-  "dailyfaceoff.bsky.social": "2026-12-14T23:01:50.000Z",
-  "dfotoronto.bsky.social": "2026-12-14T23:13:30.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-14T23:27:06.000Z",
+  "dfotoronto.bsky.social": "2026-12-14T23:49:37.000Z",
   "marklazerus.bsky.social": "2026-12-14T17:58:48.761Z"
  },
  "claims": [
@@ -2009,6 +2009,19 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Golden Knights’ Brett Howden out week-to-week with upper-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4o3koali22a|ellashelton|out|status",
+   "at": "2026-12-14T23:27:06.000Z",
+   "seen": "2026-12-15T00:04:12.191Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4o3koali22a",
+   "player": "Ella Shelton",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Sceptres’ Ella Shelton suspended two games for hit on Fleet’s Megan Keller"
   }
  ]
 }
