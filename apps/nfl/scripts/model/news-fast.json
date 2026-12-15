@@ -7,22 +7,9 @@
   "insidenflnews.bsky.social": "2026-12-15T17:59:19.537Z",
   "nflnewsposter.bsky.social": "2026-12-15T17:49:53.172Z",
   "rotoworld-fb.bsky.social": "2026-12-15T17:40:53.000Z",
-  "rotowirenfl.bsky.social": "2026-12-15T17:44:59.000Z"
+  "rotowirenfl.bsky.social": "2026-12-15T19:53:39.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n33fnl7dvk26|micahparsons|active|return",
-   "at": "2026-11-24T19:41:54.488Z",
-   "seen": "2026-11-24T19:49:52.283Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n33fnl7dvk26",
-   "player": "Micah Parsons",
-   "team": "GB",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Green Bay Packers now have activated EDGE Micah Parsons off of reserve/physically unable to perform. He’s expected to make his season debut Wednesday night at Los Angeles.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n33lnyo3l22s|jakeferguson|questionable|status",
    "at": "2026-11-24T21:29:31.156Z",
@@ -9954,6 +9941,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Trevor Lawrence is in concussion protocol."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4qa3w66422l|treveyonhenderson|active|return",
+   "at": "2026-12-15T19:53:39.000Z",
+   "seen": "2026-12-15T20:00:06.288Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4qa3w66422l",
+   "player": "TreVeyon Henderson",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "TreVeyon Henderson: Cleared to practice Tuesday \n\n https://www.rotowire.com/football/player/treveyon-henderson-18517"
   }
  ]
 }
