@@ -3,76 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T20:34:53.024Z",
-  "dailyfaceoff.bsky.social": "2026-12-15T00:47:57.000Z",
-  "dfotoronto.bsky.social": "2026-12-15T00:35:01.999Z",
+  "dailyfaceoff.bsky.social": "2026-12-15T02:53:19.000Z",
+  "dfotoronto.bsky.social": "2026-12-15T03:29:32.000Z",
   "marklazerus.bsky.social": "2026-12-14T17:58:48.761Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n2zmskejic2k|connorbedard|out|status",
-   "at": "2026-11-24T02:44:36.491Z",
-   "seen": "2026-11-24T02:56:23.042Z",
-   "handle": "johnston-bot.bsky.social",
-   "post": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n2zmskejic2k",
-   "player": "Connor Bedard",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Connor Bedard will be out four months after right shoulder surgery, according to the Blackhawks [Chicago Blackhawks (@NHLBlackhawks) on X]"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2zmycr52224|connorbedard|out|status",
-   "at": "2026-11-24T02:47:51.000Z",
-   "seen": "2026-11-24T02:56:23.042Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2zmycr52224",
-   "player": "Connor Bedard",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Connor Bedard underwent successful surgery to repair his right shoulder and is expected to make a full recovery in approximately four months."
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2znikarwe2q|connorbedard|out|status",
-   "at": "2026-11-24T02:56:56.000Z",
-   "seen": "2026-11-24T03:31:22.631Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2znikarwe2q",
-   "player": "Connor Bedard",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Blackhawks’ Connor Bedard to miss four months following shoulder surgery"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2zpygvmlp2a|mathieuolivier|none|status",
-   "at": "2026-11-24T03:41:37.000Z",
-   "seen": "2026-11-24T04:08:29.627Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2zpygvmlp2a",
-   "player": "Mathieu Olivier",
-   "team": "CBJ",
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.35,
-   "text": "Blue Jackets’ Mathieu Olivier exits game with upper-body injury"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2zrib4vrv2s|kylepalmieri|none|status",
-   "at": "2026-11-24T04:08:21.000Z",
-   "seen": "2026-11-24T04:08:29.627Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n2zrib4vrv2s",
-   "player": "Kyle Palmieri",
-   "team": "NYI",
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.35,
-   "text": "Islanders’ Kyle Palmieri leaves game with lower-body injury"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n32z7d3lok2y|conorgeekie|out|status",
    "at": "2026-11-24T15:59:11.000Z",

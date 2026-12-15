@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T02:28:39.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T04:08:07.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-14T20:32:48.000Z"
  },
@@ -2462,6 +2462,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Jalen Brunson: Cleared to return \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ohq2ahp22x|darrynpeterson|out|status",
+   "at": "2026-12-15T03:04:51.000Z",
+   "seen": "2026-12-15T04:23:31.544Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ohq2ahp22x",
+   "player": "Darryn Peterson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Darryn Peterson: Won't return Monday \n\n https://www.rotowire.com/basketball/player/darryn-peterson-6924"
   }
  ]
 }
