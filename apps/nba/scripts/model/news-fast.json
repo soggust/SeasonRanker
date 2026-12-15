@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T20:17:06.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T21:36:27.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33mykcy2g2q|oganunoby|out|status",
-   "at": "2026-11-24T21:53:18.000Z",
-   "seen": "2026-11-24T22:10:03.053Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33mykcy2g2q",
-   "player": "OG Anunoby",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "OG Anunoby: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33nrofzfw22|giannisantetokounmpo|questionable|status",
    "at": "2026-11-24T22:07:22.000Z",
@@ -2501,6 +2488,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Jayson Tatum: Absent from injury report \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qftpzaeh24|kyrieirving|questionable|status",
+   "at": "2026-12-15T21:36:27.000Z",
+   "seen": "2026-12-15T21:57:52.845Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qftpzaeh24",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyrie Irving: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
   }
  ]
 }

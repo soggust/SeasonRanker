@@ -11288,6 +11288,114 @@
     "seen": "2026-12-15T21:34:34.862Z",
     "own": "2026-08-26T20:04:00.000Z"
    }
+  },
+  "401910119|jalenduren|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "8",
+   "name": "Jalen Duren",
+   "status": "out",
+   "athlete": "4433621",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-14T22:39:00.000Z"
+   }
+  },
+  "401910119|javontegreen|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "8",
+   "name": "Javonte Green",
+   "status": "out",
+   "athlete": "2596112",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-14T18:25:00.000Z"
+   }
+  },
+  "401910119|paulreed|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "8",
+   "name": "Paul Reed",
+   "status": "out",
+   "athlete": "4278562",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-14T18:23:00.000Z"
+   }
+  },
+  "401910119|cadecunningham|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "8",
+   "name": "Cade Cunningham",
+   "status": "out",
+   "athlete": "4432166",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-10T20:24:00.000Z"
+   }
+  },
+  "401910119|taureanprince|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "8",
+   "name": "Taurean Prince",
+   "status": "out",
+   "athlete": "2990962",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-11-24T18:33:00.000Z"
+   }
+  },
+  "401910119|lukekennard|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "21",
+   "name": "Luke Kennard",
+   "status": "out",
+   "athlete": "3913174",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-15T21:47:00.000Z"
+   }
+  },
+  "401910119|collingillespie|q": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "21",
+   "name": "Collin Gillespie",
+   "status": "q",
+   "athlete": "4278585",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-15T05:10:00.000Z"
+   }
+  },
+  "401910119|koapeat|q": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "21",
+   "name": "Koa Peat",
+   "status": "q",
+   "athlete": "5041953",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-12-15T04:30:00.000Z"
+   }
+  },
+  "401910119|markwilliams|out": {
+   "game": "401910119",
+   "start": "2026-12-17T00:00Z",
+   "team": "21",
+   "name": "Mark Williams",
+   "status": "out",
+   "athlete": "4701232",
+   "espn": {
+    "seen": "2026-12-15T21:55:49.167Z",
+    "own": "2026-09-11T16:03:00.000Z"
+   }
   }
  }
 }
