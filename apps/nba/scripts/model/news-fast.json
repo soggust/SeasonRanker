@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T15:07:39.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T15:40:28.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T13:52:28.000Z"
  },
@@ -2475,6 +2475,19 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Darryn Peterson: Won't return Monday \n\n https://www.rotowire.com/basketball/player/darryn-peterson-6924"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4prfdofwa2a|dejountemurray|none|benched",
+   "at": "2026-12-15T15:30:29.000Z",
+   "seen": "2026-12-15T15:41:05.259Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4prfdofwa2a",
+   "player": "Dejounte Murray",
+   "team": null,
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.8,
+   "text": "Dejounte Murray: Limited role continues off bench \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
   }
  ]
 }
