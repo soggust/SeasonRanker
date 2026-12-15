@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T17:49:27.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T20:17:06.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
-  "shamsbot.bsky.social": "2026-12-15T13:52:28.000Z"
+  "shamsbot.bsky.social": "2026-12-15T20:15:55.000Z"
  },
  "claims": [
   {
@@ -2488,6 +2488,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Darryn Peterson: To miss at least one week \n\n https://www.rotowire.com/basketball/player/darryn-peterson-6924"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qbftzl4g2k|jaysontatum|active|status",
+   "at": "2026-12-15T20:17:06.000Z",
+   "seen": "2026-12-15T20:21:45.377Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qbftzl4g2k",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Jayson Tatum: Absent from injury report \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
   }
  ]
 }
