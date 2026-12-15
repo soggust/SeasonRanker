@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T23:08:29.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T23:21:00.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33rsypzxs2r|adaymara|out|status",
-   "at": "2026-11-24T23:19:41.000Z",
-   "seen": "2026-11-25T00:06:16.183Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33rsypzxs2r",
-   "player": "Aday Mara",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Aday Mara: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/aday-mara-6932"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33rz5frf22q|alexcaruso|active|status",
-   "at": "2026-11-24T23:23:07.000Z",
-   "seen": "2026-11-25T00:06:16.183Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33rz5frf22q",
-   "player": "Alex Caruso",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.92,
-   "text": "Alex Caruso: Cleared from injury report \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33sqfwvon2u|cadecunningham|out|status",
    "at": "2026-11-24T23:36:08.000Z",
@@ -2527,6 +2501,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Luka Doncic: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ql7gqzky24|terrenceshannon|questionable|status",
+   "at": "2026-12-15T23:12:28.000Z",
+   "seen": "2026-12-15T23:30:18.802Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ql7gqzky24",
+   "player": "Terrence Shannon",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Terrence Shannon: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/terrence-shannon-6278"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qlgyobau2d|fredvanvleet|active|status",
+   "at": "2026-12-15T23:16:42.000Z",
+   "seen": "2026-12-15T23:30:18.802Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qlgyobau2d",
+   "player": "Fred VanVleet",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Fred VanVleet: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/fred-vanvleet-3935"
   }
  ]
 }
