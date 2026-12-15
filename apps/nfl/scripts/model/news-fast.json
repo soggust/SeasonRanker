@@ -4,9 +4,9 @@
   "adamscheftermirror.bsky.social": "2026-12-15T19:22:51.979Z",
   "rapsheet.bsky.social": "2026-12-15T15:43:43.609Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-15T17:59:19.537Z",
+  "insidenflnews.bsky.social": "2026-12-15T20:47:26.284Z",
   "nflnewsposter.bsky.social": "2026-12-15T17:49:53.172Z",
-  "rotoworld-fb.bsky.social": "2026-12-15T20:08:50.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-15T20:53:15.000Z",
   "rotowirenfl.bsky.social": "2026-12-15T20:07:42.000Z"
  },
  "claims": [
@@ -9967,6 +9967,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "A.J. Brown: Out for rest of regular season \n\n https://www.rotowire.com/football/player/aj-brown-13432"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4qd43gvac2y|ajbrown|out|status",
+   "at": "2026-12-15T20:47:26.284Z",
+   "seen": "2026-12-15T20:53:51.417Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4qd43gvac2y",
+   "player": "AJ Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "🚨 AJ Brown (knee, hamstring) won't return in the regular season, per Andrew Callahan."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qdggzbt52c|treveyonhenderson|limited|return",
+   "at": "2026-12-15T20:53:13.000Z",
+   "seen": "2026-12-15T20:53:51.417Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qdggzbt52c",
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Patriots designate TreVeyon Henderson to return"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qdgi3iqt2x|ajbrown|out|status",
+   "at": "2026-12-15T20:53:15.000Z",
+   "seen": "2026-12-15T20:53:51.417Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qdgi3iqt2x",
+   "player": "AJ Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "AJB (ankle) will not return in regular season"
   }
  ]
 }
