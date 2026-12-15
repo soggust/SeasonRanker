@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T00:10:02.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T00:39:12.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-14T20:32:48.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zfgqj6nc2u|zionwilliamson|active|status",
-   "at": "2026-11-24T00:32:45.000Z",
-   "seen": "2026-11-24T00:35:55.560Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zfgqj6nc2u",
-   "player": "Zion Williamson",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Zion Williamson: Cleared to play Monday \n\n https://www.rotowire.com/basketball/player/zion-williamson-4777"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zfj6ulyi25|sammerrill|none|starting",
-   "at": "2026-11-24T00:34:07.000Z",
-   "seen": "2026-11-24T00:35:55.560Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zfj6ulyi25",
-   "player": "Sam Merrill",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.85,
-   "text": "Sam Merrill: Starting Monday \n\n https://www.rotowire.com/basketball/player/sam-merrill-5254"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zg2vzufv2n|treymurphy|active|starting",
-   "at": "2026-11-24T00:44:02.000Z",
-   "seen": "2026-11-24T00:54:16.889Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zg2vzufv2n",
-   "player": "Trey Murphy",
-   "team": null,
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Trey Murphy: Returning to starting five \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n2zhizlgai2l|brandoningram|active|starting",
    "at": "2026-11-24T01:09:49.000Z",
@@ -2527,6 +2488,19 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Draymond Green: Returning Monday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o7gsvuf624|alperensengun|out|status",
+   "at": "2026-12-15T00:36:31.000Z",
+   "seen": "2026-12-15T00:46:33.254Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4o7gsvuf624",
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Alperen Sengun: Sidelined verus Knicks \n\n https://www.rotowire.com/basketball/player/alperen-sengun-5404"
   }
  ]
 }
