@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-15T00:11:47.604Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T21:56:26.897Z",
-  "nflnewsposter.bsky.social": "2026-12-15T04:11:03.622Z",
+  "nflnewsposter.bsky.social": "2026-12-15T05:05:09.721Z",
   "rotoworld-fb.bsky.social": "2026-12-14T23:53:04.000Z",
-  "rotowirenfl.bsky.social": "2026-12-15T04:33:12.000Z"
+  "rotowirenfl.bsky.social": "2026-12-15T05:00:15.000Z"
  },
  "claims": [
   {
@@ -10006,6 +10006,19 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Bhayshul Tuten: Workhorse role in return \n\n https://www.rotowire.com/football/player/bhayshul-tuten-18524"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4ooh5xuxc22|trevorlawrence|out|status",
+   "at": "2026-12-15T05:05:09.721Z",
+   "seen": "2026-12-15T05:05:59.245Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4ooh5xuxc22",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[DiRocco] Jaguars announced QB Trevor Lawrence is in concussion protocol. Will not speak post-game. twitter.com/ESPNdirocco/..."
   }
  ]
 }
