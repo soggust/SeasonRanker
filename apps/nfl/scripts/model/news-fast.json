@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T21:56:26.897Z",
   "nflnewsposter.bsky.social": "2026-12-15T05:18:43.195Z",
-  "rotoworld-fb.bsky.social": "2026-12-14T23:53:04.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-15T06:11:58.000Z",
   "rotowirenfl.bsky.social": "2026-12-15T05:27:42.000Z"
  },
  "claims": [
@@ -10032,6 +10032,19 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Trevor Lawrence: Enters concussion protocol \n\n https://www.rotowire.com/football/player/trevor-lawrence-15357"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4orwxt6532u|bhayshultuten|active|return",
+   "at": "2026-12-15T06:07:41.000Z",
+   "seen": "2026-12-15T07:03:01.005Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4orwxt6532u",
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Workhorse role for Bhayshul Tuten in return"
   }
  ]
 }
