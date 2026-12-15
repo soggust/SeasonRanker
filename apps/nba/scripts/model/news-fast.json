@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T23:21:00.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T23:38:52.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33sqfwvon2u|cadecunningham|out|status",
-   "at": "2026-11-24T23:36:08.000Z",
-   "seen": "2026-11-25T00:06:16.183Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33sqfwvon2u",
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Cade Cunningham: Ruled out Tuesday \n\n https://www.rotowire.com/basketball/player/cade-cunningham-5336"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33yqqn2xg2r|victorwembanyama|questionable|status",
    "at": "2026-11-25T01:23:41.000Z",
@@ -2527,6 +2514,19 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Fred VanVleet: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/fred-vanvleet-3935"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qmona36r2t|dylanharper|out|status",
+   "at": "2026-12-15T23:38:52.000Z",
+   "seen": "2026-12-15T23:54:04.332Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qmona36r2t",
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Dylan Harper: Ruled out Tuesday \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
   }
  ]
 }
