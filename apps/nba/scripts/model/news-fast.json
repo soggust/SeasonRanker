@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T22:13:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T22:33:40.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33pap53e22n|ryankalkbrenner|doubtful|status",
-   "at": "2026-11-24T22:33:39.000Z",
-   "seen": "2026-11-24T23:17:40.348Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33pap53e22n",
-   "player": "Ryan Kalkbrenner",
-   "team": null,
-   "status": "doubtful",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Ryan Kalkbrenner: Doubtful for Wednesday \n\n https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n33rsypzxs2r|adaymara|out|status",
    "at": "2026-11-24T23:19:41.000Z",
@@ -2488,6 +2475,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Kyrie Irving: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qiebhpvl2x|tyresehaliburton|questionable|status",
+   "at": "2026-12-15T22:21:29.000Z",
+   "seen": "2026-12-15T22:45:28.435Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qiebhpvl2x",
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyrese Haliburton: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qikht6532t|treymurphy|active|status",
+   "at": "2026-12-15T22:24:57.000Z",
+   "seen": "2026-12-15T22:45:28.435Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qikht6532t",
+   "player": "Trey Murphy",
+   "team": "NOP",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Trey Murphy: Off injury report for Wednesday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qj22saaz2t|paolobanchero|out|status",
+   "at": "2026-12-15T22:33:40.000Z",
+   "seen": "2026-12-15T22:45:28.435Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qj22saaz2t",
+   "player": "Paolo Banchero",
+   "team": "ORL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Paolo Banchero: Still sidelined \n\n https://www.rotowire.com/basketball/player/paolo-banchero-5700"
   }
  ]
 }
