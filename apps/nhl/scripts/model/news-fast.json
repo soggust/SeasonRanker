@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T20:34:53.024Z",
-  "dailyfaceoff.bsky.social": "2026-12-15T17:32:41.000Z",
-  "dfotoronto.bsky.social": "2026-12-15T17:32:41.000Z",
-  "marklazerus.bsky.social": "2026-12-15T15:01:31.605Z"
+  "dailyfaceoff.bsky.social": "2026-12-15T18:03:50.000Z",
+  "dfotoronto.bsky.social": "2026-12-15T18:04:20.000Z",
+  "marklazerus.bsky.social": "2026-12-15T17:54:38.288Z"
  },
  "claims": [
   {
@@ -1931,6 +1931,58 @@
    "kind": "role",
    "confidence": 0.4,
    "text": "Leafs lineup news: Anthony Stolarz projected starter vs. Wild, Oliver Ekman-Larsson joins Ben Danford"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pyxi4q4c25|jesperbratt|active|return",
+   "at": "2026-12-15T17:45:54.000Z",
+   "seen": "2026-12-15T18:05:58.617Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pyxi4q4c25",
+   "player": "Jesper Bratt",
+   "team": "NJ",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Devils’ Jesper Bratt, Evan Rodrigues to return to lineup vs. Rangers"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pyxi4q4c25|evanrodrigues|active|return",
+   "at": "2026-12-15T17:45:54.000Z",
+   "seen": "2026-12-15T18:05:58.617Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pyxi4q4c25",
+   "player": "Evan Rodrigues",
+   "team": "NJ",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Devils’ Jesper Bratt, Evan Rodrigues to return to lineup vs. Rangers"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pzhvuu6w2v|hampuslindholm|out|status",
+   "at": "2026-12-15T17:55:05.000Z",
+   "seen": "2026-12-15T18:05:58.617Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pzhvuu6w2v",
+   "player": "Hampus Lindholm",
+   "team": "BOS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Bruins’ Hampus Lindholm out ‘at least a few weeks’; David Pastrnak day-to-day"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pzhvuu6w2v|davidpastrnak|questionable|status",
+   "at": "2026-12-15T17:55:05.000Z",
+   "seen": "2026-12-15T18:05:58.617Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4pzhvuu6w2v",
+   "player": "David Pastrnak",
+   "team": "BOS",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Bruins’ Hampus Lindholm out ‘at least a few weeks’; David Pastrnak day-to-day"
   }
  ]
 }

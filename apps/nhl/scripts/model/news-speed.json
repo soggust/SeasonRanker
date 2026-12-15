@@ -1,162 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892859|caseymittelstadt|q": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "1",
-   "name": "Casey Mittelstadt",
-   "status": "q",
-   "athlete": "4233575",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-02T02:07:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:21:02.201Z",
-    "own": "2026-12-04T17:00:02.511Z"
-   }
-  },
-  "401892859|eliaslindholm|out": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "1",
-   "name": "Elias Lindholm",
-   "status": "out",
-   "athlete": "3041994",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-01T19:48:00.000Z"
-   }
-  },
-  "401892859|davidpastrnak|out": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "1",
-   "name": "David Pastrnak",
-   "status": "out",
-   "athlete": "3114778",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-11-30T15:47:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:21:02.201Z",
-    "own": "2026-12-04T17:00:02.505Z"
-   }
-  },
-  "401892859|masonappleton|q": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "Mason Appleton",
-   "status": "q",
-   "athlete": "3942043",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-04T14:31:00.000Z"
-   }
-  },
-  "401892859|williamwallinder|q": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "William Wallinder",
-   "status": "q",
-   "athlete": "4697436",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-04T14:31:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:21:02.201Z",
-    "own": "2026-12-04T17:25:01.864Z"
-   }
-  },
-  "401892859|michaelrasmussen|q": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "Michael Rasmussen",
-   "status": "q",
-   "athlete": "4233576",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-04T02:02:00.000Z"
-   }
-  },
-  "401892859|simonedvinsson|out": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "Simon Edvinsson",
-   "status": "out",
-   "athlete": "4874720",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-04T01:17:00.000Z"
-   }
-  },
-  "401892859|sammontembeault|out": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "Sam Montembeault",
-   "status": "out",
-   "athlete": "3942714",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-11-23T02:02:00.000Z"
-   }
-  },
-  "401892860|kaidenguhle|q": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "10",
-   "name": "Kaiden Guhle",
-   "status": "q",
-   "athlete": "4697399",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-03T14:28:00.000Z"
-   }
-  },
-  "401892860|zackbolduc|q": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "10",
-   "name": "Zack Bolduc",
-   "status": "q",
-   "athlete": "4874734",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-12-03T14:28:00.000Z"
-   }
-  },
-  "401892860|mikematheson|out": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "10",
-   "name": "Mike Matheson",
-   "status": "out",
-   "athlete": "2976851",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-11-24T14:59:00.000Z"
-   }
-  },
-  "401892860|garnethathaway|out": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "26",
-   "name": "Garnet Hathaway",
-   "status": "out",
-   "athlete": "3149633",
-   "espn": {
-    "seen": "2026-12-04T16:44:16.457Z",
-    "own": "2026-11-28T21:05:00.000Z"
-   }
-  },
   "401892861|dentonmateychuk|q": {
    "game": "401892861",
    "start": "2026-12-05T19:00Z",
@@ -797,30 +641,6 @@
     "own": "2026-11-14T15:10:00.000Z"
    }
   },
-  "401892860|chriskreider|out": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "10",
-   "name": "Chris Kreider",
-   "status": "out",
-   "athlete": "5833",
-   "espn": {
-    "seen": "2026-12-04T17:16:52.001Z",
-    "own": "2026-11-15T18:04:00.000Z"
-   }
-  },
-  "401892860|jonahgadjovich|out": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "26",
-   "name": "Jonah Gadjovich",
-   "status": "out",
-   "athlete": "4233890",
-   "espn": {
-    "seen": "2026-12-04T17:16:52.001Z",
-    "own": "2026-11-19T16:20:00.000Z"
-   }
-  },
   "401892862|nickrobertson|out": {
    "game": "401892862",
    "start": "2026-12-05T20:00Z",
@@ -1149,38 +969,6 @@
     "own": "2026-10-12T16:46:00.000Z"
    }
   },
-  "401892859|michaelrasmussen|out": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "Michael Rasmussen",
-   "status": "out",
-   "athlete": "4233576",
-   "espn": {
-    "seen": "2026-12-04T17:37:59.605Z",
-    "own": "2026-12-04T17:29:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:21:02.201Z",
-    "own": "2026-12-04T17:30:02.809Z"
-   }
-  },
-  "401892860|kaidenguhle|out": {
-   "game": "401892860",
-   "start": "2026-12-05T18:00Z",
-   "team": "10",
-   "name": "Kaiden Guhle",
-   "status": "out",
-   "athlete": "4697399",
-   "espn": {
-    "seen": "2026-12-04T17:45:12.757Z",
-    "own": "2026-12-04T17:38:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-04T20:21:02.201Z",
-    "own": "2026-12-04T17:40:02.292Z"
-   }
-  },
   "401892867|markstone|out": {
    "game": "401892867",
    "start": "2026-12-06T00:00Z",
@@ -1195,18 +983,6 @@
    "sleeper": {
     "seen": "2026-12-05T20:22:16.435Z",
     "own": "2026-12-04T21:15:10.446Z"
-   }
-  },
-  "401892859|masonappleton|out": {
-   "game": "401892859",
-   "start": "2026-12-05T18:00Z",
-   "team": "5",
-   "name": "Mason Appleton",
-   "status": "out",
-   "athlete": "3942043",
-   "espn": {
-    "seen": "2026-12-05T03:32:55.957Z",
-    "own": "2026-12-05T03:26:00.000Z"
    }
   },
   "401892871|elmersoderblom|out": {
