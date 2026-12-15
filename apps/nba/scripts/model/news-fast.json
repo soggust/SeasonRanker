@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T22:33:40.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T23:08:29.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
@@ -2514,6 +2514,19 @@
    "kind": "status",
    "confidence": 0.75,
    "text": "Paolo Banchero: Still sidelined \n\n https://www.rotowire.com/basketball/player/paolo-banchero-5700"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qkyd2wdv2g|lukadoncic|questionable|status",
+   "at": "2026-12-15T23:08:29.000Z",
+   "seen": "2026-12-15T23:09:47.526Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qkyd2wdv2g",
+   "player": "Luka Doncic",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Luka Doncic: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
   }
  ]
 }
