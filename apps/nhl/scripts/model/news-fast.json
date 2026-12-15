@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-14T20:34:53.024Z",
-  "dailyfaceoff.bsky.social": "2026-12-15T17:05:39.000Z",
-  "dfotoronto.bsky.social": "2026-12-15T17:00:05.434Z",
+  "dailyfaceoff.bsky.social": "2026-12-15T17:32:41.000Z",
+  "dfotoronto.bsky.social": "2026-12-15T17:32:41.000Z",
   "marklazerus.bsky.social": "2026-12-15T15:01:31.605Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n336xry7c32s|ryannugenthopkins|active|return",
-   "at": "2026-11-24T17:42:20.000Z",
-   "seen": "2026-11-24T18:03:30.675Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n336xry7c32s",
-   "player": "Ryan Nugent-Hopkins",
-   "team": "EDM",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Oilers’ Ryan Nugent-Hopkins to return to lineup after five-game absence"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n33dybl27p2i|ryanpulock|out|status",
    "at": "2026-11-24T19:12:05.000Z",
@@ -1918,6 +1905,32 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Bowen Byram has had a scary and frustrating start to his Blackhawks career. @scottpowers.bsky.social has the latest on the long-absent No. 1 defenseman:\nwww.nytimes.com/athletic/786... [Blackhawks’ Bo"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4py7uhx2a2t|anthonystolarz|none|starting",
+   "at": "2026-12-15T17:32:41.000Z",
+   "seen": "2026-12-15T17:45:33.200Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4py7uhx2a2t",
+   "player": "Anthony Stolarz",
+   "team": "TOR",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.6,
+   "text": "Leafs lineup news: Anthony Stolarz projected starter vs. Wild, Oliver Ekman-Larsson joins Ben Danford"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4py7uhx2a2t|oliverekmanlarsson|none|role",
+   "at": "2026-12-15T17:32:41.000Z",
+   "seen": "2026-12-15T17:45:33.200Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4py7uhx2a2t",
+   "player": "Oliver Ekman-Larsson",
+   "team": "TOR",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.4,
+   "text": "Leafs lineup news: Anthony Stolarz projected starter vs. Wild, Oliver Ekman-Larsson joins Ben Danford"
   }
  ]
 }

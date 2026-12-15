@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T17:00:07.000Z",
+  "rotowirenba.bsky.social": "2026-12-15T17:32:05.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T13:52:28.000Z"
  },
@@ -2488,6 +2488,19 @@
    "kind": "benched",
    "confidence": 0.8,
    "text": "Dejounte Murray: Limited role continues off bench \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4py6rsxra2x|darrynpeterson|out|status",
+   "at": "2026-12-15T17:32:05.000Z",
+   "seen": "2026-12-15T17:45:33.200Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4py6rsxra2x",
+   "player": "Darryn Peterson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Darryn Peterson: To miss at least one week \n\n https://www.rotowire.com/basketball/player/darryn-peterson-6924"
   }
  ]
 }
