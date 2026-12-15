@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-14T21:56:26.897Z",
   "nflnewsposter.bsky.social": "2026-12-15T05:18:43.195Z",
-  "rotoworld-fb.bsky.social": "2026-12-15T06:11:58.000Z",
-  "rotowirenfl.bsky.social": "2026-12-15T05:27:42.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-15T14:01:22.000Z",
+  "rotowirenfl.bsky.social": "2026-12-15T14:21:22.000Z"
  },
  "claims": [
   {
@@ -10045,6 +10045,32 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Jaguars placed QB Trevor Lawrence in concussion protocol after Monday night’s win over the Steelers.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4pmfxyizg2d|lawrence|questionable|status",
+   "at": "2026-12-15T14:01:22.000Z",
+   "seen": "2026-12-15T14:23:27.525Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4pmfxyizg2d",
+   "player": "Lawrence",
+   "team": "JAX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Lawrence placed in concussion protocol"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4pnjqk27o2o|jahmyrgibbs|active|return",
+   "at": "2026-12-15T14:21:22.000Z",
+   "seen": "2026-12-15T14:23:27.525Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4pnjqk27o2o",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.4,
+   "text": "Jahmyr Gibbs: Still targeting Week 15 return \n\n https://www.rotowire.com/football/player/jahmyr-gibbs-16808"
   }
  ]
 }
