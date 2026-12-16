@@ -1,90 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892871|elmersoderblom|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "16",
-   "name": "Elmer Soderblom",
-   "status": "out",
-   "athlete": "5075840",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-12-04T16:08:00.000Z"
-   }
-  },
-  "401892871|egorchinakhov|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "16",
-   "name": "Egor Chinakhov",
-   "status": "out",
-   "athlete": "4697404",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-11-26T03:11:00.000Z"
-   }
-  },
-  "401892871|nickrobertson|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "16",
-   "name": "Nick Robertson",
-   "status": "out",
-   "athlete": "4565275",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-11-20T16:08:00.000Z"
-   }
-  },
-  "401892871|ryangraves|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "16",
-   "name": "Ryan Graves",
-   "status": "out",
-   "athlete": "3042122",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-09-27T15:21:00.000Z"
-   }
-  },
-  "401892871|igorchernyshov|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "18",
-   "name": "Igor Chernyshov",
-   "status": "out",
-   "athlete": "5216907",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892871|quentinmusty|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "18",
-   "name": "Quentin Musty",
-   "status": "out",
-   "athlete": "5149209",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892871|kylekeyser|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "18",
-   "name": "Kyle Keyser",
-   "status": "out",
-   "athlete": "4329962",
-   "espn": {
-    "seen": "2026-12-05T15:42:36.474Z",
-    "own": "2026-09-28T22:10:00.000Z"
-   }
-  },
   "401892873|kaidenguhle|out": {
    "game": "401892873",
    "start": "2026-12-07T00:00Z",
@@ -1107,18 +1023,6 @@
    "sleeper": {
     "seen": "2026-12-06T20:09:46.956Z",
     "own": "2026-12-06T17:45:34.416Z"
-   }
-  },
-  "401892871|hendrixlapierre|out": {
-   "game": "401892871",
-   "start": "2026-12-06T20:00Z",
-   "team": "16",
-   "name": "Hendrix Lapierre",
-   "status": "out",
-   "athlete": "4697405",
-   "espn": {
-    "seen": "2026-12-06T18:35:16.392Z",
-    "own": "2026-12-06T18:14:00.000Z"
    }
   },
   "401892878|nikitakucherov|out": {
@@ -7877,6 +7781,10 @@
    "espn": {
     "seen": "2026-12-15T16:42:14.225Z",
     "own": "2026-12-15T14:24:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-16T21:14:47.377Z",
+    "own": "2026-12-16T18:20:06.047Z"
    }
   },
   "401892942|danvladar|out": {
@@ -8021,6 +7929,10 @@
    "espn": {
     "seen": "2026-12-15T16:42:14.225Z",
     "own": "2026-12-12T18:52:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-16T21:14:47.377Z",
+    "own": "2026-12-15T20:30:04.190Z"
    }
   },
   "401892943|joshmanson|out": {
@@ -8370,6 +8282,10 @@
    "espn": {
     "seen": "2026-12-16T16:35:21.063Z",
     "own": "2026-12-16T14:26:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-16T21:14:47.377Z",
+    "own": "2026-12-16T19:05:06.349Z"
    }
   },
   "401892946|tylertucker|out": {
@@ -8910,6 +8826,10 @@
    "espn": {
     "seen": "2026-12-16T18:06:20.334Z",
     "own": "2026-12-16T03:14:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-16T21:14:47.377Z",
+    "own": "2026-12-16T18:20:06.046Z"
    }
   },
   "401892947|brennanothmann|out": {
@@ -8946,6 +8866,11 @@
    "espn": {
     "seen": "2026-12-16T18:47:47.537Z",
     "own": "2026-12-16T18:36:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-16T19:18:00.640Z",
+    "own": "2026-12-16T19:15:32.000Z",
+    "why": "@dailyfaceoff.bsky.social: Avalanche’s Logan O’Connor out week-to-week with uppe"
    }
   },
   "401892949|owenpickering|out": {
@@ -8958,6 +8883,11 @@
    "espn": {
     "seen": "2026-12-16T19:16:15.345Z",
     "own": "2026-12-16T18:54:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-16T19:38:37.497Z",
+    "own": "2026-12-16T19:28:32.000Z",
+    "why": "@dailyfaceoff.bsky.social: Penguins’ Owen Pickering out six months following sho"
    }
   }
  }
