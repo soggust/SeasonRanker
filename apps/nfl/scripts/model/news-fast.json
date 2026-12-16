@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T17:42:58.013Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T18:17:57.889Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T16:31:00.172Z",
-  "nflnewsposter.bsky.social": "2026-12-16T17:31:22.704Z",
-  "rotoworld-fb.bsky.social": "2026-12-16T17:49:19.000Z",
-  "rotowirenfl.bsky.social": "2026-12-16T18:04:19.000Z"
+  "nflnewsposter.bsky.social": "2026-12-16T18:26:12.045Z",
+  "rotoworld-fb.bsky.social": "2026-12-16T18:21:06.000Z",
+  "rotowirenfl.bsky.social": "2026-12-16T18:25:08.000Z"
  },
  "claims": [
   {
@@ -9733,6 +9733,45 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Antonio Williams (knee) returns to practice"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4skvf2z2427|pierce|questionable|status",
+   "at": "2026-12-16T18:12:10.000Z",
+   "seen": "2026-12-16T18:29:12.569Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4skvf2z2427",
+   "player": "Pierce",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Pierce (heel) not returning to practice this week"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4slfdyrnw2d|bateman|limited|return",
+   "at": "2026-12-16T18:21:06.000Z",
+   "seen": "2026-12-16T18:29:12.569Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4slfdyrnw2d",
+   "player": "Bateman",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.55,
+   "text": "Bateman (illness) returns to practice on Wednesday"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4slkur5lc2l|chuckclark|out|status",
+   "at": "2026-12-16T18:24:12.006Z",
+   "seen": "2026-12-16T18:29:12.569Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4slkur5lc2l",
+   "player": "Chuck Clark",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schefter] Hearing officer Ron Rivera, jointly appointed by the NFL and the NFLPA, has upheld the one-game suspension of Lions S Chuck Clark. He now will miss Sunday’s game against Minnesota. twitter."
   }
  ]
 }
