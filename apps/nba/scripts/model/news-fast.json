@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-16T14:39:59.000Z",
+  "rotowirenba.bsky.social": "2026-12-16T15:07:29.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
@@ -2540,6 +2540,19 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Sam Merrill: Starting Tuesday \n\n https://www.rotowire.com/basketball/player/sam-merrill-5254"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4saked2ai26|stephencurry|questionable|status",
+   "at": "2026-12-16T15:07:03.000Z",
+   "seen": "2026-12-16T15:13:00.974Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4saked2ai26",
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Stephen Curry: Downgraded to questionable \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
   }
  ]
 }

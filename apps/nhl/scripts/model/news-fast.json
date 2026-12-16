@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-16T12:38:22.616Z",
   "notfriedgehnic.bsky.social": "2026-12-15T19:06:11.941Z",
-  "dailyfaceoff.bsky.social": "2026-12-16T14:12:53.000Z",
-  "dfotoronto.bsky.social": "2026-12-16T12:09:38.000Z",
-  "marklazerus.bsky.social": "2026-12-16T09:59:22.899Z"
+  "dailyfaceoff.bsky.social": "2026-12-16T15:02:58.000Z",
+  "dfotoronto.bsky.social": "2026-12-16T14:53:50.961Z",
+  "marklazerus.bsky.social": "2026-12-16T14:58:36.922Z"
  },
  "claims": [
   {
@@ -1918,6 +1918,19 @@
    "kind": "restriction",
    "confidence": 0.6,
    "text": "Maple Leafs’ Jim Hiller explains why Gavin McKenna received limited ice time in 3rd period vs. Wild"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4sad2mel42n|andreivasilevskiy|questionable|status",
+   "at": "2026-12-16T15:02:58.000Z",
+   "seen": "2026-12-16T15:13:00.974Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4sad2mel42n",
+   "player": "Andrei Vasilevskiy",
+   "team": "TBL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "The Lightning’s injury woes continue as star goaltender Andrei Vasilevskiy exited Tuesday’s game against the Penguins after the first period with an injury."
   }
  ]
 }
