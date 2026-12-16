@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-16T21:34:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-16T22:27:55.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-16T21:42:46.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36a3cxopo2l|zachlavine|out|status",
-   "at": "2026-11-25T22:40:12.000Z",
-   "seen": "2026-11-26T00:07:16.438Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36a3cxopo2l",
-   "player": "Zach LaVine",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Zach LaVine: Ruled out Wednesday \n\n https://www.rotowire.com/basketball/player/zach-lavine-3597"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36box7mb72r|joshhart|active|status",
    "at": "2026-11-25T23:09:04.000Z",
@@ -2540,6 +2527,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Stephen Curry: Ruled out Wednesday \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sxjjdcif2t|dejountemurray|none|starting",
+   "at": "2026-12-16T21:58:11.000Z",
+   "seen": "2026-12-16T22:48:27.491Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sxjjdcif2t",
+   "player": "Dejounte Murray",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Dejounte Murray: Set to start sans Gillespie \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sxzctxvs24|calebwilson|out|status",
+   "at": "2026-12-16T22:07:01.000Z",
+   "seen": "2026-12-16T22:48:27.491Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sxzctxvs24",
+   "player": "Caleb Wilson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Caleb Wilson: Expected to miss at least two more weeks \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sykcfoiv2n|jaylenbrown|questionable|status",
+   "at": "2026-12-16T22:16:31.000Z",
+   "seen": "2026-12-16T22:48:27.491Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sykcfoiv2n",
+   "player": "Jaylen Brown",
+   "team": "BOS",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaylen Brown: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
   }
  ]
 }
