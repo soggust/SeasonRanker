@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T17:12:56.760Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T17:27:56.793Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T16:31:00.172Z",
-  "nflnewsposter.bsky.social": "2026-12-16T16:45:29.466Z",
-  "rotoworld-fb.bsky.social": "2026-12-16T17:08:45.000Z",
+  "nflnewsposter.bsky.social": "2026-12-16T17:31:22.704Z",
+  "rotoworld-fb.bsky.social": "2026-12-16T17:35:51.000Z",
   "rotowirenfl.bsky.social": "2026-12-16T17:18:01.000Z"
  },
  "claims": [
@@ -9720,6 +9720,19 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Repost by @AdamSchefter\n\nWe are at Bucs practice today and will be on ESPN/NFLN all day starting at noon. Bucky Irving is not at practice. We’ll hear from Todd Bowles on the running back in the 1et ho"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4si47jd6w2c|boston|out|status",
+   "at": "2026-12-16T17:22:18.000Z",
+   "seen": "2026-12-16T17:39:50.618Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4si47jd6w2c",
+   "player": "Boston",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.55,
+   "text": "Boston (concussion) sits out practice Wednesday"
   }
  ]
 }

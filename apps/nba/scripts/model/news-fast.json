@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-16T16:53:19.000Z",
+  "rotowirenba.bsky.social": "2026-12-16T17:36:42.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-16T16:54:05.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n35pbqihq32e|graysonallen|out|status",
-   "at": "2026-11-25T17:39:34.000Z",
-   "seen": "2026-11-25T17:59:34.578Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n35pbqihq32e",
-   "player": "Grayson Allen",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Grayson Allen: Out Wednesday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n35q2gkvt62l|jalenbrunson|questionable|status",
    "at": "2026-11-25T17:53:22.000Z",
@@ -2553,6 +2540,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Stephen Curry: Downgraded to questionable \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sisbuick2t|kyrieirving|active|status",
+   "at": "2026-12-16T17:34:39.000Z",
+   "seen": "2026-12-16T17:39:50.618Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sisbuick2t",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyrie Irving: Cleared to play Wednesday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sivxpell26|pjwashington|out|status",
+   "at": "2026-12-16T17:36:42.000Z",
+   "seen": "2026-12-16T17:39:50.618Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sivxpell26",
+   "player": "P.J. Washington",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "P.J. Washington: Ruled out Wednesday \n\n https://www.rotowire.com/basketball/player/pj-washington-4781"
   }
  ]
 }

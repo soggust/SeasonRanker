@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-16T12:38:22.616Z",
   "notfriedgehnic.bsky.social": "2026-12-15T19:06:11.941Z",
-  "dailyfaceoff.bsky.social": "2026-12-16T17:08:44.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-16T17:36:16.000Z",
   "dfotoronto.bsky.social": "2026-12-16T17:15:28.310Z",
   "marklazerus.bsky.social": "2026-12-16T14:58:36.922Z"
  },
@@ -1866,6 +1866,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "The Lightning’s injury woes continue as star goaltender Andrei Vasilevskiy exited Tuesday’s game against the Penguins after the first period with an injury."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4si47i4j32a|egorchinakhov|out|status",
+   "at": "2026-12-16T17:22:18.000Z",
+   "seen": "2026-12-16T17:39:50.618Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4si47i4j32a",
+   "player": "Egor Chinakhov",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Penguins’ Egor Chinakhov out week-to-week with lower-body injury"
   }
  ]
 }
