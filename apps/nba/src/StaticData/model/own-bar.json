@@ -1,12 +1,12 @@
 {
  "sport": "nba",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "993bcdb9",
- "at": "2026-12-14T09:58:05.908Z",
+ "commit": "9255c571",
+ "at": "2026-12-16T09:11:56.324Z",
  "current": 2027,
  "held": 1150,
- "before": -33.7,
- "after": -16.85,
+ "before": -32.4,
+ "after": -16.2,
  "keys": {
   "ml:away": {
    "n": 699,
@@ -29,8 +29,8 @@
    "sum": -18.37
   },
   "prop:fg3:under": {
-   "n": 553,
-   "sum": 36.59
+   "n": 555,
+   "sum": 36.36
   },
   "prop:pra:over": {
    "n": 20,
@@ -45,16 +45,16 @@
    "sum": 0.64
   },
   "prop:pts:under": {
-   "n": 46,
-   "sum": -1.39
+   "n": 47,
+   "sum": -0.38
   },
   "prop:reb:over": {
    "n": 616,
    "sum": -69.95
   },
   "prop:reb:under": {
-   "n": 3772,
-   "sum": 152.41
+   "n": 3773,
+   "sum": 153.25
   },
   "spread:away": {
    "n": 29,

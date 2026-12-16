@@ -1,12 +1,12 @@
 {
  "sport": "nhl",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "18ade2aa",
- "at": "2026-12-10T09:17:13.658Z",
+ "commit": "9255c571",
+ "at": "2026-12-16T09:17:20.990Z",
  "current": 2027,
  "held": 541,
- "before": -1,
- "after": -0.5,
+ "before": -2.45,
+ "after": -1.22,
  "keys": {
   "ml:away": {
    "n": 292,
@@ -21,8 +21,8 @@
    "sum": -2.25
   },
   "prop:pts:under": {
-   "n": 220,
-   "sum": -16.46
+   "n": 222,
+   "sum": -15.81
   },
   "prop:saves:over": {
    "n": 11,
@@ -37,8 +37,8 @@
    "sum": -4.88
   },
   "prop:sog:under": {
-   "n": 2142,
-   "sum": -57.51
+   "n": 2112,
+   "sum": -51.02
   },
   "spread:away": {
    "n": 232,

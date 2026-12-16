@@ -1,7 +1,7 @@
 {
  "v": 1,
  "sport": "nba",
- "at": "2026-12-14T09:44:55.518Z",
+ "at": "2026-12-16T09:10:38.047Z",
  "epoch": "2026-10-26T15:00:00Z",
  "markets": {
   "spread": {
@@ -720,16 +720,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": -0.0302,
-    "rn": 46,
+    "roi": -0.0081,
+    "rn": 47,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 46,
-     "rs": -1.3901,
-     "rs2": 44.1159
+     "rn": 47,
+     "rs": -0.3801,
+     "rs2": 45.136
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -774,16 +774,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0404,
-    "rn": 3772,
+    "roi": 0.0406,
+    "rn": 3773,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 3772,
-     "rs": 152.4087,
-     "rs2": 3466.0489
+     "rn": 3773,
+     "rs": 153.246,
+     "rs2": 3466.739
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -882,16 +882,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0662,
-    "rn": 553,
+    "roi": 0.0655,
+    "rn": 555,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 553,
-     "rs": 36.5858,
-     "rs2": 636.9072
+     "rn": 555,
+     "rs": 36.355,
+     "rs2": 638.4989
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -1044,16 +1044,16 @@
     "ev": null,
     "evS": null,
     "beat": null,
-    "roi": 0.0946,
-    "rn": 43,
+    "roi": 0.1154,
+    "rn": 44,
     "stats": {
      "n": 0,
      "s": 0,
      "s2": 0,
      "beat": 0,
-     "rn": 43,
-     "rs": 4.0672,
-     "rs2": 31.5427
+     "rn": 44,
+     "rs": 5.0772,
+     "rs2": 32.5628
     },
     "why": "0 with a close, - shrunk",
     "seasons": {
@@ -1100,5 +1100,5 @@
   }
  },
  "k": 100,
- "commit": "993bcdb9"
+ "commit": "9255c571"
 }
