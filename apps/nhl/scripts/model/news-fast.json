@@ -4,7 +4,7 @@
   "johnston-bot.bsky.social": "2026-12-10T22:54:40.831Z",
   "notfriedgehnic.bsky.social": "2026-12-15T19:06:11.941Z",
   "dailyfaceoff.bsky.social": "2026-12-16T07:26:49.000Z",
-  "dfotoronto.bsky.social": "2026-12-16T06:19:26.000Z",
+  "dfotoronto.bsky.social": "2026-12-16T11:06:59.000Z",
   "marklazerus.bsky.social": "2026-12-16T09:59:22.899Z"
  },
  "claims": [
@@ -1918,6 +1918,19 @@
    "kind": "return",
    "confidence": 0.95,
    "text": "Leafs’ Oliver Ekman-Larsson returns to lineup after three-game absence"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4rt53whoh24|gavinmckenna|none|restriction",
+   "at": "2026-12-16T11:06:59.000Z",
+   "seen": "2026-12-16T11:15:15.375Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4rt53whoh24",
+   "player": "Gavin McKenna",
+   "team": "TOR",
+   "status": "none",
+   "kind": "restriction",
+   "confidence": 0.6,
+   "text": "Maple Leafs’ Jim Hiller explains why Gavin McKenna received limited ice time in 3rd period vs. Wild"
   }
  ]
 }
