@@ -2,27 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-15T23:27:54.757Z",
-  "rapsheet.bsky.social": "2026-12-15T15:43:43.609Z",
+  "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-15T22:27:08.924Z",
   "nflnewsposter.bsky.social": "2026-12-15T22:02:36.613Z",
-  "rotoworld-fb.bsky.social": "2026-12-15T22:04:43.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-16T00:31:29.000Z",
   "rotowirenfl.bsky.social": "2026-12-15T22:07:43.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n33vu7duo62y|jkdobbins|out|status",
-   "at": "2026-11-25T00:31:56.885Z",
-   "seen": "2026-11-25T00:33:31.447Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n33vu7duo62y",
-   "player": "J.K. Dobbins",
-   "team": "DEN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "More about Broncos running back J.K. Dobbins being suspended one game for detrimental conduct, via @Jeff_Legwold:\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n34cdwvx2k2z|aaronrodgers|none|benched",
    "at": "2026-11-25T04:15:29.833Z",
@@ -9876,6 +9863,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Eagles place Greenard (ankle) on season-ending IR"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qp4qixgd23|dallasgoedert|limited|status",
+   "at": "2026-12-16T00:22:33.000Z",
+   "seen": "2026-12-16T00:37:05.148Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qp4qixgd23",
+   "player": "Dallas Goedert",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Dallas Goedert (shoulder) limited Tuesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qpmq5jcl2u|dandreswift|active|status",
+   "at": "2026-12-16T00:31:29.000Z",
+   "seen": "2026-12-16T00:37:05.148Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4qpmq5jcl2u",
+   "player": "D'Andre Swift",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "D'Andre Swift (knee) practices in full Tuesday"
   }
  ]
 }
