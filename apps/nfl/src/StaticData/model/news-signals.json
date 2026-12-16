@@ -3,6 +3,39 @@
  "days": 2,
  "signals": [
   {
+   "team": "34",
+   "abbr": "HOU",
+   "athlete": "4372030",
+   "player": "Christian Barmore",
+   "kind": "role",
+   "direction": "none",
+   "confidence": 0.3,
+   "headline": "Texans claim former Patriots DL Christian Barmore off waivers",
+   "at": "2026-12-15T23:48:42.000Z"
+  },
+  {
+   "team": "17",
+   "abbr": "NE",
+   "athlete": "4432710",
+   "player": "TreVeyon Henderson",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
+   "at": "2026-12-15T23:00:45.000Z"
+  },
+  {
+   "team": "20",
+   "abbr": "NYJ",
+   "athlete": "4426817",
+   "player": "Jarvis Brownlee Jr",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.8,
+   "headline": "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
+   "at": "2026-12-15T21:16:14.000Z"
+  },
+  {
    "team": "28",
    "abbr": "WSH",
    "athlete": "4360438",
@@ -34,18 +67,7 @@
    "confidence": 0.9,
    "headline": "QB Justin Herbert has best game of season in Chargers' rout of Raiders",
    "at": "2026-12-14T03:44:50.000Z"
-  },
-  {
-   "team": "1",
-   "abbr": "ATL",
-   "athlete": "14012",
-   "player": "Andy Dalton",
-   "kind": "starting",
-   "direction": "up",
-   "confidence": 0.7,
-   "headline": "Andy Dalton to remain Falcons' starter despite loss, another playoff-less year",
-   "at": "2026-12-13T23:56:22.000Z"
   }
  ],
- "at": "2026-12-15T12:45:19.580Z"
+ "at": "2026-12-16T00:14:47.592Z"
 }

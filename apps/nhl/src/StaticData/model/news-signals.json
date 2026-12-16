@@ -3,6 +3,17 @@
  "days": 2,
  "signals": [
   {
+   "team": "3",
+   "abbr": "CGY",
+   "athlete": "2562606",
+   "player": "Jonathan Huberdeau",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Flames' Jonathan Huberdeau (hip) to make season debut Tuesday",
+   "at": "2026-12-15T19:21:24.000Z"
+  },
+  {
    "team": "4",
    "abbr": "CHI",
    "athlete": "4565225",
@@ -14,5 +25,5 @@
    "at": "2026-12-14T23:04:11.000Z"
   }
  ],
- "at": "2026-12-15T04:23:31.544Z"
+ "at": "2026-12-16T00:14:47.592Z"
 }
