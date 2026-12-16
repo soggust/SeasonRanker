@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T15:28:00.114Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T16:42:59.973Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T16:31:00.172Z",
-  "nflnewsposter.bsky.social": "2026-12-16T15:31:09.357Z",
-  "rotoworld-fb.bsky.social": "2026-12-16T16:33:25.000Z",
-  "rotowirenfl.bsky.social": "2026-12-16T16:27:11.000Z"
+  "nflnewsposter.bsky.social": "2026-12-16T16:45:29.466Z",
+  "rotoworld-fb.bsky.social": "2026-12-16T16:50:52.000Z",
+  "rotowirenfl.bsky.social": "2026-12-16T16:49:33.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n35lz5qagy2h|kennethwalker|out|status",
-   "at": "2026-11-25T16:41:04.000Z",
-   "seen": "2026-11-25T16:46:23.907Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n35lz5qagy2h",
-   "player": "Kenneth Walker",
-   "team": "KC",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Schultz: KWIII (groin) out for Thanksgiving game"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n35mfnnbit2d|kennethwalker|questionable|status",
-   "at": "2026-11-25T16:48:04.000Z",
-   "seen": "2026-11-25T17:08:32.912Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n35mfnnbit2d",
-   "player": "Kenneth Walker",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.4,
-   "text": "Kenneth Walker: In line to be out for Thursday's game \n\n https://www.rotowire.com/football/player/kenneth-walker-15909"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n35mkrr6xc2z|kennethwalker|out|status",
-   "at": "2026-11-25T16:50:56.473Z",
-   "seen": "2026-11-25T17:08:32.912Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n35mkrr6xc2z",
-   "player": "Kenneth Walker III",
-   "team": "KC",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "The Chiefs are ruling out RB Kenneth Walker III for Thursday. Not quite ready yet."
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n35nhjlxvq2z|kennethwalker|out|status",
    "at": "2026-11-25T17:07:00.910Z",
@@ -9733,6 +9694,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "[Schultz] RB Bucky Irving has been dealing with a lower-leg injury from Sunday’s game. Team is hopeful it can work with him [with] recovery process, with hopes of having him continue his football care"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4sftj6r3s2k|saucegardner|out|status",
+   "at": "2026-12-16T16:41:39.403Z",
+   "seen": "2026-12-16T16:57:52.286Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4sftj6r3s2k",
+   "player": "Sauce Gardner",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "[Rapoport] Sauce Gardner is being placed on Injured Reserve with a fractured vertebrae in his neck, Colts coach Shane Steichen told reporters. No surgery. twitter.com/rapsheet/sta..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4sfvw4dcb2c|saucegardner|out|status",
+   "at": "2026-12-16T16:42:59.973Z",
+   "seen": "2026-12-16T16:57:52.286Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4sfvw4dcb2c",
+   "player": "Sauce Gardner",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.96,
+   "text": "Colts are placing CB Sauce Gardner on injured reserve due to a fractured vertebrae in his neck that will not require surgery.\n\nOriginal post"
   }
  ]
 }
