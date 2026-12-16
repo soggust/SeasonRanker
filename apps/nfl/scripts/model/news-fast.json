@@ -1,106 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T18:17:57.889Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T18:33:00.147Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T16:31:00.172Z",
   "nflnewsposter.bsky.social": "2026-12-16T18:26:12.045Z",
   "rotoworld-fb.bsky.social": "2026-12-16T18:21:06.000Z",
-  "rotowirenfl.bsky.social": "2026-12-16T18:25:08.000Z"
+  "rotowirenfl.bsky.social": "2026-12-16T18:49:46.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35s4ldky22y|alecpierce|out|status",
-   "at": "2026-11-25T18:30:22.424Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35s4ldky22y",
-   "player": "Alec Pierce",
-   "team": "IND",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Alec Pierce suffered a partially torn Achilles in Week 2 at Kansas City.\n\nPierce remains hopeful for a return later this season"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35sk3xgv22y|saquonbarkley|active|status",
-   "at": "2026-11-25T18:37:56.060Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35sk3xgv22y",
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "Eagles players not listed on injury report for Week 12:\n\nSaquon Barkley (neck, illness) \nDallas Goedert (shin) \nQuinyon Mitchell (hamstring)"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35sk3xgv22y|quinyonmitchell|active|status",
-   "at": "2026-11-25T18:37:56.060Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35sk3xgv22y",
-   "player": "Quinyon Mitchell",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "Eagles players not listed on injury report for Week 12:\n\nSaquon Barkley (neck, illness) \nDallas Goedert (shin) \nQuinyon Mitchell (hamstring)"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35sk3xgv22y|dallasgoedert|active|status",
-   "at": "2026-11-25T18:37:56.060Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n35sk3xgv22y",
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "Eagles players not listed on injury report for Week 12:\n\nSaquon Barkley (neck, illness) \nDallas Goedert (shin) \nQuinyon Mitchell (hamstring)"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35szxcwzcrf|aaronrodgers|out|benched",
-   "at": "2026-11-25T18:46:48.065Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35szxcwzcrf",
-   "player": "Aaron Rodgers",
-   "team": "PIT",
-   "status": "out",
-   "kind": "benched",
-   "confidence": 0.8,
-   "text": "[Garafolo] Aaron Rodgers on Pat McAfee Show: “This has been months of conversation leading up to the last couple of days when things went to a different place.” Says Pat Friermuth was the one who told"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n35t2lkv5h2s|samdarnold|active|starting",
-   "at": "2026-11-25T18:47:09.000Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n35t2lkv5h2s",
-   "player": "Sam Darnold",
-   "team": null,
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.7,
-   "text": "Rapoport: Sam Darnold (oblique) expected to start"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n35tf64ux32m|daltonkincaid|questionable|status",
-   "at": "2026-11-25T18:53:04.000Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n35tf64ux32m",
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Dalton Kincaid: Questionable for Thursday's game \n\n https://www.rotowire.com/football/player/dalton-kincaid-16697"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o|jaishawnbarham|active|status",
    "at": "2026-11-25T19:15:42.097Z",
@@ -9772,6 +9681,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "[Schefter] Hearing officer Ron Rivera, jointly appointed by the NFL and the NFLPA, has upheld the one-game suspension of Lions S Chuck Clark. He now will miss Sunday’s game against Minnesota. twitter."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4slzxocco2b|tylershough|none|restriction",
+   "at": "2026-12-16T18:32:38.000Z",
+   "seen": "2026-12-16T18:54:43.114Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4slzxocco2b",
+   "player": "Tyler Shough",
+   "team": null,
+   "status": "none",
+   "kind": "restriction",
+   "confidence": 0.55,
+   "text": "Tyler Shough: Progressing in shoulder rehab \n\n https://www.rotowire.com/football/player/tyler-shough-17037"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4sm2m3rhy2e|chuckclark|out|status",
+   "at": "2026-12-16T18:32:59.685Z",
+   "seen": "2026-12-16T18:54:43.114Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4sm2m3rhy2e",
+   "player": "Chuck Clark",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Hearing officer Ron Rivera, jointly appointed by the NFL and the NFLPA, has upheld the one-game suspension of Lions S Chuck Clark. He now will miss Sunday’s game against Minnesota.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4sme3msq22a|denzelboston|none|restriction",
+   "at": "2026-12-16T18:38:18.000Z",
+   "seen": "2026-12-16T18:54:43.114Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4sme3msq22a",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "none",
+   "kind": "restriction",
+   "confidence": 0.4,
+   "text": "Denzel Boston: On track to miss practice Wednesday. \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
   }
  ]
 }
