@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-16T18:57:05.000Z",
+  "rotowirenba.bsky.social": "2026-12-16T21:34:43.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
-  "shamsbot.bsky.social": "2026-12-16T16:54:05.000Z"
+  "shamsbot.bsky.social": "2026-12-16T21:42:46.000Z"
  },
  "claims": [
   {
@@ -2527,6 +2527,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Victor Wembanyama: Questionable Wednesday \n\n https://www.rotowire.com/basketball/player/victor-wembanyama-5809"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sw7kkyb52t|stephencurry|out|status",
+   "at": "2026-12-16T21:34:43.000Z",
+   "seen": "2026-12-16T21:46:39.679Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4sw7kkyb52t",
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Stephen Curry: Ruled out Wednesday \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
   }
  ]
 }

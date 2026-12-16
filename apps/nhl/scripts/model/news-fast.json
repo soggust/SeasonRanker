@@ -5,7 +5,7 @@
   "notfriedgehnic.bsky.social": "2026-12-16T19:12:47.595Z",
   "dailyfaceoff.bsky.social": "2026-12-16T21:12:02.000Z",
   "dfotoronto.bsky.social": "2026-12-16T21:00:20.031Z",
-  "marklazerus.bsky.social": "2026-12-16T18:20:38.001Z"
+  "marklazerus.bsky.social": "2026-12-16T21:35:15.870Z"
  },
  "claims": [
   {
@@ -1762,6 +1762,32 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Penguins’ Owen Pickering out six months following shoulder surgery"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4swajkgdkp6|patrickkane|out|status",
+   "at": "2026-12-16T21:35:15.870Z",
+   "seen": "2026-12-16T21:46:39.679Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4swajkgdkp6",
+   "player": "Patrick Kane",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "The most frustrating part of Patrick Kane's injury was how well he felt he was playing right before it. He talked to @scottpowers.bsky.social about it today in Düsseldorf:\nwww.nytimes.com/athletic/786"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4swajkgdkp6|bowenbyram|out|status",
+   "at": "2026-12-16T21:35:15.870Z",
+   "seen": "2026-12-16T21:46:39.679Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4swajkgdkp6",
+   "player": "Bowen Byram",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "The most frustrating part of Patrick Kane's injury was how well he felt he was playing right before it. He talked to @scottpowers.bsky.social about it today in Düsseldorf:\nwww.nytimes.com/athletic/786"
   }
  ]
 }
