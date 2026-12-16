@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T16:42:59.973Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T17:12:56.760Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T16:31:00.172Z",
   "nflnewsposter.bsky.social": "2026-12-16T16:45:29.466Z",
-  "rotoworld-fb.bsky.social": "2026-12-16T16:50:52.000Z",
-  "rotowirenfl.bsky.social": "2026-12-16T16:49:33.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-16T17:08:45.000Z",
+  "rotowirenfl.bsky.social": "2026-12-16T17:18:01.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n35nhjlxvq2z|kennethwalker|out|status",
-   "at": "2026-11-25T17:07:00.910Z",
-   "seen": "2026-11-25T17:08:32.912Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n35nhjlxvq2z",
-   "player": "Kenneth Walker",
-   "team": "KC",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "Chiefs officially ruled out RB Kenneth Walker for the Thursday night matchup versus the Bills due to his groin injury. Rookie RB Emmett Johnson will start in place of Walker for the third straight gam"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n35nhjlxvq2z|emmettjohnson|active|starting",
-   "at": "2026-11-25T17:07:00.910Z",
-   "seen": "2026-11-25T17:08:32.912Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n35nhjlxvq2z",
-   "player": "Emmett Johnson",
-   "team": "KC",
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.93,
-   "text": "Chiefs officially ruled out RB Kenneth Walker for the Thursday night matchup versus the Bills due to his groin injury. Rookie RB Emmett Johnson will start in place of Walker for the third straight gam"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n35qkfazt62q|cooper|none|status",
    "at": "2026-11-25T18:02:18.000Z",
@@ -9720,6 +9694,32 @@
    "kind": "status",
    "confidence": 0.96,
    "text": "Colts are placing CB Sauce Gardner on injured reserve due to a fractured vertebrae in his neck that will not require surgery.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4shdxt3fs2b|judkins|questionable|status",
+   "at": "2026-12-16T17:08:45.000Z",
+   "seen": "2026-12-16T17:18:38.231Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4shdxt3fs2b",
+   "player": "Judkins",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Judkins (concussion) misses practice again"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4shlhofp42n|buckyirving|questionable|status",
+   "at": "2026-12-16T17:12:56.760Z",
+   "seen": "2026-12-16T17:18:38.231Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4shlhofp42n",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Repost by @AdamSchefter\n\nWe are at Bucs practice today and will be on ESPN/NFLN all day starting at noon. Bucky Irving is not at practice. We’ll hear from Todd Bowles on the running back in the 1et ho"
   }
  ]
 }
