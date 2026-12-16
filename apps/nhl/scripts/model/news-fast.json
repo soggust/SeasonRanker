@@ -2,38 +2,12 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-16T12:38:22.616Z",
-  "notfriedgehnic.bsky.social": "2026-12-15T19:06:11.941Z",
-  "dailyfaceoff.bsky.social": "2026-12-16T18:12:11.000Z",
-  "dfotoronto.bsky.social": "2026-12-16T18:48:02.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-16T19:12:47.595Z",
+  "dailyfaceoff.bsky.social": "2026-12-16T19:15:32.000Z",
+  "dfotoronto.bsky.social": "2026-12-16T19:15:30.000Z",
   "marklazerus.bsky.social": "2026-12-16T18:20:38.001Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n35tkw7dk62z|bobrovsky|none|starting",
-   "at": "2026-11-25T18:56:17.152Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "notfriedgehnic.bsky.social",
-   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n35tkw7dk62z",
-   "player": "Bobrovsky",
-   "team": "FLA",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.7,
-   "text": "Never mind...looks like Bobrovsky starts Saturday in Pittsburgh"
-  },
-  {
-   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n35ubjg6up2g|calemakar|active|return",
-   "at": "2026-11-25T19:08:55.605Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "notfriedgehnic.bsky.social",
-   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n35ubjg6up2g",
-   "player": "Cale Makar",
-   "team": "COL",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Cale Makar returns tonight against Montreal"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n35vym4ihl2n|aleksanderbarkov|active|return",
    "at": "2026-11-25T19:39:43.000Z",
@@ -1840,6 +1814,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Penguins’ Egor Chinakhov out week-to-week with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4sogouf6o2c|loganoconnor|out|status",
+   "at": "2026-12-16T19:15:32.000Z",
+   "seen": "2026-12-16T19:18:00.640Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4sogouf6o2c",
+   "player": "Logan O'Connor",
+   "team": "COL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Avalanche’s Logan O’Connor out week-to-week with upper-body injury"
   }
  ]
 }

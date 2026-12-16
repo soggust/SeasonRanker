@@ -1,80 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T18:33:00.147Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T19:02:58.909Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T16:31:00.172Z",
   "nflnewsposter.bsky.social": "2026-12-16T18:26:12.045Z",
-  "rotoworld-fb.bsky.social": "2026-12-16T18:21:06.000Z",
-  "rotowirenfl.bsky.social": "2026-12-16T18:49:46.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-16T19:15:33.000Z",
+  "rotowirenfl.bsky.social": "2026-12-16T19:16:55.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o|jaishawnbarham|active|status",
-   "at": "2026-11-25T19:15:42.097Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o",
-   "player": "Jaishawn Barham",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "[Archer] Jaishawn Barham carries no injury designation into the game. Would look for Jalen Thompson to be added to the 53-man roster.\n\nSaquon Barkley, Quinyon Mitchell, Dallas Goedert and DeVonta Smit"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o|saquonbarkley|active|status",
-   "at": "2026-11-25T19:15:42.097Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o",
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Archer] Jaishawn Barham carries no injury designation into the game. Would look for Jalen Thompson to be added to the 53-man roster.\n\nSaquon Barkley, Quinyon Mitchell, Dallas Goedert and DeVonta Smit"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o|quinyonmitchell|active|status",
-   "at": "2026-11-25T19:15:42.097Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o",
-   "player": "Quinyon Mitchell",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Archer] Jaishawn Barham carries no injury designation into the game. Would look for Jalen Thompson to be added to the 53-man roster.\n\nSaquon Barkley, Quinyon Mitchell, Dallas Goedert and DeVonta Smit"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o|dallasgoedert|active|status",
-   "at": "2026-11-25T19:15:42.097Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o",
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Archer] Jaishawn Barham carries no injury designation into the game. Would look for Jalen Thompson to be added to the 53-man roster.\n\nSaquon Barkley, Quinyon Mitchell, Dallas Goedert and DeVonta Smit"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o|devontasmith|active|status",
-   "at": "2026-11-25T19:15:42.097Z",
-   "seen": "2026-11-25T19:16:54.331Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35unmzhls2o",
-   "player": "DeVonta Smith",
-   "team": "PHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Archer] Jaishawn Barham carries no injury designation into the game. Would look for Jalen Thompson to be added to the 53-man roster.\n\nSaquon Barkley, Quinyon Mitchell, Dallas Goedert and DeVonta Smit"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n35uxgjwns2o|brockpurdy|questionable|status",
    "at": "2026-11-25T19:21:10.842Z",
@@ -9720,6 +9655,58 @@
    "kind": "restriction",
    "confidence": 0.4,
    "text": "Denzel Boston: On track to miss practice Wednesday. \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4snljqe4b25|treveyonhenderson|questionable|status",
+   "at": "2026-12-16T19:00:21.000Z",
+   "seen": "2026-12-16T19:18:00.640Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4snljqe4b25",
+   "player": "TreVeyon Henderson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "TreVeyon Henderson: Has chance to return to action Monday \n\n https://www.rotowire.com/football/player/treveyon-henderson-18517"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4snvv2oxj2x|tjhockenson|questionable|status",
+   "at": "2026-12-16T19:06:08.000Z",
+   "seen": "2026-12-16T19:18:00.640Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4snvv2oxj2x",
+   "player": "T.J. Hockenson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "T.J. Hockenson (illness/chest) DNP on Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4sogplvmg2q|jeremiyahlove|active|status",
+   "at": "2026-12-16T19:15:33.000Z",
+   "seen": "2026-12-16T19:18:00.640Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4sogplvmg2q",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Jeremiyah Love (ankle) should be back for Week 15"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4soj5sckv25|kedonslovis|none|starting",
+   "at": "2026-12-16T19:16:55.000Z",
+   "seen": "2026-12-16T19:18:00.640Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4soj5sckv25",
+   "player": "Kedon Slovis",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Kedon Slovis: Will start in Week 15 \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
   }
  ]
 }
