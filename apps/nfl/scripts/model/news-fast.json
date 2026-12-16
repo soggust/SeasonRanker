@@ -1,11 +1,11 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-16T13:37:58.157Z",
+  "adamscheftermirror.bsky.social": "2026-12-16T15:28:00.114Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-16T15:05:40.506Z",
-  "nflnewsposter.bsky.social": "2026-12-16T03:07:52.370Z",
+  "nflnewsposter.bsky.social": "2026-12-16T15:31:09.357Z",
   "rotoworld-fb.bsky.social": "2026-12-16T14:04:33.000Z",
   "rotowirenfl.bsky.social": "2026-12-16T13:52:27.000Z"
  },
@@ -9746,6 +9746,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Schefter: Bucky Irving not expected to be at Bucs facility Wednesday as he deals with an ankle injury.\n\nSituation around Irving considered “fluid.”"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4sb4nt4fc2u|buckyirving|questionable|status",
+   "at": "2026-12-16T15:17:17.551Z",
+   "seen": "2026-12-16T15:34:09.525Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4sb4nt4fc2u",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Schultz] RB Bucky Irving has been dealing with a lower-leg injury from Sunday’s game. Team is hopeful it can work with him [with] recovery process, with hopes of having him continue his football care"
   }
  ]
 }
