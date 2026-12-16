@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-15T23:58:56.000Z",
+  "rotowirenba.bsky.social": "2026-12-16T00:47:43.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-15T20:45:15.000Z"
  },
@@ -2540,6 +2540,32 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Day'Ron Sharpe: Probable for Wednesday \n\n https://www.rotowire.com/basketball/player/dayron-sharpe-5418"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qq3ssk242t|carterbryant|none|starting",
+   "at": "2026-12-16T00:39:55.000Z",
+   "seen": "2026-12-16T00:56:56.582Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qq3ssk242t",
+   "player": "Carter Bryant",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Carter Bryant: Starting Tuesday \n\n https://www.rotowire.com/basketball/player/carter-bryant-6556"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qqjqzb2h24|sammerrill|none|starting",
+   "at": "2026-12-16T00:47:43.000Z",
+   "seen": "2026-12-16T00:56:56.582Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4qqjqzb2h24",
+   "player": "Sam Merrill",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Sam Merrill: Starting Tuesday \n\n https://www.rotowire.com/basketball/player/sam-merrill-5254"
   }
  ]
 }
