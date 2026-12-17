@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-16T23:51:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T00:22:20.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
-  "shamsbot.bsky.social": "2026-12-16T21:42:46.000Z"
+  "shamsbot.bsky.social": "2026-12-17T00:08:44.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36f4jivol2u|bennettstirtz|none|starting",
-   "at": "2026-11-26T00:10:21.000Z",
-   "seen": "2026-11-26T00:27:37.003Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36f4jivol2u",
-   "player": "Bennett Stirtz",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Bennett Stirtz: Enters starting lineup Wednesday \n\n https://www.rotowire.com/basketball/player/bennett-stirtz-6982"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36fhdron42r|jaredmccain|none|benched",
-   "at": "2026-11-26T00:16:24.000Z",
-   "seen": "2026-11-26T00:27:37.003Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36fhdron42r",
-   "player": "Jared McCain",
-   "team": null,
-   "status": "none",
-   "kind": "benched",
-   "confidence": 0.9,
-   "text": "Jared McCain: Not starting Wednesday \n\n https://www.rotowire.com/basketball/player/jared-mccain-6266"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n36hwhheya2r|jaylenbrown|none|status",
    "at": "2026-11-26T01:00:39.000Z",
@@ -2566,6 +2540,32 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Payton Pritchard: Starting sans White \n\n https://www.rotowire.com/basketball/player/payton-pritchard-5131"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4t6zu6bhd2n|paytonpritchard|out|status",
+   "at": "2026-12-17T00:12:35.000Z",
+   "seen": "2026-12-17T00:24:50.273Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4t6zu6bhd2n",
+   "player": "Payton Pritchard",
+   "team": "BOS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Payton Pritchard: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/payton-pritchard-5131"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4t7lbslza2x|isaiahhartenstein|out|status",
+   "at": "2026-12-17T00:22:20.000Z",
+   "seen": "2026-12-17T00:24:50.273Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4t7lbslza2x",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Isaiah Hartenstein: Won't play Wednesday \n\n https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147"
   }
  ]
 }

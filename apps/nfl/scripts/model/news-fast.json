@@ -4,51 +4,12 @@
   "adamscheftermirror.bsky.social": "2026-12-16T22:37:59.546Z",
   "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-16T20:16:23.616Z",
-  "nflnewsposter.bsky.social": "2026-12-16T21:49:40.832Z",
+  "insidenflnews.bsky.social": "2026-12-17T00:09:17.994Z",
+  "nflnewsposter.bsky.social": "2026-12-17T00:07:20.732Z",
   "rotoworld-fb.bsky.social": "2026-12-16T23:52:29.000Z",
-  "rotowirenfl.bsky.social": "2026-12-16T23:44:42.000Z"
+  "rotowirenfl.bsky.social": "2026-12-17T00:04:55.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36euaxru62g|zayflowers|limited|status",
-   "at": "2026-11-26T00:05:44.000Z",
-   "seen": "2026-11-26T00:07:16.438Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36euaxru62g",
-   "player": "Zay Flowers",
-   "team": "BAL",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Zay Flowers (ankle) limited Wednesday"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36flym43p24|kayshonboutte|questionable|status",
-   "at": "2026-11-26T00:19:00.000Z",
-   "seen": "2026-11-26T00:27:37.003Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36flym43p24",
-   "player": "Kayshon Boutte",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Kayshon Boutte (hip) DNP Wednesday"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36fu4hexh24|jaxonsmithnjigba|limited|status",
-   "at": "2026-11-26T00:23:33.000Z",
-   "seen": "2026-11-26T00:27:37.003Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36fu4hexh24",
-   "player": "Jaxon Smith-Njigba",
-   "team": "SEA",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "JSN (ankle) limited Wednesday"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n36gupsjpy2i|keatonmitchell|questionable|status",
    "at": "2026-11-26T00:41:47.000Z",
@@ -9720,6 +9681,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Adonai Mitchell (hip) limited on Wednesday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4t6m54zin2r|jeremiyahlove|limited|status",
+   "at": "2026-12-17T00:04:55.000Z",
+   "seen": "2026-12-17T00:24:50.273Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4t6m54zin2r",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jeremiyah Love: Limited practice Wednesday \n\n https://www.rotowire.com/football/player/jeremiyah-love-19235"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4t6qhp4f24m|buckyirving|active|status",
+   "at": "2026-12-17T00:07:20.732Z",
+   "seen": "2026-12-17T00:24:50.273Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4t6qhp4f24m",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "[Epstein] Tampa Bay RB Bucky Irving just now on Instagram: \"I'm very blessed to live out my dream that's all it's nothing wrong with me...\" twitter.com/JoriEpstein/..."
   }
  ]
 }
