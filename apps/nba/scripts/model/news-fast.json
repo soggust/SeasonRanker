@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T22:08:34.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T22:26:16.000Z",
   "insidenbanews.bsky.social": "2026-12-17T19:22:44.459Z",
   "shamsbot.bsky.social": "2026-12-17T21:02:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ap7zln6b2u|joelembiid|questionable|status",
-   "at": "2026-11-26T22:16:35.000Z",
-   "seen": "2026-11-26T22:24:30.918Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ap7zln6b2u",
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Joel Embiid: Carrying questionable tag \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3aq24452x2r|aaronnesmith|none|return",
-   "at": "2026-11-26T22:31:10.000Z",
-   "seen": "2026-11-26T22:44:22.546Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3aq24452x2r",
-   "player": "Aaron Nesmith",
-   "team": null,
-   "status": "none",
-   "kind": "return",
-   "confidence": 0.3,
-   "text": "Aaron Nesmith: Could return Friday \n\n https://www.rotowire.com/basketball/player/aaron-nesmith-5120"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ashwagkj2v|lameloball|questionable|status",
    "at": "2026-11-26T23:14:42.000Z",
@@ -2644,6 +2618,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Stephen Curry: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vj5gvwu224|cobywhite|out|status",
+   "at": "2026-12-17T22:18:52.000Z",
+   "seen": "2026-12-17T22:35:27.651Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vj5gvwu224",
+   "player": "Coby White",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Coby White: Won't play Friday \n\n https://www.rotowire.com/basketball/player/coby-white-4801"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vj7eh6ge26|derrickwhite|active|status",
+   "at": "2026-12-17T22:19:57.000Z",
+   "seen": "2026-12-17T22:35:27.651Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vj7eh6ge26",
+   "player": "Derrick White",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Derrick White: Off injury report for Friday \n\n https://www.rotowire.com/basketball/player/derrick-white-4195"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vjjxymoj2t|alexcaruso|out|status",
+   "at": "2026-12-17T22:25:53.000Z",
+   "seen": "2026-12-17T22:35:27.651Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vjjxymoj2t",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Alex Caruso: Ruled out for Friday \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vjknx2a62c|isaiahhartenstein|active|status",
+   "at": "2026-12-17T22:26:16.000Z",
+   "seen": "2026-12-17T22:35:27.651Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vjknx2a62c",
+   "player": "Isaiah Hartenstein",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Isaiah Hartenstein: Cleared to play Friday \n\n https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147"
   }
  ]
 }
