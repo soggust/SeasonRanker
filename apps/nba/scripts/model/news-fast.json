@@ -1,8 +1,8 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T11:59:26.000Z",
-  "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
+  "rotowirenba.bsky.social": "2026-12-17T15:55:41.000Z",
+  "insidenbanews.bsky.social": "2026-12-17T14:58:00.199Z",
   "shamsbot.bsky.social": "2026-12-17T04:07:35.000Z"
  },
  "claims": [
@@ -2540,6 +2540,45 @@
    "kind": "return",
    "confidence": 0.5,
    "text": "Trey Murphy: Scores 19 points in return \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4upvyalsf2a|scottiebarnes|questionable|status",
+   "at": "2026-12-17T14:47:19.000Z",
+   "seen": "2026-12-17T15:57:29.759Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4upvyalsf2a",
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Scottie Barnes: Exits with right knee contusion \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4urenys7i2c|jalenduren|active|return",
+   "at": "2026-12-17T15:13:25.000Z",
+   "seen": "2026-12-17T15:57:29.759Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4urenys7i2c",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.55,
+   "text": "Jalen Duren: Logs 17 minutes in return \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ut3k53lm24|dylanharper|active|return",
+   "at": "2026-12-17T15:44:06.000Z",
+   "seen": "2026-12-17T15:57:29.759Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ut3k53lm24",
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.5,
+   "text": "Dylan Harper: Strong showing in return \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
   }
  ]
 }
