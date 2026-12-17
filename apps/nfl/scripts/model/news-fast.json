@@ -6,62 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T00:09:17.994Z",
   "nflnewsposter.bsky.social": "2026-12-17T00:07:20.732Z",
-  "rotoworld-fb.bsky.social": "2026-12-16T23:52:29.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-17T04:12:07.000Z",
   "rotowirenfl.bsky.social": "2026-12-17T00:04:55.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n36r5eprns2z|tylerhigbee|out|status",
-   "at": "2026-11-26T03:45:35.036Z",
-   "seen": "2026-11-26T03:54:35.472Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n36r5eprns2z",
-   "player": "Tyler Higbee",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "🚨 Status alert: Tyler Higbee (chest) won't return."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n36raslmiktt|tylerhigbee|out|status",
-   "at": "2026-11-26T03:47:30.242Z",
-   "seen": "2026-11-26T03:54:35.472Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n36raslmiktt",
-   "player": "Tyler Higbee",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Rams] Rams Injury Update: TE Tyler Higbee (chest) is out. twitter.com/RamsNFL/stat..."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n36rixoff42w|tylerhigbee|out|status",
-   "at": "2026-11-26T03:52:03.938Z",
-   "seen": "2026-11-26T03:54:35.472Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n36rixoff42w",
-   "player": "Tyler Higbee",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Rams now have ruled out TE Tyler Higbee due to a chest injury. They already had ruled out TE Davis Allen.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n36rixoff42w|davisallen|out|status",
-   "at": "2026-11-26T03:52:03.938Z",
-   "seen": "2026-11-26T03:54:35.472Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n36rixoff42w",
-   "player": "Davis Allen",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Rams now have ruled out TE Tyler Higbee due to a chest injury. They already had ruled out TE Davis Allen.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n36vlalg5s25|tuckerkraft|limited|restriction",
    "at": "2026-11-26T05:04:55.000Z",
@@ -9512,6 +9460,19 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "[Epstein] Tampa Bay RB Bucky Irving just now on Instagram: \"I'm very blessed to live out my dream that's all it's nothing wrong with me...\" twitter.com/JoriEpstein/..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4tmg5pxha23|charbonnet|questionable|status",
+   "at": "2026-12-17T04:12:07.000Z",
+   "seen": "2026-12-17T04:17:12.989Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4tmg5pxha23",
+   "player": "Charbonnet",
+   "team": "SEA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Seahawks update Charbonnet with knee designation Wednesday"
   }
  ]
 }
