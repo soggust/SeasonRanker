@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-16T12:38:22.616Z",
   "notfriedgehnic.bsky.social": "2026-12-17T15:21:49.397Z",
-  "dailyfaceoff.bsky.social": "2026-12-17T18:03:05.000Z",
-  "dfotoronto.bsky.social": "2026-12-17T17:54:24.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-17T18:27:00.000Z",
+  "dfotoronto.bsky.social": "2026-12-17T18:07:35.000Z",
   "marklazerus.bsky.social": "2026-12-17T15:45:05.215Z"
  },
  "claims": [
@@ -1736,6 +1736,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Sirens place Lauren Bernard on long-term injured reserve"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4v3dkmoka2n|mariahkeopple|out|status",
+   "at": "2026-12-17T18:11:45.000Z",
+   "seen": "2026-12-17T18:28:34.311Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4v3dkmoka2n",
+   "player": "Mariah Keopple",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Sea Lions place Mariah Keopple on long-term injured reserve"
   }
  ]
 }

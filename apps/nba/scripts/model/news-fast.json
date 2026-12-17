@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T18:05:06.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T18:20:17.000Z",
   "insidenbanews.bsky.social": "2026-12-17T14:58:00.199Z",
   "shamsbot.bsky.social": "2026-12-17T04:07:35.000Z"
  },
@@ -2579,6 +2579,32 @@
    "kind": "return",
    "confidence": 0.5,
    "text": "Dylan Harper: Strong showing in return \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4v3idlo3u2t|kyrieirving|out|status",
+   "at": "2026-12-17T18:14:26.000Z",
+   "seen": "2026-12-17T18:28:34.311Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4v3idlo3u2t",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyrie Irving: Ruled out Thursday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4v3ssk4o32t|tyresehaliburton|out|status",
+   "at": "2026-12-17T18:20:17.000Z",
+   "seen": "2026-12-17T18:28:34.311Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4v3ssk4o32t",
+   "player": "Tyrese Haliburton",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyrese Haliburton: Out Thursday \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
   }
  ]
 }

@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T00:09:17.994Z",
   "nflnewsposter.bsky.social": "2026-12-17T16:58:58.298Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T17:59:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T18:04:45.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-17T18:27:32.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T18:28:22.000Z"
  },
  "claims": [
   {
@@ -9486,6 +9486,32 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Josh Jacobs: Missing practice due to illness \n\n https://www.rotowire.com/football/player/josh-jacobs-13582"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4v34gcjkw2l|quinshonjudkins|questionable|status",
+   "at": "2026-12-17T18:07:46.000Z",
+   "seen": "2026-12-17T18:28:34.311Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4v34gcjkw2l",
+   "player": "Quinshon Judkins",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Quinshon Judkins: Remains in concussion protocol \n\n https://www.rotowire.com/football/player/quinshon-judkins-18516"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v3ph5n3h2b|joshjacobs|out|status",
+   "at": "2026-12-17T18:18:24.000Z",
+   "seen": "2026-12-17T18:28:34.311Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v3ph5n3h2b",
+   "player": "Josh Jacobs",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Josh Jacobs (finger/quad/illness) sits out on Thu."
   }
  ]
 }
