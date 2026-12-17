@@ -3,6 +3,50 @@
  "days": 2,
  "signals": [
   {
+   "team": "30",
+   "abbr": "JAX",
+   "athlete": "4432620",
+   "player": "Parker Washington",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Jaguars' Parker Washington to return after 3-game absence",
+   "at": "2026-12-16T23:10:18.000Z"
+  },
+  {
+   "team": "19",
+   "abbr": "NYG",
+   "athlete": "4566158",
+   "player": "Ben Sauls",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+   "at": "2026-12-16T22:04:08.000Z"
+  },
+  {
+   "team": "19",
+   "abbr": "NYG",
+   "athlete": "5082424",
+   "player": "Dominic Zvada",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+   "at": "2026-12-16T22:04:08.000Z"
+  },
+  {
+   "team": "22",
+   "abbr": "ARI",
+   "athlete": "4428512",
+   "player": "Kedon Slovis",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+   "at": "2026-12-16T20:46:54.000Z"
+  },
+  {
    "team": "34",
    "abbr": "HOU",
    "athlete": "4372030",
@@ -34,18 +78,7 @@
    "confidence": 0.8,
    "headline": "Jets release DB Jarvis Brownlee, a healthy scratch last 4 games",
    "at": "2026-12-15T21:16:14.000Z"
-  },
-  {
-   "team": "28",
-   "abbr": "WSH",
-   "athlete": "4360438",
-   "player": "Brandon Aiyuk",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.3,
-   "headline": "Commanders encouraged by WR Brandon Aiyuk's progress; he 'on the cusp'",
-   "at": "2026-12-14T22:59:41.000Z"
   }
  ],
- "at": "2026-12-16T21:16:35.561Z"
+ "at": "2026-12-17T00:03:41.112Z"
 }
