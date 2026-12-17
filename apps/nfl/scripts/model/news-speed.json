@@ -16917,6 +16917,11 @@
    "espn": {
     "seen": "2026-12-17T21:50:09.939Z",
     "own": "2026-12-17T21:37:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-17T21:53:27.944Z",
+    "own": "2026-12-17T21:35:53.000Z",
+    "why": "@rotoworld-fb.bsky.social: Zach Charbonnet (knee) questionable for Saturday"
    }
   },
   "401873139|willcampbell|q": {
@@ -16953,6 +16958,102 @@
    "espn": {
     "seen": "2026-12-17T21:50:09.939Z",
     "own": "2026-12-17T21:37:00.000Z"
+   }
+  },
+  "401873124|zachcharbonnet|q": {
+   "game": "401873124",
+   "start": "2026-12-18T01:15Z",
+   "team": "24",
+   "name": "Zach Charbonnet",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T21:53:27.944Z",
+    "own": "2026-12-17T21:35:53.000Z",
+    "why": "@rotoworld-fb.bsky.social: Zach Charbonnet (knee) questionable for Saturday"
+   }
+  },
+  "401873126|zachcharbonnet|q": {
+   "game": "401873126",
+   "start": "2026-12-20T01:20Z",
+   "team": "2",
+   "name": "Zach Charbonnet",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T21:53:27.944Z",
+    "own": "2026-12-17T21:35:53.000Z",
+    "why": "@rotoworld-fb.bsky.social: Zach Charbonnet (knee) questionable for Saturday"
+   }
+  },
+  "401873130|mikehall|q": {
+   "game": "401873130",
+   "start": "2026-12-20T18:00Z",
+   "team": "5",
+   "name": "Mike Hall Jr.",
+   "status": "q",
+   "athlete": "4600415",
+   "espn": {
+    "seen": "2026-12-17T22:10:50.465Z",
+    "own": "2026-12-17T21:58:00.000Z"
+   }
+  },
+  "401873139|rhamondrestevenson|q": {
+   "game": "401873139",
+   "start": "2026-12-22T01:15Z",
+   "team": "17",
+   "name": "Rhamondre Stevenson",
+   "status": "q",
+   "athlete": "4569173",
+   "espn": {
+    "seen": "2026-12-17T22:10:50.465Z",
+    "own": "2026-12-17T21:40:00.000Z"
+   }
+  },
+  "401873139|mattpryor|q": {
+   "game": "401873139",
+   "start": "2026-12-22T01:15Z",
+   "team": "17",
+   "name": "Matt Pryor",
+   "status": "q",
+   "athlete": "3055886",
+   "espn": {
+    "seen": "2026-12-17T22:10:50.465Z",
+    "own": "2026-12-17T21:40:00.000Z"
+   }
+  },
+  "401873139|dariusmuasau|q": {
+   "game": "401873139",
+   "start": "2026-12-22T01:15Z",
+   "team": "17",
+   "name": "Darius Muasau",
+   "status": "q",
+   "athlete": "4428072",
+   "espn": {
+    "seen": "2026-12-17T22:10:50.465Z",
+    "own": "2026-12-17T21:40:00.000Z"
+   }
+  },
+  "401873139|morganmoses|q": {
+   "game": "401873139",
+   "start": "2026-12-22T01:15Z",
+   "team": "17",
+   "name": "Morgan Moses",
+   "status": "q",
+   "athlete": "16771",
+   "espn": {
+    "seen": "2026-12-17T22:10:50.465Z",
+    "own": "2026-12-17T21:39:00.000Z"
+   }
+  },
+  "401873139|reggiegilliam|q": {
+   "game": "401873139",
+   "start": "2026-12-22T01:15Z",
+   "team": "17",
+   "name": "Reggie Gilliam",
+   "status": "q",
+   "athlete": "4039505",
+   "espn": {
+    "seen": "2026-12-17T22:10:50.465Z",
+    "own": "2026-12-17T21:39:00.000Z"
    }
   }
  }
