@@ -2,53 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-17T21:58:04.765Z",
-  "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
+  "rapsheet.bsky.social": "2026-12-17T22:48:24.291Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
   "nflnewsposter.bsky.social": "2026-12-17T21:41:21.827Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T22:30:21.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T22:34:10.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-17T22:52:16.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T22:54:12.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3aqeycbob25|dallasgoedert|questionable|status",
-   "at": "2026-11-26T22:37:16.000Z",
-   "seen": "2026-11-26T22:44:22.546Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3aqeycbob25",
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Dallas Goedert (shoulder) questionable to return"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3aqkvnf6cj4|saquonbarkley|questionable|status",
-   "at": "2026-11-26T22:40:34.725Z",
-   "seen": "2026-11-26T22:44:22.546Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3aqkvnf6cj4",
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Eagles] Injury Update: RB Saquon Barkley (stinger) is questionable to return. twitter.com/Eagles/statu..."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3aquv3gon2i|saquonbarkley|questionable|status",
-   "at": "2026-11-26T22:46:09.000Z",
-   "seen": "2026-11-26T23:06:11.860Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3aquv3gon2i",
-   "player": "Saquon Barkley",
-   "team": "PHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Saquon Barkley questionable to return with stinger"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3aro4jd5c2f|dallasgoedert|out|status",
    "at": "2026-11-26T23:00:16.337Z",
@@ -9616,6 +9577,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Brock Bowers: Logs another limited practice Thursday \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4vkqtr5c22w|derwinjames|active|return",
+   "at": "2026-12-17T22:47:37.760Z",
+   "seen": "2026-12-17T22:55:34.230Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4vkqtr5c22w",
+   "player": "Derwin James Jr.",
+   "team": "LAC",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "The Chargers activated star safety Derwin James Jr., from Injured Reserve and he’ll play tonight vs the 49ers. He has been out since late September.\n\nThe team also waived running back Jaleel McLaughli"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vkz62vv32t|brockbowers|limited|status",
+   "at": "2026-12-17T22:52:16.000Z",
+   "seen": "2026-12-17T22:55:34.230Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vkz62vv32t",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Brock Bowers (ankle) remains limited on Thursday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vl4mitis2b|jeremiyahlove|limited|status",
+   "at": "2026-12-17T22:54:12.000Z",
+   "seen": "2026-12-17T22:55:34.230Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vl4mitis2b",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Jeremiyah Love: Stays limited Thursday \n\n https://www.rotowire.com/football/player/jeremiyah-love-19235"
   }
  ]
 }
