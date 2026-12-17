@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T22:26:16.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T23:10:42.000Z",
   "insidenbanews.bsky.social": "2026-12-17T19:22:44.459Z",
   "shamsbot.bsky.social": "2026-12-17T21:02:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ashwagkj2v|lameloball|questionable|status",
-   "at": "2026-11-26T23:14:42.000Z",
-   "seen": "2026-11-26T23:26:22.272Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ashwagkj2v",
-   "player": "LaMelo Ball",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "LaMelo Ball: Listed questionable vs. Memphis \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3astuuo2w2e|austinreaves|questionable|status",
    "at": "2026-11-26T23:21:23.000Z",
@@ -2670,6 +2657,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Isaiah Hartenstein: Cleared to play Friday \n\n https://www.rotowire.com/basketball/player/isaiah-hartenstein-4147"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vm24dwho26|lukadoncic|questionable|status",
+   "at": "2026-12-17T23:10:42.000Z",
+   "seen": "2026-12-17T23:16:17.541Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vm24dwho26",
+   "player": "Luka Doncic",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Luka Doncic: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
   }
  ]
 }

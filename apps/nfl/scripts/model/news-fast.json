@@ -6,49 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
   "nflnewsposter.bsky.social": "2026-12-17T21:41:21.827Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T22:52:16.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-17T23:15:09.000Z",
   "rotowirenfl.bsky.social": "2026-12-17T22:54:12.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3aro4jd5c2f|dallasgoedert|out|status",
-   "at": "2026-11-26T23:00:16.337Z",
-   "seen": "2026-11-26T23:06:11.860Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3aro4jd5c2f",
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Status alert: Eagles TE Dallas Goedert (shoulder) will not return to Thursday's game."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3artg34fy2m|dallasgoedert|out|status",
-   "at": "2026-11-26T23:03:14.000Z",
-   "seen": "2026-11-26T23:06:11.860Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3artg34fy2m",
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Dallas Goedert: Won't return Thursday \n\n https://www.rotowire.com/football/player/dallas-goedert-12860"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3arvbyb2q2c|dallasgoedert|out|status",
-   "at": "2026-11-26T23:04:16.000Z",
-   "seen": "2026-11-26T23:06:11.860Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3arvbyb2q2c",
-   "player": "Dallas Goedert",
-   "team": "PHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "Dallas Goedert (shoulder) ruled out vs. Cowboys"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3auugomu72i|daltonkincaid|active|status",
    "at": "2026-11-26T23:57:29.000Z",
@@ -9616,6 +9577,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Jeremiyah Love: Stays limited Thursday \n\n https://www.rotowire.com/football/player/jeremiyah-love-19235"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vmc2tcz326|jeremiyahlove|limited|status",
+   "at": "2026-12-17T23:15:09.000Z",
+   "seen": "2026-12-17T23:16:17.541Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vmc2tcz326",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Jeremiyah Love (ankle) logs second limited session"
   }
  ]
 }
