@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T00:09:17.994Z",
   "nflnewsposter.bsky.social": "2026-12-17T16:58:58.298Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T17:15:38.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T17:20:39.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-17T17:59:55.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T18:04:45.000Z"
  },
  "claims": [
   {
@@ -9447,6 +9447,45 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Jacksonville wide receiver Parker Washington will make his return from a shoulder injury on Sunday against the Houston Texans as the Jaguars look to potentially win the AFC South. Via @ESPNdirocco:\n\nO"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4uz6nubpq2u|trevorlawrence|questionable|status",
+   "at": "2026-12-17T17:33:13.000Z",
+   "seen": "2026-12-17T18:05:17.863Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4uz6nubpq2u",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Lawrence (concussion) not spotted at Jags practice"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4uzh6r2gt2b|antoniowilliams|questionable|status",
+   "at": "2026-12-17T17:38:00.000Z",
+   "seen": "2026-12-17T18:05:17.863Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4uzh6r2gt2b",
+   "player": "Antonio Williams",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Antonio Williams (knee) not practicing on Thursday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4v2uccdxi2m|joshjacobs|questionable|status",
+   "at": "2026-12-17T18:03:13.000Z",
+   "seen": "2026-12-17T18:05:17.863Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4v2uccdxi2m",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Josh Jacobs: Missing practice due to illness \n\n https://www.rotowire.com/football/player/josh-jacobs-13582"
   }
  ]
 }
