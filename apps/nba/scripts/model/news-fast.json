@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T20:16:09.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T21:18:37.000Z",
   "insidenbanews.bsky.social": "2026-12-17T19:22:44.459Z",
   "shamsbot.bsky.social": "2026-12-17T21:02:47.000Z"
  },
@@ -2631,6 +2631,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Reporting for NBA Today on Toronto Raptors star Kawhi Leonard sidelined for at least 8 to 10 weeks after surgery Thursday:"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vfrouvrz24|scottiebarnes|out|status",
+   "at": "2026-12-17T21:18:37.000Z",
+   "seen": "2026-12-17T21:33:40.855Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vfrouvrz24",
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Scottie Barnes: Ruled out for Friday \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
   }
  ]
 }
