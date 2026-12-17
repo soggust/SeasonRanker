@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-17T17:18:05.298Z",
-  "rapsheet.bsky.social": "2026-12-16T00:25:32.028Z",
+  "adamscheftermirror.bsky.social": "2026-12-17T18:38:07.021Z",
+  "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T00:09:17.994Z",
   "nflnewsposter.bsky.social": "2026-12-17T16:58:58.298Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T18:27:32.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T18:28:22.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-17T18:40:46.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T18:38:04.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3adanjkqs2s|colstonloveland|out|status",
-   "at": "2026-11-26T18:42:12.023Z",
-   "seen": "2026-11-26T18:45:19.468Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3adanjkqs2s",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "🚨 Status alert: Bears TE Colston Loveland (knee) will not return to Thursday's game."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3adfrltrg2t|colstonloveland|out|status",
-   "at": "2026-11-26T18:45:04.000Z",
-   "seen": "2026-11-26T18:45:19.468Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3adfrltrg2t",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Colston Loveland: Won't return Thursday \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3adq6wa7u2i|colstonloveland|out|status",
-   "at": "2026-11-26T18:50:53.000Z",
-   "seen": "2026-11-26T19:06:29.913Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3adq6wa7u2i",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "Colston Loveland (knee) ruled out vs. Lions"
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3ae3ebatm2q|colstonloveland|out|status",
    "at": "2026-11-26T18:57:08.202Z",
@@ -9512,6 +9473,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Josh Jacobs (finger/quad/illness) sits out on Thu."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4v4gxytwc2p|bryanhudson|out|status",
+   "at": "2026-12-17T18:31:34.248Z",
+   "seen": "2026-12-17T18:53:30.490Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4v4gxytwc2p",
+   "player": "Bryan Hudson",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Giants C Bryan Hudson, who suffered a high-ankle sprain this past Sunday, is going on Injured Reserve, per me and \nMike Garafolo\n\nFormer experienced starter John Michael Schmitz Jr. is expected to ste"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4v4gxytwc2p|johnmichaelschmitz|none|starting",
+   "at": "2026-12-17T18:31:34.248Z",
+   "seen": "2026-12-17T18:53:30.490Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4v4gxytwc2p",
+   "player": "John Michael Schmitz Jr.",
+   "team": "NYG",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.7,
+   "text": "Giants C Bryan Hudson, who suffered a high-ankle sprain this past Sunday, is going on Injured Reserve, per me and \nMike Garafolo\n\nFormer experienced starter John Michael Schmitz Jr. is expected to ste"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4v4sonohb2c|bryanhudson|out|status",
+   "at": "2026-12-17T18:38:07.021Z",
+   "seen": "2026-12-17T18:53:30.490Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4v4sonohb2c",
+   "player": "Bryan Hudson",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Repost by @AdamSchefter\n\n#Giants C Bryan Hudson, who suffered a high-ankle sprain this past Sunday, is going on Injured Reserve, per me and @MikeGarafolo. Former experienced starter John Michael Schmi"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4v4sonohb2c|johnmichaelschmitz|none|starting",
+   "at": "2026-12-17T18:38:07.021Z",
+   "seen": "2026-12-17T18:53:30.490Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4v4sonohb2c",
+   "player": "John Michael Schmitz Jr.",
+   "team": "NYG",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.7,
+   "text": "Repost by @AdamSchefter\n\n#Giants C Bryan Hudson, who suffered a high-ankle sprain this past Sunday, is going on Injured Reserve, per me and @MikeGarafolo. Former experienced starter John Michael Schmi"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v4xgbyy427|bryanhudson|out|status",
+   "at": "2026-12-17T18:40:46.000Z",
+   "seen": "2026-12-17T18:53:30.490Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v4xgbyy427",
+   "player": "Bryan Hudson",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Hudson (ankle) will have season-ending surgery"
   }
  ]
 }
