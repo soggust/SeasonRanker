@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T19:56:21.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T20:16:09.000Z",
   "insidenbanews.bsky.social": "2026-12-17T19:22:44.459Z",
-  "shamsbot.bsky.social": "2026-12-17T19:19:32.000Z"
+  "shamsbot.bsky.social": "2026-12-17T20:06:47.000Z"
  },
  "claims": [
   {
@@ -2644,6 +2644,19 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Kawhi Leonard: To miss at least two more months \n\n https://www.rotowire.com/basketball/player/kawhi-leonard-3195"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4vc2qtnpd22|kawhileonard|out|status",
+   "at": "2026-12-17T20:06:47.000Z",
+   "seen": "2026-12-17T20:19:09.595Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4vc2qtnpd22",
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Reporting for NBA Today on Toronto Raptors star Kawhi Leonard sidelined for at least 8 to 10 weeks after surgery Thursday:"
   }
  ]
 }

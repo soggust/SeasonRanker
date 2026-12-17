@@ -5,50 +5,11 @@
   "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
-  "nflnewsposter.bsky.social": "2026-12-17T19:56:49.924Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T19:35:06.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T19:39:44.000Z"
+  "nflnewsposter.bsky.social": "2026-12-17T20:00:16.360Z",
+  "rotoworld-fb.bsky.social": "2026-12-17T20:11:12.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T20:11:21.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ahwb2azs24|juwanjohnson|questionable|status",
-   "at": "2026-11-26T20:05:52.000Z",
-   "seen": "2026-11-26T20:11:22.863Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ahwb2azs24",
-   "player": "Juwan Johnson",
-   "team": "NO",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Juwan Johnson: Day-to-day ahead of Sunday's contest \n\n https://www.rotowire.com/football/player/juwan-johnson-14630"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3aia2xrvv2m|carsonbeck|questionable|status",
-   "at": "2026-11-26T20:11:21.000Z",
-   "seen": "2026-11-26T20:11:22.863Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3aia2xrvv2m",
-   "player": "Carson Beck",
-   "team": "MIA",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.35,
-   "text": "Carson Beck: Stays DNP on Thursday \n\n https://www.rotowire.com/football/player/carson-beck-19287"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3aikdsrcy24|justinherbert|questionable|status",
-   "at": "2026-11-26T20:17:06.068Z",
-   "seen": "2026-11-26T20:31:25.879Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3aikdsrcy24",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Justin Herbert did not practice again today.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajafkuol22|parkerwashington|none|status",
    "at": "2026-11-26T20:29:26.000Z",
@@ -9460,6 +9421,58 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "[Furones] Dolphins RB Ollie Gordon II said he expects to play Sunday through his ankle injury. twitter.com/DavidFurones..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vbb4jnsw2u|tonypollard|limited|status",
+   "at": "2026-12-17T19:57:46.000Z",
+   "seen": "2026-12-17T20:19:09.595Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vbb4jnsw2u",
+   "player": "Tony Pollard",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "Tony Pollard (ankle) resumes practicing on Thurs."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vbj6zfrc2t|olliegordon|active|status",
+   "at": "2026-12-17T20:02:17.000Z",
+   "seen": "2026-12-17T20:19:09.595Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vbj6zfrc2t",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.55,
+   "text": "Ollie Gordon (ankle) expects to play in Week 15"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vbtlrhys2i|kylepitts|limited|status",
+   "at": "2026-12-17T20:08:06.000Z",
+   "seen": "2026-12-17T20:19:09.595Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vbtlrhys2i",
+   "player": "Kyle Pitts",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyle Pitts: Remains limited in practice \n\n https://www.rotowire.com/football/player/kyle-pitts-15265"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vbz5mqa42w|hockenson|limited|status",
+   "at": "2026-12-17T20:11:12.000Z",
+   "seen": "2026-12-17T20:19:09.595Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vbz5mqa42w",
+   "player": "Hockenson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Hockenson (illness/chest) practicing Thursday"
   }
  ]
 }
