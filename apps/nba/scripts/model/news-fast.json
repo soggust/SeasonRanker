@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T06:20:05.000Z",
+  "rotowirenba.bsky.social": "2026-12-17T11:59:26.000Z",
   "insidenbanews.bsky.social": "2026-12-05T01:43:18.483Z",
   "shamsbot.bsky.social": "2026-12-17T04:07:35.000Z"
  },
@@ -2527,6 +2527,19 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Alperen Sengun: Posts solid line in return \n\n https://www.rotowire.com/basketball/player/alperen-sengun-5404"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ugjsn64l2a|treymurphy|active|return",
+   "at": "2026-12-17T11:59:26.000Z",
+   "seen": "2026-12-17T12:31:15.300Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ugjsn64l2a",
+   "player": "Trey Murphy",
+   "team": "NOP",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.5,
+   "text": "Trey Murphy: Scores 19 points in return \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
   }
  ]
 }
