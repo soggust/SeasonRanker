@@ -13287,6 +13287,11 @@
     "seen": "2026-12-17T02:01:15.372Z",
     "own": "2026-12-17T01:43:02.000Z",
     "why": "@rotowirenba.bsky.social: Tyrese Haliburton: Won't return to Wednesday's game \n\n"
+   },
+   "athlete": "4396993",
+   "espn": {
+    "seen": "2026-12-17T18:43:44.141Z",
+    "own": "2026-12-17T18:20:00.000Z"
    }
   },
   "401910130|yanghansen|out": {
@@ -13443,6 +13448,11 @@
    "espn": {
     "seen": "2026-12-17T18:21:52.287Z",
     "own": "2026-12-17T18:14:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-17T18:28:34.311Z",
+    "own": "2026-12-17T18:14:26.000Z",
+    "why": "@rotowirenba.bsky.social: Kyrie Irving: Ruled out Thursday \n\n https://www.rotowi"
    }
   },
   "401910130|tjmcconnell|q": {
@@ -13455,6 +13465,54 @@
    "espn": {
     "seen": "2026-12-17T18:27:05.584Z",
     "own": "2026-12-17T18:13:00.000Z"
+   }
+  },
+  "401910130|kyrieirving|out": {
+   "game": "401910130",
+   "start": "2026-12-18T00:00Z",
+   "team": "11",
+   "name": "Kyrie Irving",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T18:28:34.311Z",
+    "own": "2026-12-17T18:14:26.000Z",
+    "why": "@rotowirenba.bsky.social: Kyrie Irving: Ruled out Thursday \n\n https://www.rotowi"
+   }
+  },
+  "401910131|tyresehaliburton|out": {
+   "game": "401910131",
+   "start": "2026-12-18T00:00Z",
+   "team": "20",
+   "name": "Tyrese Haliburton",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T18:28:34.311Z",
+    "own": "2026-12-17T18:20:17.000Z",
+    "why": "@rotowirenba.bsky.social: Tyrese Haliburton: Out Thursday \n\n https://www.rotowir"
+   }
+  },
+  "401910132|kyrieirving|out": {
+   "game": "401910132",
+   "start": "2026-12-18T02:00Z",
+   "team": "7",
+   "name": "Kyrie Irving",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T18:28:34.311Z",
+    "own": "2026-12-17T18:14:26.000Z",
+    "why": "@rotowirenba.bsky.social: Kyrie Irving: Ruled out Thursday \n\n https://www.rotowi"
+   }
+  },
+  "401910132|tyresehaliburton|out": {
+   "game": "401910132",
+   "start": "2026-12-18T02:00Z",
+   "team": "7",
+   "name": "Tyrese Haliburton",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T18:28:34.311Z",
+    "own": "2026-12-17T18:20:17.000Z",
+    "why": "@rotowirenba.bsky.social: Tyrese Haliburton: Out Thursday \n\n https://www.rotowir"
    }
   }
  }
