@@ -5,63 +5,11 @@
   "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
-  "nflnewsposter.bsky.social": "2026-12-17T20:00:16.360Z",
+  "nflnewsposter.bsky.social": "2026-12-17T20:56:42.812Z",
   "rotoworld-fb.bsky.social": "2026-12-17T20:11:12.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T20:11:21.000Z"
+  "rotowirenfl.bsky.social": "2026-12-17T20:53:48.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajafkuol22|parkerwashington|none|status",
-   "at": "2026-11-26T20:29:26.000Z",
-   "seen": "2026-11-26T20:31:25.879Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajafkuol22",
-   "player": "Parker Washington",
-   "team": null,
-   "status": "none",
-   "kind": "status",
-   "confidence": 0.4,
-   "text": "Parker Washington: Added to Week 12 injury report \n\n https://www.rotowire.com/football/player/parker-washington-16690"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajlwapwx2j|bhayshultuten|questionable|status",
-   "at": "2026-11-26T20:35:52.000Z",
-   "seen": "2026-11-26T22:03:49.098Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajlwapwx2j",
-   "player": "Bhayshul Tuten",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Bhayshul Tuten: Logs another 'DNP' on Thursday \n\n https://www.rotowire.com/football/player/bhayshul-tuten-18524"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajx4tiec2k|stefondiggs|active|status",
-   "at": "2026-11-26T20:42:08.000Z",
-   "seen": "2026-11-26T22:03:49.098Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ajx4tiec2k",
-   "player": "Stefon Diggs",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Stefon Diggs: Off injury report \n\n https://www.rotowire.com/football/player/stefon-diggs-10133"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3akkceebz24|ajbrown|questionable|status",
-   "at": "2026-11-26T20:52:52.000Z",
-   "seen": "2026-11-26T22:03:49.098Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3akkceebz24",
-   "player": "A.J. Brown",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "A.J. Brown: Estimated as 'DNP' on Thursday \n\n https://www.rotowire.com/football/player/aj-brown-13432"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3akyshvai2m|justinherbert|questionable|status",
    "at": "2026-11-26T21:00:58.000Z",
@@ -9473,6 +9421,19 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Hockenson (illness/chest) practicing Thursday"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vekj4an2hp|dallasgoedert|out|status",
+   "at": "2026-12-17T20:56:42.812Z",
+   "seen": "2026-12-17T20:58:10.762Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vekj4an2hp",
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schefter] Eagles ruled out TE Dallas Goedert for Saturday’s game against the Seahawks. twitter.com/AdamSchefter..."
   }
  ]
 }
