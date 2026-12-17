@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T19:06:24.000Z",
-  "insidenbanews.bsky.social": "2026-12-17T14:58:00.199Z",
-  "shamsbot.bsky.social": "2026-12-17T04:07:35.000Z"
+  "rotowirenba.bsky.social": "2026-12-17T19:56:21.000Z",
+  "insidenbanews.bsky.social": "2026-12-17T19:22:44.459Z",
+  "shamsbot.bsky.social": "2026-12-17T19:19:32.000Z"
  },
  "claims": [
   {
@@ -2592,6 +2592,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Tyrese Haliburton: Out Thursday \n\n https://www.rotowire.com/basketball/player/tyrese-haliburton-5114"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4v73ec5vr2u|kawhileonard|out|status",
+   "at": "2026-12-17T19:18:02.000Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4v73ec5vr2u",
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Toronto's Kawhi Leonard underwent an arthroscopic procedure on his left knee and is expected to be re-evaluated in two months, sources tell ESPN. Leonard has been out since Oct. 23 after playing two g"
+  },
+  {
+   "id": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n4v75rs3y22z|kawhileonard|out|status",
+   "at": "2026-12-17T19:20:06.995Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "insidenbanews.bsky.social",
+   "post": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n4v75rs3y22z",
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "🚨 Kawhi Leonard (knee) to miss at least 2 more months, per Shams Charania."
+  },
+  {
+   "id": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n4v7chxejs2z|kawhileonard|out|status",
+   "at": "2026-12-17T19:22:44.459Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "insidenbanews.bsky.social",
+   "post": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n4v7chxejs2z",
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kawhi underwent arthroscopic surgery to address increased discomfort and swelling in his left knee after ramping up to 5-on-5 work in practice\n\nHe hasn't played since the Raptors' 2nd game of the seas"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4v7jsq4na26|kawhileonard|out|status",
+   "at": "2026-12-17T19:26:50.000Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4v7jsq4na26",
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Kawhi Leonard: To miss at least two more months \n\n https://www.rotowire.com/basketball/player/kawhi-leonard-3195"
   }
  ]
 }

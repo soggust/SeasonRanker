@@ -1,106 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-17T19:08:04.217Z",
+  "adamscheftermirror.bsky.social": "2026-12-17T19:38:06.452Z",
   "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-17T00:09:17.994Z",
-  "nflnewsposter.bsky.social": "2026-12-17T16:58:58.298Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T18:40:46.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T19:05:06.000Z"
+  "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
+  "nflnewsposter.bsky.social": "2026-12-17T19:56:49.924Z",
+  "rotoworld-fb.bsky.social": "2026-12-17T19:35:06.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T19:39:44.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3afcqwmic2g|michaelpittman|active|status",
-   "at": "2026-11-26T19:19:10.190Z",
-   "seen": "2026-11-26T19:50:37.637Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3afcqwmic2g",
-   "player": "Michael Pittman Jr.",
-   "team": "PIT",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "Michael Pittman Jr. (foot) officially activated from IR."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3afir33sl25|michaelpittman|active|status",
-   "at": "2026-11-26T19:22:31.000Z",
-   "seen": "2026-11-26T19:50:37.637Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3afir33sl25",
-   "player": "Michael Pittman Jr.",
-   "team": "PIT",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.96,
-   "text": "Michael Pittman: Activated from IR \n\n https://www.rotowire.com/football/player/michael-pittman-14378"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3afn2vgd22a|michaelpittman|active|status",
-   "at": "2026-11-26T19:24:56.181Z",
-   "seen": "2026-11-26T19:50:37.637Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3afn2vgd22a",
-   "player": "Michael Pittman Jr.",
-   "team": "PIT",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Pryor] The Steelers signed WR Max Hurleman to the active roster and activated Michael Pittman Jr. from IR. The team also placed Ben Skowronek on IR. twitter.com/bepryor/stat..."
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3afn2vgd22a|benskowronek|out|status",
-   "at": "2026-11-26T19:24:56.181Z",
-   "seen": "2026-11-26T19:50:37.637Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3afn2vgd22a",
-   "player": "Ben Skowronek",
-   "team": "PIT",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Pryor] The Steelers signed WR Max Hurleman to the active roster and activated Michael Pittman Jr. from IR. The team also placed Ben Skowronek on IR. twitter.com/bepryor/stat..."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3afqyzfsx2x|michaelpittman|active|status",
-   "at": "2026-11-26T19:27:08.350Z",
-   "seen": "2026-11-26T19:50:37.637Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3afqyzfsx2x",
-   "player": "Michael Pittman Jr.",
-   "team": "PIT",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Steelers activated wide receiver Michael Pittman Jr. from injured reserve and signed wide receiver Max Hurleman from their practice squad to their active roster. The team also placed wide receiver Ben"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3afqyzfsx2x|benskowronek|out|status",
-   "at": "2026-11-26T19:27:08.350Z",
-   "seen": "2026-11-26T19:50:37.637Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3afqyzfsx2x",
-   "player": "Ben Skowronek",
-   "team": "PIT",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Steelers activated wide receiver Michael Pittman Jr. from injured reserve and signed wide receiver Max Hurleman from their practice squad to their active roster. The team also placed wide receiver Ben"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ah7zqmum2t|michaelpittman|active|status",
-   "at": "2026-11-26T19:53:26.000Z",
-   "seen": "2026-11-26T20:11:22.863Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ah7zqmum2t",
-   "player": "Michael Pittman",
-   "team": "IND",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Michael Pittman: Cleared for Friday's game \n\n https://www.rotowire.com/football/player/michael-pittman-14378"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3ahwb2azs24|juwanjohnson|questionable|status",
    "at": "2026-11-26T20:05:52.000Z",
@@ -9499,6 +9408,58 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Hudson (ankle) will have season-ending surgery"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v7ykvand2o|moore|active|status",
+   "at": "2026-12-17T19:35:05.000Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v7ykvand2o",
+   "player": "Moore",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Moore (knee) added, but not on final injury report"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v7ym25ni2u|dandreswift|active|status",
+   "at": "2026-12-17T19:35:06.000Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4v7ym25ni2u",
+   "player": "D'Andre Swift",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "D'Andre Swift (knee) good to go for Week 15"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4va5xb22l2z|dandreswift|active|status",
+   "at": "2026-12-17T19:38:06.452Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4va5xb22l2z",
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bears RB D’Andre Swift has no injury designation for Saturday night’s game in Buffalo and is good to go.\n\nRepost of @BearsPR:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vb7gnyx224|olliegordon|questionable|status",
+   "at": "2026-12-17T19:56:49.924Z",
+   "seen": "2026-12-17T19:57:31.820Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vb7gnyx224",
+   "player": "Ollie Gordon II",
+   "team": "MIA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "[Furones] Dolphins RB Ollie Gordon II said he expects to play Sunday through his ankle injury. twitter.com/DavidFurones..."
   }
  ]
 }
