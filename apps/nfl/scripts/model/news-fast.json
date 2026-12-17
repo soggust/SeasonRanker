@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-17T19:38:06.452Z",
+  "adamscheftermirror.bsky.social": "2026-12-17T21:13:07.406Z",
   "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
-  "nflnewsposter.bsky.social": "2026-12-17T20:56:42.812Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T20:11:12.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T20:53:48.000Z"
+  "nflnewsposter.bsky.social": "2026-12-17T21:12:07.781Z",
+  "rotoworld-fb.bsky.social": "2026-12-17T21:09:12.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T21:13:46.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3akyshvai2m|justinherbert|questionable|status",
-   "at": "2026-11-26T21:00:58.000Z",
-   "seen": "2026-11-26T22:03:49.098Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3akyshvai2m",
-   "player": "Justin Herbert",
-   "team": "LAC",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Justin Herbert: Misses another practice Thursday \n\n https://www.rotowire.com/football/player/justin-herbert-14446"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3alhmu4wm2t|isaiahlikely|limited|status",
-   "at": "2026-11-26T21:09:16.000Z",
-   "seen": "2026-11-26T22:03:49.098Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3alhmu4wm2t",
-   "player": "Isaiah Likely",
-   "team": "BAL",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Isaiah Likely: Another limited listing \n\n https://www.rotowire.com/football/player/isaiah-likely-16033"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3alsyy4uc2a|abdulcarter|questionable|status",
    "at": "2026-11-26T21:15:37.944Z",
@@ -9434,6 +9408,123 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "[Schefter] Eagles ruled out TE Dallas Goedert for Saturday’s game against the Seahawks. twitter.com/AdamSchefter..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4venx2xvk2b|dallasgoedert|out|status",
+   "at": "2026-12-17T20:58:38.000Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4venx2xvk2b",
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Dallas Goedert: Won't play Saturday \n\n https://www.rotowire.com/football/player/dallas-goedert-12860"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4veqnwl5j2l|dallasgoedert|out|status",
+   "at": "2026-12-17T21:00:09.000Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4veqnwl5j2l",
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Eagles rule out Dallas Goedert"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4veyqppak2l|tonypollard|active|status",
+   "at": "2026-12-17T21:04:40.000Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4veyqppak2l",
+   "player": "Tony Pollard",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Tony Pollard (ankle) officially full on Thursday"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vf5nuiishp|derwinjames|active|return",
+   "at": "2026-12-17T21:07:25.335Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vf5nuiishp",
+   "player": "Derwin James Jr.",
+   "team": "LAC",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "[Schefter] Chargers activated safety Derwin James Jr., from IR; Designated for Return, and he is now expected to play tonight versus the 49ers. In a corresponding move, the team waived RB Jaleel McLau"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vfasznho2u|derwinjames|active|return",
+   "at": "2026-12-17T21:09:11.000Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vfasznho2u",
+   "player": "Derwin James",
+   "team": "LAC",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Chargers activate Derwin James (hamstring) for TNF"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vfg3a2ochp|joeburrow|limited|status",
+   "at": "2026-12-17T21:12:07.781Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vfg3a2ochp",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Baby] Bengals QB Joe Burrow (ribs) was limited at today's practice. Came in a few minutes before the end of today. \n\nInitial indications suggest that he is fine, but something to monitor as we get cl"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4vfhtid3j2g|derwinjames|active|return",
+   "at": "2026-12-17T21:13:06.663Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4vfhtid3j2g",
+   "player": "Derwin James Jr.",
+   "team": "LAC",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Chargers activated safety Derwin James Jr., from IR; Designated for Return, and he is now expected to play tonight versus the 49ers. In a corresponding move, the team waived RB Jaleel McLaughlin.\n\nOri"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4vfhu4ct52n|dallasgoedert|out|status",
+   "at": "2026-12-17T21:13:07.406Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4vfhu4ct52n",
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Eagles ruled out TE Dallas Goedert for Saturday’s game against the Seahawks.\n\nRepost of @Eagles:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vfizre342a|joeburrow|limited|status",
+   "at": "2026-12-17T21:13:46.000Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vfizre342a",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Joe Burrow: Limited by ribs issue Thursday \n\n https://www.rotowire.com/football/player/joe-burrow-14442"
   }
  ]
 }

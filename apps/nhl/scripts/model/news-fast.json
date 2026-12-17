@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-17T19:18:52.565Z",
   "notfriedgehnic.bsky.social": "2026-12-17T15:21:49.397Z",
-  "dailyfaceoff.bsky.social": "2026-12-17T20:31:44.000Z",
-  "dfotoronto.bsky.social": "2026-12-17T20:45:26.967Z",
+  "dailyfaceoff.bsky.social": "2026-12-17T21:12:25.000Z",
+  "dfotoronto.bsky.social": "2026-12-17T21:12:48.000Z",
   "marklazerus.bsky.social": "2026-12-17T15:45:05.215Z"
  },
  "claims": [
@@ -1710,6 +1710,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Sea Lions place Mariah Keopple on long-term injured reserve"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4vew2mg562w|davidpastrnak|active|return",
+   "at": "2026-12-17T21:03:10.000Z",
+   "seen": "2026-12-17T21:15:27.938Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4vew2mg562w",
+   "player": "David Pastrnak",
+   "team": "BOS",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Bruins’ David Pastrnak activated off IR ahead of game against Blues"
   }
  ]
 }
