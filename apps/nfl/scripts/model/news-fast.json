@@ -5,24 +5,11 @@
   "rapsheet.bsky.social": "2026-12-17T18:32:43.808Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
-  "nflnewsposter.bsky.social": "2026-12-17T21:30:49.550Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T21:31:25.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T21:29:35.000Z"
+  "nflnewsposter.bsky.social": "2026-12-17T21:41:21.827Z",
+  "rotoworld-fb.bsky.social": "2026-12-17T21:35:53.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T21:52:30.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3an542z462h|derrickhenry|active|status",
-   "at": "2026-11-26T21:39:10.000Z",
-   "seen": "2026-11-26T22:03:49.098Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3an542z462h",
-   "player": "Derrick Henry",
-   "team": "BAL",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Derrick Henry (concussion) gets full practice"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3aoda2ndkj4|brockpurdy|questionable|status",
    "at": "2026-11-26T22:00:29.726Z",
@@ -9616,6 +9603,110 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Patrick Mahomes (hamstring) practices in full"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vgqld7ap2d|zachcharbonnet|questionable|status",
+   "at": "2026-12-17T21:35:53.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4vgqld7ap2d",
+   "player": "Zach Charbonnet",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Zach Charbonnet (knee) questionable for Saturday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vgzbvyln2i|rhamondrestevenson|limited|status",
+   "at": "2026-12-17T21:40:46.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vgzbvyln2i",
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Rhamondre Stevenson: Kicks off Week 15 with limited practice \n\n https://www.rotowire.com/football/player/rhamondre-stevenson-15372"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vh2dzc7shp|trevorlawrence|questionable|status",
+   "at": "2026-12-17T21:41:21.827Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4vh2dzc7shp",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.55,
+   "text": "[Schefter] For a second straight day, the Jaguars listed QB Trevor Lawrence as a non-participant in practice due to his concussion. twitter.com/AdamSchefter..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vh4lvdel2l|zachcharbonnet|active|status",
+   "at": "2026-12-17T21:42:37.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vh4lvdel2l",
+   "player": "Zach Charbonnet",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Zach Charbonnet: Expected to play Saturday, despite knee injury \n\n https://www.rotowire.com/football/player/zach-charbonnet-16897"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vhfnpbxt2l|jakeferguson|limited|status",
+   "at": "2026-12-17T21:47:41.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vhfnpbxt2l",
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Jake Ferguson: Remains limited Thursday \n\n https://www.rotowire.com/football/player/jake-ferguson-15947"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vhgmxvqu2a|trevorlawrence|questionable|status",
+   "at": "2026-12-17T21:48:13.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vhgmxvqu2a",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.55,
+   "text": "Trevor Lawrence: Remains sidelined for practice \n\n https://www.rotowire.com/football/player/trevor-lawrence-15357"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vhnsw4fe2l|tjhockenson|limited|status",
+   "at": "2026-12-17T21:52:14.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vhnsw4fe2l",
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "T.J. Hockenson: Officially limited Thursday \n\n https://www.rotowire.com/football/player/tj-hockenson-13610"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vho7n3an25|bhayshultuten|limited|status",
+   "at": "2026-12-17T21:52:28.000Z",
+   "seen": "2026-12-17T21:53:27.944Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4vho7n3an25",
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Bhayshul Tuten: Another limited session Thursday \n\n https://www.rotowire.com/football/player/bhayshul-tuten-18524"
   }
  ]
 }
