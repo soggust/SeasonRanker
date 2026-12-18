@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-18T04:08:07.821Z",
+  "adamscheftermirror.bsky.social": "2026-12-18T04:53:08.824Z",
   "rapsheet.bsky.social": "2026-12-17T23:53:35.660Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-18T03:56:21.019Z",
-  "nflnewsposter.bsky.social": "2026-12-18T04:17:59.745Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T03:43:27.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T04:01:10.000Z"
+  "insidenflnews.bsky.social": "2026-12-18T04:45:11.373Z",
+  "nflnewsposter.bsky.social": "2026-12-18T04:41:43.920Z",
+  "rotoworld-fb.bsky.social": "2026-12-18T04:54:50.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T04:55:58.000Z"
  },
  "claims": [
   {
@@ -9707,6 +9707,32 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Mike Evans now has been ruled out and Deebo Samuel has been helped off the field.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4w6q7ji7k26|mikeevans|none|status",
+   "at": "2026-12-18T04:45:11.373Z",
+   "seen": "2026-12-18T04:58:58.988Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4w6q7ji7k26",
+   "player": "Mike Evans",
+   "team": "SF",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "‼️ Shanahan: Mike Evans injured his left Achilles on Thursday.\n\nEvans has been dealing with right Achilles tendonitis."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4w76guoti2d|deebosamuel|none|status",
+   "at": "2026-12-18T04:53:08.824Z",
+   "seen": "2026-12-18T04:58:58.988Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4w76guoti2d",
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "49ers WR Deebo Samuel aggravated the same shoulder injury he has been dealing with, per Kyle Shanahan.\n\nOriginal post"
   }
  ]
 }
