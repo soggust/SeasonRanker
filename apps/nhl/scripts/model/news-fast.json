@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-18T03:20:45.895Z",
   "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
-  "dailyfaceoff.bsky.social": "2026-12-18T22:04:32.000Z",
-  "dfotoronto.bsky.social": "2026-12-18T20:46:48.051Z",
-  "marklazerus.bsky.social": "2026-12-18T21:53:09.259Z"
+  "dailyfaceoff.bsky.social": "2026-12-18T23:04:43.000Z",
+  "dfotoronto.bsky.social": "2026-12-18T22:46:02.482Z",
+  "marklazerus.bsky.social": "2026-12-18T23:00:51.506Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3dcbzwcun25|leocarlsson|out|status",
-   "at": "2026-11-27T23:03:03.000Z",
-   "seen": "2026-11-27T23:15:42.395Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3dcbzwcun25",
-   "player": "Leo Carlsson",
-   "team": "ANA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Anaheim Ducks place Leo Carlsson on injured reserve."
-  },
   {
    "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n3de5qsxg425|matveimichkov|active|status",
    "at": "2026-11-27T23:36:27.619Z",
@@ -1671,6 +1658,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Ducks’ Jeff Malott out week-to-week with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4y2kqzeaw2o|hannahbilka|out|status",
+   "at": "2026-12-18T22:35:52.000Z",
+   "seen": "2026-12-18T23:06:07.079Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4y2kqzeaw2o",
+   "player": "Hannah Bilka",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Clutch place Hannah Bilka on long-term injured reserve"
   }
  ]
 }

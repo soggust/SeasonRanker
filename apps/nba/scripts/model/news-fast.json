@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-18T22:04:38.000Z",
+  "rotowirenba.bsky.social": "2026-12-18T22:56:51.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3daqbbqni2r|giannisantetokounmpo|active|status",
-   "at": "2026-11-27T22:35:13.000Z",
-   "seen": "2026-11-27T23:15:42.395Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3daqbbqni2r",
-   "player": "Giannis Antetokounmpo",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Giannis Antetokounmpo: Will play Friday \n\n https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dcd2xpoh2u|kellyoubre|active|status",
-   "at": "2026-11-27T23:03:38.000Z",
-   "seen": "2026-11-27T23:15:42.395Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dcd2xpoh2u",
-   "player": "Kelly Oubre",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Kelly Oubre: Will play Friday \n\n https://www.rotowire.com/basketball/player/kelly-oubre-3721"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dcya7crx2d|jaylenbrown|none|status",
    "at": "2026-11-27T23:15:28.000Z",
@@ -2657,6 +2631,58 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jrue Holiday: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/jrue-holiday-3029"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y2azxfrn2t|cobywhite|out|status",
+   "at": "2026-12-18T22:30:26.000Z",
+   "seen": "2026-12-18T23:06:07.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y2azxfrn2t",
+   "player": "Coby White",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Coby White: Out Friday, will play Saturday \n\n https://www.rotowire.com/basketball/player/coby-white-4801"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y3dusbj22t|landryshamet|out|status",
+   "at": "2026-12-18T22:49:55.000Z",
+   "seen": "2026-12-18T23:06:07.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y3dusbj22t",
+   "player": "Landry Shamet",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Landry Shamet: Ruled out for Friday \n\n https://www.rotowire.com/basketball/player/landry-shamet-4414"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y3nlhydz26|anthonydavis|questionable|status",
+   "at": "2026-12-18T22:55:21.000Z",
+   "seen": "2026-12-18T23:06:07.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y3nlhydz26",
+   "player": "Anthony Davis",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Anthony Davis: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y3qbpz5t2t|kyrieirving|out|status",
+   "at": "2026-12-18T22:56:51.000Z",
+   "seen": "2026-12-18T23:06:07.079Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y3qbpz5t2t",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyrie Irving: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
   }
  ]
 }
