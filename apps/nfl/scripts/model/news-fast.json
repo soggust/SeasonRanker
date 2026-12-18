@@ -2,40 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-18T15:08:14.155Z",
-  "rapsheet.bsky.social": "2026-12-17T23:53:35.660Z",
+  "rapsheet.bsky.social": "2026-12-18T15:33:47.366Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T14:27:11.702Z",
-  "nflnewsposter.bsky.social": "2026-12-18T04:41:43.920Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T13:42:41.000Z",
+  "nflnewsposter.bsky.social": "2026-12-18T15:40:46.074Z",
+  "rotoworld-fb.bsky.social": "2026-12-18T15:39:22.000Z",
   "rotowirenfl.bsky.social": "2026-12-18T05:14:41.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3cjbfo7oc2s|parkerwashington|out|status",
-   "at": "2026-11-27T15:35:19.269Z",
-   "seen": "2026-11-27T15:52:56.163Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3cjbfo7oc2s",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.97,
-   "text": "Jaguars WR Parker Washington (shoulder) has been ruled out for Week 12 and is considered week-to-week."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cjmehn772i|parkerwashington|out|status",
-   "at": "2026-11-27T15:41:27.000Z",
-   "seen": "2026-11-27T15:52:56.163Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cjmehn772i",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.96,
-   "text": "Parker Washington (shoulder) ruled out vs. Titans"
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3cjnspxpc22|parkerwashington|out|status",
    "at": "2026-11-27T15:42:15.526Z",
@@ -9772,6 +9746,58 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "GM Peters: Brandon Aiyuk unlikely to be activated from practice squad for Week 15.\n\nCommanders will be \"optimistic\" about Antonio Williams (knee) playing in Week 15 if he has a good day of practice Fr"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xdbwrxu72l|trevorlawrence|out|status",
+   "at": "2026-12-18T15:39:20.000Z",
+   "seen": "2026-12-18T15:41:51.576Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xdbwrxu72l",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Trevor Lawrence (concussion) won't play vs. Texans"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xdby2bvh2l|quinnewers|active|starting",
+   "at": "2026-12-18T15:39:22.000Z",
+   "seen": "2026-12-18T15:41:51.576Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xdby2bvh2l",
+   "player": "Quinn Ewers",
+   "team": "JAX",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.93,
+   "text": "Quinn Ewers to start in Week 15 vs. Texans"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4xdehzb6k2e|trevorlawrence|out|status",
+   "at": "2026-12-18T15:40:46.074Z",
+   "seen": "2026-12-18T15:41:51.576Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4xdehzb6k2e",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "[Rapoport] Jaguars QB Trevor Lawrence has been ruled out by coach Liam Coen. Quinn Ewers makes his first start for Jacksonville. twitter.com/rapsheet/sta..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4xdehzb6k2e|quinnewers|active|starting",
+   "at": "2026-12-18T15:40:46.074Z",
+   "seen": "2026-12-18T15:41:51.576Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4xdehzb6k2e",
+   "player": "Quinn Ewers",
+   "team": "JAX",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.95,
+   "text": "[Rapoport] Jaguars QB Trevor Lawrence has been ruled out by coach Liam Coen. Quinn Ewers makes his first start for Jacksonville. twitter.com/rapsheet/sta..."
   }
  ]
 }
