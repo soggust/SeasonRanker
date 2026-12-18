@@ -4,25 +4,12 @@
   "adamscheftermirror.bsky.social": "2026-12-18T15:53:16.354Z",
   "rapsheet.bsky.social": "2026-12-18T15:46:05.299Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-18T14:27:11.702Z",
+  "insidenflnews.bsky.social": "2026-12-18T16:06:48.937Z",
   "nflnewsposter.bsky.social": "2026-12-18T15:50:28.280Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T15:39:22.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T15:59:12.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-18T16:15:21.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T16:22:25.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3cly4umec26|parkerwashington|out|status",
-   "at": "2026-11-27T16:23:49.260Z",
-   "seen": "2026-11-27T16:26:55.758Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3cly4umec26",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Jaguars star WR Parker Washington is week-to-week after aggravating an AC joint injury in practice. He’s out this week, Coach Liam Coen confirmed."
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3cnajpsc224|davisallen|questionable|status",
    "at": "2026-11-27T16:46:24.926Z",
@@ -9837,6 +9824,45 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Quinn Ewers: Set to start Sunday \n\n https://www.rotowire.com/football/player/quinn-ewers-18505"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4xet2i5j22h|trevorlawrence|out|status",
+   "at": "2026-12-18T16:06:48.937Z",
+   "seen": "2026-12-18T16:26:25.751Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4xet2i5j22h",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "‼️ Jaguars QB Trevor Lawrence (concussion) has been ruled out for Week 15."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xfcd6iit2q|buckyirving|out|status",
+   "at": "2026-12-18T16:15:21.000Z",
+   "seen": "2026-12-18T16:26:25.751Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xfcd6iit2q",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Irving (ankle/personal) not practicing on Friday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xfoxctjg2h|buckyirving|out|status",
+   "at": "2026-12-18T16:22:25.000Z",
+   "seen": "2026-12-18T16:26:25.751Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xfoxctjg2h",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Bucky Irving: Misses practice again Friday \n\n https://www.rotowire.com/football/player/bucky-irving-17784"
   }
  ]
 }
