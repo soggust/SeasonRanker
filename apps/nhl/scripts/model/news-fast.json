@@ -2,90 +2,12 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-18T03:20:45.895Z",
-  "notfriedgehnic.bsky.social": "2026-12-17T15:21:49.397Z",
-  "dailyfaceoff.bsky.social": "2026-12-18T17:26:37.000Z",
-  "dfotoronto.bsky.social": "2026-12-18T17:11:59.000Z",
-  "marklazerus.bsky.social": "2026-12-18T17:30:18.002Z"
+  "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
+  "dailyfaceoff.bsky.social": "2026-12-18T18:59:52.000Z",
+  "dfotoronto.bsky.social": "2026-12-18T19:11:06.987Z",
+  "marklazerus.bsky.social": "2026-12-18T19:12:13.362Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cr25ils72d|kirillmarchenko|active|return",
-   "at": "2026-11-27T17:54:25.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cr25ils72d",
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Leafs’ Kirill Marchenko, Colton Sissons to return to lineup"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cr25ils72d|coltonsissons|active|return",
-   "at": "2026-11-27T17:54:25.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cr25ils72d",
-   "player": "Colton Sissons",
-   "team": "TOR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Leafs’ Kirill Marchenko, Colton Sissons to return to lineup"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3crnoe3ya25|matveimichkov|out|status",
-   "at": "2026-11-27T18:05:20.000Z",
-   "seen": "2026-11-27T18:56:03.046Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3crnoe3ya25",
-   "player": "Matvei Michkov",
-   "team": "PHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Per Elliotte Friedman, Matvei Michkov is expected to miss this afternoon’s game against the Vancouver Canucks due to a violation of team rules, with an official announcement from the Flyers expected s"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3ctcfdwpe2x|leocarlsson|out|status",
-   "at": "2026-11-27T18:34:49.000Z",
-   "seen": "2026-11-27T18:56:03.046Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3ctcfdwpe2x",
-   "player": "Leo Carlsson",
-   "team": "ANA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Ducks place Leo Carlsson on injured reserve"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cukmjtm72u|zachbenson|out|status",
-   "at": "2026-11-27T18:57:19.000Z",
-   "seen": "2026-11-27T19:28:51.757Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cukmjtm72u",
-   "player": "Zach Benson",
-   "team": "BUF",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Sabres’ Zach Benson, Noah Ostlund out against Penguins with injuries"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cukmjtm72u|noahostlund|out|status",
-   "at": "2026-11-27T18:57:19.000Z",
-   "seen": "2026-11-27T19:28:51.757Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cukmjtm72u",
-   "player": "Noah Ostlund",
-   "team": "BUF",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Sabres’ Zach Benson, Noah Ostlund out against Penguins with injuries"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d2d6ljim2u|christanev|questionable|status",
    "at": "2026-11-27T20:40:32.000Z",
@@ -1684,6 +1606,32 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Pretty clear now that Kane and Byram are both out tonight, as they're still on the ice. Kane, I'm not surprised. Byram, though, I expected to play tonight based on the last practice."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xl7wbaa42n|boonejenner|out|status",
+   "at": "2026-12-18T18:01:22.000Z",
+   "seen": "2026-12-18T19:15:43.021Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xl7wbaa42n",
+   "player": "Boone Jenner",
+   "team": "WSH",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Capitals’ Boone Jenner out 3-4 weeks following finger procedure"
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4xpdchzli2u|christanev|active|return",
+   "at": "2026-12-18T19:14:51.464Z",
+   "seen": "2026-12-18T19:15:43.021Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n4xpdchzli2u",
+   "player": "Chris Tanev",
+   "team": "TOR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "In Toronto’s case, looks like Tanev is ready to return"
   }
  ]
 }
