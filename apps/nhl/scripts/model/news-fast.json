@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-18T03:20:45.895Z",
   "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
-  "dailyfaceoff.bsky.social": "2026-12-18T19:26:45.000Z",
-  "dfotoronto.bsky.social": "2026-12-18T19:11:06.987Z",
+  "dailyfaceoff.bsky.social": "2026-12-18T19:40:22.000Z",
+  "dfotoronto.bsky.social": "2026-12-18T19:35:49.000Z",
   "marklazerus.bsky.social": "2026-12-18T19:12:13.362Z"
  },
  "claims": [
@@ -1658,6 +1658,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Kings’ Darcy Kuemper placed on injured reserve; Carter George recalled"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xqquygbz2o|rakell|out|status",
+   "at": "2026-12-18T19:40:20.000Z",
+   "seen": "2026-12-18T19:45:20.547Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xqquygbz2o",
+   "player": "Rakell",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Penguins’ Rakell, Lizotte week-to-week with injuries"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xqquygbz2o|lizotte|out|status",
+   "at": "2026-12-18T19:40:20.000Z",
+   "seen": "2026-12-18T19:45:20.547Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xqquygbz2o",
+   "player": "Lizotte",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Penguins’ Rakell, Lizotte week-to-week with injuries"
   }
  ]
 }

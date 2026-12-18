@@ -6,23 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T16:32:21.999Z",
   "nflnewsposter.bsky.social": "2026-12-18T19:13:23.407Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T19:27:44.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T19:16:22.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-18T19:32:14.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T19:38:10.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3cx4dwgkj25|romeodoubs|out|return",
-   "at": "2026-11-27T19:43:01.000Z",
-   "seen": "2026-11-27T19:49:12.473Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3cx4dwgkj25",
-   "player": "Romeo Doubs",
-   "team": null,
-   "status": "out",
-   "kind": "return",
-   "confidence": 0.8,
-   "text": "Romeo Doubs: Won't return in Week 12 \n\n https://www.rotowire.com/football/player/romeo-doubs-16027"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3cxjixpnsj4|romeodoubs|out|status",
    "at": "2026-11-27T19:50:23.547Z",
@@ -9772,6 +9759,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Hockenson (illness/chest) questionable for Week 15"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xqcfarmk27|mylesgarrett|questionable|status",
+   "at": "2026-12-18T19:32:14.000Z",
+   "seen": "2026-12-18T19:45:20.547Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xqcfarmk27",
+   "player": "Myles Garrett",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Myles Garrett (knee) questionable vs. Dallas"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xqmyse3d2x|joeburrow|active|status",
+   "at": "2026-12-18T19:38:10.000Z",
+   "seen": "2026-12-18T19:45:20.547Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xqmyse3d2x",
+   "player": "Joe Burrow",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Joe Burrow: Cleared for Week 15 \n\n https://www.rotowire.com/football/player/joe-burrow-14442"
   }
  ]
 }
