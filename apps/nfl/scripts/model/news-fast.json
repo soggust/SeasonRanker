@@ -6,49 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T16:32:21.999Z",
   "nflnewsposter.bsky.social": "2026-12-18T19:13:23.407Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T18:39:08.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T18:58:07.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-18T19:27:44.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T19:16:22.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3cvobnssm2x|brockbowers|questionable|status",
-   "at": "2026-11-27T19:17:15.988Z",
-   "seen": "2026-11-27T19:28:51.757Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3cvobnssm2x",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Repost by @AdamSchefter\n\n#Raiders TE Brock Bowers (ankle) is not on the field during the media viewing period of practice after being a limited participant on Wednesday and Thursday.\n\nClick to see ori"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cvt622i424|brockbowers|questionable|status",
-   "at": "2026-11-27T19:20:00.000Z",
-   "seen": "2026-11-27T19:28:51.757Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cvt622i424",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Brock Bowers (ankle) not seen practicing on Friday"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cvt77z3z2x|brandonaiyuk|out|status",
-   "at": "2026-11-27T19:20:01.000Z",
-   "seen": "2026-11-27T19:28:51.757Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cvt77z3z2x",
-   "player": "Brandon Aiyuk",
-   "team": "SF",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Quinn: Brandon Aiyuk will be inactive in Week 12"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3cx4dwgkj25|romeodoubs|out|return",
    "at": "2026-11-27T19:43:01.000Z",
@@ -9785,6 +9746,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "[Schefter] Ravens are placing Trey Hendrickson on season-ending injured reserve. twitter.com/adamschefter..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xpfyvtln2b|tjhockenson|questionable|status",
+   "at": "2026-12-18T19:16:22.000Z",
+   "seen": "2026-12-18T19:29:53.722Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xpfyvtln2b",
+   "player": "T.J. Hockenson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "T.J. Hockenson: Questionable for Week 15 \n\n https://www.rotowire.com/football/player/tj-hockenson-13610"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xq2dwi442u|hockenson|questionable|status",
+   "at": "2026-12-18T19:27:44.000Z",
+   "seen": "2026-12-18T19:29:53.722Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xq2dwi442u",
+   "player": "Hockenson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Hockenson (illness/chest) questionable for Week 15"
   }
  ]
 }
