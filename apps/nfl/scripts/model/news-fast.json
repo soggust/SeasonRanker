@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-18T15:53:16.354Z",
+  "adamscheftermirror.bsky.social": "2026-12-18T16:43:14.392Z",
   "rapsheet.bsky.social": "2026-12-18T15:46:05.299Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-18T16:06:48.937Z",
-  "nflnewsposter.bsky.social": "2026-12-18T15:50:28.280Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T16:15:21.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T16:22:25.000Z"
+  "insidenflnews.bsky.social": "2026-12-18T16:32:21.999Z",
+  "nflnewsposter.bsky.social": "2026-12-18T16:45:06.665Z",
+  "rotoworld-fb.bsky.social": "2026-12-18T16:42:26.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T16:42:16.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3cnajpsc224|davisallen|questionable|status",
-   "at": "2026-11-27T16:46:24.926Z",
-   "seen": "2026-11-27T16:53:46.620Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3cnajpsc224",
-   "player": "Davis Allen",
-   "team": "LAR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.3,
-   "text": "[Rapoport] Rams TE Davis Allen suffered a high-ankle sprain in Wednesday night’s win over the Packers, sources say. \n\nAllen will head into the building today for a full evaluation, but these can often"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3cnf7hhcc26|davisallen|questionable|status",
-   "at": "2026-11-27T16:49:01.939Z",
-   "seen": "2026-11-27T16:53:46.620Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3cnf7hhcc26",
-   "player": "Davis Allen",
-   "team": "LAR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.3,
-   "text": "Rams TE Davis Allen suffered a high-ankle sprain in Wednesday night’s win over the Packers, sources say. \n\nAllen will head into the building today for a full evaluation, but these can often be 4-6 wee"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3co3rkoni2i|davisallen|out|status",
    "at": "2026-11-27T17:01:39.000Z",
@@ -9863,6 +9837,58 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Bucky Irving: Misses practice again Friday \n\n https://www.rotowire.com/football/player/bucky-irving-17784"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4xgaqjhfc2h|buckyirving|out|status",
+   "at": "2026-12-18T16:32:21.999Z",
+   "seen": "2026-12-18T16:51:21.299Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4xgaqjhfc2h",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Buccaneers statement on Bucky Irving being ruled out for Week 15:"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xgimfjer2r|buckyirving|out|status",
+   "at": "2026-12-18T16:36:46.000Z",
+   "seen": "2026-12-18T16:51:21.299Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xgimfjer2r",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Bucky Irving: Ruled out for Sunday's game \n\n https://www.rotowire.com/football/player/bucky-irving-17784"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xgsr527y2x|buckyirving|out|status",
+   "at": "2026-12-18T16:42:26.000Z",
+   "seen": "2026-12-18T16:51:21.299Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xgsr527y2x",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Bucs rule out Irving (ankle/personal) vs. Saints"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4xgu6sojb2e|buckyirving|out|status",
+   "at": "2026-12-18T16:43:14.392Z",
+   "seen": "2026-12-18T16:51:21.299Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4xgu6sojb2e",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Buccaneers ruled out RB Bucky Irving for Sunday’s game vs. the Saints. Todd Bowles’ statement:\n\nRepost of @buccaneers:\n\nOriginal post"
   }
  ]
 }
