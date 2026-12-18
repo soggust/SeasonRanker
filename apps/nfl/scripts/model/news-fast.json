@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-18T03:53:07.684Z",
+  "adamscheftermirror.bsky.social": "2026-12-18T04:08:07.821Z",
   "rapsheet.bsky.social": "2026-12-17T23:53:35.660Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T03:56:21.019Z",
-  "nflnewsposter.bsky.social": "2026-12-18T03:45:27.168Z",
+  "nflnewsposter.bsky.social": "2026-12-18T04:17:59.745Z",
   "rotoworld-fb.bsky.social": "2026-12-18T03:43:27.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T03:48:52.000Z"
+  "rotowirenfl.bsky.social": "2026-12-18T04:01:10.000Z"
  },
  "claims": [
   {
@@ -9681,6 +9681,32 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "49ers say WR Mike Evans is questionable to return tonight due to his Achilles.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4w4bixoff2h|mikeevans|out|status",
+   "at": "2026-12-18T04:01:10.000Z",
+   "seen": "2026-12-18T04:22:19.180Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4w4bixoff2h",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Mike Evans: Ruled out for rest of TNF \n\n https://www.rotowire.com/football/player/mike-evans-9253"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4w4nx33m42e|mikeevans|out|status",
+   "at": "2026-12-18T04:08:07.821Z",
+   "seen": "2026-12-18T04:22:19.180Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4w4nx33m42e",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Mike Evans now has been ruled out and Deebo Samuel has been helped off the field.\n\nOriginal post"
   }
  ]
 }
