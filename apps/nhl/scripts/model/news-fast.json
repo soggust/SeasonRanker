@@ -4,8 +4,8 @@
   "johnston-bot.bsky.social": "2026-12-18T03:20:45.895Z",
   "notfriedgehnic.bsky.social": "2026-12-17T15:21:49.397Z",
   "dailyfaceoff.bsky.social": "2026-12-18T06:29:22.000Z",
-  "dfotoronto.bsky.social": "2026-12-18T03:33:28.000Z",
-  "marklazerus.bsky.social": "2026-12-18T10:26:36.247Z"
+  "dfotoronto.bsky.social": "2026-12-18T11:10:39.000Z",
+  "marklazerus.bsky.social": "2026-12-18T11:21:29.923Z"
  },
  "claims": [
   {
@@ -1723,6 +1723,32 @@
    "kind": "return",
    "confidence": 0.95,
    "text": "Bruins’ David Pastrnak activated off IR ahead of game against Blues"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4wtvx4vlk2z|kane|out|status",
+   "at": "2026-12-18T11:04:12.479Z",
+   "seen": "2026-12-18T11:25:15.160Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4wtvx4vlk2z",
+   "player": "Kane",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Pretty clear now that Kane and Byram are both out tonight, as they're still on the ice. Kane, I'm not surprised. Byram, though, I expected to play tonight based on the last practice."
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4wtvx4vlk2z|byram|out|status",
+   "at": "2026-12-18T11:04:12.479Z",
+   "seen": "2026-12-18T11:25:15.160Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4wtvx4vlk2z",
+   "player": "Byram",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Pretty clear now that Kane and Byram are both out tonight, as they're still on the ice. Kane, I'm not surprised. Byram, though, I expected to play tonight based on the last practice."
   }
  ]
 }
