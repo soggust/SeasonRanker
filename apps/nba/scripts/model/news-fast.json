@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-17T23:10:42.000Z",
+  "rotowirenba.bsky.social": "2026-12-18T00:05:03.000Z",
   "insidenbanews.bsky.social": "2026-12-17T19:22:44.459Z",
   "shamsbot.bsky.social": "2026-12-17T21:02:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3astuuo2w2e|austinreaves|questionable|status",
-   "at": "2026-11-26T23:21:23.000Z",
-   "seen": "2026-11-26T23:26:22.272Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3astuuo2w2e",
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Austin Reaves: Officially listed as questionable \n\n https://www.rotowire.com/basketball/player/austin-reaves-5334"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3atnypt5e2r|deaaronfox|questionable|status",
-   "at": "2026-11-26T23:35:59.000Z",
-   "seen": "2026-11-26T23:48:34.153Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3atnypt5e2r",
-   "player": "De'Aaron Fox",
-   "team": "SAS",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "De'Aaron Fox: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/deaaron-fox-4116"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3aty4am562e|dylanharper|questionable|status",
-   "at": "2026-11-26T23:41:39.000Z",
-   "seen": "2026-11-26T23:48:34.153Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3aty4am562e",
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Dylan Harper: Officially questionable for Friday \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
-  },
   {
    "id": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n3chhzxyp22x|dylanharper|out|status",
    "at": "2026-11-27T15:03:14.405Z",
@@ -2670,6 +2631,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Luka Doncic: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vn22fo742t|jaylenbrown|active|return",
+   "at": "2026-12-17T23:28:34.000Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vn22fo742t",
+   "player": "Jaylen Brown",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Jaylen Brown: Cleared to return Thursday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vp3bw6g22f|tylerherro|questionable|status",
+   "at": "2026-12-18T00:05:03.000Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vp3bw6g22f",
+   "player": "Tyler Herro",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tyler Herro: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
   }
  ]
 }

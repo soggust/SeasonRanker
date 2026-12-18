@@ -149,78 +149,6 @@
     "own": "2026-12-03T23:20:00.000Z"
    }
   },
-  "401937103|johnnyfurphy|out": {
-   "game": "401937103",
-   "start": "2026-12-08T00:00Z",
-   "team": "11",
-   "name": "Johnny Furphy",
-   "status": "out",
-   "athlete": "5157066",
-   "espn": {
-    "seen": "2026-12-07T02:01:33.326Z",
-    "own": "2026-12-06T22:20:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:19.521Z",
-    "own": "2026-12-06T22:25:41.837Z"
-   }
-  },
-  "401937103|quentonjackson|out": {
-   "game": "401937103",
-   "start": "2026-12-08T00:00Z",
-   "team": "11",
-   "name": "Quenton Jackson",
-   "status": "out",
-   "athlete": "4592829",
-   "espn": {
-    "seen": "2026-12-07T02:01:33.326Z",
-    "own": "2026-12-04T18:42:00.000Z"
-   }
-  },
-  "401937103|bensheppard|out": {
-   "game": "401937103",
-   "start": "2026-12-08T00:00Z",
-   "team": "11",
-   "name": "Ben Sheppard",
-   "status": "out",
-   "athlete": "4433076",
-   "espn": {
-    "seen": "2026-12-07T02:01:33.326Z",
-    "own": "2026-10-28T21:41:00.000Z"
-   }
-  },
-  "401937103|pellelarsson|q": {
-   "game": "401937103",
-   "start": "2026-12-08T00:00Z",
-   "team": "14",
-   "name": "Pelle Larsson",
-   "status": "q",
-   "athlete": "4601025",
-   "espn": {
-    "seen": "2026-12-07T02:01:33.326Z",
-    "own": "2026-12-06T20:52:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:19.521Z",
-    "own": "2026-12-07T21:05:45.518Z"
-   }
-  },
-  "401937103|giannisantetokounmpo|q": {
-   "game": "401937103",
-   "start": "2026-12-08T00:00Z",
-   "team": "14",
-   "name": "Giannis Antetokounmpo",
-   "status": "q",
-   "athlete": "3032977",
-   "espn": {
-    "seen": "2026-12-07T02:01:33.326Z",
-    "own": "2026-12-06T20:51:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:19.521Z",
-    "own": "2026-12-06T21:10:42.621Z"
-   }
-  },
   "401937104|traycejacksondavis|out": {
    "game": "401937104",
    "start": "2026-12-08T00:30Z",
@@ -529,18 +457,6 @@
    "sleeper": {
     "seen": "2026-12-07T21:47:19.521Z",
     "own": "2026-12-06T22:15:42.691Z"
-   }
-  },
-  "401937103|giannisantetokounmpo|out": {
-   "game": "401937103",
-   "start": "2026-12-08T00:00Z",
-   "team": "14",
-   "name": "Giannis Antetokounmpo",
-   "status": "out",
-   "athlete": "3032977",
-   "espn": {
-    "seen": "2026-12-07T23:15:04.773Z",
-    "own": "2026-12-07T23:03:00.000Z"
    }
   },
   "401937105|joshgiddey|q": {
@@ -14336,6 +14252,11 @@
    "espn": {
     "seen": "2026-12-17T23:14:42.498Z",
     "own": "2026-12-17T23:11:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
    }
   },
   "401910142|bronnyjames|out": {
@@ -14348,6 +14269,462 @@
    "espn": {
     "seen": "2026-12-17T23:14:42.498Z",
     "own": "2026-12-17T23:06:00.000Z"
+   }
+  },
+  "401910132|lukadoncic|q": {
+   "game": "401910132",
+   "start": "2026-12-18T02:00Z",
+   "team": "7",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910133|lukadoncic|q": {
+   "game": "401910133",
+   "start": "2026-12-19T00:00Z",
+   "team": "30",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910135|lukadoncic|q": {
+   "game": "401910135",
+   "start": "2026-12-19T00:00Z",
+   "team": "27",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910136|baylorscheierman|q": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Baylor Scheierman",
+   "status": "q",
+   "athlete": "4593841",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:17:00.000Z"
+   }
+  },
+  "401910136|paytonpritchard|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Payton Pritchard",
+   "status": "out",
+   "athlete": "4066354",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:14:00.000Z"
+   }
+  },
+  "401910136|cobywhite|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Coby White",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:18:52.000Z",
+    "why": "@rotowirenba.bsky.social: Coby White: Won't play Friday \n\n https://www.rotowire."
+   }
+  },
+  "401910136|alexcaruso|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Alex Caruso",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:25:53.000Z",
+    "why": "@rotowirenba.bsky.social: Alex Caruso: Ruled out for Friday \n\n https://www.rotow"
+   }
+  },
+  "401910136|lukadoncic|q": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910136|darrynpeterson|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "26",
+   "name": "Darryn Peterson",
+   "status": "out",
+   "athlete": "5041955",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-15T17:32:00.000Z"
+   }
+  },
+  "401910136|joshgreen|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "26",
+   "name": "Josh Green",
+   "status": "out",
+   "athlete": "4432811",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-05T21:34:00.000Z"
+   }
+  },
+  "401910137|lukadoncic|q": {
+   "game": "401910137",
+   "start": "2026-12-19T00:30Z",
+   "team": "17",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910138|paulreed|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Paul Reed",
+   "status": "out",
+   "athlete": "4278562",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:13:00.000Z"
+   }
+  },
+  "401910138|isaiahjoe|q": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Isaiah Joe",
+   "status": "q",
+   "athlete": "4395702",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:10:00.000Z"
+   }
+  },
+  "401910138|javontegreen|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Javonte Green",
+   "status": "out",
+   "athlete": "2596112",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:07:00.000Z"
+   }
+  },
+  "401910138|cadecunningham|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Cade Cunningham",
+   "status": "out",
+   "athlete": "4432166",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-10T20:24:00.000Z"
+   }
+  },
+  "401910138|taureanprince|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Taurean Prince",
+   "status": "out",
+   "athlete": "2990962",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-11-24T18:33:00.000Z"
+   }
+  },
+  "401910138|cobywhite|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Coby White",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:18:52.000Z",
+    "why": "@rotowirenba.bsky.social: Coby White: Won't play Friday \n\n https://www.rotowire."
+   }
+  },
+  "401910138|alexcaruso|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Alex Caruso",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:25:53.000Z",
+    "why": "@rotowirenba.bsky.social: Alex Caruso: Ruled out for Friday \n\n https://www.rotow"
+   }
+  },
+  "401910138|lukadoncic|q": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910138|naeqwantomlin|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "5",
+   "name": "Nae'Qwan Tomlin",
+   "status": "out",
+   "athlete": "5106268",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-14T22:05:00.000Z"
+   }
+  },
+  "401910134|cobywhite|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "14",
+   "name": "Coby White",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:18:52.000Z",
+    "why": "@rotowirenba.bsky.social: Coby White: Won't play Friday \n\n https://www.rotowire."
+   }
+  },
+  "401910134|alexcaruso|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "14",
+   "name": "Alex Caruso",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:25:53.000Z",
+    "why": "@rotowirenba.bsky.social: Alex Caruso: Ruled out for Friday \n\n https://www.rotow"
+   }
+  },
+  "401910134|lukadoncic|q": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "14",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910134|zekennaji|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "12",
+   "name": "Zeke Nnaji",
+   "status": "out",
+   "athlete": "4431690",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:16:00.000Z"
+   }
+  },
+  "401910134|aarongordon|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "12",
+   "name": "Aaron Gordon",
+   "status": "out",
+   "athlete": "3064290",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:15:00.000Z"
+   }
+  },
+  "401910134|bradleybeal|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "12",
+   "name": "Bradley Beal",
+   "status": "out",
+   "athlete": "6580",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-10-15T01:03:00.000Z"
+   }
+  },
+  "401910134|jordanmiller|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "12",
+   "name": "Jordan Miller",
+   "status": "out",
+   "athlete": "4396818",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-08-26T20:04:00.000Z"
+   }
+  },
+  "401910140|lukadoncic|q": {
+   "game": "401910140",
+   "start": "2026-12-19T01:00Z",
+   "team": "29",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910142|jonathankuminga|q": {
+   "game": "401910142",
+   "start": "2026-12-19T01:00Z",
+   "team": "16",
+   "name": "Jonathan Kuminga",
+   "status": "q",
+   "athlete": "4433247",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T23:11:00.000Z"
+   }
+  },
+  "401910143|bennedictmathurin|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Bennedict Mathurin",
+   "status": "out",
+   "athlete": "4683634",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T20:37:00.000Z"
+   }
+  },
+  "401910143|karlomatkovic|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Karlo Matkovic",
+   "status": "out",
+   "athlete": "4997538",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T20:34:00.000Z"
+   }
+  },
+  "401910143|brycemcgowens|q": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Bryce McGowens",
+   "status": "q",
+   "athlete": "4576086",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T20:32:00.000Z"
+   }
+  },
+  "401910143|ajjohnson|q": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "AJ Johnson",
+   "status": "q",
+   "athlete": "5170947",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-16T17:28:00.000Z"
+   }
+  },
+  "401910143|cobywhite|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Coby White",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:18:52.000Z",
+    "why": "@rotowirenba.bsky.social: Coby White: Won't play Friday \n\n https://www.rotowire."
+   }
+  },
+  "401910143|alexcaruso|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Alex Caruso",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-17T22:35:27.651Z",
+    "own": "2026-12-17T22:25:53.000Z",
+    "why": "@rotowirenba.bsky.social: Alex Caruso: Ruled out for Friday \n\n https://www.rotow"
+   }
+  },
+  "401910143|lukadoncic|q": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Luka Doncic",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-17T23:16:17.541Z",
+    "own": "2026-12-17T23:10:42.000Z",
+    "why": "@rotowirenba.bsky.social: Luka Doncic: Questionable for Friday \n\n https://www.ro"
+   }
+  },
+  "401910143|keeganmurray|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "23",
+   "name": "Keegan Murray",
+   "status": "out",
+   "athlete": "4594327",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-12-17T22:52:00.000Z"
+   }
+  },
+  "401910143|bensimmons|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "23",
+   "name": "Ben Simmons",
+   "status": "out",
+   "athlete": "3907387",
+   "espn": {
+    "seen": "2026-12-18T00:06:52.687Z",
+    "own": "2026-10-21T04:22:00.000Z"
    }
   }
  }

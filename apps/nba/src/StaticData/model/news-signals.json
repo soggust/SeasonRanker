@@ -1,6 +1,51 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [],
- "at": "2026-12-17T05:39:54.443Z"
+ "signals": [
+  {
+   "team": "13",
+   "abbr": "LAL",
+   "athlete": "3945274",
+   "player": "Luka Doncic",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.5,
+   "headline": "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves",
+   "at": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4433621",
+   "player": "Jalen Duren",
+   "kind": "restriction",
+   "direction": "none",
+   "confidence": 0.6,
+   "headline": "Pistons' Jalen Duren returns from 23-game absence on minutes limit",
+   "at": "2026-12-17T03:17:16.000Z"
+  },
+  {
+   "team": "4",
+   "abbr": "CHI",
+   "athlete": "5095151",
+   "player": "Caleb Wilson",
+   "kind": "return",
+   "direction": "none",
+   "confidence": 0.3,
+   "headline": "Caleb Wilson cleared for contact after breaking hand, will travel with Bulls",
+   "at": "2026-12-17T02:02:30.000Z"
+  },
+  {
+   "team": "13",
+   "abbr": "LAL",
+   "athlete": "3945274",
+   "player": "Luka Doncic",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Lakers upgrade Luka Doncic to available vs. Timberwolves",
+   "at": "2026-12-17T01:42:44.000Z"
+  }
+ ],
+ "at": "2026-12-18T00:09:00.744Z"
 }

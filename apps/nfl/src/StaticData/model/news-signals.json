@@ -3,6 +3,83 @@
  "days": 2,
  "signals": [
   {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4429795",
+   "player": "Jahmyr Gibbs",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
+   "at": "2026-12-17T23:18:05.000Z"
+  },
+  {
+   "team": "19",
+   "abbr": "NYG",
+   "athlete": "4426489",
+   "player": "Bryan Hudson",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Sources: Giants center Bryan Hudson to miss rest of season",
+   "at": "2026-12-17T22:03:44.000Z"
+  },
+  {
+   "team": "19",
+   "abbr": "NYG",
+   "athlete": "4240771",
+   "player": "John Michael Schmitz Jr",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Sources: Giants center Bryan Hudson to miss rest of season",
+   "at": "2026-12-17T22:03:44.000Z"
+  },
+  {
+   "team": "24",
+   "abbr": "LAC",
+   "athlete": "3691739",
+   "player": "Derwin James Jr",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Chargers star safety Derwin James activated from IR",
+   "at": "2026-12-17T21:48:29.000Z"
+  },
+  {
+   "team": "12",
+   "abbr": "KC",
+   "athlete": "3139477",
+   "player": "Patrick Mahomes",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
+   "at": "2026-12-17T21:26:23.000Z"
+  },
+  {
+   "team": "3",
+   "abbr": "CHI",
+   "athlete": "4259545",
+   "player": "D'Andre Swift",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
+   "at": "2026-12-17T21:04:23.000Z"
+  },
+  {
+   "team": "24",
+   "abbr": "LAC",
+   "athlete": null,
+   "player": "Shane Day",
+   "kind": "coaching",
+   "direction": "none",
+   "confidence": 0.7,
+   "headline": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
+   "at": "2026-12-17T11:00:01.000Z"
+  },
+  {
    "team": "30",
    "abbr": "JAX",
    "athlete": "4432620",
@@ -45,18 +122,7 @@
    "confidence": 0.9,
    "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
    "at": "2026-12-16T20:46:54.000Z"
-  },
-  {
-   "team": "34",
-   "abbr": "HOU",
-   "athlete": "4372030",
-   "player": "Christian Barmore",
-   "kind": "role",
-   "direction": "none",
-   "confidence": 0.3,
-   "headline": "Texans claim former Patriots DL Christian Barmore off waivers",
-   "at": "2026-12-15T23:48:42.000Z"
   }
  ],
- "at": "2026-12-17T23:16:17.541Z"
+ "at": "2026-12-18T00:09:00.744Z"
 }

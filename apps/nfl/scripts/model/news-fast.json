@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-17T21:58:04.765Z",
-  "rapsheet.bsky.social": "2026-12-17T22:48:24.291Z",
+  "adamscheftermirror.bsky.social": "2026-12-18T00:03:06.236Z",
+  "rapsheet.bsky.social": "2026-12-17T23:53:35.660Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-17T19:54:57.174Z",
   "nflnewsposter.bsky.social": "2026-12-17T21:41:21.827Z",
-  "rotoworld-fb.bsky.social": "2026-12-17T23:15:09.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T22:54:12.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-17T23:59:23.000Z",
+  "rotowirenfl.bsky.social": "2026-12-17T23:50:59.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3auugomu72i|daltonkincaid|active|status",
-   "at": "2026-11-26T23:57:29.000Z",
-   "seen": "2026-11-27T00:03:19.682Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3auugomu72i",
-   "player": "Dalton Kincaid",
-   "team": "BUF",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Dalton Kincaid (thumb/ankle) active vs. Chiefs"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3ayf576i227|devontasmith|active|return",
    "at": "2026-11-27T01:00:31.255Z",
@@ -9590,6 +9577,71 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Jeremiyah Love (ankle) logs second limited session"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4voc2dse62b|treharris|out|status",
+   "at": "2026-12-17T23:50:56.000Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4voc2dse62b",
+   "player": "Tre' Harris",
+   "team": "LAC",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Tre' Harris: Inactive versus 49ers \n\n https://www.rotowire.com/football/player/tre-harris-18478"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4voj4ytwi2a|treharris|out|status",
+   "at": "2026-12-17T23:54:53.000Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4voj4ytwi2a",
+   "player": "Tre' Harris",
+   "team": "LAC",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Chargers declare WR Tre’ Harris inactive for TNF"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4voxscg4q2u|mikeevans|active|status",
+   "at": "2026-12-18T00:03:05.755Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4voxscg4q2u",
+   "player": "Mike Evans",
+   "team": "SF",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "49ers WRs Mike Evans (Achilles) and Deebo Samuel (shoulder), who both were listed as questionable for tonight, both are active against the Chargers.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4voxscg4q2u|deebosamuel|active|status",
+   "at": "2026-12-18T00:03:05.755Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4voxscg4q2u",
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "49ers WRs Mike Evans (Achilles) and Deebo Samuel (shoulder), who both were listed as questionable for tonight, both are active against the Chargers.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4voxshupn2g|treharris|out|status",
+   "at": "2026-12-18T00:03:06.236Z",
+   "seen": "2026-12-18T00:09:00.744Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4voxshupn2g",
+   "player": "Tre Harris",
+   "team": "LAC",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Chargers WR Tre Harris is inactive tonight.\n\nRepost of @chargers:\n\nOriginal post"
   }
  ]
 }
