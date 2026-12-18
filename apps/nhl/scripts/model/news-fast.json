@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-18T03:20:45.895Z",
   "notfriedgehnic.bsky.social": "2026-12-17T15:21:49.397Z",
-  "dailyfaceoff.bsky.social": "2026-12-18T17:12:00.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-18T17:26:37.000Z",
   "dfotoronto.bsky.social": "2026-12-18T17:11:59.000Z",
-  "marklazerus.bsky.social": "2026-12-18T15:41:38.943Z"
+  "marklazerus.bsky.social": "2026-12-18T17:30:18.002Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3cp2by3ua2r|kirillmarchenko|active|return",
-   "at": "2026-11-27T17:18:42.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3cp2by3ua2r",
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.95,
-   "text": "Maple Leafs activate Kirill Marchenko and Colton Sissons from IR, assign Artur Akhtyamov to AHL’s Toronto Marlies"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3cp2by3ua2r|coltonsissons|active|return",
-   "at": "2026-11-27T17:18:42.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3cp2by3ua2r",
-   "player": "Colton Sissons",
-   "team": "TOR",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.95,
-   "text": "Maple Leafs activate Kirill Marchenko and Colton Sissons from IR, assign Artur Akhtyamov to AHL’s Toronto Marlies"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3cp2by3ua2r|arturakhtyamov|none|role",
-   "at": "2026-11-27T17:18:42.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n3cp2by3ua2r",
-   "player": "Artur Akhtyamov",
-   "team": "TOR",
-   "status": "none",
-   "kind": "role",
-   "confidence": 0.8,
-   "text": "Maple Leafs activate Kirill Marchenko and Colton Sissons from IR, assign Artur Akhtyamov to AHL’s Toronto Marlies"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3cr25ils72d|kirillmarchenko|active|return",
    "at": "2026-11-27T17:54:25.000Z",

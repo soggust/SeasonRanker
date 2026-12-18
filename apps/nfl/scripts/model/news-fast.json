@@ -6,88 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T16:32:21.999Z",
   "nflnewsposter.bsky.social": "2026-12-18T16:45:06.665Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T16:59:56.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T16:57:59.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-18T17:22:37.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T17:31:23.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3copp3wrs22|colstonloveland|out|status",
-   "at": "2026-11-27T17:12:47.625Z",
-   "seen": "2026-11-27T17:14:52.465Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3copp3wrs22",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "[Schefter] The knee injury that Bears TE Colston Loveland suffered is expected to land him on IR, which would sideline him a minimum of 4 weeks. There still is additional testing to be done, but the c"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cp36dxsi25|colstonloveland|out|status",
-   "at": "2026-11-27T17:19:12.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3cp36dxsi25",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Loveland (knee) to land on IR, hopeful for return"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3cpbs3wpu2q|colstonloveland|out|status",
-   "at": "2026-11-27T17:22:54.000Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3cpbs3wpu2q",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Colston Loveland: Expected to land on IR \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3cpdm4ock2x|parkerwashington|out|status",
-   "at": "2026-11-27T17:23:55.592Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3cpdm4ock2x",
-   "player": "Parker Washington",
-   "team": "JAX",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[DiRocco] RB Bhayshul Tuten (ankle/foot) and WR Parker Washington (shoulder) are the only players not spotted at open media portion of Friday's practice. Washington already ruled out for Sunday. HC Li"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3cppmsw222s|colstonloveland|out|status",
-   "at": "2026-11-27T17:30:38.977Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3cppmsw222s",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Bears TE Colston Loveland (knee) is expected to be placed on IR after suffering a knee sprain, but he could return later this season, per Schefter."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3cpr65lmk2s|carsonbeck|out|status",
-   "at": "2026-11-27T17:31:30.707Z",
-   "seen": "2026-11-27T17:56:57.882Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3cpr65lmk2s",
-   "player": "Carson Beck",
-   "team": "ARI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Cardinals QB Carson Beck (back) has been ruled out for Week 12."
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3cpzkyrpn2m|carsonbeck|out|status",
    "at": "2026-11-27T17:36:12.000Z",
@@ -9863,6 +9785,32 @@
    "kind": "status",
    "confidence": 0.97,
    "text": "Buccaneers ruled out RB Bucky Irving for Sunday’s game vs. the Saints. Todd Bowles’ statement:\n\nRepost of @buccaneers:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xivjen2s2l|denzelboston|limited|return",
+   "at": "2026-12-18T17:19:46.000Z",
+   "seen": "2026-12-18T17:33:50.194Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4xivjen2s2l",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.5,
+   "text": "Denzel Boston: Returns to practice Friday \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xj2m4yom2d|perine|questionable|status",
+   "at": "2026-12-18T17:22:37.000Z",
+   "seen": "2026-12-18T17:33:50.194Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4xj2m4yom2d",
+   "player": "Perine",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Perine (hip) questionable for Week 15 vs. Panthers"
   }
  ]
 }
