@@ -18159,6 +18159,11 @@
    "sleeper": {
     "seen": "2026-12-18T21:12:55.997Z",
     "own": "2026-12-18T21:00:30.288Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-18T21:16:27.874Z",
+    "own": "2026-12-18T21:07:01.728Z",
+    "why": "@insidenflnews.bsky.social: Lions RBs Sione Vaki (concussion) and Isiah Pacheco "
    }
   },
   "401873138|isiahpacheco|out": {
@@ -18175,6 +18180,95 @@
    "sleeper": {
     "seen": "2026-12-18T21:12:55.997Z",
     "own": "2026-12-18T20:55:30.300Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-18T21:16:27.874Z",
+    "own": "2026-12-18T21:07:01.728Z",
+    "why": "@insidenflnews.bsky.social: Lions RBs Sione Vaki (concussion) and Isiah Pacheco "
+   }
+  },
+  "401873133|kamalhadden|q": {
+   "game": "401873133",
+   "start": "2026-12-20T18:00Z",
+   "team": "9",
+   "name": "Kamal Hadden",
+   "status": "q",
+   "athlete": "4427356",
+   "espn": {
+    "seen": "2026-12-18T22:12:45.999Z",
+    "own": "2026-12-18T22:02:00.000Z"
+   }
+  },
+  "401873133|dantetrader|out": {
+   "game": "401873133",
+   "start": "2026-12-20T18:00Z",
+   "team": "15",
+   "name": "Dante Trader Jr.",
+   "status": "out",
+   "athlete": "4431664",
+   "espn": {
+    "seen": "2026-12-18T22:12:45.999Z",
+    "own": "2026-12-18T21:17:00.000Z"
+   }
+  },
+  "401873133|malikwillis|q": {
+   "game": "401873133",
+   "start": "2026-12-20T18:00Z",
+   "team": "15",
+   "name": "Malik Willis",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-18T21:16:27.874Z",
+    "own": "2026-12-18T21:16:25.000Z",
+    "why": "@rotowirenfl.bsky.social: Malik Willis: Listed as questionable Sunday \n\n https:/"
+   }
+  },
+  "401873130|darnellmooney|out": {
+   "game": "401873130",
+   "start": "2026-12-20T18:00Z",
+   "team": "19",
+   "name": "Darnell Mooney",
+   "status": "out",
+   "athlete": "4040655",
+   "espn": {
+    "seen": "2026-12-18T22:12:45.999Z",
+    "own": "2026-12-18T21:13:00.000Z"
+   }
+  },
+  "401873130|francismauigoa|out": {
+   "game": "401873130",
+   "start": "2026-12-20T18:00Z",
+   "team": "19",
+   "name": "Francis Mauigoa",
+   "status": "out",
+   "athlete": "4870914",
+   "espn": {
+    "seen": "2026-12-18T22:12:45.999Z",
+    "own": "2026-12-18T21:08:00.000Z"
+   }
+  },
+  "401873132|edingram|out": {
+   "game": "401873132",
+   "start": "2026-12-20T18:00Z",
+   "team": "34",
+   "name": "Ed Ingram",
+   "status": "out",
+   "athlete": "4242227",
+   "espn": {
+    "seen": "2026-12-18T22:12:45.999Z",
+    "own": "2026-12-18T21:07:00.000Z"
+   }
+  },
+  "401873135|teaganquitoriano|q": {
+   "game": "401873135",
+   "start": "2026-12-20T21:05Z",
+   "team": "22",
+   "name": "Teagan Quitoriano",
+   "status": "q",
+   "athlete": "4374045",
+   "espn": {
+    "seen": "2026-12-18T22:12:45.999Z",
+    "own": "2026-12-18T22:08:00.000Z"
    }
   }
  }
