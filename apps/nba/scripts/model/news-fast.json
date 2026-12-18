@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-18T18:04:58.000Z",
-  "insidenbanews.bsky.social": "2026-12-18T02:22:16.264Z",
-  "shamsbot.bsky.social": "2026-12-17T21:02:47.000Z"
+  "rotowirenba.bsky.social": "2026-12-18T20:04:15.000Z",
+  "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
+  "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
  },
  "claims": [
   {
@@ -2618,6 +2618,32 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Alex Sarr: Late addition to injury report \n\n https://www.rotowire.com/basketball/player/alex-sarr-6240"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4xsriwunp2w|tyresehaliburton|out|status",
+   "at": "2026-12-18T20:11:26.000Z",
+   "seen": "2026-12-18T21:16:27.874Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4xsriwunp2w",
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Just in on NBA Today – Indiana Pacers star Tyrese Haliburton will be sidelined for an extended period of time with a second left hamstring strain:"
+  },
+  {
+   "id": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n4xvmhckdk2a|tyresehaliburton|out|status",
+   "at": "2026-12-18T21:07:21.119Z",
+   "seen": "2026-12-18T21:16:27.874Z",
+   "handle": "insidenbanews.bsky.social",
+   "post": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n4xvmhckdk2a",
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Shams: Tyrese Haliburton to miss extended time after re-aggravating previously strained left hamstring."
   }
  ]
 }

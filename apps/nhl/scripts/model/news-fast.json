@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-18T03:20:45.895Z",
   "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
-  "dailyfaceoff.bsky.social": "2026-12-18T19:40:22.000Z",
-  "dfotoronto.bsky.social": "2026-12-18T19:35:49.000Z",
-  "marklazerus.bsky.social": "2026-12-18T19:12:13.362Z"
+  "dailyfaceoff.bsky.social": "2026-12-18T21:02:10.000Z",
+  "dfotoronto.bsky.social": "2026-12-18T20:46:48.051Z",
+  "marklazerus.bsky.social": "2026-12-18T20:41:28.171Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d2d6ljim2u|christanev|questionable|status",
-   "at": "2026-11-27T20:40:32.000Z",
-   "seen": "2026-11-27T20:52:39.887Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d2d6ljim2u",
-   "player": "Chris Tanev",
-   "team": "TOR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.3,
-   "text": "Leafs’ Chris Tanev leaves game against Bruins with injury"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d2dadoki2d|patrickkane|out|status",
-   "at": "2026-11-27T20:40:34.000Z",
-   "seen": "2026-11-27T20:52:39.887Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d2dadoki2d",
-   "player": "Patrick Kane",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Blackhawks place Patrick Kane on injured reserve"
-  },
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d3mf44jb2j|pontusholmberg|out|status",
-   "at": "2026-11-27T21:03:35.000Z",
-   "seen": "2026-11-27T21:13:17.058Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3d3mf44jb2j",
-   "player": "Pontus Holmberg",
-   "team": "TBL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Lightning’s Pontus Holmberg out a month with lower-body injury"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3dcbzwcun25|leocarlsson|out|status",
    "at": "2026-11-27T23:03:03.000Z",
@@ -1684,6 +1645,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Penguins’ Rakell, Lizotte week-to-week with injuries"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xrapwmne22|zayneparekh|out|status",
+   "at": "2026-12-18T19:49:12.000Z",
+   "seen": "2026-12-18T21:16:27.874Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xrapwmne22",
+   "player": "Zayne Parekh",
+   "team": "CGY",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Flames’ Zayne Parekh to miss Saturday’s game with upper-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xszbdht223|jeffmalott|out|status",
+   "at": "2026-12-18T20:20:49.000Z",
+   "seen": "2026-12-18T21:16:27.874Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4xszbdht223",
+   "player": "Jeff Malott",
+   "team": "ANA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Ducks’ Jeff Malott out week-to-week with lower-body injury"
   }
  ]
 }
