@@ -9041,6 +9041,90 @@
     "seen": "2026-12-18T14:17:32.147Z",
     "own": "2026-12-18T13:55:00.000Z"
    }
+  },
+  "401892961|brettpesce|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "11",
+   "name": "Brett Pesce",
+   "status": "out",
+   "athlete": "3025535",
+   "espn": {
+    "seen": "2026-12-18T16:04:20.695Z",
+    "own": "2026-12-11T22:30:00.000Z"
+   }
+  },
+  "401892961|codyglass|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "11",
+   "name": "Cody Glass",
+   "status": "out",
+   "athlete": "4233568",
+   "espn": {
+    "seen": "2026-12-18T16:04:20.695Z",
+    "own": "2026-12-11T22:28:00.000Z"
+   }
+  },
+  "401892961|johnathankovacevic|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "11",
+   "name": "Johnathan Kovacevic",
+   "status": "out",
+   "athlete": "4587933",
+   "espn": {
+    "seen": "2026-12-18T16:04:20.695Z",
+    "own": "2026-12-04T17:06:00.000Z"
+   }
+  },
+  "401892961|kane|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "11",
+   "name": "Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T11:25:15.160Z",
+    "own": "2026-12-18T11:04:12.479Z",
+    "why": "@marklazerus.bsky.social: Pretty clear now that Kane and Byram are both out toni"
+   }
+  },
+  "401892961|hampuslindholm|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "1",
+   "name": "Hampus Lindholm",
+   "status": "out",
+   "athlete": "2968818",
+   "espn": {
+    "seen": "2026-12-18T16:04:20.695Z",
+    "own": "2026-12-17T19:34:00.000Z"
+   }
+  },
+  "401892961|nikitazadorov|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "1",
+   "name": "Nikita Zadorov",
+   "status": "out",
+   "athlete": "3042021",
+   "espn": {
+    "seen": "2026-12-18T16:04:20.695Z",
+    "own": "2026-12-12T22:18:00.000Z"
+   }
+  },
+  "401892961|eliaslindholm|out": {
+   "game": "401892961",
+   "start": "2026-12-19T17:00Z",
+   "team": "1",
+   "name": "Elias Lindholm",
+   "status": "out",
+   "athlete": "3041994",
+   "espn": {
+    "seen": "2026-12-18T16:04:20.695Z",
+    "own": "2026-12-01T19:48:00.000Z"
+   }
   }
  }
 }
