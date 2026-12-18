@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-18T03:38:07.951Z",
+  "adamscheftermirror.bsky.social": "2026-12-18T03:53:07.684Z",
   "rapsheet.bsky.social": "2026-12-17T23:53:35.660Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-18T02:45:51.513Z",
-  "nflnewsposter.bsky.social": "2026-12-18T03:34:02.221Z",
-  "rotoworld-fb.bsky.social": "2026-12-18T00:21:51.000Z",
-  "rotowirenfl.bsky.social": "2026-12-17T23:50:59.000Z"
+  "insidenflnews.bsky.social": "2026-12-18T03:56:21.019Z",
+  "nflnewsposter.bsky.social": "2026-12-18T03:45:27.168Z",
+  "rotoworld-fb.bsky.social": "2026-12-18T03:43:27.000Z",
+  "rotowirenfl.bsky.social": "2026-12-18T03:48:52.000Z"
  },
  "claims": [
   {
@@ -9629,6 +9629,58 @@
    "kind": "status",
    "confidence": 0.97,
    "text": "Chargers WR Tre Harris is inactive tonight.\n\nRepost of @chargers:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4w3bteeay26|mikeevans|questionable|status",
+   "at": "2026-12-18T03:43:27.000Z",
+   "seen": "2026-12-18T04:00:44.697Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4w3bteeay26",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Mike Evans questionable to return to Week 15"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4w3ljgct52i|mikeevans|questionable|status",
+   "at": "2026-12-18T03:48:52.000Z",
+   "seen": "2026-12-18T04:00:44.697Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4w3ljgct52i",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Mike Evans: Questionable to return to TNF \n\n https://www.rotowire.com/football/player/mike-evans-9253"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4w3qjmudc2x|mikeevans|out|status",
+   "at": "2026-12-18T03:51:40.745Z",
+   "seen": "2026-12-18T04:00:44.697Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4w3qjmudc2x",
+   "player": "Mike Evans",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "🚨 Status alert: Mike Evans (Achilles) won't return."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4w3t4n2ob2r|mikeevans|questionable|status",
+   "at": "2026-12-18T03:53:07.684Z",
+   "seen": "2026-12-18T04:00:44.697Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4w3t4n2ob2r",
+   "player": "Mike Evans",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "49ers say WR Mike Evans is questionable to return tonight due to his Achilles.\n\nOriginal post"
   }
  ]
 }
