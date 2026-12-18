@@ -1,150 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892880|jakedebrusk|q": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Jake DeBrusk",
-   "status": "q",
-   "athlete": "3900240",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-12-06T13:46:00.000Z"
-   }
-  },
-  "401892880|zeevbuium|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Zeev Buium",
-   "status": "out",
-   "athlete": "5206642",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-12-03T18:39:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:32.025Z",
-    "own": "2026-12-07T18:40:44.255Z"
-   }
-  },
-  "401892880|filipchytil|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Filip Chytil",
-   "status": "out",
-   "athlete": "4233643",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-12-03T18:32:00.000Z"
-   }
-  },
-  "401892880|eliaspettersson|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Elias Pettersson",
-   "status": "out",
-   "athlete": "4233566",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-12-03T18:29:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:32.025Z",
-    "own": "2026-12-07T18:55:44.198Z"
-   }
-  },
-  "401892880|guillaumebrisebois|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Guillaume Brisebois",
-   "status": "out",
-   "athlete": "3942866",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-11-13T22:59:00.000Z"
-   }
-  },
-  "401892880|mackenziemaceachern|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Mackenzie MacEachern",
-   "status": "out",
-   "athlete": "3069342",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-09-29T17:03:00.000Z"
-   }
-  },
-  "401892880|rasmussandin|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "23",
-   "name": "Rasmus Sandin",
-   "status": "out",
-   "athlete": "4352803",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-12-01T16:33:00.000Z"
-   }
-  },
-  "401892880|jakobchychrun|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "23",
-   "name": "Jakob Chychrun",
-   "status": "out",
-   "athlete": "4024950",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-11-30T15:11:00.000Z"
-   }
-  },
-  "401892880|jordankyrou|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "23",
-   "name": "Jordan Kyrou",
-   "status": "out",
-   "athlete": "4062251",
-   "espn": {
-    "seen": "2026-12-06T17:20:23.769Z",
-    "own": "2026-11-27T15:11:00.000Z"
-   }
-  },
-  "401892880|brendangallagher|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Brendan Gallagher",
-   "status": "out",
-   "athlete": "5614",
-   "espn": {
-    "seen": "2026-12-06T17:29:05.831Z",
-    "own": "2026-11-21T17:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:32.025Z",
-    "own": "2026-12-07T18:40:44.256Z"
-   }
-  },
-  "401892880|thatcherdemko|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Thatcher Demko",
-   "status": "out",
-   "athlete": "3096217",
-   "espn": {
-    "seen": "2026-12-06T17:29:05.831Z",
-    "own": "2026-09-28T17:58:00.000Z"
-   }
-  },
   "401892881|ivandemidov|q": {
    "game": "401892881",
    "start": "2026-12-09T00:00Z",
@@ -1015,22 +871,6 @@
    "espn": {
     "seen": "2026-12-07T17:46:30.409Z",
     "own": "2026-12-07T17:39:00.000Z"
-   }
-  },
-  "401892880|jakedebrusk|out": {
-   "game": "401892880",
-   "start": "2026-12-08T02:00Z",
-   "team": "22",
-   "name": "Jake DeBrusk",
-   "status": "out",
-   "athlete": "3900240",
-   "espn": {
-    "seen": "2026-12-07T18:53:01.693Z",
-    "own": "2026-12-07T18:44:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:32.025Z",
-    "own": "2026-12-07T18:50:44.272Z"
    }
   },
   "401892881|noahhanifin|out": {
@@ -9068,6 +8908,18 @@
    "espn": {
     "seen": "2026-12-18T00:07:10.739Z",
     "own": "2026-12-17T23:54:00.000Z"
+   }
+  },
+  "401892956|natedanielson|q": {
+   "game": "401892956",
+   "start": "2026-12-19T00:00Z",
+   "team": "5",
+   "name": "Nate Danielson",
+   "status": "q",
+   "athlete": "5149175",
+   "espn": {
+    "seen": "2026-12-18T02:12:06.319Z",
+    "own": "2026-12-18T02:02:00.000Z"
    }
   }
  }
