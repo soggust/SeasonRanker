@@ -5,37 +5,11 @@
   "rapsheet.bsky.social": "2026-12-18T18:30:19.868Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
-  "nflnewsposter.bsky.social": "2026-12-19T18:46:36.694Z",
+  "nflnewsposter.bsky.social": "2026-12-19T19:24:00.389Z",
   "rotoworld-fb.bsky.social": "2026-12-19T18:17:04.000Z",
-  "rotowirenfl.bsky.social": "2026-12-19T19:07:56.000Z"
+  "rotowirenfl.bsky.social": "2026-12-19T19:16:18.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fggkjgoc2e|colstonloveland|out|status",
-   "at": "2026-11-28T19:22:30.118Z",
-   "seen": "2026-11-28T19:36:31.532Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fggkjgoc2e",
-   "player": "Colston Loveland",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Schefter: Colston Loveland now expected to avoid being placed on IR and is considered week-to-week following second opinion on sprained MCL."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fgyag6rc2z|raheimsanders|active|status",
-   "at": "2026-11-28T19:32:23.415Z",
-   "seen": "2026-11-28T19:36:31.532Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fgyag6rc2z",
-   "player": "Raheim Sanders",
-   "team": "CLE",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Browns activated RB Raheim Sanders from injured reserve and waived RB Jaleel McLaughlin.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fm7yym222q|ajbrown|out|status",
    "at": "2026-11-28T21:06:12.862Z",
@@ -9551,6 +9525,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Denzel Boston: Clears concussion protocol, still questionable \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n52aclc4us2x|denzelboston|active|status",
+   "at": "2026-12-19T19:24:00.389Z",
+   "seen": "2026-12-19T19:34:49.329Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n52aclc4us2x",
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "[Schefter] Browns announced WR Denzel Boston now has cleared concussion protocol ahead of Sunday’s game against the Giants. twitter.com/adamschefter..."
   }
  ]
 }
