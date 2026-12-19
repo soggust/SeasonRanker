@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "9255c571",
- "at": "2026-12-16T09:05:20.658Z",
+ "commit": "afc0e687",
+ "at": "2026-12-19T09:05:06.027Z",
  "current": 2026,
- "held": 464,
- "before": -3.08,
- "after": -1.54,
+ "held": 458,
+ "before": -1.08,
+ "after": -0.54,
  "keys": {
   "ml:away": {
    "n": 240,
@@ -45,8 +45,8 @@
    "sum": -8.18
   },
   "prop:passTd:under": {
-   "n": 37,
-   "sum": 2.72
+   "n": 38,
+   "sum": 3.19
   },
   "prop:passYds:over": {
    "n": 37,

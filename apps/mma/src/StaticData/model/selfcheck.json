@@ -1,10 +1,48 @@
 {
- "at": "2026-12-16T09:24:07.970Z",
+ "at": "2026-12-19T09:25:04.272Z",
  "baseline": {
-  "from": "2026-11-11",
-  "to": "2026-12-09"
+  "from": "2026-11-14",
+  "to": "2026-12-12"
  },
  "checks": [
+  {
+   "examples": [],
+   "headline": "Model files 77h old, 0 open bets overdue to grade; Odds API credits 61% left; 0 bets placed in a week of 17 games",
+   "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
+   "id": "C16",
+   "metric": "ageH",
+   "n": 0,
+   "needs": null,
+   "rows": [
+    {
+     "ageH": 77,
+     "at": "2026-12-16T04:24:18Z",
+     "key": "files",
+     "overdue": 0
+    },
+    {
+     "cycleEnd": "2027-01-01T00:04:40.950Z",
+     "key": "credits",
+     "monthly": 20000,
+     "remaining": 12268,
+     "share": 0.6134
+    },
+    {
+     "down": [],
+     "key": "sources"
+    },
+    {
+     "games": 17,
+     "key": "week",
+     "placed": 0
+    }
+   ],
+   "status": "watch",
+   "tested": null,
+   "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
+   "title": "Ops",
+   "value": 77
+  },
   {
    "examples": [],
    "headline": "7 segments tested on 149 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-11-02): 2 leaks: side: under losing 0.08 nats per 100 rows to the Book, shrunk (n 331, z -2.58); price: dog losing 0.04 nats per 100 rows to the Book, shrunk (n 880, z -2.11).",
@@ -344,49 +382,11 @@
   },
   {
    "examples": [],
-   "headline": "Model files 4h old, 0 open bets overdue to grade; Odds API credits 69% left; 1 bets placed in a week of 17 games",
-   "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
-   "id": "C16",
-   "metric": "ageH",
-   "n": 1,
-   "needs": null,
-   "rows": [
-    {
-     "ageH": 4,
-     "at": "2026-12-16T04:24:18Z",
-     "key": "files",
-     "overdue": 0
-    },
-    {
-     "cycleEnd": "2027-01-01T00:04:40.950Z",
-     "key": "credits",
-     "monthly": 20000,
-     "remaining": 13853,
-     "share": 0.6927
-    },
-    {
-     "down": [],
-     "key": "sources"
-    },
-    {
-     "games": 17,
-     "key": "week",
-     "placed": 1
-    }
-   ],
-   "status": "ok",
-   "tested": null,
-   "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
-   "title": "Ops",
-   "value": 4
-  },
-  {
-   "examples": [],
-   "headline": "0 of 1 bets placed this week had the line already moving against them",
+   "headline": "0 of 0 bets placed this week had the line already moving against them",
    "how": "placed this week: a prop's line a point or more against its side since it opened; a game's spread 1.5 (NFL) or 0.5, its total a point, a moneyline without a spread move 3 points of the home chance. A prop moved twice the guard's limit should have been skipped",
    "id": "C2",
    "metric": "roiGap",
-   "n": 1,
+   "n": 0,
    "needs": null,
    "rows": [
     {
@@ -400,14 +400,14 @@
      "z": null
     },
     {
-     "e": 0.4892,
+     "e": 0,
      "key": "the rest",
-     "n": 1,
-     "placed": 1,
-     "profit": 0.5,
-     "roi": 1,
-     "w": 1,
-     "z": 1.0218
+     "n": 0,
+     "placed": 0,
+     "profit": 0,
+     "roi": null,
+     "w": 0,
+     "z": null
     },
     {
      "key": "guard bugs",
@@ -523,11 +523,11 @@
   },
   {
    "examples": [],
-   "headline": "No bet placed this week was cut by a guard (1 placed)",
+   "headline": "No bet placed this week was cut by a guard (0 placed)",
    "how": "placed this week against the 28 days before: the bets a guard cut to a half unit, by kind",
    "id": "C8",
    "metric": "ratio",
-   "n": 1,
+   "n": 0,
    "needs": [
     "state.tallies (the guards' skips by day: the Bot keeps only the bets it placed)"
    ],
@@ -555,43 +555,18 @@
   },
   {
    "examples": [],
-   "headline": "intent: missing on 0 of 1 bets this week (0%) against 0% before",
+   "headline": "No bets placed this week",
    "how": "placed this week against the 28 days before: the share of the bets each field applies to that are missing it",
    "id": "C14",
    "metric": "share",
-   "n": 1,
+   "n": 0,
    "needs": null,
-   "rows": [
-    {
-     "key": "intent",
-     "n": 0,
-     "of": 1,
-     "share": 0,
-     "shareBase": 0,
-     "status": "thin"
-    },
-    {
-     "key": "seen",
-     "n": 0,
-     "of": 1,
-     "share": 0,
-     "shareBase": 0,
-     "status": "thin"
-    },
-    {
-     "key": "fairFrom unknown",
-     "n": 0,
-     "of": 1,
-     "share": 0,
-     "shareBase": 0.3684,
-     "status": "thin"
-    }
-   ],
+   "rows": [],
    "status": "thin",
    "tested": null,
    "threshold": "watch a share up 5 points on the baseline (3+ bets, 20+ both); flag doubled (5+)",
    "title": "Data holes",
-   "value": 0
+   "value": null
   },
   {
    "examples": [],
@@ -701,17 +676,17 @@
  "sport": "mma",
  "summary": {
   "flag": 0,
-  "headline": "Leaks against the Book (priced history): 7 segments tested on 149 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-11-02): 2 leaks: side: under losing 0.08 nats per 100 rows to the Book, shrunk (n 331, z -2.58); price: dog losing 0.04 nats per 100 rows to the Book, shrunk (n 880, z -2.11).",
+  "headline": "Ops: Model files 77h old, 0 open bets overdue to grade; Odds API credits 61% left; 0 bets placed in a week of 17 games; Leaks against the Book (priced history): 7 segments tested on 149 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-11-02): 2 leaks: side: under losing 0.08 nats per 100 rows to the Book, shrunk (n 331, z -2.58); price: dog losing 0.04 nats per 100 rows to the Book, shrunk (n 880, z -2.11).",
   "info": 2,
-  "ok": 5,
+  "ok": 4,
   "partial": 6,
   "thin": 9,
-  "watch": 1
+  "watch": 2
  },
  "v": 1,
  "window": {
-  "from": "2026-12-09",
-  "to": "2026-12-16"
+  "from": "2026-12-12",
+  "to": "2026-12-19"
  },
  "writeups": {
   "calls": 0,

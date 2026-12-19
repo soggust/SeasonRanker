@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "9255c571",
- "at": "2026-12-16T09:05:20.658Z",
+ "commit": "afc0e687",
+ "at": "2026-12-19T09:05:06.027Z",
  "current": 2026,
  "z": 1,
  "min": 40,
- "picks": 2406,
+ "picks": 2407,
  "segments": {
   "prop:passAtt:over": {
    "n": 1.4,
@@ -478,16 +478,16 @@
    "minEdge": null
   },
   "prop:passTd:under": {
-   "n": 5.213,
-   "sum": 1.5799,
-   "sum2": 8.1513,
-   "q0": 1.2527,
-   "q1": 0.4062,
+   "n": 5.225,
+   "sum": 1.5857,
+   "sum2": 8.1541,
+   "q0": 1.2528,
+   "q1": 0.4063,
    "q2": 1.999,
-   "c0": 1.3786,
-   "c1": 0.5657,
+   "c0": 1.3788,
+   "c1": 0.5658,
    "c2": 2.2019,
-   "k": 33,
+   "k": 34,
    "edges": {
     "0.01": {
      "n": 3.363,
@@ -538,7 +538,7 @@
      "k": 8
     }
    },
-   "rows": 37,
+   "rows": 38,
    "mean": null,
    "se": null,
    "on": false,
@@ -1352,14 +1352,14 @@
  "applies": true,
  "place": {
   "applies": true,
-  "barUnits": -3.78,
-  "fullUnits": -6.92,
+  "barUnits": -3.55,
+  "fullUnits": -6.22,
   "bySeason": {
    "2023": true,
    "2024": false,
    "2025": false,
    "2026": true
   },
-  "barred": 552
+  "barred": 553
  }
 }
