@@ -6,23 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
   "nflnewsposter.bsky.social": "2026-12-19T00:59:37.281Z",
-  "rotoworld-fb.bsky.social": "2026-12-19T15:03:52.000Z",
-  "rotowirenfl.bsky.social": "2026-12-18T22:24:20.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-19T16:56:23.000Z",
+  "rotowirenfl.bsky.social": "2026-12-19T16:59:55.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3f6etd4np2g|davisallen|out|status",
-   "at": "2026-11-28T16:58:22.000Z",
-   "seen": "2026-11-28T17:09:43.687Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n3f6etd4np2g",
-   "player": "Davis Allen",
-   "team": "LAR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "McVay: Davis Allen (ankle) to be placed on IR"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3faay27kr2n|tetairoamcmillan|active|status",
    "at": "2026-11-28T17:32:00.000Z",
@@ -9486,6 +9473,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Pelissero: Zach Charbonnet (knee) \"good to go\""
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4zy2nb64w2u|gregrousseau|out|status",
+   "at": "2026-12-19T16:56:23.000Z",
+   "seen": "2026-12-19T17:09:50.375Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4zy2nb64w2u",
+   "player": "Greg Rousseau",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Schultz: Greg Rousseau (knee) not expected to play"
   }
  ]
 }
