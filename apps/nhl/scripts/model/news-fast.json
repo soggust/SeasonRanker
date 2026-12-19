@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-19T11:46:46.093Z",
   "notfriedgehnic.bsky.social": "2026-12-19T19:05:40.400Z",
-  "dailyfaceoff.bsky.social": "2026-12-19T21:25:21.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-19T21:29:46.000Z",
   "dfotoronto.bsky.social": "2026-12-19T21:00:34.442Z",
   "marklazerus.bsky.social": "2026-12-19T21:01:20.616Z"
  },
@@ -1567,6 +1567,19 @@
    "kind": "starting",
    "confidence": 0.6,
    "text": "Leafs lineup news: William Nylander returns to top power play, Anthony Stolarz projected starter vs. Lightning"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n52hdich5c2n|rickbowness|out|coaching",
+   "at": "2026-12-19T21:29:46.000Z",
+   "seen": "2026-12-19T21:50:34.362Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n52hdich5c2n",
+   "player": "Rick Bowness",
+   "team": "CBJ",
+   "status": "out",
+   "kind": "coaching",
+   "confidence": 0.8,
+   "text": "Blue Jackets’ Rick Bowness to miss at least three more games"
   }
  ]
 }

@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T21:29:05.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T21:50:18.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fo56un552r|bilalcoulibaly|none|starting",
-   "at": "2026-11-28T21:40:25.000Z",
-   "seen": "2026-11-28T22:15:52.481Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fo56un552r",
-   "player": "Bilal Coulibaly",
-   "team": "WAS",
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Bilal Coulibaly: Starting Saturday \n\n https://www.rotowire.com/basketball/player/bilal-coulibaly-5945"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fpsji5iq2r|graysonallen|active|return",
    "at": "2026-11-28T22:10:15.000Z",
@@ -2852,6 +2839,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Scottie Barnes: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52hfxmjvx2c|jamalshead|questionable|status",
+   "at": "2026-12-19T21:31:10.000Z",
+   "seen": "2026-12-19T21:50:34.362Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52hfxmjvx2c",
+   "player": "Jamal Shead",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jamal Shead: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/jamal-shead-6296"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52hq3zbf62t|jamisonbattle|questionable|status",
+   "at": "2026-12-19T21:36:50.000Z",
+   "seen": "2026-12-19T21:50:34.362Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52hq3zbf62t",
+   "player": "Jamison Battle",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jamison Battle: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/jamison-battle-6323"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ii6knme2t|anthonydavis|questionable|status",
+   "at": "2026-12-19T21:50:18.000Z",
+   "seen": "2026-12-19T21:50:34.362Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ii6knme2t",
+   "player": "Anthony Davis",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Anthony Davis: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
   }
  ]
 }
