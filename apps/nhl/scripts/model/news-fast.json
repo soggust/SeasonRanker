@@ -4,7 +4,7 @@
   "johnston-bot.bsky.social": "2026-12-19T11:46:46.093Z",
   "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
   "dailyfaceoff.bsky.social": "2026-12-19T14:07:19.000Z",
-  "dfotoronto.bsky.social": "2026-12-19T14:07:19.000Z",
+  "dfotoronto.bsky.social": "2026-12-19T15:16:53.251Z",
   "marklazerus.bsky.social": "2026-12-19T14:12:13.398Z"
  },
  "claims": [
@@ -1632,6 +1632,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Clutch place Hannah Bilka on long-term injured reserve"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4zsiozzqc2k|christanev|questionable|status",
+   "at": "2026-12-19T15:16:53.251Z",
+   "seen": "2026-12-19T15:20:38.951Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4zsiozzqc2k",
+   "player": "Chris Tanev",
+   "team": "TOR",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Chris Tanev's status has been upgraded to day-to-day\n\nH/T Arun Srinivasan"
   }
  ]
 }
