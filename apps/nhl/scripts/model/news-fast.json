@@ -4,23 +4,10 @@
   "johnston-bot.bsky.social": "2026-12-19T11:46:46.093Z",
   "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
   "dailyfaceoff.bsky.social": "2026-12-19T17:20:58.000Z",
-  "dfotoronto.bsky.social": "2026-12-19T17:20:57.000Z",
+  "dfotoronto.bsky.social": "2026-12-19T17:52:48.000Z",
   "marklazerus.bsky.social": "2026-12-19T16:01:55.066Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fbblkmle2d|martinpospisil|active|return",
-   "at": "2026-11-28T17:50:14.000Z",
-   "seen": "2026-11-28T17:53:52.931Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fbblkmle2d",
-   "player": "Martin Pospisil",
-   "team": "CGY",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Flames’ Martin Pospisil to return to lineup Saturday against Rangers"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fbzmo4nb2u|noahostlund|out|status",
    "at": "2026-11-28T18:03:41.000Z",
@@ -1593,6 +1580,32 @@
    "kind": "role",
    "confidence": 0.6,
    "text": "Jim Hiller says Ben Danford’s skating, hockey sense have kept him in Maple Leafs’ lineup"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5237jeylv26|williamnylander|active|role",
+   "at": "2026-12-19T17:52:48.000Z",
+   "seen": "2026-12-19T17:54:01.886Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5237jeylv26",
+   "player": "William Nylander",
+   "team": "TOR",
+   "status": "active",
+   "kind": "role",
+   "confidence": 0.7,
+   "text": "Leafs lineup news: William Nylander returns to top power play, Anthony Stolarz projected starter vs. Lightning"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5237jeylv26|anthonystolarz|none|starting",
+   "at": "2026-12-19T17:52:48.000Z",
+   "seen": "2026-12-19T17:54:01.886Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5237jeylv26",
+   "player": "Anthony Stolarz",
+   "team": "TOR",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.6,
+   "text": "Leafs lineup news: William Nylander returns to top power play, Anthony Stolarz projected starter vs. Lightning"
   }
  ]
 }
