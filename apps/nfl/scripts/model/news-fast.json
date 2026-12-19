@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-19T17:13:18.317Z",
+  "adamscheftermirror.bsky.social": "2026-12-19T18:33:19.778Z",
   "rapsheet.bsky.social": "2026-12-18T18:30:19.868Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
-  "nflnewsposter.bsky.social": "2026-12-19T00:59:37.281Z",
-  "rotoworld-fb.bsky.social": "2026-12-19T17:36:42.000Z",
-  "rotowirenfl.bsky.social": "2026-12-19T18:05:56.000Z"
+  "nflnewsposter.bsky.social": "2026-12-19T18:28:13.609Z",
+  "rotoworld-fb.bsky.social": "2026-12-19T18:17:04.000Z",
+  "rotowirenfl.bsky.social": "2026-12-19T18:20:05.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fcs4rvt52p|colstonloveland|out|status",
-   "at": "2026-11-28T18:17:23.197Z",
-   "seen": "2026-11-28T18:35:07.406Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fcs4rvt52p",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "A second opinion on Bears TE Colston Loveland’s sprained MCL showed that he now is expected to avoid being placed on injured reserve, and the team is considering him week to week, per source.\n\nOrigina"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3fcuuwdtd2h|colstonloveland|questionable|status",
-   "at": "2026-11-28T18:18:55.000Z",
-   "seen": "2026-11-28T18:35:07.406Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3fcuuwdtd2h",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.45,
-   "text": "Colston Loveland: Avoids IR for now \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3fcwauidc2x|colstonloveland|out|status",
-   "at": "2026-11-28T18:19:41.893Z",
-   "seen": "2026-11-28T18:35:07.406Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n3fcwauidc2x",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "[Schefter] A second opinion on Bears TE Colston Loveland’s sprained MCL showed that he now is expected to avoid being placed on injured reserve, and the team is considering him week to week, per sourc"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fggkjgoc2e|colstonloveland|out|status",
    "at": "2026-11-28T19:22:30.118Z",
@@ -9447,6 +9408,123 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Trevor Lawrence: Hopeful to return for Week 16 \n\n https://www.rotowire.com/football/player/trevor-lawrence-15357"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n524ihkbpk2r|tommydevito|questionable|status",
+   "at": "2026-12-19T18:15:42.000Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n524ihkbpk2r",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tommy DeVito: Questionable to face Kansas City \n\n https://www.rotowire.com/football/player/tommy-devito-16797"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n524kvhegx2x|malikwillis|active|return",
+   "at": "2026-12-19T18:17:04.000Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n524kvhegx2x",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Malik Willis activated, to start against Packers"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n524n654iy2d|malikwillis|active|return",
+   "at": "2026-12-19T18:18:20.628Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n524n654iy2d",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Repost by @AdamSchefter\n\nSources: The #Dolphins are activating QB Malik Willis from Injured Reserve and he’ll start against his old team, the #Packers. Willis had his second good week of work and now "
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n524qbz3i623|malikwillis|active|return",
+   "at": "2026-12-19T18:20:05.000Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n524qbz3i623",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Malik Willis: Officially off IR, starting Sunday \n\n https://www.rotowire.com/football/player/malik-willis-15872"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5253vf5cc2y|tommydevito|questionable|status",
+   "at": "2026-12-19T18:26:34.867Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5253vf5cc2y",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "[Schefter] Patriots HC Mike Vrabel told reporters that QB Tommy DeVito will be listed as questionable for Monday night’s game at Kansas City due to his chest injury, but the team is expecting him to g"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5255cpoc22y|malikwillis|active|return",
+   "at": "2026-12-19T18:27:22.400Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5255cpoc22y",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "[Rapoport] The Dolphins are activating QB Malik Willis from Injured Reserve and he’ll start against his old team, the Packers.\n\nWillis had his second good week of work and now returns. twitter.com/rap"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5256tkh3c2y|gregrousseau|out|status",
+   "at": "2026-12-19T18:28:13.609Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5256tkh3c2y",
+   "player": "Greg Rousseau",
+   "team": "BUF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "[Schultz] Bills star DE Greg Rousseau is NOT expected to play Saturday night vs the Bears due to his knee injury.\n\nOne of the best pass-rushers in the NFL, Rousseau has 12 sacks this season. It’s my u"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n525hx4xx32h|malikwillis|active|return",
+   "at": "2026-12-19T18:33:19.240Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n525hx4xx32h",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Dolphins officially activated quarterback Malik Willis off the injured reserve list. Willis is expected to start Sunday at Green Bay.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n525hxmwrx2u|tommydevito|questionable|status",
+   "at": "2026-12-19T18:33:19.778Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n525hxmwrx2u",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Patriots HC Mike Vrabel told reporters that QB Tommy DeVito will be listed as questionable for Monday night’s game at Kansas City due to his chest injury, but the team is expecting him to go.\n\nOrigina"
   }
  ]
 }

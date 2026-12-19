@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T16:32:20.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T18:26:51.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
  },
@@ -2800,6 +2800,19 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Brandon Miller: Doesn't return Friday \n\n https://www.rotowire.com/basketball/player/brandon-miller-5896"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5254fn4uv2n|brandonmiller|active|status",
+   "at": "2026-12-19T18:26:51.000Z",
+   "seen": "2026-12-19T18:36:48.865Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5254fn4uv2n",
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Brandon Miller: Probable against Portland \n\n https://www.rotowire.com/basketball/player/brandon-miller-5896"
   }
  ]
 }
