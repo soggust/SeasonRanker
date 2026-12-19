@@ -33,6 +33,7 @@ import { fetchRetry, cachedDownload } from '../../../libs/ranker/scripts/fetch.m
 import { coachesFor } from './coaches.mjs';
 import { gameLogPlan, readLogFiles, removeOldFile, writeLogFiles } from './game-log-files.mjs';
 import { addVsPosition } from './vs-position.mjs';
+import { readReport } from './stats-report.mjs';
 
 const CURRENT_SEASON = 2027;
 // MoneyPuck's season files start with 2008-09
@@ -175,10 +176,9 @@ const share = (row, ice) => {
 };
 
 // Every row of one of the stats API's reports for a season (type 2 the regular season, 3 the playoffs),
-// in one request (its pages aren't in a stable order, so paging skips and repeats rows)
+// page by page (stats-report.mjs)
 async function report(kind, season, type = 2) {
-  const exp = encodeURIComponent(`seasonId=${seasonId(season)} and gameTypeId=${type}`);
-  return (await get(`${STATS}/${kind}?limit=-1&cayenneExp=${exp}`))?.data ?? [];
+  return (await readReport(get, STATS, kind, seasonId(season), type)) ?? [];
 }
 
 // A MoneyPuck season file (skaters, goalies or teams; the regular season's or the playoffs'), parsed:
@@ -337,9 +337,7 @@ async function rookies(season, bios, kind) {
 // A season's skaters' playoff rows (the stats API's gameTypeId=3 report): [] when the API answers with no
 // rows (no playoff games yet), null when it doesn't answer as it should (a failure, a 404, no data list)
 async function playoffRows(season) {
-  const exp = encodeURIComponent(`seasonId=${seasonId(season)} and gameTypeId=3`);
-  const body = await get(`${STATS}/skater/summary?limit=-1&cayenneExp=${exp}`).catch(() => null);
-  return Array.isArray(body?.data) ? body.data : null;
+  return readReport(get, STATS, 'skater/summary', seasonId(season), 3).catch(() => null);
 }
 
 // A season's part (PARTS): the regular season, the playoffs or both. Who won what, the rookies, the
