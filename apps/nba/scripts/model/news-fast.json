@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T21:04:39.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T21:29:05.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fmgnhed32v|anthonydavis|out|status",
-   "at": "2026-11-28T21:09:55.000Z",
-   "seen": "2026-11-28T21:20:37.399Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fmgnhed32v",
-   "player": "Anthony Davis",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Anthony Davis: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fo56un552r|bilalcoulibaly|none|starting",
    "at": "2026-11-28T21:40:25.000Z",
@@ -2852,6 +2839,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Egor Demin: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/egor-demin-6559"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52hcavang2t|scottiebarnes|out|status",
+   "at": "2026-12-19T21:29:05.000Z",
+   "seen": "2026-12-19T21:29:36.197Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52hcavang2t",
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Scottie Barnes: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
   }
  ]
 }
