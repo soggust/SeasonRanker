@@ -1,7 +1,7 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-19T18:33:19.778Z",
+  "adamscheftermirror.bsky.social": "2026-12-19T19:38:20.939Z",
   "rapsheet.bsky.social": "2026-12-18T18:30:19.868Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
@@ -9538,6 +9538,32 @@
    "kind": "status",
    "confidence": 0.92,
    "text": "[Schefter] Browns announced WR Denzel Boston now has cleared concussion protocol ahead of Sunday’s game against the Giants. twitter.com/adamschefter..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52b47wshs2w|treveyonhenderson|active|return",
+   "at": "2026-12-19T19:38:20.881Z",
+   "seen": "2026-12-19T19:49:52.805Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52b47wshs2w",
+   "player": "TreVeyon Henderson",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Sounds like TreVeyon Henderson returns Monday night:\n\nRepost of @MikeReiss:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52b47yl5w2n|denzelboston|active|status",
+   "at": "2026-12-19T19:38:20.939Z",
+   "seen": "2026-12-19T19:49:52.805Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52b47yl5w2n",
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Browns announced WR Denzel Boston now has cleared concussion protocol ahead of Sunday’s game against the Giants.\n\nOriginal post"
   }
  ]
 }

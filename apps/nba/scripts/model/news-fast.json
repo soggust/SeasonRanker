@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T19:23:14.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T19:47:49.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fhbb22n22e|tylerherro|out|status",
-   "at": "2026-11-28T19:37:26.000Z",
-   "seen": "2026-11-28T19:57:05.266Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fhbb22n22e",
-   "player": "Tyler Herro",
-   "team": "MIA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Tyler Herro: Won't play against OKC \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fjlnuhgm2i|anthonydavis|questionable|status",
    "at": "2026-11-28T20:19:02.000Z",
@@ -2839,6 +2826,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Ajay Mitchell: Suffers season-ending knee injury \n\n https://www.rotowire.com/basketball/player/ajay-mitchell-6289"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52bfjwn242f|jalensmith|doubtful|status",
+   "at": "2026-12-19T19:43:33.000Z",
+   "seen": "2026-12-19T19:49:52.805Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52bfjwn242f",
+   "player": "Jalen Smith",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Smith: Doubtful for Saturday \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52bn6g5ql2x|normanpowell|questionable|status",
+   "at": "2026-12-19T19:47:49.000Z",
+   "seen": "2026-12-19T19:49:52.805Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52bn6g5ql2x",
+   "player": "Norman Powell",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Norman Powell: Questionable versus Dallas \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
   }
  ]
 }
