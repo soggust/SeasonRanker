@@ -3,7 +3,7 @@
  "cursor": {
   "rotowirenba.bsky.social": "2026-12-19T18:26:51.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
+  "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
  "claims": [
   {
@@ -2813,6 +2813,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Brandon Miller: Probable against Portland \n\n https://www.rotowire.com/basketball/player/brandon-miller-5896"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n527mne3st2k|ajaymitchell|out|status",
+   "at": "2026-12-19T19:08:54.000Z",
+   "seen": "2026-12-19T19:12:11.710Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n527mne3st2k",
+   "player": "Ajay Mitchell",
+   "team": "OKC",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Oklahoma City Thunder guard Ajay Mitchell has sustained a season-ending torn ACL and MCL in his left knee. Another devastating injury loss for the Thunder amid a career season for Mitchell."
   }
  ]
 }
