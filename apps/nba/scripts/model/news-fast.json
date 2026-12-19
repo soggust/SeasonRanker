@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T21:50:18.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T22:32:30.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
@@ -2865,6 +2865,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Anthony Davis: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52kqefkkb2t|jalenduren|questionable|status",
+   "at": "2026-12-19T22:30:40.000Z",
+   "seen": "2026-12-19T22:32:44.257Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52kqefkkb2t",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Duren: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ktnau2t2n|paulreed|questionable|status",
+   "at": "2026-12-19T22:32:30.000Z",
+   "seen": "2026-12-19T22:32:44.257Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ktnau2t2n",
+   "player": "Paul Reed",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Paul Reed: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/paul-reed-5124"
   }
  ]
 }
