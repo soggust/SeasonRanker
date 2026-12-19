@@ -1,63 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-18T23:38:06.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T00:53:12.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3df34vfcc2u|terrenceshannon|none|starting",
-   "at": "2026-11-27T23:52:53.000Z",
-   "seen": "2026-11-28T00:18:15.661Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3df34vfcc2u",
-   "player": "Terrence Shannon",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Terrence Shannon: Starting Friday \n\n https://www.rotowire.com/basketball/player/terrence-shannon-6278"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dfwdmne32u|joelembiid|active|status",
-   "at": "2026-11-28T00:08:06.000Z",
-   "seen": "2026-11-28T00:18:15.661Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dfwdmne32u",
-   "player": "Joel Embiid",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.92,
-   "text": "Joel Embiid: Available and starting Friday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dh66vzpm2u|kyrieirving|out|status",
-   "at": "2026-11-28T00:30:23.000Z",
-   "seen": "2026-11-28T00:42:51.431Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dh66vzpm2u",
-   "player": "Kyrie Irving",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Kyrie Irving: Won't play Friday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3di5b6d4o2q|stephencurry|out|status",
-   "at": "2026-11-28T00:47:46.000Z",
-   "seen": "2026-11-28T01:17:29.956Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3di5b6d4o2q",
-   "player": "Stephen Curry",
-   "team": "GS",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Stephen Curry: Will miss next three games \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dlpsmdye2u|dylanharper|active|status",
    "at": "2026-11-28T01:51:49.000Z",
@@ -2709,6 +2657,123 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Dennis Schroder: Starting Friday \n\n https://www.rotowire.com/basketball/player/dennis-schroder-3444"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y6ulnoiw2x|kobesanders|none|starting",
+   "at": "2026-12-18T23:52:57.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y6ulnoiw2x",
+   "player": "Kobe Sanders",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Kobe Sanders: Starting Friday \n\n https://www.rotowire.com/basketball/player/kobe-sanders-6619"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y7rnn4ag2n|tylerherro|out|status",
+   "at": "2026-12-19T00:09:12.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4y7rnn4ag2n",
+   "player": "Tyler Herro",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyler Herro: Out against Suns \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ya6weyln2k|nikolavucevic|none|starting",
+   "at": "2026-12-19T00:16:38.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ya6weyln2k",
+   "player": "Nikola Vucevic",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Nikola Vucevic: Starting Friday \n\n https://www.rotowire.com/basketball/player/nikola-vucevic-3212"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ybiptbls26|preciousachiuwa|none|starting",
+   "at": "2026-12-19T00:40:00.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ybiptbls26",
+   "player": "Precious Achiuwa",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Precious Achiuwa: Starting Friday \n\n https://www.rotowire.com/basketball/player/precious-achiuwa-5249"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yblepepq2g|braydenburries|none|starting",
+   "at": "2026-12-19T00:41:29.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yblepepq2g",
+   "player": "Brayden Burries",
+   "team": "MIA",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Brayden Burries: Starting sans Herro \n\n https://www.rotowire.com/basketball/player/brayden-burries-6967"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ybowxuh226|ousmanedieng|none|starting",
+   "at": "2026-12-19T00:43:29.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ybowxuh226",
+   "player": "Ousmane Dieng",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Ousmane Dieng: Starting Friday \n\n https://www.rotowire.com/basketball/player/ousmane-dieng-5695"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ybq3zzi226|nazreid|active|return",
+   "at": "2026-12-19T00:44:08.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ybq3zzi226",
+   "player": "Naz Reid",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Naz Reid: Returns Friday \n\n https://www.rotowire.com/basketball/player/naz-reid-4806"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yc5k6x3z2g|isaiahjoe|none|starting",
+   "at": "2026-12-19T00:51:39.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yc5k6x3z2g",
+   "player": "Isaiah Joe",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Isaiah Joe: Starting Friday \n\n https://www.rotowire.com/basketball/player/isaiah-joe-5291"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ycadc4el24|jalenduren|out|status",
+   "at": "2026-12-19T00:53:12.000Z",
+   "seen": "2026-12-19T00:58:52.889Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ycadc4el24",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Duren: Won't play Friday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
   }
  ]
 }

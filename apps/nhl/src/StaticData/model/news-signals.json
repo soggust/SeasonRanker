@@ -1,6 +1,18 @@
 {
  "sport": "nhl",
  "days": 2,
- "signals": [],
- "at": "2026-12-17T19:57:31.820Z"
+ "signals": [
+  {
+   "team": "21",
+   "abbr": "TOR",
+   "athlete": null,
+   "player": "Daniel Alfredsson",
+   "kind": "coaching",
+   "direction": "none",
+   "confidence": 0.9,
+   "headline": "Maple Leafs associate coach Daniel Alfredsson takes leave for personal reasons",
+   "at": "2026-12-18T01:05:08.000Z"
+  }
+ ],
+ "at": "2026-12-19T00:58:52.889Z"
 }

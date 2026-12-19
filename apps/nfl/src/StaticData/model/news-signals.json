@@ -3,6 +3,28 @@
  "days": 2,
  "signals": [
   {
+   "team": "33",
+   "abbr": "BAL",
+   "athlete": "3052743",
+   "player": "Trey Hendrickson",
+   "kind": "return",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Ravens to place Trey Hendrickson (elbow) on IR",
+   "at": "2026-12-18T21:25:05.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "WSH",
+   "athlete": "4360438",
+   "player": "Brandon Aiyuk",
+   "kind": "return",
+   "direction": "none",
+   "confidence": 0.3,
+   "headline": "Brandon Aiyuk won't make Commanders debut this week",
+   "at": "2026-12-18T19:51:47.000Z"
+  },
+  {
    "team": "8",
    "abbr": "DET",
    "athlete": "4429795",
@@ -80,5 +102,5 @@
    "at": "2026-12-17T11:00:01.000Z"
   }
  ],
- "at": "2026-12-18T23:40:05.964Z"
+ "at": "2026-12-19T00:58:52.889Z"
 }
