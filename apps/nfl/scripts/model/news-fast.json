@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-19T20:13:20.005Z",
-  "rapsheet.bsky.social": "2026-12-18T18:30:19.868Z",
+  "adamscheftermirror.bsky.social": "2026-12-19T20:58:19.591Z",
+  "rapsheet.bsky.social": "2026-12-19T21:01:28.382Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
   "nflnewsposter.bsky.social": "2026-12-19T19:24:00.389Z",
-  "rotoworld-fb.bsky.social": "2026-12-19T20:35:36.000Z",
-  "rotowirenfl.bsky.social": "2026-12-19T20:35:24.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-19T21:07:10.000Z",
+  "rotowirenfl.bsky.social": "2026-12-19T21:06:30.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fm7yym222q|ajbrown|out|status",
-   "at": "2026-11-28T21:06:12.862Z",
-   "seen": "2026-11-28T21:20:37.399Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3fm7yym222q",
-   "player": "AJ Brown",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "AJ Brown (hamstring) placed on IR; will miss at least 4 games."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fmc3txpg2w|benjaminmorrison|out|status",
-   "at": "2026-11-28T21:07:22.854Z",
-   "seen": "2026-11-28T21:20:37.399Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fmc3txpg2w",
-   "player": "Benjamin Morrison",
-   "team": "TB",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Buccaneers placed cornerback Benjamin Morrison on Injured Reserve.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fmc5ljzo2w|andreiiosivas|active|status",
-   "at": "2026-11-28T21:07:24.762Z",
-   "seen": "2026-11-28T21:20:37.399Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n3fmc5ljzo2w",
-   "player": "Andrei Iosivas",
-   "team": "CIN",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Bengals activated WR Andrei Iosivas to their roster and waived S Russ Yeast.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n3fmldhc6a24|ajbrown|out|status",
    "at": "2026-11-28T21:12:32.000Z",
@@ -9616,6 +9577,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Darius Cooper, Dallas Goedert officially inactive"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52flagirk2r|michaelbadgley|active|role",
+   "at": "2026-12-19T20:58:19.591Z",
+   "seen": "2026-12-19T21:08:42.831Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52flagirk2r",
+   "player": "Michael Badgley",
+   "team": "PIT",
+   "status": "active",
+   "kind": "role",
+   "confidence": 0.75,
+   "text": "With Chris Boswell dealing with a back injury, the Steelers elevated veteran K Michael Badgley to their active roster for Sunday’s game vs. the Ravens.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n52fpzik5k24|patrickmahomes|active|status",
+   "at": "2026-12-19T21:01:00.198Z",
+   "seen": "2026-12-19T21:08:42.831Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n52fpzik5k24",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "The Chiefs will not list QB Patrick Mahomes with any injury designation after tweaking his hamstring last week. He’s good to go against the Patriots on MNF."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n52fqueoks24|malikwillis|active|starting",
+   "at": "2026-12-19T21:01:28.382Z",
+   "seen": "2026-12-19T21:08:42.831Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n52fqueoks24",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Sources: The Dolphins are activating QB Malik Willis from Injured Reserve and he’ll start against his old team, the Packers.\n\nWillis had his second good week of work and now returns."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n52fzuaf2w2m|jeremiyahlove|out|status",
+   "at": "2026-12-19T21:06:30.000Z",
+   "seen": "2026-12-19T21:08:42.831Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n52fzuaf2w2m",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Jeremiyah Love: Not activated from IR \n\n https://www.rotowire.com/football/player/jeremiyah-love-19235"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n52g332muj2c|jeremiyahlove|out|status",
+   "at": "2026-12-19T21:07:10.000Z",
+   "seen": "2026-12-19T21:08:42.831Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n52g332muj2c",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jeremiyah Love not activated, ruled out for Sunday"
   }
  ]
 }
