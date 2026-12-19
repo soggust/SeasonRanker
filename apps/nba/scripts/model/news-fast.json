@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T02:10:13.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T02:41:43.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dmwbhewd2r|jusufnurkic|none|starting",
-   "at": "2026-11-28T02:13:20.000Z",
-   "seen": "2026-11-28T02:18:28.720Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dmwbhewd2r",
-   "player": "Jusuf Nurkic",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.85,
-   "text": "Jusuf Nurkic: Starting in season debut \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3dysudkoz2o|lebronjames|out|status",
    "at": "2026-11-28T05:46:10.000Z",
@@ -2787,6 +2774,58 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Isaiah Jackson: Won't return Friday \n\n https://www.rotowire.com/basketball/player/isaiah-jackson-5403"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yh6th7z32g|dillonbrooks|out|status",
+   "at": "2026-12-19T02:21:51.000Z",
+   "seen": "2026-12-19T02:43:30.283Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yh6th7z32g",
+   "player": "Dillon Brooks",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Dillon Brooks: Won't return Friday \n\n https://www.rotowire.com/basketball/player/dillon-brooks-4125"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yhkhzrfk2a|ajaymitchell|out|status",
+   "at": "2026-12-19T02:28:22.000Z",
+   "seen": "2026-12-19T02:43:30.283Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yhkhzrfk2a",
+   "player": "Ajay Mitchell",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Ajay Mitchell: Doesn't return Friday \n\n https://www.rotowire.com/basketball/player/ajay-mitchell-6289"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yi4aak2p2c|dylanharper|none|benched",
+   "at": "2026-12-19T02:38:17.000Z",
+   "seen": "2026-12-19T02:43:30.283Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yi4aak2p2c",
+   "player": "Dylan Harper",
+   "team": null,
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.7,
+   "text": "Dylan Harper: Starts second half Friday \n\n https://www.rotowire.com/basketball/player/dylan-harper-6549"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yicelft72x|brandoningram|out|status",
+   "at": "2026-12-19T02:41:43.000Z",
+   "seen": "2026-12-19T02:43:30.283Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yicelft72x",
+   "player": "Brandon Ingram",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Brandon Ingram: Ruled out Friday \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
   }
  ]
 }
