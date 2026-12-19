@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-19T11:46:46.093Z",
   "notfriedgehnic.bsky.social": "2026-12-18T19:14:51.464Z",
-  "dailyfaceoff.bsky.social": "2026-12-19T17:07:28.000Z",
-  "dfotoronto.bsky.social": "2026-12-19T16:54:26.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-19T17:20:58.000Z",
+  "dfotoronto.bsky.social": "2026-12-19T17:20:57.000Z",
   "marklazerus.bsky.social": "2026-12-19T16:01:55.066Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3facerdpd2r|eliaspettersson|out|status",
-   "at": "2026-11-28T17:32:47.000Z",
-   "seen": "2026-11-28T17:53:52.931Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3facerdpd2r",
-   "player": "Elias Pettersson",
-   "team": "VAN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Canucks’ Elias Pettersson placed on IR"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n3fbblkmle2d|martinpospisil|active|return",
    "at": "2026-11-28T17:50:14.000Z",
@@ -1593,6 +1580,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Chris Tanev's status has been upgraded to day-to-day\n\nH/T Arun Srinivasan"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4zzgkmemb2a|bendanford|none|role",
+   "at": "2026-12-19T17:20:57.000Z",
+   "seen": "2026-12-19T17:33:21.269Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n4zzgkmemb2a",
+   "player": "Ben Danford",
+   "team": "TOR",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.6,
+   "text": "Jim Hiller says Ben Danford’s skating, hockey sense have kept him in Maple Leafs’ lineup"
   }
  ]
 }
