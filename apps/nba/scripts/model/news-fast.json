@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T19:47:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T20:10:49.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fjlnuhgm2i|anthonydavis|questionable|status",
-   "at": "2026-11-28T20:19:02.000Z",
-   "seen": "2026-11-28T20:39:23.441Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fjlnuhgm2i",
-   "player": "Anthony Davis",
-   "team": "DAL",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Anthony Davis: Battling illness, iffy for Saturday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fkbsj7wx2r|anthonyblack|out|status",
-   "at": "2026-11-28T20:31:25.000Z",
-   "seen": "2026-11-28T20:39:23.441Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fkbsj7wx2r",
-   "player": "Anthony Black",
-   "team": "ORL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Anthony Black: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/anthony-black-5910"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fmgnhed32v|anthonydavis|out|status",
    "at": "2026-11-28T21:09:55.000Z",
@@ -2852,6 +2826,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Norman Powell: Questionable versus Dallas \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52cwcpppt26|lukadoncic|out|status",
+   "at": "2026-12-19T20:10:49.000Z",
+   "seen": "2026-12-19T20:35:48.904Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52cwcpppt26",
+   "player": "Luka Doncic",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Luka Doncic: Out against Nuggets \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
   }
  ]
 }
