@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T22:32:30.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T23:00:49.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
@@ -2891,6 +2891,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Paul Reed: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/paul-reed-5124"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52lgv5tmr2c|tylerherro|active|status",
+   "at": "2026-12-19T22:43:16.000Z",
+   "seen": "2026-12-19T23:00:52.865Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52lgv5tmr2c",
+   "player": "Tyler Herro",
+   "team": "MIA",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Tyler Herro: Absent from injury report \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ljl754324|jaimejaquez|out|status",
+   "at": "2026-12-19T22:44:46.000Z",
+   "seen": "2026-12-19T23:00:52.865Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ljl754324",
+   "player": "Jaime Jaquez",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaime Jaquez: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/jaime-jaquez-5960"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52m3cyqvl2d|alexcaruso|out|status",
+   "at": "2026-12-19T22:54:41.000Z",
+   "seen": "2026-12-19T23:00:52.865Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52m3cyqvl2d",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Alex Caruso: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52me5deb62g|stephencurry|questionable|status",
+   "at": "2026-12-19T22:59:37.000Z",
+   "seen": "2026-12-19T23:00:52.865Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52me5deb62g",
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Stephen Curry: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52mgbza662t|draymondgreen|questionable|status",
+   "at": "2026-12-19T23:00:49.000Z",
+   "seen": "2026-12-19T23:00:52.865Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52mgbza662t",
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Draymond Green: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
   }
  ]
 }
