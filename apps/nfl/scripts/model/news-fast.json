@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
   "nflnewsposter.bsky.social": "2026-12-19T00:59:37.281Z",
-  "rotoworld-fb.bsky.social": "2026-12-19T01:07:33.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-19T03:21:04.000Z",
   "rotowirenfl.bsky.social": "2026-12-18T22:24:20.000Z"
  },
  "claims": [
@@ -9486,6 +9486,19 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Report: No new damage for Deebo Samuel (shoulder)"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ykipzhvc23|charbonnet|active|status",
+   "at": "2026-12-19T03:21:04.000Z",
+   "seen": "2026-12-19T04:09:20.165Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ykipzhvc23",
+   "player": "Charbonnet",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Beat expects Charbonnet (knee) to play in Week 15"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T02:41:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T04:06:35.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-18T20:11:26.000Z"
  },
@@ -2826,6 +2826,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Brandon Ingram: Ruled out Friday \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yis4tmdd26|brandonmiller|out|status",
+   "at": "2026-12-19T02:50:32.000Z",
+   "seen": "2026-12-19T04:09:20.165Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4yis4tmdd26",
+   "player": "Brandon Miller",
+   "team": "CHA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Brandon Miller: Doesn't return Friday \n\n https://www.rotowire.com/basketball/player/brandon-miller-5896"
   }
  ]
 }
