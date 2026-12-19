@@ -89,22 +89,6 @@
     "own": "2026-12-03T23:20:00.000Z"
    }
   },
-  "401937079|luguentzdort|out": {
-   "game": "401937079",
-   "start": "2026-12-09T00:00Z",
-   "team": "1",
-   "name": "Luguentz Dort",
-   "status": "out",
-   "athlete": "4397020",
-   "espn": {
-    "seen": "2026-12-07T16:21:28.384Z",
-    "own": "2026-12-07T16:08:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-07T21:47:19.521Z",
-    "own": "2026-12-07T19:00:44.873Z"
-   }
-  },
   "401937080|tyjerome|q": {
    "game": "401937080",
    "start": "2026-12-09T02:30Z",
@@ -15634,6 +15618,11 @@
    "espn": {
     "seen": "2026-12-18T23:37:44.526Z",
     "own": "2026-12-18T23:07:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
    }
   },
   "401910138|landryshamet|out": {
@@ -15682,6 +15671,11 @@
    "espn": {
     "seen": "2026-12-18T23:37:44.526Z",
     "own": "2026-12-18T23:20:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
    }
   },
   "401910134|landryshamet|out": {
@@ -15898,6 +15892,342 @@
     "seen": "2026-12-18T23:06:07.079Z",
     "own": "2026-12-18T22:56:51.000Z",
     "why": "@rotowirenba.bsky.social: Kyrie Irving: Ruled out for Saturday \n\n https://www.ro"
+   }
+  },
+  "401910136|baylorscheierman|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Baylor Scheierman",
+   "status": "out",
+   "athlete": "4593841",
+   "espn": {
+    "seen": "2026-12-19T00:00:52.875Z",
+    "own": "2026-12-18T23:29:00.000Z"
+   }
+  },
+  "401910136|anthonydavis|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910136|wendellcarter|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910136|davionmitchell|out": {
+   "game": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "team": "2",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910137|anthonydavis|out": {
+   "game": "401910137",
+   "start": "2026-12-19T00:30Z",
+   "team": "17",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910137|davionmitchell|out": {
+   "game": "401910137",
+   "start": "2026-12-19T00:30Z",
+   "team": "17",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910138|anthonydavis|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910138|wendellcarter|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910138|davionmitchell|out": {
+   "game": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "team": "8",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910134|anthonydavis|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "14",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910134|wendellcarter|out": {
+   "game": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "team": "14",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910140|anthonydavis|out": {
+   "game": "401910140",
+   "start": "2026-12-19T01:00Z",
+   "team": "29",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910140|wendellcarter|out": {
+   "game": "401910140",
+   "start": "2026-12-19T01:00Z",
+   "team": "29",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910140|davionmitchell|out": {
+   "game": "401910140",
+   "start": "2026-12-19T01:00Z",
+   "team": "29",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910140|stevenadams|out": {
+   "game": "401910140",
+   "start": "2026-12-19T01:00Z",
+   "team": "10",
+   "name": "Steven Adams",
+   "status": "out",
+   "athlete": "2991235",
+   "espn": {
+    "seen": "2026-12-19T00:00:52.875Z",
+    "own": "2026-12-18T23:47:00.000Z"
+   }
+  },
+  "401910141|anthonydavis|out": {
+   "game": "401910141",
+   "start": "2026-12-19T01:00Z",
+   "team": "15",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910141|wendellcarter|out": {
+   "game": "401910141",
+   "start": "2026-12-19T01:00Z",
+   "team": "15",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910141|davionmitchell|out": {
+   "game": "401910141",
+   "start": "2026-12-19T01:00Z",
+   "team": "15",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910142|anthonydavis|out": {
+   "game": "401910142",
+   "start": "2026-12-19T01:00Z",
+   "team": "16",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910142|wendellcarter|out": {
+   "game": "401910142",
+   "start": "2026-12-19T01:00Z",
+   "team": "16",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910142|davionmitchell|out": {
+   "game": "401910142",
+   "start": "2026-12-19T01:00Z",
+   "team": "16",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910143|anthonydavis|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910143|wendellcarter|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910143|davionmitchell|out": {
+   "game": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "team": "3",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910144|anthonydavis|out": {
+   "game": "401910144",
+   "start": "2026-12-19T01:00Z",
+   "team": "24",
+   "name": "Anthony Davis",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:31.000Z",
+    "why": "@rotowirenba.bsky.social: Anthony Davis: Out Friday \n\n https://www.rotowire.com/"
+   }
+  },
+  "401910144|wendellcarter|out": {
+   "game": "401910144",
+   "start": "2026-12-19T01:00Z",
+   "team": "24",
+   "name": "Wendell Carter",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:07:24.000Z",
+    "why": "@rotowirenba.bsky.social: Wendell Carter: Won't play Friday \n\n https://www.rotow"
+   }
+  },
+  "401910144|davionmitchell|out": {
+   "game": "401910144",
+   "start": "2026-12-19T01:00Z",
+   "team": "24",
+   "name": "Davion Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-18T23:40:05.964Z",
+    "own": "2026-12-18T23:20:06.000Z",
+    "why": "@rotowirenba.bsky.social: Davion Mitchell: Ruled out Friday \n\n https://www.rotow"
+   }
+  },
+  "401910144|noaessengue|out": {
+   "game": "401910144",
+   "start": "2026-12-19T01:00Z",
+   "team": "4",
+   "name": "Noa Essengue",
+   "status": "out",
+   "athlete": "5242496",
+   "espn": {
+    "seen": "2026-12-19T00:00:52.875Z",
+    "own": "2026-12-18T23:48:00.000Z"
    }
   }
  }
