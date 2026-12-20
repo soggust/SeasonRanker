@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T23:44:08.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T00:31:32.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
@@ -2904,6 +2904,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Luke Kennard: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/luke-kennard-4123"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52riip2xt2f|ruihachimura|none|starting",
+   "at": "2026-12-20T00:31:32.000Z",
+   "seen": "2026-12-20T00:37:18.352Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52riip2xt2f",
+   "player": "Rui Hachimura",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Rui Hachimura: Starting Saturday \n\n https://www.rotowire.com/basketball/player/rui-hachimura-4778"
   }
  ]
 }
