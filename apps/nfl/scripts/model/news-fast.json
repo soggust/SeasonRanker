@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T01:03:21.910Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T01:33:22.274Z",
   "rapsheet.bsky.social": "2026-12-19T21:08:51.027Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-20T00:49:45.178Z",
-  "nflnewsposter.bsky.social": "2026-12-20T01:22:15.384Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T01:12:31.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T00:47:15.000Z"
+  "nflnewsposter.bsky.social": "2026-12-20T01:46:01.520Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T01:29:51.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T01:45:14.000Z"
  },
  "claims": [
   {
@@ -9798,6 +9798,19 @@
    "kind": "status",
    "confidence": 0.97,
    "text": "[Bears] Bears DB Kyler Gordon sustained a Hamstring injury in pregame warm-ups and has been ruled OUT of tonight's game against the Buffalo Bills. twitter.com/BearsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52ux2jr5g2d|kylergordon|out|status",
+   "at": "2026-12-20T01:33:22.274Z",
+   "seen": "2026-12-20T01:47:57.409Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52ux2jr5g2d",
+   "player": "Kyler Gordon",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bears DB Kyler Gordon sustained a hamstring injury in pregame warm-ups and has been ruled out of tonight's game against the Buffalo Bills.\n\nOriginal post"
   }
  ]
 }

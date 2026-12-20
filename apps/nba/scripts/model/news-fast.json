@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-20T01:25:58.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T01:37:56.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
@@ -2930,6 +2930,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Aaron Gordon: Ruled out for Sunday \n\n https://www.rotowire.com/basketball/player/aaron-gordon-3577"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52uqdwoec2n|brandoningram|questionable|status",
+   "at": "2026-12-20T01:29:37.000Z",
+   "seen": "2026-12-20T01:47:57.409Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52uqdwoec2n",
+   "player": "Brandon Ingram",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Brandon Ingram: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52v7a4jlv2d|quentingrimes|none|starting",
+   "at": "2026-12-20T01:37:56.000Z",
+   "seen": "2026-12-20T01:47:57.409Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52v7a4jlv2d",
+   "player": "Quentin Grimes",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Quentin Grimes: Starting Saturday \n\n https://www.rotowire.com/basketball/player/quentin-grimes-5391"
   }
  ]
 }
