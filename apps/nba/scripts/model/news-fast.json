@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-20T19:13:38.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T21:06:43.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
@@ -3021,6 +3021,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Scottie Barnes: To miss at least one more week \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54t7enxxa2g|collinmurrayboyles|none|starting",
+   "at": "2026-12-20T20:07:33.000Z",
+   "seen": "2026-12-20T21:16:03.060Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54t7enxxa2g",
+   "player": "Collin Murray-Boyles",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Collin Murray-Boyles: Starting versus Houston \n\n https://www.rotowire.com/basketball/player/collin-murray-boyles-6585"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54ucanasf2t|brandoningram|active|status",
+   "at": "2026-12-20T20:27:03.000Z",
+   "seen": "2026-12-20T21:16:03.060Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54ucanasf2t",
+   "player": "Brandon Ingram",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Brandon Ingram: Now probable for Sunday \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54wj6qwgf2n|dayronsharpe|active|return",
+   "at": "2026-12-20T21:06:43.000Z",
+   "seen": "2026-12-20T21:16:03.060Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54wj6qwgf2n",
+   "player": "Day'Ron Sharpe",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Day'Ron Sharpe: Returns Sunday \n\n https://www.rotowire.com/basketball/player/dayron-sharpe-5418"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
   "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-20T19:07:17.000Z",
-  "dfotoronto.bsky.social": "2026-12-20T18:30:22.607Z",
+  "dailyfaceoff.bsky.social": "2026-12-20T20:19:05.000Z",
+  "dfotoronto.bsky.social": "2026-12-20T20:17:03.539Z",
   "marklazerus.bsky.social": "2026-12-20T19:18:51.308Z"
  },
  "claims": [
@@ -1554,6 +1554,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Drew Commesso will start for the Blackhawks. Spencer Martin will back him up. Spencer Knight is still unavailable."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n54rmrdds42v|mikkorantanen|out|status",
+   "at": "2026-12-20T19:39:15.000Z",
+   "seen": "2026-12-20T21:16:03.060Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n54rmrdds42v",
+   "player": "Mikko Rantanen",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Stars’ Mikko Rantanen placed on injured reserve"
   }
  ]
 }
