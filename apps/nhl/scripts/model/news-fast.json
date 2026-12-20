@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
   "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-20T20:19:05.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-20T21:58:09.000Z",
   "dfotoronto.bsky.social": "2026-12-20T20:17:03.539Z",
   "marklazerus.bsky.social": "2026-12-20T19:18:51.308Z"
  },
@@ -1567,6 +1567,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Stars’ Mikko Rantanen placed on injured reserve"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n54zf5rwm72n|jasonzucker|out|status",
+   "at": "2026-12-20T21:58:09.000Z",
+   "seen": "2026-12-20T22:07:17.719Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n54zf5rwm72n",
+   "player": "Jason Zucker",
+   "team": "BUF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Sabres’ Jason Zucker week-to-week with upper-body injury"
   }
  ]
 }

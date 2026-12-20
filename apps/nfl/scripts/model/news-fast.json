@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T20:58:26.419Z",
-  "rapsheet.bsky.social": "2026-12-20T21:04:52.850Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T22:03:26.601Z",
+  "rapsheet.bsky.social": "2026-12-20T21:41:14.358Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
-  "insidenflnews.bsky.social": "2026-12-20T21:07:41.618Z",
-  "nflnewsposter.bsky.social": "2026-12-20T21:10:26.512Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T21:14:18.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T21:15:22.000Z"
+  "insidenflnews.bsky.social": "2026-12-20T21:22:35.986Z",
+  "nflnewsposter.bsky.social": "2026-12-20T21:51:15.654Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T22:03:13.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T22:04:30.000Z"
  },
  "claims": [
   {
@@ -10669,6 +10669,58 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Justice Hill: Under evaluation for concussion \n\n https://www.rotowire.com/football/player/justice-hill-13427"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n54xfkpl5c23|carnelltate|questionable|status",
+   "at": "2026-12-20T21:22:35.986Z",
+   "seen": "2026-12-20T22:07:17.719Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n54xfkpl5c23",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "‼️ Titans hopeful Carnell Tate suffered low ankle sprain."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54yztiiov2l|bijanrobinson|questionable|status",
+   "at": "2026-12-20T21:51:49.000Z",
+   "seen": "2026-12-20T22:07:17.719Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54yztiiov2l",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Bijan Robinson: Knee issue downplayed by coach \n\n https://www.rotowire.com/football/player/bijan-robinson-16739"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n54zom4lwt2d|carsonwentz|out|status",
+   "at": "2026-12-20T22:03:26.601Z",
+   "seen": "2026-12-20T22:07:17.719Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n54zom4lwt2d",
+   "player": "Carson Wentz",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Vikings QB Carson Wentz has been ruled out for tonight’s game due to back spasms.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54zqivjrd25|justicehill|active|return",
+   "at": "2026-12-20T22:04:30.000Z",
+   "seen": "2026-12-20T22:07:17.719Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54zqivjrd25",
+   "player": "Justice Hill",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Justice Hill: Returns Sunday after concussion check \n\n https://www.rotowire.com/football/player/justice-hill-13427"
   }
  ]
 }
