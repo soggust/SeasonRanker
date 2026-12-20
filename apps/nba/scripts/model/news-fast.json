@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-20T21:30:27.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T22:45:31.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
@@ -3060,6 +3060,58 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Day'Ron Sharpe: Returns Sunday \n\n https://www.rotowire.com/basketball/player/dayron-sharpe-5418"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54zxpv2y22t|konknueppel|out|status",
+   "at": "2026-12-20T22:08:32.000Z",
+   "seen": "2026-12-20T22:48:57.368Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54zxpv2y22t",
+   "player": "Kon Knueppel",
+   "team": "CHA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kon Knueppel: Ruled out versus Philadelphia \n\n https://www.rotowire.com/basketball/player/kon-knueppel-6540"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n55276knhb26|jalensmith|out|status",
+   "at": "2026-12-20T22:12:43.000Z",
+   "seen": "2026-12-20T22:48:57.368Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n55276knhb26",
+   "player": "Jalen Smith",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Smith: Out for Monday \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n553vhdswg2d|jarenjackson|none|starting",
+   "at": "2026-12-20T22:43:04.000Z",
+   "seen": "2026-12-20T22:48:57.368Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n553vhdswg2d",
+   "player": "Jaren Jackson",
+   "team": "MEM",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Jaren Jackson: Starting Sunday \n\n https://www.rotowire.com/basketball/player/jaren-jackson-4384"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n553zttrdd26|jalenbrunson|out|status",
+   "at": "2026-12-20T22:45:31.000Z",
+   "seen": "2026-12-20T22:48:57.368Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n553zttrdd26",
+   "player": "Jalen Brunson",
+   "team": "NYK",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Brunson: Ruled out for Monday \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
   }
  ]
 }

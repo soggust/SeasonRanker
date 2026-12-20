@@ -23072,6 +23072,11 @@
    "espn": {
     "seen": "2026-12-20T22:03:48.826Z",
     "own": "2026-12-20T22:02:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-20T22:07:17.719Z",
+    "own": "2026-12-20T22:03:26.601Z",
+    "why": "@adamscheftermirror.bsky.social: Vikings QB Carson Wentz has been ruled out for "
    }
   },
   "401873138|jackbech|out": {
@@ -23120,6 +23125,30 @@
     "seen": "2026-12-20T21:16:03.060Z",
     "own": "2026-12-20T21:07:41.618Z",
     "why": "@insidenflnews.bsky.social: 🚨 Status alert: Justice Hill is being evaluated for"
+   }
+  },
+  "401873141|elijahhicks|out": {
+   "game": "401873141",
+   "start": "2026-12-25T18:00Z",
+   "team": "3",
+   "name": "Elijah Hicks",
+   "status": "out",
+   "athlete": "4242402",
+   "espn": {
+    "seen": "2026-12-20T22:46:14.001Z",
+    "own": "2026-12-20T21:52:00.000Z"
+   }
+  },
+  "401873142|mikemcglinchey|q": {
+   "game": "401873142",
+   "start": "2026-12-25T21:30Z",
+   "team": "7",
+   "name": "Mike McGlinchey",
+   "status": "q",
+   "athlete": "3052885",
+   "espn": {
+    "seen": "2026-12-20T22:46:14.001Z",
+    "own": "2026-12-20T22:08:00.000Z"
    }
   }
  }
