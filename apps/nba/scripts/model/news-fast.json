@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-20T18:34:54.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T19:13:38.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
@@ -2995,6 +2995,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jalen Duren: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54oy6372e2g|draymondgreen|out|status",
+   "at": "2026-12-20T18:51:56.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54oy6372e2g",
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Draymond Green: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54pqapery2f|scottiebarnes|out|status",
+   "at": "2026-12-20T19:05:24.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n54pqapery2f",
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Scottie Barnes: To miss at least one more week \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
   }
  ]
 }

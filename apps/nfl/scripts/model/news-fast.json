@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T18:43:25.123Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T19:13:24.705Z",
   "rapsheet.bsky.social": "2026-12-20T18:40:55.147Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-20T17:47:54.461Z",
-  "nflnewsposter.bsky.social": "2026-12-20T18:46:19.655Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T18:42:36.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T18:50:10.000Z"
+  "nflnewsposter.bsky.social": "2026-12-20T19:18:57.138Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T19:18:37.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T19:17:01.000Z"
  },
  "claims": [
   {
@@ -10227,6 +10227,136 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "TreVeyon Henderson: Ruled out for Monday night's game \n\n https://www.rotowire.com/football/player/treveyon-henderson-18517"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54oxcgakd2u|henderson|out|status",
+   "at": "2026-12-20T18:51:27.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54oxcgakd2u",
+   "player": "Henderson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Henderson (illness) downgraded to OUT for Week 15"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54p6p7edc26|drakelondon|out|status",
+   "at": "2026-12-20T18:55:35.882Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54p6p7edc26",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[McElhaney] Falcons WR Drake London has been ruled OUT with a concussion. twitter.com/tori_mcelhan..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54pafj6ri2u|drakelondon|questionable|status",
+   "at": "2026-12-20T18:56:32.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54pafj6ri2u",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Drake London: Questionable to return to Sunday's contest \n\n https://www.rotowire.com/football/player/drake-london-15868"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54pmij7lg23|drakelondon|out|status",
+   "at": "2026-12-20T19:03:18.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54pmij7lg23",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Drake London: Won't return Sunday \n\n https://www.rotowire.com/football/player/drake-london-15868"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54pp4clus2d|drakelondon|out|status",
+   "at": "2026-12-20T19:04:46.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54pp4clus2d",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "London (concussion) won't return vs. Commanders"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54pwxgden2m|jordanlove|active|return",
+   "at": "2026-12-20T19:09:09.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54pwxgden2m",
+   "player": "Jordan Love",
+   "team": "GB",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Jordan Love: Returns to Sunday's game \n\n https://www.rotowire.com/football/player/jordan-love-14371"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54pxgqrdshz|jaylenwright|questionable|status",
+   "at": "2026-12-20T19:09:25.875Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54pxgqrdshz",
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Dolphins] RB Jaylen Wright has a shoulder injury and is questionable to return. twitter.com/MiamiDolphin..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n54q6kmqme2w|drakelondon|out|status",
+   "at": "2026-12-20T19:13:24.705Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n54q6kmqme2w",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Falcons ruled out WR Drake London due to a concussion.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54qeyw5lw2m|jaylenwright|questionable|status",
+   "at": "2026-12-20T19:17:01.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54qeyw5lw2m",
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaylen Wright: Questionable to return Sunday \n\n https://www.rotowire.com/football/player/jaylen-wright-17800"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54qhuo7ir2t|jaylenwright|questionable|status",
+   "at": "2026-12-20T19:18:37.000Z",
+   "seen": "2026-12-20T19:19:23.645Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54qhuo7ir2t",
+   "player": "Jaylen Wright",
+   "team": "MIA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaylen Wright (shoulder) questionable to return"
   }
  ]
 }
