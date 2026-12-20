@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-19T23:48:20.850Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T01:03:21.910Z",
   "rapsheet.bsky.social": "2026-12-19T21:08:51.027Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-19T23:44:46.919Z",
-  "nflnewsposter.bsky.social": "2026-12-20T00:32:14.615Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T00:36:52.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T00:25:05.000Z"
+  "insidenflnews.bsky.social": "2026-12-20T00:49:45.178Z",
+  "nflnewsposter.bsky.social": "2026-12-20T00:57:46.324Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T01:12:31.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T00:47:15.000Z"
  },
  "claims": [
   {
@@ -9707,6 +9707,84 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "[Seahawks] Seahawks injury update: RB Zach Charbonnet will not return to the game (concussion). twitter.com/seahawksPR/s..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n52rzmyfb22z|joemilton|questionable|status",
+   "at": "2026-12-20T00:41:07.533Z",
+   "seen": "2026-12-20T01:13:52.531Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n52rzmyfb22z",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Eagles] Injury Updates: QB Joe Milton (ankle) and RB Will Shipley (oblique) are questionable to return. twitter.com/Eagles/statu..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n52rzmyfb22z|willshipley|questionable|status",
+   "at": "2026-12-20T00:41:07.533Z",
+   "seen": "2026-12-20T01:13:52.531Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n52rzmyfb22z",
+   "player": "Will Shipley",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Eagles] Injury Updates: QB Joe Milton (ankle) and RB Will Shipley (oblique) are questionable to return. twitter.com/Eagles/statu..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n52sellxgj2o|joemilton|questionable|status",
+   "at": "2026-12-20T00:47:15.000Z",
+   "seen": "2026-12-20T01:13:52.531Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n52sellxgj2o",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Joe Milton: Questionable to return \n\n https://www.rotowire.com/football/player/joe-milton-17830"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52sgjmsfh2q|zachcharbonnet|out|status",
+   "at": "2026-12-20T00:48:20.100Z",
+   "seen": "2026-12-20T01:13:52.531Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52sgjmsfh2q",
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Seahawks ruled out RB Zach Charbonnet due to a concussion.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52sgkcckv2g|joemilton|out|status",
+   "at": "2026-12-20T00:48:20.898Z",
+   "seen": "2026-12-20T01:13:52.531Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52sgkcckv2g",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Eagles QB Joe Milton is being carted off after suffering an apparent ankle injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n52sj2npvs2w|joemilton|out|status",
+   "at": "2026-12-20T00:49:45.178Z",
+   "seen": "2026-12-20T01:13:52.531Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n52sj2npvs2w",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "🚨 Lineup alert: Tanner McKee enters game in place of injured Joe Milton on Saturday."
   }
  ]
 }
