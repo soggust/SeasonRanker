@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-20T01:53:50.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T02:54:26.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
+  "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
  "claims": [
   {
@@ -2956,6 +2956,19 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Quentin Grimes: Starting Saturday \n\n https://www.rotowire.com/basketball/player/quentin-grimes-5391"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52z3dbkbk2f|gogabitadze|questionable|status",
+   "at": "2026-12-20T02:47:20.000Z",
+   "seen": "2026-12-20T03:06:34.468Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52z3dbkbk2f",
+   "player": "Goga Bitadze",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Goga Bitadze: Leaves game with shoulder strain \n\n https://www.rotowire.com/basketball/player/goga-bitadze-4914"
   }
  ]
 }
