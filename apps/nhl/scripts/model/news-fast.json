@@ -5,7 +5,7 @@
   "notfriedgehnic.bsky.social": "2026-12-20T03:20:47.962Z",
   "dailyfaceoff.bsky.social": "2026-12-20T05:11:10.000Z",
   "dfotoronto.bsky.social": "2026-12-20T11:07:21.000Z",
-  "marklazerus.bsky.social": "2026-12-20T11:35:28.857Z"
+  "marklazerus.bsky.social": "2026-12-20T11:36:51.346Z"
  },
  "claims": [
   {
@@ -1515,6 +1515,45 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Stars’ Rantanen, Lundkvist leave game against Jets with injuries"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n53wo66bnc2u|drewcommesso|active|starting",
+   "at": "2026-12-20T11:36:51.346Z",
+   "seen": "2026-12-20T11:57:55.775Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n53wo66bnc2u",
+   "player": "Drew Commesso",
+   "team": "CHI",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Drew Commesso will start for the Blackhawks. Spencer Martin will back him up. Spencer Knight is still unavailable."
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n53wo66bnc2u|spencermartin|none|benched",
+   "at": "2026-12-20T11:36:51.346Z",
+   "seen": "2026-12-20T11:57:55.775Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n53wo66bnc2u",
+   "player": "Spencer Martin",
+   "team": "CHI",
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.85,
+   "text": "Drew Commesso will start for the Blackhawks. Spencer Martin will back him up. Spencer Knight is still unavailable."
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n53wo66bnc2u|spencerknight|out|status",
+   "at": "2026-12-20T11:36:51.346Z",
+   "seen": "2026-12-20T11:57:55.775Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n53wo66bnc2u",
+   "player": "Spencer Knight",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Drew Commesso will start for the Blackhawks. Spencer Martin will back him up. Spencer Knight is still unavailable."
   }
  ]
 }
