@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T16:08:26.110Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T16:38:24.593Z",
   "rapsheet.bsky.social": "2026-12-20T15:55:45.887Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-20T15:35:26.859Z",
   "nflnewsposter.bsky.social": "2026-12-20T04:58:31.387Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T13:24:10.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T14:16:50.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-20T16:46:07.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T16:46:37.000Z"
  },
  "claims": [
   {
@@ -10019,6 +10019,97 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Steelers now have downgraded K Chris Boswell to out for today’s game against the Ravens. Kicker Michael Badgley will replace Boswell.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54hdahztf2a|denzelboston|active|status",
+   "at": "2026-12-20T16:34:58.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54hdahztf2a",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Denzel Boston: Cleared to play in Week 15 \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hh7eudq27|marshawnlloyd|out|benched",
+   "at": "2026-12-20T16:37:11.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hh7eudq27",
+   "player": "MarShawn Lloyd",
+   "team": "GB",
+   "status": "out",
+   "kind": "benched",
+   "confidence": 0.9,
+   "text": "MarShawn Lloyd healthy scratch for Week 15"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54hk3lss22m|olliegordon|out|status",
+   "at": "2026-12-20T16:38:47.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54hk3lss22m",
+   "player": "Ollie Gordon",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Ollie Gordon: Inactive for Sunday's game \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hp6w23w23|buckyirving|out|status",
+   "at": "2026-12-20T16:41:39.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hp6w23w23",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Bucky Irving officially inactive vs. Saints"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hp7y4vq2w|olliegordon|out|status",
+   "at": "2026-12-20T16:41:40.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hp7y4vq2w",
+   "player": "Ollie Gordon",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Ollie Gordon (ankle) inactive for Week 15"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hx5vw2j2x|darrenwaller|out|status",
+   "at": "2026-12-20T16:46:06.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hx5vw2j2x",
+   "player": "Darren Waller",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Darren Waller (knee) inactive for Week 15"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hx6vjrj2x|boswell|out|status",
+   "at": "2026-12-20T16:46:07.000Z",
+   "seen": "2026-12-20T17:15:11.178Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54hx6vjrj2x",
+   "player": "Boswell",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Boswell (back) officially inactive against Ravens"
   }
  ]
 }
