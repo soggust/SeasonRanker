@@ -14896,6 +14896,11 @@
    "espn": {
     "seen": "2026-12-16T00:11:45.279Z",
     "own": "2026-12-15T19:53:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-20T18:50:20.946Z",
+    "own": "2026-12-20T18:50:10.000Z",
+    "why": "@rotowirenfl.bsky.social: TreVeyon Henderson: Ruled out for Monday night's game "
    }
   },
   "401873139|haroldlandry|out": {
@@ -22551,6 +22556,102 @@
    "espn": {
     "seen": "2026-12-20T18:47:42.433Z",
     "own": "2026-12-20T18:35:00.000Z"
+   }
+  },
+  "401873135|wydettwilliams|out": {
+   "game": "401873135",
+   "start": "2026-12-20T21:05Z",
+   "team": "22",
+   "name": "Wydett Williams Jr.",
+   "status": "out",
+   "athlete": "5099542",
+   "espn": {
+    "seen": "2026-12-20T19:35:51.498Z",
+    "own": "2026-12-19T01:39:00.000Z"
+   }
+  },
+  "401873135|teaganquitoriano|out": {
+   "game": "401873135",
+   "start": "2026-12-20T21:05Z",
+   "team": "22",
+   "name": "Teagan Quitoriano",
+   "status": "out",
+   "athlete": "4374045",
+   "espn": {
+    "seen": "2026-12-20T19:35:51.498Z",
+    "own": "2026-12-18T22:08:00.000Z"
+   }
+  },
+  "401873135|joshjohnson|out": {
+   "game": "401873135",
+   "start": "2026-12-20T21:05Z",
+   "team": "22",
+   "name": "Josh Johnson",
+   "status": "out",
+   "athlete": "11394",
+   "espn": {
+    "seen": "2026-12-20T19:35:51.498Z",
+    "own": "2026-12-03T16:05:00.000Z"
+   }
+  },
+  "401873135|henderson|out": {
+   "game": "401873135",
+   "start": "2026-12-20T21:05Z",
+   "team": "22",
+   "name": "Henderson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-20T19:19:23.645Z",
+    "own": "2026-12-20T18:51:27.000Z",
+    "why": "@rotoworld-fb.bsky.social: Henderson (illness) downgraded to OUT for Week 15"
+   }
+  },
+  "401873137|henderson|out": {
+   "game": "401873137",
+   "start": "2026-12-20T21:25Z",
+   "team": "13",
+   "name": "Henderson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-20T19:19:23.645Z",
+    "own": "2026-12-20T18:51:27.000Z",
+    "why": "@rotoworld-fb.bsky.social: Henderson (illness) downgraded to OUT for Week 15"
+   }
+  },
+  "401873136|henderson|out": {
+   "game": "401873136",
+   "start": "2026-12-20T21:25Z",
+   "team": "14",
+   "name": "Henderson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-20T19:19:23.645Z",
+    "own": "2026-12-20T18:51:27.000Z",
+    "why": "@rotoworld-fb.bsky.social: Henderson (illness) downgraded to OUT for Week 15"
+   }
+  },
+  "401873138|henderson|out": {
+   "game": "401873138",
+   "start": "2026-12-21T01:20Z",
+   "team": "16",
+   "name": "Henderson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-20T19:19:23.645Z",
+    "own": "2026-12-20T18:51:27.000Z",
+    "why": "@rotoworld-fb.bsky.social: Henderson (illness) downgraded to OUT for Week 15"
+   }
+  },
+  "401873139|henderson|out": {
+   "game": "401873139",
+   "start": "2026-12-22T01:15Z",
+   "team": "12",
+   "name": "Henderson",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-20T19:19:23.645Z",
+    "own": "2026-12-20T18:51:27.000Z",
+    "why": "@rotoworld-fb.bsky.social: Henderson (illness) downgraded to OUT for Week 15"
    }
   }
  }

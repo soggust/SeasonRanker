@@ -2,12 +2,12 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-20T19:13:24.705Z",
-  "rapsheet.bsky.social": "2026-12-20T18:40:55.147Z",
-  "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-20T17:47:54.461Z",
-  "nflnewsposter.bsky.social": "2026-12-20T19:18:57.138Z",
+  "rapsheet.bsky.social": "2026-12-20T19:25:28.352Z",
+  "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
+  "insidenflnews.bsky.social": "2026-12-20T19:36:48.429Z",
+  "nflnewsposter.bsky.social": "2026-12-20T19:36:35.254Z",
   "rotoworld-fb.bsky.social": "2026-12-20T19:18:37.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T19:17:01.000Z"
+  "rotowirenfl.bsky.social": "2026-12-20T19:24:38.000Z"
  },
  "claims": [
   {
@@ -10357,6 +10357,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jaylen Wright (shoulder) questionable to return"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54rg75bzshz|jaydendaniels|questionable|status",
+   "at": "2026-12-20T19:35:34.955Z",
+   "seen": "2026-12-20T19:38:19.630Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54rg75bzshz",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "[Jones] Commanders QB Jayden Daniels has an apparent right arm injury and has subbed himself out. He's throwing on the sideline to get right. twitter.com/jjones9/stat..."
   }
  ]
 }
