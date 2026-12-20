@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-19T21:13:20.459Z",
+  "adamscheftermirror.bsky.social": "2026-12-19T23:48:20.850Z",
   "rapsheet.bsky.social": "2026-12-19T21:08:51.027Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
-  "insidenflnews.bsky.social": "2026-12-18T21:07:01.728Z",
-  "nflnewsposter.bsky.social": "2026-12-19T22:51:12.071Z",
-  "rotoworld-fb.bsky.social": "2026-12-19T21:07:10.000Z",
-  "rotowirenfl.bsky.social": "2026-12-19T22:39:22.000Z"
+  "insidenflnews.bsky.social": "2026-12-19T23:44:46.919Z",
+  "nflnewsposter.bsky.social": "2026-12-19T23:58:34.152Z",
+  "rotoworld-fb.bsky.social": "2026-12-19T23:34:17.000Z",
+  "rotowirenfl.bsky.social": "2026-12-19T23:35:27.000Z"
  },
  "claims": [
   {
@@ -9655,6 +9655,32 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "[Stroud] Good to see this from Jay Glazer that Bucky Irving returned to the team facility Friday.  Still inactive Sunday but Bucs are doing everything to help him. twitter.com/NFLSTROUD/st..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n52oe7moac2h|saquonbarkley|out|status",
+   "at": "2026-12-19T23:35:27.000Z",
+   "seen": "2026-12-20T00:15:35.173Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n52oe7moac2h",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Saquon Barkley: Won't return Saturday \n\n https://www.rotowire.com/football/player/saquon-barkley-12507"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52p3bczhe2w|saquonbarkley|out|status",
+   "at": "2026-12-19T23:48:20.850Z",
+   "seen": "2026-12-20T00:15:35.173Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n52p3bczhe2w",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Eagles have ruled out RB Saquon Barkley due to a stinger.\n\nOriginal post"
   }
  ]
 }

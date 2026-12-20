@@ -1,142 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892891|codyglass|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Cody Glass",
-   "status": "out",
-   "athlete": "4233568",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-08T18:28:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-08T18:30:32.918Z"
-   }
-  },
-  "401892891|brettpesce|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Brett Pesce",
-   "status": "out",
-   "athlete": "3025535",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-08T18:17:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-08T18:20:32.859Z"
-   }
-  },
-  "401892891|evanrodrigues|q": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Evan Rodrigues",
-   "status": "q",
-   "athlete": "3648008",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-08T18:03:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-08T18:10:32.808Z"
-   }
-  },
-  "401892891|amadeuslombardi|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Amadeus Lombardi",
-   "status": "out",
-   "athlete": "5173500",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-05T19:20:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-09T21:12:36.958Z",
-    "own": "2026-12-08T22:25:33.677Z"
-   }
-  },
-  "401892891|jesperbratt|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Jesper Bratt",
-   "status": "out",
-   "athlete": "4268771",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-04T17:07:00.000Z"
-   }
-  },
-  "401892891|johnathankovacevic|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Johnathan Kovacevic",
-   "status": "out",
-   "athlete": "4587933",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-04T17:06:00.000Z"
-   }
-  },
-  "401892891|anthonymantha|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Anthony Mantha",
-   "status": "out",
-   "athlete": "3042037",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-11-17T18:07:00.000Z"
-   }
-  },
-  "401892891|michaelrasmussen|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "5",
-   "name": "Michael Rasmussen",
-   "status": "out",
-   "athlete": "4233576",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-07T17:30:00.000Z"
-   }
-  },
-  "401892891|masonappleton|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "5",
-   "name": "Mason Appleton",
-   "status": "out",
-   "athlete": "3942043",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-12-05T03:26:00.000Z"
-   }
-  },
-  "401892891|sammontembeault|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "5",
-   "name": "Sam Montembeault",
-   "status": "out",
-   "athlete": "3942714",
-   "espn": {
-    "seen": "2026-12-08T20:43:50.866Z",
-    "own": "2026-11-23T02:02:00.000Z"
-   }
-  },
   "401892892|kylecapobianco|out": {
    "game": "401892892",
    "start": "2026-12-10T00:30Z",
@@ -367,22 +231,6 @@
    "espn": {
     "seen": "2026-12-08T20:43:50.866Z",
     "own": "2026-09-28T22:10:00.000Z"
-   }
-  },
-  "401892891|evanrodrigues|out": {
-   "game": "401892891",
-   "start": "2026-12-10T00:00Z",
-   "team": "11",
-   "name": "Evan Rodrigues",
-   "status": "out",
-   "athlete": "3648008",
-   "espn": {
-    "seen": "2026-12-09T21:12:36.958Z",
-    "own": "2026-12-09T16:41:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-09T21:12:36.958Z",
-    "own": "2026-12-09T16:45:36.823Z"
    }
   },
   "401892893|masonmarchment|q": {
@@ -10072,6 +9920,18 @@
    "espn": {
     "seen": "2026-12-19T22:59:14.562Z",
     "own": "2026-12-19T22:53:00.000Z"
+   }
+  },
+  "401892973|tylermyers|out": {
+   "game": "401892973",
+   "start": "2026-12-20T22:00Z",
+   "team": "9",
+   "name": "Tyler Myers",
+   "status": "out",
+   "athlete": "5052",
+   "espn": {
+    "seen": "2026-12-20T00:14:01.728Z",
+    "own": "2026-12-19T23:53:00.000Z"
    }
   }
  }

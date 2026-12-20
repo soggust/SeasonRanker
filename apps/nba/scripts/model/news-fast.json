@@ -1,102 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-19T23:00:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-19T23:44:08.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-19T19:08:54.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fstzfh6k2i|moussadiabate|questionable|status",
-   "at": "2026-11-28T23:04:46.000Z",
-   "seen": "2026-11-28T23:16:13.698Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fstzfh6k2i",
-   "player": "Moussa Diabate",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Moussa Diabate: Now questionable Saturday \n\n https://www.rotowire.com/basketball/player/moussa-diabate-5708"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ft23gbal2q|ryankalkbrenner|none|starting",
-   "at": "2026-11-28T23:08:10.000Z",
-   "seen": "2026-11-28T23:16:13.698Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ft23gbal2q",
-   "player": "Ryan Kalkbrenner",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Ryan Kalkbrenner: Starting in place of Diabate Saturday \n\n https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftcnhqq62d|zachedey|doubtful|status",
-   "at": "2026-11-28T23:12:57.000Z",
-   "seen": "2026-11-28T23:16:13.698Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftcnhqq62d",
-   "player": "Zach Edey",
-   "team": null,
-   "status": "doubtful",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Zach Edey: Doubtful to play Sunday \n\n https://www.rotowire.com/basketball/player/zach-edey-6263"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fte6vzsm2v|mitchellrobinson|questionable|status",
-   "at": "2026-11-28T23:13:49.000Z",
-   "seen": "2026-11-28T23:16:13.698Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3fte6vzsm2v",
-   "player": "Mitchell Robinson",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Mitchell Robinson: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftlecfnj2o|keldonjohnson|questionable|status",
-   "at": "2026-11-28T23:17:49.000Z",
-   "seen": "2026-11-29T00:12:40.079Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftlecfnj2o",
-   "player": "Keldon Johnson",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Keldon Johnson: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/keldon-johnson-4782"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftrpfsxw2r|joshgiddey|out|status",
-   "at": "2026-11-28T23:21:22.000Z",
-   "seen": "2026-11-29T00:12:40.079Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftrpfsxw2r",
-   "player": "Josh Giddey",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Josh Giddey: Ruled out Saturday \n\n https://www.rotowire.com/basketball/player/josh-giddey-5366"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftznfdvv2v|jalensmith|active|return",
-   "at": "2026-11-28T23:25:49.000Z",
-   "seen": "2026-11-29T00:12:40.079Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n3ftznfdvv2v",
-   "player": "Jalen Smith",
-   "team": null,
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Jalen Smith: Returning Saturday \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
-  },
   {
    "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3kgrnwzyl2r|tyresehaliburton|active|return",
    "at": "2026-11-30T19:06:53.000Z",
@@ -2956,6 +2865,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Draymond Green: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ntybvjg2t|cameronboozer|doubtful|status",
+   "at": "2026-12-19T23:26:23.000Z",
+   "seen": "2026-12-20T00:15:35.173Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ntybvjg2t",
+   "player": "Cameron Boozer",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Cameron Boozer: Doubtful for Sunday \n\n https://www.rotowire.com/basketball/player/cameron-boozer-6923"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ocyhz7y2t|normanpowell|active|status",
+   "at": "2026-12-19T23:34:46.000Z",
+   "seen": "2026-12-20T00:15:35.173Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52ocyhz7y2t",
+   "player": "Norman Powell",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Norman Powell: Upgraded to probable Saturday \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52onqaqsf2g|lukekennard|questionable|status",
+   "at": "2026-12-19T23:40:47.000Z",
+   "seen": "2026-12-20T00:15:35.173Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n52onqaqsf2g",
+   "player": "Luke Kennard",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Luke Kennard: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/luke-kennard-4123"
   }
  ]
 }
