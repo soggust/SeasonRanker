@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T17:23:26.650Z",
-  "rapsheet.bsky.social": "2026-12-20T15:55:45.887Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T18:43:25.123Z",
+  "rapsheet.bsky.social": "2026-12-20T18:40:55.147Z",
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-20T17:47:54.461Z",
-  "nflnewsposter.bsky.social": "2026-12-20T18:15:49.598Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T17:53:16.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T18:14:19.000Z"
+  "nflnewsposter.bsky.social": "2026-12-20T18:46:19.655Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T18:42:36.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T18:50:10.000Z"
  },
  "claims": [
   {
@@ -10123,6 +10123,110 @@
    "kind": "starting",
    "confidence": 0.7,
    "text": "Tanner McKee: Preparing to start in Week 16 \n\n https://www.rotowire.com/football/player/tanner-mckee-16686"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54nuv53r2hz|treveyonhenderson|out|status",
+   "at": "2026-12-20T18:32:12.812Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54nuv53r2hz",
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Patriots] RB TreVeyon Henderson has been downgraded to OUT for NE vs. KC. twitter.com/Patriots/sta..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54oa2xopchz|carnelltate|questionable|status",
+   "at": "2026-12-20T18:38:28.025Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54oa2xopchz",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Boyd] Titans WR Carnell Tate (ankle) and CB Justin Walley (concussion) are questionable to return. twitter.com/RomeovilleKi..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54oa2xopchz|justinwalley|questionable|status",
+   "at": "2026-12-20T18:38:28.025Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n54oa2xopchz",
+   "player": "Justin Walley",
+   "team": "TEN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Boyd] Titans WR Carnell Tate (ankle) and CB Justin Walley (concussion) are questionable to return. twitter.com/RomeovilleKi..."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n54oehbhkk2y|treveyonhenderson|out|status",
+   "at": "2026-12-20T18:40:55.147Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n54oehbhkk2y",
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Patriots RB TreVeyon Henderson has been downgraded to out for the game against the Chiefs."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54ohgpjo323|carnelltate|questionable|status",
+   "at": "2026-12-20T18:42:35.000Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54ohgpjo323",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Carnell Tate: Questionable to return Sunday \n\n https://www.rotowire.com/football/player/carnell-tate-19268"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54ohhoyzf2b|carnelltate|questionable|status",
+   "at": "2026-12-20T18:42:36.000Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n54ohhoyzf2b",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Tate (ankle) questionable to return vs. the Colts"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n54oiwb5lr2b|treveyonhenderson|out|status",
+   "at": "2026-12-20T18:43:24.974Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n54oiwb5lr2b",
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Patriots downgraded RB TreVeyon Henderson to out for Monday night’s game at Kansas City.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54ouyuig62m|treveyonhenderson|out|status",
+   "at": "2026-12-20T18:50:10.000Z",
+   "seen": "2026-12-20T18:50:20.946Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n54ouyuig62m",
+   "player": "TreVeyon Henderson",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "TreVeyon Henderson: Ruled out for Monday night's game \n\n https://www.rotowire.com/football/player/treveyon-henderson-18517"
   }
  ]
 }
