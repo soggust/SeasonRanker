@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
   "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-20T21:58:09.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-20T23:19:45.000Z",
   "dfotoronto.bsky.social": "2026-12-20T20:17:03.539Z",
   "marklazerus.bsky.social": "2026-12-20T19:18:51.308Z"
  },
@@ -1580,6 +1580,45 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Sabres’ Jason Zucker week-to-week with upper-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n554g6qyv72a|nathanmackinnon|active|return",
+   "at": "2026-12-20T22:52:25.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n554g6qyv72a",
+   "player": "Nathan MacKinnon",
+   "team": "COL",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Avalanche’s Nathan MacKinnon expected to return after 15-game absence"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n555po5ugw2w|nathanmackinnon|active|return",
+   "at": "2026-12-20T23:15:37.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n555po5ugw2w",
+   "player": "Nathan MacKinnon",
+   "team": "COL",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Avalanche’s Nathan MacKinnon expected to return after 15-game absence."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n555x36z4p2n|codyglass|active|status",
+   "at": "2026-12-20T23:19:45.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n555x36z4p2n",
+   "player": "Cody Glass",
+   "team": "NJD",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Devils activate Cody Glass off injured reserve"
   }
  ]
 }

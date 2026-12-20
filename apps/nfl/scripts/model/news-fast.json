@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T22:48:27.202Z",
-  "rapsheet.bsky.social": "2026-12-20T21:41:14.358Z",
+  "adamscheftermirror.bsky.social": "2026-12-20T23:18:28.836Z",
+  "rapsheet.bsky.social": "2026-12-20T23:23:07.932Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
-  "insidenflnews.bsky.social": "2026-12-20T22:48:29.858Z",
-  "nflnewsposter.bsky.social": "2026-12-20T22:40:38.362Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T22:38:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T22:45:10.000Z"
+  "insidenflnews.bsky.social": "2026-12-20T23:24:24.683Z",
+  "nflnewsposter.bsky.social": "2026-12-20T23:25:45.497Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T23:23:45.000Z",
+  "rotowirenfl.bsky.social": "2026-12-20T23:28:04.000Z"
  },
  "claims": [
   {
@@ -10721,6 +10721,149 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Justice Hill: Returns Sunday after concussion check \n\n https://www.rotowire.com/football/player/justice-hill-13427"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n554xr2ckc2u|joemilton|out|status",
+   "at": "2026-12-20T23:02:15.316Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n554xr2ckc2u",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Schefter] An MRI today on Eagles QB Joe Milton revealed he sustained a high ankle sprain that will put the remainder of his season in jeopardy, per sources. twitter.com/AdamSchefter..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n555367f5e2v|kedonslovis|questionable|status",
+   "at": "2026-12-20T23:04:09.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n555367f5e2v",
+   "player": "Kedon Slovis",
+   "team": "ARI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Kedon Slovis: Sustains abdominal injury \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55564bj522d|kedonslovis|questionable|status",
+   "at": "2026-12-20T23:05:48.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55564bj522d",
+   "player": "Kedon Slovis",
+   "team": "ARI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Slovis leaves game with abdomen injury"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n555ufcho22u|genosmith|questionable|status",
+   "at": "2026-12-20T23:18:16.081Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n555ufcho22u",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "[Garafolo] Cade Klubnik in for the Jets as Geno Smith gets evaluated for a concussion. twitter.com/MikeGarafolo..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n555ufcho22u|cadeklubnik|none|starting",
+   "at": "2026-12-20T23:18:16.081Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n555ufcho22u",
+   "player": "Cade Klubnik",
+   "team": "NYJ",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.7,
+   "text": "[Garafolo] Cade Klubnik in for the Jets as Geno Smith gets evaluated for a concussion. twitter.com/MikeGarafolo..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n555ur2e7526|joemilton|out|status",
+   "at": "2026-12-20T23:18:28.291Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n555ur2e7526",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "An MRI today on Eagles QB Joe Milton revealed he sustained a high ankle sprain that will put the remainder of his season in jeopardy, per sources.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n555urieig2r|kedonslovis|out|status",
+   "at": "2026-12-20T23:18:28.836Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n555urieig2r",
+   "player": "Kedon Slovis",
+   "team": "ARI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Cardinals ruled out QB Kedon Slovis due to what the team says is an abdomen injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n555x4p3ep2a|joemilton|out|status",
+   "at": "2026-12-20T23:19:47.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n555x4p3ep2a",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Joe Milton: Has high-ankle sprain \n\n https://www.rotowire.com/football/player/joe-milton-17830"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55664vm4l2o|brockbowers|active|status",
+   "at": "2026-12-20T23:23:42.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55664vm4l2o",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Brock Bowers passes concussion check in Week 15"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n556677lwt2a|genosmith|questionable|status",
+   "at": "2026-12-20T23:23:45.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n556677lwt2a",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Geno evaluated for concussion in Week 15"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5567zcwek2v|kedonslovis|out|status",
+   "at": "2026-12-20T23:24:46.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5567zcwek2v",
+   "player": "Kedon Slovis",
+   "team": "ARI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Kedon Slovis: Won't return Sunday \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
   }
  ]
 }

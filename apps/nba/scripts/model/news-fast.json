@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-20T22:45:31.000Z",
+  "rotowirenba.bsky.social": "2026-12-20T23:28:19.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
@@ -3112,6 +3112,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jalen Brunson: Ruled out for Monday \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n556gfankv2c|tylerherro|questionable|status",
+   "at": "2026-12-20T23:28:19.000Z",
+   "seen": "2026-12-20T23:28:46.611Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n556gfankv2c",
+   "player": "Tyler Herro",
+   "team": "MIA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tyler Herro: Questionable versus Golden State \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
   }
  ]
 }
