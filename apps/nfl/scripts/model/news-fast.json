@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-14T18:25:33.429Z",
   "insidenflnews.bsky.social": "2026-12-20T04:35:28.480Z",
   "nflnewsposter.bsky.social": "2026-12-20T04:58:31.387Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T12:47:42.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-20T13:10:26.000Z",
   "rotowirenfl.bsky.social": "2026-12-20T13:00:04.000Z"
  },
  "claims": [
@@ -9902,6 +9902,19 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Antonio Williams: Likely to return to lineup Sunday \n\n https://www.rotowire.com/football/player/antonio-williams-19237"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n543vjelp72d|ferguson|questionable|status",
+   "at": "2026-12-20T13:10:26.000Z",
+   "seen": "2026-12-20T13:12:45.097Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n543vjelp72d",
+   "player": "Ferguson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Ferguson (knee/ankle) 'not a slam dunk to play'"
   }
  ]
 }
