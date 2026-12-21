@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-20T23:18:28.836Z",
-  "rapsheet.bsky.social": "2026-12-20T23:23:07.932Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T00:33:28.560Z",
+  "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-20T23:24:24.683Z",
-  "nflnewsposter.bsky.social": "2026-12-20T23:25:45.497Z",
-  "rotoworld-fb.bsky.social": "2026-12-20T23:23:45.000Z",
-  "rotowirenfl.bsky.social": "2026-12-20T23:28:04.000Z"
+  "nflnewsposter.bsky.social": "2026-12-21T00:27:35.567Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T00:52:28.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T01:02:10.000Z"
  },
  "claims": [
   {
@@ -10864,6 +10864,32 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Kedon Slovis: Won't return Sunday \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5576cfqq2hz|maxxcrosby|questionable|status",
+   "at": "2026-12-20T23:41:42.328Z",
+   "seen": "2026-12-21T01:03:46.946Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5576cfqq2hz",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Raiders] Injury Update: DE Maxx Crosby (shoulder) is questionable twitter.com/Raiders/stat..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n557g63kp72q|maxxcrosby|questionable|status",
+   "at": "2026-12-20T23:46:06.000Z",
+   "seen": "2026-12-21T01:03:46.946Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n557g63kp72q",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Maxx Crosby (shoulder) questionable to return"
   }
  ]
 }

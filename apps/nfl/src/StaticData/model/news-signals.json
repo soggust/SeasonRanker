@@ -3,6 +3,50 @@
  "days": 2,
  "signals": [
   {
+   "team": "6",
+   "abbr": "DAL",
+   "athlete": "4426354",
+   "player": "George Pickens",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.8,
+   "headline": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+   "at": "2026-12-21T00:26:00.000Z"
+  },
+  {
+   "team": "3",
+   "abbr": "CHI",
+   "athlete": "4034953",
+   "player": "CJ Gardner-Johnson",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
+   "at": "2026-12-20T23:33:34.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "16076",
+   "player": "Chris Hubbard",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.8,
+   "headline": "Sources: Lions expected to start Chris Hubbard at LT in SNF showdown vs. Vikings",
+   "at": "2026-12-20T15:02:30.000Z"
+  },
+  {
+   "team": "20",
+   "abbr": "NYJ",
+   "athlete": null,
+   "player": null,
+   "kind": "coaching",
+   "direction": "none",
+   "confidence": 0.3,
+   "headline": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
+   "at": "2026-12-20T11:00:11.000Z"
+  },
+  {
    "team": "1",
    "abbr": "ATL",
    "athlete": "4241474",
@@ -25,5 +69,5 @@
    "at": "2026-12-19T20:02:13.000Z"
   }
  ],
- "at": "2026-12-20T22:07:17.719Z"
+ "at": "2026-12-21T01:03:46.946Z"
 }
