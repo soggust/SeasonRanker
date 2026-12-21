@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-21T18:00:57.000Z",
+  "rotowirenba.bsky.social": "2026-12-21T19:00:49.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3kgrnwzyl2r|tyresehaliburton|active|return",
-   "at": "2026-11-30T19:06:53.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "shamsbot.bsky.social",
-   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3kgrnwzyl2r",
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Indiana's Tyrese Haliburton -- out since Oct. 26 with a hamstring strain -- will return Tuesday against the Cleveland Cavaliers."
-  },
   {
    "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3pklinql423|jalenduren|out|status",
    "at": "2026-12-02T19:58:23.000Z",
@@ -3164,6 +3151,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Kyrie Irving: To miss at least two more games \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n575kzr7rz2x|treymurphy|out|status",
+   "at": "2026-12-21T18:18:21.000Z",
+   "seen": "2026-12-21T19:15:39.435Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n575kzr7rz2x",
+   "player": "Trey Murphy",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Trey Murphy: Won't play Monday \n\n https://www.rotowire.com/basketball/player/trey-murphy-5401"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n575vtvl762d|michaelporter|questionable|status",
+   "at": "2026-12-21T18:24:24.000Z",
+   "seen": "2026-12-21T19:15:39.435Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n575vtvl762d",
+   "player": "Michael Porter",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Michael Porter: Questionable to play Monday \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
   }
  ]
 }
