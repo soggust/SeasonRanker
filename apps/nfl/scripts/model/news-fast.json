@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T15:28:35.520Z",
-  "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T16:43:33.736Z",
+  "rapsheet.bsky.social": "2026-12-21T16:45:55.969Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T04:57:43.628Z",
-  "nflnewsposter.bsky.social": "2026-12-21T15:33:12.599Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T15:23:56.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T15:18:07.000Z"
+  "nflnewsposter.bsky.social": "2026-12-21T16:29:49.509Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T16:40:01.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T16:43:28.000Z"
  },
  "claims": [
   {
@@ -11098,6 +11098,58 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Schefter] Tests today on Titans WR Carnell Tate’s ankle revealed a low-grade ankle sprain that now is expected to leave him week to week, per source. twitter.com/adamschefter..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n56xfiia7227|kylergordon|out|status",
+   "at": "2026-12-21T16:27:53.123Z",
+   "seen": "2026-12-21T17:03:41.983Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n56xfiia7227",
+   "player": "Kyler Gordon",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Rapoport] Bears CB Kyler Gordon, who suffered a hamstring strain in warmups and did not play Saturday, is considered week-to-week.\n\nGordon is expected to miss Christmas Day game against the Packers, "
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n56y36wmy42q|davanteadams|limited|return",
+   "at": "2026-12-21T16:40:01.000Z",
+   "seen": "2026-12-21T17:03:41.983Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n56y36wmy42q",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.5,
+   "text": "Adams (hamstring) to practice this week, could play vs. SEA"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n56yf3t5i22b|davanteadams|limited|return",
+   "at": "2026-12-21T16:45:33.516Z",
+   "seen": "2026-12-21T17:03:41.983Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n56yf3t5i22b",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.7,
+   "text": "At last: The Rams will open the practice window for WR Davante Adams this week, with the hope that he plays on Friday against the Seahawks, coach Sean McVay told reporters. He's been on IR after hamst"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n56yfranys2b|kylergordon|out|status",
+   "at": "2026-12-21T16:45:55.969Z",
+   "seen": "2026-12-21T17:03:41.983Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n56yfranys2b",
+   "player": "Kyler Gordon",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Bears CB Kyler Gordon, who suffered a hamstring strain in warmups and did not play Saturday, is considered week-to-week, sources say.\n\nGordon is expected to miss the Christmas Day game against the Pac"
   }
  ]
 }

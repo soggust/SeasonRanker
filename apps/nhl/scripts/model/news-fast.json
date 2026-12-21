@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
   "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-21T16:07:35.000Z",
-  "dfotoronto.bsky.social": "2026-12-21T14:54:29.067Z",
+  "dailyfaceoff.bsky.social": "2026-12-21T16:53:14.000Z",
+  "dfotoronto.bsky.social": "2026-12-21T16:49:21.637Z",
   "marklazerus.bsky.social": "2026-12-21T13:57:13.226Z"
  },
  "claims": [
@@ -1671,6 +1671,19 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Islanders’ Bo Horvat to miss 4–6 weeks with an injury."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n56ykpvbuh23|nathanmackinnon|active|return",
+   "at": "2026-12-21T16:48:42.000Z",
+   "seen": "2026-12-21T17:03:41.983Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n56ykpvbuh23",
+   "player": "Nathan MacKinnon",
+   "team": "COL",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Nathan MacKinnon’s speedy return a welcome sight for Avalanche"
   }
  ]
 }
