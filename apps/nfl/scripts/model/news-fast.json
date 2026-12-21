@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T02:23:28.218Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T03:23:28.720Z",
   "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
-  "insidenflnews.bsky.social": "2026-12-20T23:24:24.683Z",
-  "nflnewsposter.bsky.social": "2026-12-21T03:04:48.329Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T03:02:04.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T03:06:41.000Z"
+  "insidenflnews.bsky.social": "2026-12-21T03:19:56.284Z",
+  "nflnewsposter.bsky.social": "2026-12-21T03:40:52.546Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T03:24:15.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T03:49:21.000Z"
  },
  "claims": [
   {
@@ -10942,6 +10942,84 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Bijan Robinson (knee) injured in win over WSH"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n55lejrm4c2k|amonrastbrown|out|status",
+   "at": "2026-12-21T03:19:56.284Z",
+   "seen": "2026-12-21T04:00:55.012Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n55lejrm4c2k",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Status alert: Amon-Ra St. Brown (ribs) won't return."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n55lf4hc3ksf|amonrastbrown|out|status",
+   "at": "2026-12-21T03:20:15.870Z",
+   "seen": "2026-12-21T04:00:55.012Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n55lf4hc3ksf",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Lions] Lions Injury Update: WR Amon-Ra St. Brown (Ribs) has been downgraded to Out. twitter.com/LionsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55lkudha62c|amonrastbrown|out|status",
+   "at": "2026-12-21T03:23:28.362Z",
+   "seen": "2026-12-21T04:00:55.012Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55lkudha62c",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Lions now have downgraded WR Amon-Ra St. Brown to out due to his rib injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55lkufbnr2d|amonrastbrown|questionable|status",
+   "at": "2026-12-21T03:23:28.720Z",
+   "seen": "2026-12-21T04:00:55.012Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55lkufbnr2d",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "And once again, the Lions say WR Amon-Ra St. Brown is questionable to return tonight due to his rib injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55lmatrar2d|amonrastbrown|out|status",
+   "at": "2026-12-21T03:24:15.000Z",
+   "seen": "2026-12-21T04:00:55.012Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55lmatrar2d",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Amon-Ra St. Brown will not return to Week 15"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n55lq6r3o325|amonrastbrown|out|status",
+   "at": "2026-12-21T03:26:27.000Z",
+   "seen": "2026-12-21T04:00:55.012Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n55lq6r3o325",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Amon-Ra St. Brown: Downgraded to out Sunday \n\n https://www.rotowire.com/football/player/amon-ra-st-brown-15332"
   }
  ]
 }
