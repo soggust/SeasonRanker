@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T11:02:19.402Z",
+ "at": "2026-12-21T21:44:50.913Z",
  "baseline": {
   "from": "2026-11-16",
   "to": "2026-12-14"
@@ -133,7 +133,7 @@
   },
   {
    "examples": [],
-   "headline": "Model files 1036h old, 0 open bets overdue to grade; Odds API credits 56% left; 0 bets placed in a week of 0 games",
+   "headline": "Model files 1047h old, 0 open bets overdue to grade; Odds API credits 55% left; 0 bets placed in a week of 0 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
@@ -141,7 +141,7 @@
    "needs": null,
    "rows": [
     {
-     "ageH": 1036,
+     "ageH": 1047,
      "at": "2026-11-08T00:06:23-06:00",
      "key": "files",
      "overdue": 0
@@ -150,8 +150,8 @@
      "cycleEnd": "2027-01-01T00:04:40.950Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 11275,
-     "share": 0.5638
+     "remaining": 11005,
+     "share": 0.5503
     },
     {
      "down": [],
@@ -167,7 +167,7 @@
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 1036
+   "value": 1047
   },
   {
    "examples": [],
@@ -422,7 +422,7 @@
   },
   {
    "examples": [],
-   "headline": "0 plain write-ups, 0 Claude analyses tried this week (0 ok); AI calls 0, $0.00 this week, $0.00 of $25 this month",
+   "headline": "0 plain write-ups, 0 Claude analyses tried this week (0 ok); AI calls 0, $0.00 this week, $0.60 of $25 this month",
    "how": "writeups.json's plain and Claude write-ups, and the AI usage log's calls this week (ai-budget.mjs: every sport's spend counts against the caps)",
    "id": "C15",
    "metric": "rejectRate",
@@ -455,9 +455,9 @@
     {
      "dayCap": 1.5,
      "key": "ai spend",
-     "month": 0,
+     "month": 0.5976,
      "monthCap": 25,
-     "share": 0
+     "share": 0.0239
     }
    ],
    "status": "thin",
