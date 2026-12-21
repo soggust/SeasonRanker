@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T09:03:30.450Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T15:28:35.520Z",
   "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T04:57:43.628Z",
-  "nflnewsposter.bsky.social": "2026-12-21T04:26:51.262Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T13:44:58.000Z",
+  "nflnewsposter.bsky.social": "2026-12-21T15:33:12.599Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T15:23:56.000Z",
   "rotowirenfl.bsky.social": "2026-12-21T15:18:07.000Z"
  },
  "claims": [
@@ -11059,6 +11059,45 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Carnell Tate: Week-to-week with low-grade ankle sprain \n\n https://www.rotowire.com/football/player/carnell-tate-19268"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n56tt5a2n32o|carnelltate|out|status",
+   "at": "2026-12-21T15:23:56.000Z",
+   "seen": "2026-12-21T15:41:09.919Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n56tt5a2n32o",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Carnell Tate (ankle) considered week-to-week"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n56u3hrypc2z|carnelltate|out|status",
+   "at": "2026-12-21T15:28:35.520Z",
+   "seen": "2026-12-21T15:41:09.919Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n56u3hrypc2z",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tests today on Titans WR Carnell Tate’s ankle revealed a low-grade ankle sprain that now is expected to leave him week to week, per source.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n56udpwmhc2z|carnelltate|out|status",
+   "at": "2026-12-21T15:33:12.599Z",
+   "seen": "2026-12-21T15:41:09.919Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n56udpwmhc2z",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Schefter] Tests today on Titans WR Carnell Tate’s ankle revealed a low-grade ankle sprain that now is expected to leave him week to week, per source. twitter.com/adamschefter..."
   }
  ]
 }
