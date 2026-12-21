@@ -1,48 +1,10 @@
 {
- "at": "2026-12-19T09:25:04.272Z",
+ "at": "2026-12-21T11:02:19.402Z",
  "baseline": {
-  "from": "2026-11-14",
-  "to": "2026-12-12"
+  "from": "2026-11-16",
+  "to": "2026-12-14"
  },
  "checks": [
-  {
-   "examples": [],
-   "headline": "Model files 77h old, 0 open bets overdue to grade; Odds API credits 61% left; 0 bets placed in a week of 17 games",
-   "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
-   "id": "C16",
-   "metric": "ageH",
-   "n": 0,
-   "needs": null,
-   "rows": [
-    {
-     "ageH": 77,
-     "at": "2026-12-16T04:24:18Z",
-     "key": "files",
-     "overdue": 0
-    },
-    {
-     "cycleEnd": "2027-01-01T00:04:40.950Z",
-     "key": "credits",
-     "monthly": 20000,
-     "remaining": 12268,
-     "share": 0.6134
-    },
-    {
-     "down": [],
-     "key": "sources"
-    },
-    {
-     "games": 17,
-     "key": "week",
-     "placed": 0
-    }
-   ],
-   "status": "watch",
-   "tested": null,
-   "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
-   "title": "Ops",
-   "value": 77
-  },
   {
    "examples": [],
    "headline": "7 segments tested on 149 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-11-02): 2 leaks: side: under losing 0.08 nats per 100 rows to the Book, shrunk (n 331, z -2.58); price: dog losing 0.04 nats per 100 rows to the Book, shrunk (n 880, z -2.11).",
@@ -57,58 +19,6 @@
    "threshold": "a leak: 40 rows in 8 games or more, losing to the Book's no-vig beyond a 10% false discovery rate (Benjamini-Hochberg over every segment tested), its shrunk loss (n / (n + 100)) under 0; a trend: this week worse than the weeks before by 2 standard errors; a flag with a leak staked into in the last 28 days",
    "title": "Leaks against the Book (priced history)",
    "value": 0
-  },
-  {
-   "examples": [
-    "401938150:total:5292022-5282842",
-    "401936998:ml:4916251-4916259"
-   ],
-   "headline": "2 of 23 graded bets (9%) saw the Book move against them after placement; they went 0 won vs 0.7 expected (z -1.06)",
-   "how": "graded this week: a game bet whose later fair chance fell 3 points or more, or its line moved 0.5 against it; a prop whose close moved half a point against it",
-   "id": "C1",
-   "metric": "share",
-   "n": 23,
-   "needs": [
-    "inputsAtStart (the injury and starter hashes as the game started)"
-   ],
-   "rows": [
-    {
-     "changed": 2,
-     "key": "games",
-     "n": 23,
-     "share": 0.087
-    },
-    {
-     "changed": 0,
-     "key": "props",
-     "n": 0,
-     "share": null
-    },
-    {
-     "clvEv": -0.1227,
-     "e": 0.7055,
-     "key": "changed",
-     "n": 2,
-     "profit": -1,
-     "roi": -1,
-     "w": 0,
-     "z": -1.0574
-    },
-    {
-     "e": 11.8146,
-     "key": "unchanged",
-     "n": 21,
-     "profit": -0.62,
-     "roi": -0.0539,
-     "w": 11,
-     "z": -0.3836
-    }
-   ],
-   "status": "partial",
-   "tested": null,
-   "threshold": "watch 30% (15+ bets), flag 40% or the changed group z -2 (20+)",
-   "title": "Inputs changed after placement",
-   "value": 0.087
   },
   {
    "examples": [],
@@ -228,131 +138,89 @@
   },
   {
    "examples": [
-    "401927853:ml:3089915-4394753",
-    "401922277:ml:3156612-5216713",
-    "401927850:ml:3031559-5145681",
     "401913649:ml:2504169-4881999",
-    "401936138:ml:4237015-4917037"
+    "401933598:ml:4867651-5212748",
+    "401936138:ml:4237015-4917037",
+    "401930356:ml:5307124-5122234",
+    "401936140:ml:5310567-5399264"
    ],
-   "headline": "Worst cell home/away: home: 7 won vs 9.2 expected (z -1.15) on 16 bets, ROI -26.1%",
+   "headline": "Worst cell market: ml: 9 won vs 10.7 expected (z -0.86) on 18 bets, ROI -7.2%",
    "how": "graded in the 28 days, by team, opponent, player, home or away, role depth, the vacated term, teammates out or questionable, back-to-backs, a backup QB, the weather, the lead time, the start hour, the prices, the band, the guard and the disruption",
    "id": "C7",
    "metric": "z",
-   "n": 53,
+   "n": 35,
    "needs": null,
    "rows": [
     {
-     "dim": "home/away",
-     "e": 9.1618,
-     "key": "home/away: home",
-     "n": 16,
-     "profit": -2.089,
-     "roi": -0.2611,
-     "status": "ok",
-     "value": "home",
-     "w": 7,
-     "z": -1.1479
-    },
-    {
-     "dim": "fair from",
-     "e": 8.7581,
-     "key": "fair from: its own prices",
-     "n": 16,
-     "profit": -1.839,
-     "roi": -0.2043,
-     "status": "ok",
-     "value": "its own prices",
-     "w": 7,
-     "z": -0.9546
-    },
-    {
      "dim": "market",
-     "e": 14.9501,
+     "e": 10.6807,
      "key": "market: ml",
-     "n": 26,
-     "profit": -0.284,
-     "roi": -0.0177,
+     "n": 18,
+     "profit": -0.76,
+     "roi": -0.0724,
      "status": "ok",
      "value": "ml",
-     "w": 13,
-     "z": -0.8164
+     "w": 9,
+     "z": -0.8568
+    },
+    {
+     "dim": "home/away",
+     "e": 7.2553,
+     "key": "home/away: home",
+     "n": 12,
+     "profit": -1.239,
+     "roi": -0.2065,
+     "status": "ok",
+     "value": "home",
+     "w": 6,
+     "z": -0.7819
     },
     {
      "dim": "band",
-     "e": 22.7367,
+     "e": 14.8934,
      "key": "band: not published",
-     "n": 41,
-     "profit": -0.719,
-     "roi": -0.0306,
+     "n": 27,
+     "profit": -1.575,
+     "roi": -0.105,
      "status": "ok",
      "value": "not published",
-     "w": 21,
-     "z": -0.5634
+     "w": 13,
+     "z": -0.7652
     },
     {
      "dim": "intent",
-     "e": 22.7367,
+     "e": 14.8934,
      "key": "intent: action",
-     "n": 41,
-     "profit": -0.719,
-     "roi": -0.0306,
+     "n": 27,
+     "profit": -1.575,
+     "roi": -0.105,
      "status": "ok",
      "value": "action",
-     "w": 21,
-     "z": -0.5634
+     "w": 13,
+     "z": -0.7652
+    },
+    {
+     "dim": "fair from",
+     "e": 5.6781,
+     "key": "fair from: its own prices",
+     "n": 10,
+     "profit": -0.629,
+     "roi": -0.1048,
+     "status": "ok",
+     "value": "its own prices",
+     "w": 5,
+     "z": -0.4778
     }
    ],
    "status": "ok",
-   "tested": 16,
+   "tested": 15,
    "threshold": "many cells tested: watch z -2.5, flag z -3 (cells of 8+)",
    "title": "Loss clusters",
-   "value": -1.1479
+   "value": -0.8568
   },
   {
    "examples": [],
-   "headline": "LIKE: 7 won vs 6.6 expected (z 0.25) at the published chances (12 bets)",
-   "how": "the 28 days' published bets by the band they were published at, against the chance they were published with; the prop fits' calibration rows",
-   "id": "C11",
-   "metric": "z",
-   "n": 12,
-   "needs": null,
-   "rows": [
-    {
-     "e": 6.5987,
-     "key": "medium",
-     "label": "LIKE",
-     "n": 12,
-     "profit": -0.164,
-     "roi": -0.0273,
-     "status": "ok",
-     "w": 7,
-     "z": 0.2489
-    }
-   ],
-   "status": "ok",
-   "tested": null,
-   "threshold": "watch a band's z -2 (10+) or a prop fit's calibration row off 7 points (30+); flag LOVE or LOCK at z -2 (20+)",
-   "title": "Band calibration",
-   "value": 0.2489
-  },
-  {
-   "examples": [],
-   "headline": "0 of 23 graded bets (0%) had their premise break in the game",
-   "how": "graded this week: a bet whose premise broke (postmortem.mjs: its weight under 1) by the disruption's kind",
-   "id": "C12",
-   "metric": "share",
-   "n": 23,
-   "needs": null,
-   "rows": [],
-   "status": "ok",
-   "tested": null,
-   "threshold": "watch 10%, flag 15% (15+ graded)",
-   "title": "Disruption",
-   "value": 0
-  },
-  {
-   "examples": [],
-   "headline": "0 open bets stale, 0 past their start by 48h ungraded, 0 of 23 graded this week without a close",
+   "headline": "0 open bets stale, 0 past their start by 48h ungraded, 0 of 0 graded this week without a close",
    "how": "open bets on games not started: past the gap now, or published at a band today's trust wouldn't give them; open bets past their start plus VOID_AFTER; this week's graded bets with no close read",
    "id": "C13",
    "metric": "stale",
@@ -371,7 +239,7 @@
     {
      "key": "graded without a close",
      "n": 0,
-     "of": 23
+     "of": 0
     }
    ],
    "status": "ok",
@@ -379,6 +247,93 @@
    "threshold": "watch 5 stale; flag 10 stale or any open 48h past its start",
    "title": "Stale open book and pipeline",
    "value": 0
+  },
+  {
+   "examples": [],
+   "headline": "Model files 126h old, 0 open bets overdue to grade; Odds API credits 56% left; 0 bets placed in a week of 0 games",
+   "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
+   "id": "C16",
+   "metric": "ageH",
+   "n": 0,
+   "needs": null,
+   "rows": [
+    {
+     "ageH": 126,
+     "at": "2026-12-16T04:24:18Z",
+     "key": "files",
+     "overdue": 0
+    },
+    {
+     "cycleEnd": "2027-01-01T00:04:40.950Z",
+     "key": "credits",
+     "monthly": 20000,
+     "remaining": 11275,
+     "share": 0.5638
+    },
+    {
+     "down": [],
+     "key": "sources"
+    },
+    {
+     "games": 0,
+     "key": "week",
+     "placed": 0
+    }
+   ],
+   "status": "ok",
+   "tested": null,
+   "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
+   "title": "Ops",
+   "value": 126
+  },
+  {
+   "examples": [],
+   "headline": "No graded bets with a later price this week",
+   "how": "graded this week: a game bet whose later fair chance fell 3 points or more, or its line moved 0.5 against it; a prop whose close moved half a point against it",
+   "id": "C1",
+   "metric": "share",
+   "n": 0,
+   "needs": [
+    "inputsAtStart (the injury and starter hashes as the game started)"
+   ],
+   "rows": [
+    {
+     "changed": 0,
+     "key": "games",
+     "n": 0,
+     "share": null
+    },
+    {
+     "changed": 0,
+     "key": "props",
+     "n": 0,
+     "share": null
+    },
+    {
+     "clvEv": null,
+     "e": 0,
+     "key": "changed",
+     "n": 0,
+     "profit": 0,
+     "roi": null,
+     "w": 0,
+     "z": null
+    },
+    {
+     "e": 0,
+     "key": "unchanged",
+     "n": 0,
+     "profit": 0,
+     "roi": null,
+     "w": 0,
+     "z": null
+    }
+   ],
+   "status": "thin",
+   "tested": null,
+   "threshold": "watch 30% (15+ bets), flag 40% or the changed group z -2 (20+)",
+   "title": "Inputs changed after placement",
+   "value": null
   },
   {
    "examples": [],
@@ -477,49 +432,18 @@
   },
   {
    "examples": [],
-   "headline": "total: beat the close 0% of 11, mean CLV -3.0 points; all bets 23% of 23",
+   "headline": "No graded bets with a close this week",
    "how": "graded this week by market and prop type, against the 28 days before and the last self-check; the return at the close counts the vig, so -4.5% is a flat close at -110",
    "id": "C6",
    "metric": "beat",
-   "n": 23,
+   "n": 0,
    "needs": null,
-   "rows": [
-    {
-     "base": {
-      "beat": 0.0769,
-      "ev": -0.0569,
-      "n": 26,
-      "prob": -0.0326
-     },
-     "beat": 0,
-     "ev": -0.0633,
-     "key": "total",
-     "lastWeek": null,
-     "n": 11,
-     "prob": -0.03,
-     "status": "thin"
-    },
-    {
-     "base": {
-      "beat": 0.48,
-      "ev": -0.016,
-      "n": 25,
-      "prob": -0.0082
-     },
-     "beat": 0.4545,
-     "ev": -0.0084,
-     "key": "ml",
-     "lastWeek": null,
-     "n": 12,
-     "prob": -0.0056,
-     "status": "thin"
-    }
-   ],
+   "rows": [],
    "status": "thin",
    "tested": null,
    "threshold": "watch beat under 47% or mean return at the close -6% (20+); flag beat under 44% (25+) or mean CLV under -1 point two weeks running",
    "title": "CLV by bet type",
-   "value": 0
+   "value": null
   },
   {
    "examples": [],
@@ -551,6 +475,48 @@
    "tested": 0,
    "threshold": "watch the all-player bias 10% of the error; flag 25%, or the bets' own miss 3x it the way that hurts their side (25+)",
    "title": "All-player and selection bias",
+   "value": null
+  },
+  {
+   "examples": [],
+   "headline": "LIKE: 6 won vs 4.5 expected (z 1.12) at the published chances (8 bets)",
+   "how": "the 28 days' published bets by the band they were published at, against the chance they were published with; the prop fits' calibration rows",
+   "id": "C11",
+   "metric": "z",
+   "n": 8,
+   "needs": null,
+   "rows": [
+    {
+     "e": 4.5393,
+     "key": "medium",
+     "label": "LIKE",
+     "n": 8,
+     "profit": 1.196,
+     "roi": 0.299,
+     "status": "thin",
+     "w": 6,
+     "z": 1.1205
+    }
+   ],
+   "status": "thin",
+   "tested": null,
+   "threshold": "watch a band's z -2 (10+) or a prop fit's calibration row off 7 points (30+); flag LOVE or LOCK at z -2 (20+)",
+   "title": "Band calibration",
+   "value": 1.1205
+  },
+  {
+   "examples": [],
+   "headline": "No graded bets this week",
+   "how": "graded this week: a bet whose premise broke (postmortem.mjs: its weight under 1) by the disruption's kind",
+   "id": "C12",
+   "metric": "share",
+   "n": 0,
+   "needs": null,
+   "rows": [],
+   "status": "thin",
+   "tested": null,
+   "threshold": "watch 10%, flag 15% (15+ graded)",
+   "title": "Disruption",
    "value": null
   },
   {
@@ -676,17 +642,17 @@
  "sport": "mma",
  "summary": {
   "flag": 0,
-  "headline": "Ops: Model files 77h old, 0 open bets overdue to grade; Odds API credits 61% left; 0 bets placed in a week of 17 games; Leaks against the Book (priced history): 7 segments tested on 149 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-11-02): 2 leaks: side: under losing 0.08 nats per 100 rows to the Book, shrunk (n 331, z -2.58); price: dog losing 0.04 nats per 100 rows to the Book, shrunk (n 880, z -2.11).",
+  "headline": "Leaks against the Book (priced history): 7 segments tested on 149 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-11-02): 2 leaks: side: under losing 0.08 nats per 100 rows to the Book, shrunk (n 331, z -2.58); price: dog losing 0.04 nats per 100 rows to the Book, shrunk (n 880, z -2.11).",
   "info": 2,
-  "ok": 4,
-  "partial": 6,
-  "thin": 9,
-  "watch": 2
+  "ok": 3,
+  "partial": 5,
+  "thin": 12,
+  "watch": 1
  },
  "v": 1,
  "window": {
-  "from": "2026-12-12",
-  "to": "2026-12-19"
+  "from": "2026-12-14",
+  "to": "2026-12-21"
  },
  "writeups": {
   "calls": 0,

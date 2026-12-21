@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nba",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-19T09:10:58.295Z",
+ "at": "2026-12-21T09:44:45.634Z",
  "from": "2020-08-01T01:10:00.000Z",
  "through": "2026-06-11T00:40:00.000Z",
  "n": {
@@ -2830,7 +2830,7 @@
     "beat": 199,
     "clv": 5.5261,
     "pN": 6496,
-    "p": 3163.7193,
+    "p": 3163.7195,
     "wins": 3187
    },
    "spread:home": {
@@ -2930,7 +2930,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 5271,
-    "p": 2743.6455,
+    "p": 2743.6457,
     "wins": 2777
    },
    "prop:pts:over": {
@@ -2970,7 +2970,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 3773,
-    "p": 2007.9606,
+    "p": 2007.9607,
     "wins": 2060
    },
    "prop:reb": {
@@ -2980,7 +2980,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 4389,
-    "p": 2323.5238,
+    "p": 2323.524,
     "wins": 2337
    },
    "prop:pra:over": {
@@ -3060,12 +3060,12 @@
     "beat": 0,
     "clv": 0,
     "pN": 616,
-    "p": 315.5632,
+    "p": 315.5633,
     "wins": 277
    }
   }
  },
- "commit": "afc0e687",
+ "commit": "0c0cf459",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
@@ -3133,7 +3133,20 @@
     "2024-05-31",
     "2025-03-29"
    ],
-   "planted": 7806.02
+   "planted": 7806.02,
+   "nulls": {
+    "fair": {
+     "mean": -167.24,
+     "sd": 39.26,
+     "z": 7.08
+    },
+    "shuffle": {
+     "mean": -37.86,
+     "sd": 56.92,
+     "z": 2.61
+    }
+   },
+   "actual": 110.86
   },
   "frozen": {
    "props": {

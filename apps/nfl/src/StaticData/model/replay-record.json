@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-19T09:04:54.294Z",
+ "at": "2026-12-21T09:37:00.422Z",
  "from": "2020-09-11T00:20:00.000Z",
  "through": "2026-10-19T00:23:00.000Z",
  "n": {
@@ -2550,7 +2550,7 @@
     "beat": 25,
     "clv": 0.4326,
     "pN": 3088,
-    "p": 1521.7974,
+    "p": 1521.7978,
     "wins": 1485
    },
    "spread:away": {
@@ -2650,7 +2650,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 2407,
-    "p": 1260.3761,
+    "p": 1260.3765,
     "wins": 1243
    },
    "prop:recYds:under": {
@@ -2750,7 +2750,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 269,
-    "p": 144.6385,
+    "p": 144.6387,
     "wins": 146
    },
    "prop:rushAtt": {
@@ -2760,7 +2760,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 275,
-    "p": 147.5162,
+    "p": 147.5164,
     "wins": 149
    },
    "prop:rushYds:under": {
@@ -2850,7 +2850,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 77,
-    "p": 38.8684,
+    "p": 38.8683,
     "wins": 33
    },
    "prop:passInt": {
@@ -2860,7 +2860,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 180,
-    "p": 91.6325,
+    "p": 91.6326,
     "wins": 82
    },
    "prop:rushRecYds:over": {
@@ -2890,7 +2890,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 38,
-    "p": 18.7298,
+    "p": 18.7303,
     "wins": 20
    },
    "prop:passTd": {
@@ -2900,7 +2900,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 165,
-    "p": 81.1941,
+    "p": 81.1942,
     "wins": 75
    },
    "prop:passTd:over": {
@@ -2910,7 +2910,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 127,
-    "p": 62.4643,
+    "p": 62.4639,
     "wins": 55
    },
    "prop:passInt:under": {
@@ -2920,7 +2920,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 103,
-    "p": 52.7641,
+    "p": 52.7643,
     "wins": 49
    },
    "prop:rushRecYds:under": {
@@ -2935,7 +2935,7 @@
    }
   }
  },
- "commit": "afc0e687",
+ "commit": "0c0cf459",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
@@ -3094,7 +3094,20 @@
     "2025-12-14",
     "2026-01-13"
    ],
-   "planted": -24.76
+   "planted": -24.76,
+   "nulls": {
+    "fair": {
+     "mean": -84.59,
+     "sd": 45.76,
+     "z": 1.28
+    },
+    "shuffle": {
+     "mean": -14.68,
+     "sd": 28.64,
+     "z": -0.4
+    }
+   },
+   "actual": -26.06
   },
   "frozen": {
    "props": {
