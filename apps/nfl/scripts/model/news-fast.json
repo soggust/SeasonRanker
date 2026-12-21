@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T04:57:43.628Z",
   "nflnewsposter.bsky.social": "2026-12-21T16:29:49.509Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T17:38:39.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T17:38:38.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-21T17:47:39.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T17:57:16.000Z"
  },
  "claims": [
   {
@@ -11176,6 +11176,32 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Bijan Robinson to have precautionary tests on knee"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n573u5m44326|carsonbeck|active|starting",
+   "at": "2026-12-21T17:47:39.000Z",
+   "seen": "2026-12-21T18:06:53.099Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n573u5m44326",
+   "player": "Carson Beck",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Rap: Carson Beck expected to start vs. Saints"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n574fdm3qa2h|carsonbeck|active|starting",
+   "at": "2026-12-21T17:57:16.000Z",
+   "seen": "2026-12-21T18:06:53.099Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n574fdm3qa2h",
+   "player": "Carson Beck",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Carson Beck: Expected to draw Week 16 start \n\n https://www.rotowire.com/football/player/carson-beck-19287"
   }
  ]
 }
