@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T03:19:56.284Z",
-  "nflnewsposter.bsky.social": "2026-12-21T03:40:52.546Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T03:24:15.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T03:49:21.000Z"
+  "nflnewsposter.bsky.social": "2026-12-21T04:26:51.262Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T04:22:26.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T04:43:35.000Z"
  },
  "claims": [
   {
@@ -11020,6 +11020,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Amon-Ra St. Brown: Downgraded to out Sunday \n\n https://www.rotowire.com/football/player/amon-ra-st-brown-15332"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55ouccdpe2w|carnelltate|none|status",
+   "at": "2026-12-21T04:22:26.000Z",
+   "seen": "2026-12-21T04:44:02.909Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55ouccdpe2w",
+   "player": "Carnell Tate",
+   "team": null,
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "PFT: Carnell Tate has low-ankle sprain, MRI Mon."
   }
  ]
 }
