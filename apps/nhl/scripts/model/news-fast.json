@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
-  "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-21T17:06:29.000Z",
-  "dfotoronto.bsky.social": "2026-12-21T17:24:38.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-21T17:31:38.626Z",
+  "dailyfaceoff.bsky.social": "2026-12-21T17:29:09.000Z",
+  "dfotoronto.bsky.social": "2026-12-21T17:42:40.000Z",
   "marklazerus.bsky.social": "2026-12-21T13:57:13.226Z"
  },
  "claims": [
@@ -1697,6 +1697,19 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Maple Leafs’ lineup news: Sergei Bobrovsky to start vs. Capitals, Dakota Joshua re-enters lineup"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n572t2tddc2z|mattiasjanmark|active|return",
+   "at": "2026-12-21T17:29:09.000Z",
+   "seen": "2026-12-21T17:46:04.715Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n572t2tddc2z",
+   "player": "Mattias Janmark",
+   "team": "EDM",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Oilers activate Mattias Janmark from long-term injured reserve"
   }
  ]
 }

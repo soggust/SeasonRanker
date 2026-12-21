@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T16:43:33.736Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T17:43:34.989Z",
   "rapsheet.bsky.social": "2026-12-21T16:45:55.969Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T04:57:43.628Z",
   "nflnewsposter.bsky.social": "2026-12-21T16:29:49.509Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T16:40:01.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T16:43:28.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-21T17:38:39.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T17:38:38.000Z"
  },
  "claims": [
   {
@@ -11150,6 +11150,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Bears CB Kyler Gordon, who suffered a hamstring strain in warmups and did not play Saturday, is considered week-to-week, sources say.\n\nGordon is expected to miss the Christmas Day game against the Pac"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n573dzkz722u|bijanrobinson|questionable|status",
+   "at": "2026-12-21T17:38:38.000Z",
+   "seen": "2026-12-21T17:46:04.715Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n573dzkz722u",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Bijan Robinson: Set for precautionary tests on knee \n\n https://www.rotowire.com/football/player/bijan-robinson-16739"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n573dzulyh23|bijanrobinson|questionable|status",
+   "at": "2026-12-21T17:38:39.000Z",
+   "seen": "2026-12-21T17:46:04.715Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n573dzulyh23",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Bijan Robinson to have precautionary tests on knee"
   }
  ]
 }
