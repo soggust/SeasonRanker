@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T01:23:29.581Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T02:23:28.218Z",
   "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-20T23:24:24.683Z",
-  "nflnewsposter.bsky.social": "2026-12-21T01:56:18.866Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T01:55:13.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T02:04:15.000Z"
+  "nflnewsposter.bsky.social": "2026-12-21T02:14:52.302Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T02:26:04.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T02:22:29.000Z"
  },
  "claims": [
   {
@@ -10890,6 +10890,45 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Maxx Crosby (shoulder) questionable to return"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n55hq6nhqc2u|amonrastbrown|questionable|status",
+   "at": "2026-12-21T02:14:52.302Z",
+   "seen": "2026-12-21T02:26:28.587Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n55hq6nhqc2u",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Lions] Lions Injury Update: WR Amon-Ra St. Brown, Ribs, Questionable twitter.com/LionsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55i7k7r4l2b|amonrastbrown|active|return",
+   "at": "2026-12-21T02:23:27.641Z",
+   "seen": "2026-12-21T02:26:28.587Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55i7k7r4l2b",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.5,
+   "text": "WR Amon-Ra St. Brown now has returned.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55i7kolqb2e|amonrastbrown|questionable|status",
+   "at": "2026-12-21T02:23:28.218Z",
+   "seen": "2026-12-21T02:26:28.587Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n55i7kolqb2e",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Lions say WR Amon-Ra St. Brown is questionable to return tonight due to a rib injury.\n\nOriginal post"
   }
  ]
 }
