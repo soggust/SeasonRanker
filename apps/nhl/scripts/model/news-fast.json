@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
   "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-21T13:51:30.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-21T14:00:47.000Z",
   "dfotoronto.bsky.social": "2026-12-21T12:10:41.000Z",
-  "marklazerus.bsky.social": "2026-12-21T03:56:22.817Z"
+  "marklazerus.bsky.social": "2026-12-21T13:57:13.226Z"
  },
  "claims": [
   {
@@ -1658,6 +1658,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Islanders’ Bo Horvat out 4-6 weeks, Mitchell Chaffee out 1-2 weeks"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n56p6ibuuo25|bohorvat|out|status",
+   "at": "2026-12-21T14:00:47.000Z",
+   "seen": "2026-12-21T14:15:27.713Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n56p6ibuuo25",
+   "player": "Bo Horvat",
+   "team": "NYI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Islanders’ Bo Horvat to miss 4–6 weeks with an injury."
   }
  ]
 }
