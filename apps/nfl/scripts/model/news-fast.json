@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T21:33:32.513Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T22:23:33.390Z",
   "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T21:58:40.156Z",
   "nflnewsposter.bsky.social": "2026-12-21T21:44:58.915Z",
   "rotoworld-fb.bsky.social": "2026-12-21T21:44:17.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T21:49:54.000Z"
+  "rotowirenfl.bsky.social": "2026-12-21T22:15:54.000Z"
  },
  "claims": [
   {
@@ -11683,6 +11683,32 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Pelissero: Steelers plan to start Will Howard in Week 16."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57ktseptg2l|kedonslovis|questionable|status",
+   "at": "2026-12-21T22:15:54.000Z",
+   "seen": "2026-12-21T22:33:41.005Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57ktseptg2l",
+   "player": "Kedon Slovis",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Kedon Slovis: Day-to-day, ceding starting gig to Beck \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57ktseptg2l|kedonslovis|none|benched",
+   "at": "2026-12-21T22:15:54.000Z",
+   "seen": "2026-12-21T22:33:41.005Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57ktseptg2l",
+   "player": "Kedon Slovis",
+   "team": null,
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.8,
+   "text": "Kedon Slovis: Day-to-day, ceding starting gig to Beck \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
   }
  ]
 }
