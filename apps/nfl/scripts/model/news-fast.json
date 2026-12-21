@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-21T00:26:34.494Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-20T23:24:24.683Z",
-  "nflnewsposter.bsky.social": "2026-12-21T02:14:52.302Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T02:35:08.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T02:39:03.000Z"
+  "nflnewsposter.bsky.social": "2026-12-21T03:04:48.329Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T03:02:04.000Z",
+  "rotowirenfl.bsky.social": "2026-12-21T03:06:41.000Z"
  },
  "claims": [
   {
@@ -10929,6 +10929,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Lions say WR Amon-Ra St. Brown is questionable to return tonight due to a rib injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55jmiderm2a|bijanrobinson|questionable|status",
+   "at": "2026-12-21T02:48:35.000Z",
+   "seen": "2026-12-21T03:17:47.581Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n55jmiderm2a",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Bijan Robinson (knee) injured in win over WSH"
   }
  ]
 }
