@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-20T12:05:01.625Z",
   "notfriedgehnic.bsky.social": "2026-12-20T19:04:31.074Z",
-  "dailyfaceoff.bsky.social": "2026-12-21T01:51:44.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-21T02:32:39.000Z",
   "dfotoronto.bsky.social": "2026-12-21T01:20:33.000Z",
   "marklazerus.bsky.social": "2026-12-20T19:18:51.308Z"
  },
@@ -1632,6 +1632,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Sharks place Yaroslav Askarov on injured reserve"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n55ipyhzio2z|bohorvat|out|status",
+   "at": "2026-12-21T02:32:39.000Z",
+   "seen": "2026-12-21T02:39:56.038Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n55ipyhzio2z",
+   "player": "Bo Horvat",
+   "team": "NYI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Islanders’ Bo Horvat out 4-6 weeks, Mitchell Chaffee out 1-2 weeks"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n55ipyhzio2z|mitchellchaffee|out|status",
+   "at": "2026-12-21T02:32:39.000Z",
+   "seen": "2026-12-21T02:39:56.038Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n55ipyhzio2z",
+   "player": "Mitchell Chaffee",
+   "team": "NYI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Islanders’ Bo Horvat out 4-6 weeks, Mitchell Chaffee out 1-2 weeks"
   }
  ]
 }
