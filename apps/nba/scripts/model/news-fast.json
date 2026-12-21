@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-21T20:33:07.000Z",
+  "rotowirenba.bsky.social": "2026-12-21T21:38:19.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
+  "shamsbot.bsky.social": "2026-12-21T22:08:19.000Z"
  },
  "claims": [
   {
@@ -3216,6 +3216,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Dillon Brooks: Ruled out Monday \n\n https://www.rotowire.com/basketball/player/dillon-brooks-4125"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57iqm6uyb2c|dayronsharpe|out|status",
+   "at": "2026-12-21T21:38:19.000Z",
+   "seen": "2026-12-21T22:15:19.713Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57iqm6uyb2c",
+   "player": "Day'Ron Sharpe",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Day'Ron Sharpe: Out Monday \n\n https://www.rotowire.com/basketball/player/dayron-sharpe-5418"
   }
  ]
 }
