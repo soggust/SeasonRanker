@@ -5,8 +5,8 @@
   "rapsheet.bsky.social": "2026-12-21T18:12:37.685Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T04:57:43.628Z",
-  "nflnewsposter.bsky.social": "2026-12-21T19:10:41.252Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T18:54:28.000Z",
+  "nflnewsposter.bsky.social": "2026-12-21T19:30:20.486Z",
+  "rotoworld-fb.bsky.social": "2026-12-21T19:56:47.000Z",
   "rotowirenfl.bsky.social": "2026-12-21T18:55:28.000Z"
  },
  "claims": [
@@ -11397,6 +11397,32 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Quinshon Judkins: Expected to return to practice this week \n\n https://www.rotowire.com/football/player/quinshon-judkins-18516"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n57b2ncd4z2l|bijanrobinson|questionable|status",
+   "at": "2026-12-21T19:20:46.000Z",
+   "seen": "2026-12-21T19:59:36.431Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n57b2ncd4z2l",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Bijan Robinson day-to-day with knee injury"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n57d32hyfs23|tylershough|out|status",
+   "at": "2026-12-21T19:56:47.000Z",
+   "seen": "2026-12-21T19:59:36.431Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n57d32hyfs23",
+   "player": "Tyler Shough",
+   "team": "NO",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyler Shough (shoulder) ruled out for Week 16"
   }
  ]
 }

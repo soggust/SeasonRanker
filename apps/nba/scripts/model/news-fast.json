@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-21T19:00:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-21T19:23:12.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-20T02:05:32.000Z"
  },
@@ -3177,6 +3177,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Michael Porter: Questionable to play Monday \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57ax56u5v2a|tylerherro|out|status",
+   "at": "2026-12-21T19:18:48.000Z",
+   "seen": "2026-12-21T19:59:36.431Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57ax56u5v2a",
+   "player": "Tyler Herro",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyler Herro: Won't play Monday \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57axcsqt42x|cameronboozer|questionable|status",
+   "at": "2026-12-21T19:18:54.000Z",
+   "seen": "2026-12-21T19:59:36.431Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57axcsqt42x",
+   "player": "Cameron Boozer",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Cameron Boozer: Upgraded to questionable Monday \n\n https://www.rotowire.com/basketball/player/cameron-boozer-6923"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57b6ye2re26|dillonbrooks|out|status",
+   "at": "2026-12-21T19:23:12.000Z",
+   "seen": "2026-12-21T19:59:36.431Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57b6ye2re26",
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Dillon Brooks: Ruled out Monday \n\n https://www.rotowire.com/basketball/player/dillon-brooks-4125"
   }
  ]
 }
