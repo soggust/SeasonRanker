@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-21T21:38:19.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T00:07:24.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-21T22:23:48.000Z"
  },
@@ -3229,6 +3229,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Day'Ron Sharpe: Out Monday \n\n https://www.rotowire.com/basketball/player/dayron-sharpe-5418"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57n3cqz4v2t|jalenbrunson|questionable|status",
+   "at": "2026-12-21T22:55:53.000Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57n3cqz4v2t",
+   "player": "Jalen Brunson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Brunson: Considered day-to-day \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57nskjc632c|alexcaruso|out|status",
+   "at": "2026-12-21T23:08:53.000Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57nskjc632c",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Alex Caruso: Set to miss third straight game on Tuesday \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57nsy4z5g2k|jalenduren|out|status",
+   "at": "2026-12-21T23:09:07.000Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57nsy4z5g2k",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Duren: Ruled out for Tuesday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57qxabfbg2t|egordemin|active|starting",
+   "at": "2026-12-22T00:05:11.000Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57qxabfbg2t",
+   "player": "Egor Demin",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Egor Demin: Available and starting Monday \n\n https://www.rotowire.com/basketball/player/egor-demin-6559"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57r36wkgw2t|grantnelson|none|starting",
+   "at": "2026-12-22T00:07:24.000Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57r36wkgw2t",
+   "player": "Grant Nelson",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Grant Nelson: Starting Monday \n\n https://www.rotowire.com/basketball/player/grant-nelson-6298"
   }
  ]
 }

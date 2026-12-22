@@ -3,6 +3,50 @@
  "days": 2,
  "signals": [
   {
+   "team": "22",
+   "abbr": "ARI",
+   "athlete": "4430841",
+   "player": "Carson Beck",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Cardinals to start Carson Beck at QB for Saints game",
+   "at": "2026-12-22T00:10:12.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "WSH",
+   "athlete": "5081335",
+   "player": "Drew Stevens",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.7,
+   "headline": "Commanders put K Drew Stevens on IR, may be without WR Treylon Burks vs. Vikings",
+   "at": "2026-12-21T22:23:32.000Z"
+  },
+  {
+   "team": "23",
+   "abbr": "PIT",
+   "athlete": "4429955",
+   "player": "Will Howard",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+   "at": "2026-12-21T21:35:37.000Z"
+  },
+  {
+   "team": "23",
+   "abbr": "PIT",
+   "athlete": "3116407",
+   "player": "Mason Rudolph",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
+   "at": "2026-12-21T21:35:37.000Z"
+  },
+  {
    "team": "6",
    "abbr": "DAL",
    "athlete": "4426354",
@@ -47,5 +91,5 @@
    "at": "2026-12-20T11:00:11.000Z"
   }
  ],
- "at": "2026-12-21T21:15:19.261Z"
+ "at": "2026-12-22T00:16:11.785Z"
 }

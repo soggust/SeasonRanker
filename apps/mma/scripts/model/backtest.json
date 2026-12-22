@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T01:03:40.012Z",
+ "at": "2026-12-22T00:15:42.337Z",
  "halves": [
   {
    "from": "2024-01-01",
@@ -199,14 +199,14 @@
    "from": 0.7,
    "to": 0.8,
    "n": 138,
-   "mean": 0.7402,
+   "mean": 0.7401,
    "actual": 0.7754
   },
   {
    "from": 0.8,
    "to": 0.9,
    "n": 21,
-   "mean": 0.8317,
+   "mean": 0.8316,
    "actual": 1
   },
   {
@@ -219,7 +219,7 @@
  ],
  "note": "held out: each half fit on the bouts before it alone; no odds (none kept on this plan), so it says how the model predicts, not what it would have won",
  "totals": {
-  "at": "2026-12-21T01:03:40.012Z",
+  "at": "2026-12-22T00:15:42.337Z",
   "halves": [
    {
     "from": "2024-01-01",
@@ -255,7 +255,7 @@
      "model": {
       "n": 250,
       "logLoss": 0.6627,
-      "acc": 0.588
+      "acc": 0.584
      },
      "byClass": {
       "n": 250,
@@ -370,7 +370,7 @@
    "model": {
     "n": 4200,
     "logLoss": 0.6286,
-    "acc": 0.645
+    "acc": 0.6448
    },
    "byClass": {
     "n": 4200,
@@ -387,7 +387,7 @@
    "model": {
     "n": 1682,
     "logLoss": 0.6604,
-    "acc": 0.5987
+    "acc": 0.5981
    },
    "byClass": {
     "n": 1682,
@@ -439,7 +439,7 @@
     "model": {
      "n": 211,
      "logLoss": 0.6871,
-     "acc": 0.5403
+     "acc": 0.5355
     },
     "byClass": {
      "n": 211,
@@ -624,16 +624,16 @@
    {
     "from": 0.4,
     "to": 0.5,
-    "n": 433,
-    "mean": 0.4575,
-    "actual": 0.4573
+    "n": 434,
+    "mean": 0.4576,
+    "actual": 0.4585
    },
    {
     "from": 0.5,
     "to": 0.6,
-    "n": 602,
-    "mean": 0.5504,
-    "actual": 0.5615
+    "n": 601,
+    "mean": 0.5505,
+    "actual": 0.5607
    },
    {
     "from": 0.6,

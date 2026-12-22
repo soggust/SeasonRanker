@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T22:23:33.390Z",
+  "adamscheftermirror.bsky.social": "2026-12-21T23:53:36.037Z",
   "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T21:58:40.156Z",
   "nflnewsposter.bsky.social": "2026-12-21T21:44:58.915Z",
-  "rotoworld-fb.bsky.social": "2026-12-21T21:44:17.000Z",
-  "rotowirenfl.bsky.social": "2026-12-21T22:15:54.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-21T23:00:48.000Z",
+  "rotowirenfl.bsky.social": "2026-12-22T00:15:44.000Z"
  },
  "claims": [
   {
@@ -11709,6 +11709,32 @@
    "kind": "benched",
    "confidence": 0.8,
    "text": "Kedon Slovis: Day-to-day, ceding starting gig to Beck \n\n https://www.rotowire.com/football/player/kedon-slovis-17979"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n57qcijr3f2g|demariodouglas|active|status",
+   "at": "2026-12-21T23:53:36.037Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n57qcijr3f2g",
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Patriots WR DeMario Douglas, who was listed as questionable for tonight, is active.\n\nRepost of @Patriots:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57rk3vibe2v|dallasgoedert|limited|status",
+   "at": "2026-12-22T00:15:44.000Z",
+   "seen": "2026-12-22T00:16:11.785Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57rk3vibe2v",
+   "player": "Dallas Goedert",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Dallas Goedert: Limited in Monday's practice \n\n https://www.rotowire.com/football/player/dallas-goedert-12860"
   }
  ]
 }
