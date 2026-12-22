@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T01:20:55.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T01:55:28.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-21T22:23:48.000Z"
+  "shamsbot.bsky.social": "2026-12-22T01:38:59.000Z"
  },
  "claims": [
   {
@@ -3346,6 +3346,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Stephen Curry: Questionable for Tuesday \n\n https://www.rotowire.com/basketball/player/stephen-curry-3014"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57wxk4z6v26|aarongordon|none|starting",
+   "at": "2026-12-22T01:52:44.000Z",
+   "seen": "2026-12-22T02:02:04.303Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57wxk4z6v26",
+   "player": "Aaron Gordon",
+   "team": "LAC",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Aaron Gordon: Starting in Clippers debut \n\n https://www.rotowire.com/basketball/player/aaron-gordon-3577"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57x4geamp2n|matissethybulle|active|status",
+   "at": "2026-12-22T01:55:28.000Z",
+   "seen": "2026-12-22T02:02:04.303Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57x4geamp2n",
+   "player": "Matisse Thybulle",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Matisse Thybulle: Will play Monday \n\n https://www.rotowire.com/basketball/player/matisse-thybulle-4802"
   }
  ]
 }
