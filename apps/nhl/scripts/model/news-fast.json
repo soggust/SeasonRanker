@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-22T16:37:00.843Z",
   "notfriedgehnic.bsky.social": "2026-12-22T14:59:15.277Z",
-  "dailyfaceoff.bsky.social": "2026-12-22T19:10:50.000Z",
-  "dfotoronto.bsky.social": "2026-12-22T18:56:17.104Z",
+  "dailyfaceoff.bsky.social": "2026-12-22T20:04:42.000Z",
+  "dfotoronto.bsky.social": "2026-12-22T20:07:16.959Z",
   "marklazerus.bsky.social": "2026-12-22T19:36:48.871Z"
  },
  "claims": [
@@ -1723,6 +1723,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Canadiens’ Chris Kreider to return after 18-game absence"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5bu4pxug22f|williamnylander|none|benched",
+   "at": "2026-12-22T20:07:16.959Z",
+   "seen": "2026-12-22T20:19:02.900Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5bu4pxug22f",
+   "player": "William Nylander",
+   "team": "TOR",
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.6,
+   "text": "William Nylander explains his perspective on being benched in the third period against the Capitals\n\nRead More Here 💻 | theleafsnation.com/news/william..."
   }
  ]
 }
