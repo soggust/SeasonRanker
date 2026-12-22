@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T00:20:59.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T00:47:24.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-21T22:23:48.000Z"
  },
@@ -3307,6 +3307,32 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Cameron Boozer: Set to return Monday \n\n https://www.rotowire.com/basketball/player/cameron-boozer-6923"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57t2y4t4e2c|cameronboozer|active|return",
+   "at": "2026-12-22T00:43:05.000Z",
+   "seen": "2026-12-22T00:57:57.871Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57t2y4t4e2c",
+   "player": "Cameron Boozer",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Cameron Boozer: Coming off bench in return \n\n https://www.rotowire.com/basketball/player/cameron-boozer-6923"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57tcpsova24|petenance|none|starting",
+   "at": "2026-12-22T00:47:24.000Z",
+   "seen": "2026-12-22T00:57:57.871Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57tcpsova24",
+   "player": "Pete Nance",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Pete Nance: Starting Monday \n\n https://www.rotowire.com/basketball/player/pete-nance-6050"
   }
  ]
 }
