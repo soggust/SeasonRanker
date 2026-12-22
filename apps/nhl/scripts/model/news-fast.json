@@ -2,10 +2,10 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-22T22:40:38.608Z",
-  "notfriedgehnic.bsky.social": "2026-12-22T14:59:15.277Z",
+  "notfriedgehnic.bsky.social": "2026-12-22T23:35:30.625Z",
   "dailyfaceoff.bsky.social": "2026-12-22T22:58:56.000Z",
-  "dfotoronto.bsky.social": "2026-12-22T23:13:04.000Z",
-  "marklazerus.bsky.social": "2026-12-22T19:36:48.871Z"
+  "dfotoronto.bsky.social": "2026-12-22T23:36:19.679Z",
+  "marklazerus.bsky.social": "2026-12-22T23:40:49.059Z"
  },
  "claims": [
   {
@@ -1762,6 +1762,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Canadiens’ Chris Kreider to return after 18-game absence."
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5c7sjn4kk2l|sergeibobrovsky|active|starting",
+   "at": "2026-12-22T23:36:19.679Z",
+   "seen": "2026-12-22T23:51:09.886Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5c7sjn4kk2l",
+   "player": "Sergei Bobrovsky",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Sergei Bobrovsky gets his second start in as many days"
   }
  ]
 }
