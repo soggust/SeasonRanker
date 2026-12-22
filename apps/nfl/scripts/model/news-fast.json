@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-22T18:04:13.979Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T20:40:25.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T19:42:09.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-22T20:58:20.000Z",
+  "rotowirenfl.bsky.social": "2026-12-22T20:47:22.000Z"
  },
  "claims": [
   {
@@ -12099,6 +12099,32 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Colston Loveland (knee) returns to practice"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bwegd23u23|colstonloveland|limited|return",
+   "at": "2026-12-22T20:47:22.000Z",
+   "seen": "2026-12-22T21:01:55.095Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bwegd23u23",
+   "player": "Colston Loveland",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Colston Loveland: Makes return to practice Tuesday \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bwxzpdvt2g|brissett|none|starting",
+   "at": "2026-12-22T20:58:20.000Z",
+   "seen": "2026-12-22T21:01:55.095Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bwxzpdvt2g",
+   "player": "Brissett",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Minter: Brissett will start against Browns"
   }
  ]
 }
