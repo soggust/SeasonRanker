@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-22T22:53:43.985Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T23:23:43.135Z",
   "rapsheet.bsky.social": "2026-12-22T20:34:05.676Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-22T18:04:13.979Z",
   "rotoworld-fb.bsky.social": "2026-12-22T22:32:23.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T22:40:32.000Z"
+  "rotowirenfl.bsky.social": "2026-12-22T23:29:57.000Z"
  },
  "claims": [
   {
@@ -12255,6 +12255,32 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Diggs (knee/foot) a DNP on estimated Tuesday report"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5c6x5tavq25|davanteadams|active|return",
+   "at": "2026-12-22T23:21:01.000Z",
+   "seen": "2026-12-22T23:30:36.188Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5c6x5tavq25",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Davante Adams: Designated to return from IR \n\n https://www.rotowire.com/football/player/davante-adams-9455"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5c73xwek42a|davanteadams|active|return",
+   "at": "2026-12-22T23:23:42.812Z",
+   "seen": "2026-12-22T23:30:36.188Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5c73xwek42a",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Rams officially designated WR Davante Adams to return to practice ahead of Friday’s game vs. the Seahawks.\n\nOriginal post"
   }
  ]
 }
