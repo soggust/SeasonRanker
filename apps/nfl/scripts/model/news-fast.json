@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-22T21:03:43.694Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T21:33:43.119Z",
   "rapsheet.bsky.social": "2026-12-22T20:34:05.676Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-22T18:04:13.979Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T21:16:03.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T20:47:22.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-22T21:25:08.000Z",
+  "rotowirenfl.bsky.social": "2026-12-22T21:39:39.000Z"
  },
  "claims": [
   {
@@ -12151,6 +12151,45 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Josh Jacobs (finger/illness) limited on Tuesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5byhuljy62g|aaronjones|limited|status",
+   "at": "2026-12-22T21:25:05.000Z",
+   "seen": "2026-12-22T21:43:40.081Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5byhuljy62g",
+   "player": "Aaron Jones",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Aaron Jones (knee) limited on Tuesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5byhwtqjq2d|tjhockenson|limited|status",
+   "at": "2026-12-22T21:25:08.000Z",
+   "seen": "2026-12-22T21:43:40.081Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5byhwtqjq2d",
+   "player": "T.J. Hockenson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "T.J. Hockenson (chest) limited on Tuesday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bzbvickg25|christianwatson|limited|status",
+   "at": "2026-12-22T21:39:39.000Z",
+   "seen": "2026-12-22T21:43:40.081Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bzbvickg25",
+   "player": "Christian Watson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Christian Watson: Limited to kick off Week 16 prep \n\n https://www.rotowire.com/football/player/christian-watson-15946"
   }
  ]
 }
