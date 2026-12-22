@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T21:58:40.156Z",
-  "nflnewsposter.bsky.social": "2026-12-22T07:14:00.190Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T14:52:04.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T15:23:00.000Z"
+  "nflnewsposter.bsky.social": "2026-12-22T15:43:38.993Z",
+  "rotoworld-fb.bsky.social": "2026-12-22T15:54:12.000Z",
+  "rotowirenfl.bsky.social": "2026-12-22T15:32:19.000Z"
  },
  "claims": [
   {
@@ -11878,6 +11878,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Repost by @adamschefter\n\n#Bengals RB Chase Brown suffered an ankle sprain that puts his availability for Sunday’s game against the #Colts in real doubt, sources say. This is not a long-term injury. Sa"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5bfdiy6k225|chasebrown|doubtful|status",
+   "at": "2026-12-22T15:42:38.400Z",
+   "seen": "2026-12-22T15:54:53.461Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5bfdiy6k225",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "[Rapoport] Bengals RB Chase Brown suffered an ankle sprain that puts his availability for Sunday’s game against the Colts in real doubt, sources say. This is not a long-term injury. \n\nSamaje Perine wo"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bfy6nwrr2a|chasebrown|doubtful|status",
+   "at": "2026-12-22T15:54:12.000Z",
+   "seen": "2026-12-22T15:54:53.461Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bfy6nwrr2a",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Chase Brown (ankle) in doubt for Week 16"
   }
  ]
 }
