@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T22:21:55.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T23:08:36.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-22T22:45:03.000Z"
+  "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
  "claims": [
   {
@@ -3541,6 +3541,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Mikel Brown: Omitted from injury report \n\n https://www.rotowire.com/basketball/player/mikel-brown-6929"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5c55ji5xs26|nateament|questionable|status",
+   "at": "2026-12-22T22:48:47.000Z",
+   "seen": "2026-12-22T23:09:51.207Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5c55ji5xs26",
+   "player": "Nate Ament",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Nate Ament: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/nate-ament-6965"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5c5rfu6452f|boneshyland|questionable|status",
+   "at": "2026-12-22T22:59:54.000Z",
+   "seen": "2026-12-22T23:09:51.207Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5c5rfu6452f",
+   "player": "Bones Hyland",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Bones Hyland: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/bones-hyland-5397"
   }
  ]
 }
