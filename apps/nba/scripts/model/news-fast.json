@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T00:07:24.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T00:20:59.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-21T22:23:48.000Z"
  },
@@ -3294,6 +3294,19 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Grant Nelson: Starting Monday \n\n https://www.rotowire.com/basketball/player/grant-nelson-6298"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57rthppfl26|cameronboozer|active|return",
+   "at": "2026-12-22T00:20:59.000Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57rthppfl26",
+   "player": "Cameron Boozer",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Cameron Boozer: Set to return Monday \n\n https://www.rotowire.com/basketball/player/cameron-boozer-6923"
   }
  ]
 }

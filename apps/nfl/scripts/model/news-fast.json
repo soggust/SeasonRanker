@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-21T23:53:36.037Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T00:23:34.927Z",
   "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T21:58:40.156Z",
-  "nflnewsposter.bsky.social": "2026-12-21T21:44:58.915Z",
+  "nflnewsposter.bsky.social": "2026-12-22T00:19:51.167Z",
   "rotoworld-fb.bsky.social": "2026-12-21T23:00:48.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T00:15:44.000Z"
+  "rotowirenfl.bsky.social": "2026-12-22T00:20:34.000Z"
  },
  "claims": [
   {
@@ -11735,6 +11735,84 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Dallas Goedert: Limited in Monday's practice \n\n https://www.rotowire.com/football/player/dallas-goedert-12860"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57rmp2c3s2i|saquonbarkley|questionable|status",
+   "at": "2026-12-22T00:17:12.000Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57rmp2c3s2i",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Saquon Barkley: DNP on Monday \n\n https://www.rotowire.com/football/player/saquon-barkley-12507"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n57rrgod2sya|saquonbarkley|questionable|status",
+   "at": "2026-12-22T00:19:51.167Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n57rrgod2sya",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "[Garafolo] Eagles start the week with a lengthy injury report, with Joe Milton and Saquon Barkley among the DNPs. twitter.com/MikeGarafolo..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n57rrgod2sya|joemilton|questionable|status",
+   "at": "2026-12-22T00:19:51.167Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n57rrgod2sya",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "[Garafolo] Eagles start the week with a lengthy injury report, with Joe Milton and Saquon Barkley among the DNPs. twitter.com/MikeGarafolo..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57rspu2i62l|devontasmith|limited|status",
+   "at": "2026-12-22T00:20:34.000Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n57rspu2i62l",
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "DeVonta Smith: Listed as limited Monday \n\n https://www.rotowire.com/football/player/devonta-smith-15406"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n57ry4fhtk2d|saquonbarkley|questionable|status",
+   "at": "2026-12-22T00:23:34.927Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n57ry4fhtk2d",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Nine Eagles, including RB Saquon Barkley and QB Joe Milton, did not practice today.\n\nRepost of @Eagles:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n57ry4fhtk2d|joemilton|questionable|status",
+   "at": "2026-12-22T00:23:34.927Z",
+   "seen": "2026-12-22T00:37:17.675Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n57ry4fhtk2d",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Nine Eagles, including RB Saquon Barkley and QB Joe Milton, did not practice today.\n\nRepost of @Eagles:\n\nOriginal post"
   }
  ]
 }
