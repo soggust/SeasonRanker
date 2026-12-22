@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
   "insidenflnews.bsky.social": "2026-12-21T21:58:40.156Z",
   "nflnewsposter.bsky.social": "2026-12-22T07:14:00.190Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T14:10:55.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-22T14:52:04.000Z",
   "rotowirenfl.bsky.social": "2026-12-22T14:19:47.000Z"
  },
  "claims": [
@@ -11852,6 +11852,19 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Tanner McKee: Set to start Thursday \n\n https://www.rotowire.com/football/player/tanner-mckee-16686"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bcj3muyd2u|sionevaki|active|status",
+   "at": "2026-12-22T14:52:04.000Z",
+   "seen": "2026-12-22T15:11:07.899Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bcj3muyd2u",
+   "player": "Sione Vaki",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Sione Vaki clears concussion protocol"
   }
  ]
 }
