@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T02:13:53.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T02:27:30.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T01:38:59.000Z"
  },
@@ -3385,6 +3385,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Ja Morant: Questionable to return \n\n https://www.rotowire.com/basketball/player/ja-morant-4761"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57yvp6ur424|jamorant|out|status",
+   "at": "2026-12-22T02:27:30.000Z",
+   "seen": "2026-12-22T02:32:12.050Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n57yvp6ur424",
+   "player": "Ja Morant",
+   "team": "MEM",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Ja Morant: Won't return Monday \n\n https://www.rotowire.com/basketball/player/ja-morant-4761"
   }
  ]
 }
