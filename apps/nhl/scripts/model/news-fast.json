@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-22T16:37:00.843Z",
   "notfriedgehnic.bsky.social": "2026-12-22T14:59:15.277Z",
-  "dailyfaceoff.bsky.social": "2026-12-22T20:39:59.000Z",
-  "dfotoronto.bsky.social": "2026-12-22T20:45:36.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-22T21:07:48.000Z",
+  "dfotoronto.bsky.social": "2026-12-22T21:15:25.950Z",
   "marklazerus.bsky.social": "2026-12-22T19:36:48.871Z"
  },
  "claims": [
@@ -1736,6 +1736,19 @@
    "kind": "benched",
    "confidence": 0.6,
    "text": "William Nylander explains his perspective on being benched in the third period against the Capitals\n\nRead More Here 💻 | theleafsnation.com/news/william..."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5bxixrcnh2v|owentippett|out|status",
+   "at": "2026-12-22T21:07:48.000Z",
+   "seen": "2026-12-22T21:22:11.761Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5bxixrcnh2v",
+   "player": "Owen Tippett",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Flyers place Owen Tippett on injured reserve"
   }
  ]
 }

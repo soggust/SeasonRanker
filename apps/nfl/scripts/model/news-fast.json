@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-22T20:33:43.960Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T21:03:43.694Z",
   "rapsheet.bsky.social": "2026-12-22T20:34:05.676Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-22T18:04:13.979Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T20:58:20.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-22T21:16:03.000Z",
   "rotowirenfl.bsky.social": "2026-12-22T20:47:22.000Z"
  },
  "claims": [
@@ -12125,6 +12125,32 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Minter: Brissett will start against Browns"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bxbm5mpl2a|colevanlanen|out|status",
+   "at": "2026-12-22T21:03:41.547Z",
+   "seen": "2026-12-22T21:22:11.761Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bxbm5mpl2a",
+   "player": "Cole Van Lanen",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaguars placed OL Cole Van Lanen on injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bxxoyu4h26|joshjacobs|limited|status",
+   "at": "2026-12-22T21:16:03.000Z",
+   "seen": "2026-12-22T21:22:11.761Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bxxoyu4h26",
+   "player": "Josh Jacobs",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Josh Jacobs (finger/illness) limited on Tuesday"
   }
  ]
 }
