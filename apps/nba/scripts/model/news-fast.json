@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T17:02:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T17:27:34.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T16:10:20.000Z"
  },
@@ -3437,6 +3437,19 @@
    "kind": "starting",
    "confidence": 0.6,
    "text": "Dejounte Murray: Gaining momentum as starter \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5bl75bcff2t|jabarismith|out|status",
+   "at": "2026-12-22T17:27:34.000Z",
+   "seen": "2026-12-22T17:35:57.413Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5bl75bcff2t",
+   "player": "Jabari Smith",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jabari Smith: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/jabari-smith-5643"
   }
  ]
 }
