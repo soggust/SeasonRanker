@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-22T19:33:41.856Z",
-  "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T20:33:43.960Z",
+  "rapsheet.bsky.social": "2026-12-22T20:34:05.676Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-22T18:04:13.979Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T19:06:45.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-22T20:40:25.000Z",
   "rotowirenfl.bsky.social": "2026-12-22T19:42:09.000Z"
  },
  "claims": [
@@ -12086,6 +12086,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Joe Burrow: Set for limited practices in Week 16 \n\n https://www.rotowire.com/football/player/joe-burrow-14442"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bvxyetfd2p|colstonloveland|active|return",
+   "at": "2026-12-22T20:40:25.000Z",
+   "seen": "2026-12-22T20:40:57.565Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bvxyetfd2p",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Colston Loveland (knee) returns to practice"
   }
  ]
 }
