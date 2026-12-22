@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-22T16:43:40.305Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T16:58:43.583Z",
   "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-22T16:30:30.879Z",
   "rotoworld-fb.bsky.social": "2026-12-22T16:43:05.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T16:43:50.000Z"
+  "rotowirenfl.bsky.social": "2026-12-22T16:53:22.000Z"
  },
  "claims": [
   {
@@ -12021,6 +12021,19 @@
    "kind": "benched",
    "confidence": 0.85,
    "text": "Andy Dalton: Benched in favor of Daniel Jones \n\n https://www.rotowire.com/football/player/andy-dalton-7355"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bjbytufc2v|drakemaye|out|status",
+   "at": "2026-12-22T16:53:22.000Z",
+   "seen": "2026-12-22T17:14:38.186Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bjbytufc2v",
+   "player": "Drake Maye",
+   "team": "NE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Drake Maye: Will remain out in Week 16 \n\n https://www.rotowire.com/football/player/drake-maye-17673"
   }
  ]
 }
