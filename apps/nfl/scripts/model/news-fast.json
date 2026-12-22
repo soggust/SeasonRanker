@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-22T15:28:43.910Z",
+  "adamscheftermirror.bsky.social": "2026-12-22T16:43:40.305Z",
   "rapsheet.bsky.social": "2026-12-21T20:49:03.031Z",
-  "nflnewsreposterbot.bsky.social": "2026-12-20T19:21:44.642Z",
-  "insidenflnews.bsky.social": "2026-12-21T21:58:40.156Z",
-  "nflnewsposter.bsky.social": "2026-12-22T15:43:38.993Z",
-  "rotoworld-fb.bsky.social": "2026-12-22T15:54:12.000Z",
-  "rotowirenfl.bsky.social": "2026-12-22T15:32:19.000Z"
+  "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
+  "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
+  "nflnewsposter.bsky.social": "2026-12-22T16:30:30.879Z",
+  "rotoworld-fb.bsky.social": "2026-12-22T16:43:05.000Z",
+  "rotowirenfl.bsky.social": "2026-12-22T16:43:50.000Z"
  },
  "claims": [
   {
@@ -11904,6 +11904,123 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Chase Brown (ankle) in doubt for Week 16"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bh3352re2h|groverstewart|out|status",
+   "at": "2026-12-22T16:13:42.908Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bh3352re2h",
+   "player": "Grover Stewart",
+   "team": "CLT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Colts’ roster moves: Colts signed DT Zion Logue off the Browns’ practice squad, signed DT C.J. Ravenell off the Panthers’ practice squad, and placed DT Grover Stewart and LB CJ Allen on injured reserv"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bh3352re2h|cjallen|out|status",
+   "at": "2026-12-22T16:13:42.908Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bh3352re2h",
+   "player": "CJ Allen",
+   "team": "CLT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Colts’ roster moves: Colts signed DT Zion Logue off the Browns’ practice squad, signed DT C.J. Ravenell off the Panthers’ practice squad, and placed DT Grover Stewart and LB CJ Allen on injured reserv"
+  },
+  {
+   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n5bheqxbkc2a|danieljones|none|starting",
+   "at": "2026-12-22T16:19:07.798Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "nflnewsreposterbot.bsky.social",
+   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n5bheqxbkc2a",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Jordan Schultz: Sources: The #Falcons are planning to start Daniel Jones on Sunday vs the #Bucs. \n\nJones has been the backup the last couple of weeks and the team will now get a chance to evaluate him"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5bhiybunk25|danieljones|none|starting",
+   "at": "2026-12-22T16:21:29.702Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5bhiybunk25",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.75,
+   "text": "[Schultz] Falcons are planning to start Daniel Jones on Sunday vs the Bucs. \n\nJones has been the backup the last couple of weeks and the team will now get a chance to evaluate him. twitter.com/schultz"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bhvwb2qa2e|danieljones|none|starting",
+   "at": "2026-12-22T16:28:43.759Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bhvwb2qa2e",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Falcons are planning to start QB Daniel Jones for Sunday’s game vs. the Buccaneers, per sources. Andy Dalton will return to the bench, and the Falcons now will be going on their fourth different start"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bhvwb2qa2e|andydalton|none|benched",
+   "at": "2026-12-22T16:28:43.759Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5bhvwb2qa2e",
+   "player": "Andy Dalton",
+   "team": "ATL",
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.85,
+   "text": "Falcons are planning to start QB Daniel Jones for Sunday’s game vs. the Buccaneers, per sources. Andy Dalton will return to the bench, and the Falcons now will be going on their fourth different start"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bhzxkmpd2m|danieljones|none|starting",
+   "at": "2026-12-22T16:30:59.000Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5bhzxkmpd2m",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Daniel Jones: Taking over as Atlanta's starter \n\n https://www.rotowire.com/football/player/daniel-jones-13491"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bia2ry762q|danieljones|none|starting",
+   "at": "2026-12-22T16:34:24.000Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5bia2ry762q",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Danny Dimes to start in Week 16 vs. Bucs"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5biqwzfaq2x|andydalton|none|benched",
+   "at": "2026-12-22T16:43:50.000Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5biqwzfaq2x",
+   "player": "Andy Dalton",
+   "team": "ATL",
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.85,
+   "text": "Andy Dalton: Benched in favor of Daniel Jones \n\n https://www.rotowire.com/football/player/andy-dalton-7355"
   }
  ]
 }

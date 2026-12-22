@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-22T15:47:27.000Z",
+  "rotowirenba.bsky.social": "2026-12-22T16:46:25.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-22T01:38:59.000Z"
+  "shamsbot.bsky.social": "2026-12-22T16:10:20.000Z"
  },
  "claims": [
   {
@@ -3424,6 +3424,19 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Jaylen Wells: Doesn't return Monday \n\n https://www.rotowire.com/basketball/player/jaylen-wells-6305"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5bge4ygoc2t|dejountemurray|none|starting",
+   "at": "2026-12-22T16:00:53.000Z",
+   "seen": "2026-12-22T16:49:40.595Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5bge4ygoc2t",
+   "player": "Dejounte Murray",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.6,
+   "text": "Dejounte Murray: Gaining momentum as starter \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
   }
  ]
 }
