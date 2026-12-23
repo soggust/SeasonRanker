@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-23T20:08:48.714Z",
+  "adamscheftermirror.bsky.social": "2026-12-23T21:23:52.066Z",
   "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-23T20:12:26.629Z",
   "rotoworld-fb.bsky.social": "2026-12-23T21:01:03.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T21:08:10.000Z"
+  "rotowirenfl.bsky.social": "2026-12-23T21:29:21.000Z"
  },
  "claims": [
   {
@@ -13178,6 +13178,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Saquon Barkley: Moving to IR, out for season \n\n https://www.rotowire.com/football/player/saquon-barkley-12507"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukcsft2p|trevorlawrence|active|status",
+   "at": "2026-12-23T21:23:50.643Z",
+   "seen": "2026-12-23T21:32:21.594Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukcsft2p",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaguars listed QB Trevor Lawrence as a full participant in today’s practice, putting him on track to play Sunday night against the Cowboys.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukuwdw2f|saquonbarkley|out|status",
+   "at": "2026-12-23T21:23:51.158Z",
+   "seen": "2026-12-23T21:32:21.594Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukuwdw2f",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Eagles now have placed RB Saquon Barkley, QB Joe Milton and DT Byron Young on season-ending injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukuwdw2f|joemilton|out|status",
+   "at": "2026-12-23T21:23:51.158Z",
+   "seen": "2026-12-23T21:32:21.594Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukuwdw2f",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Eagles now have placed RB Saquon Barkley, QB Joe Milton and DT Byron Young on season-ending injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukuwdw2f|byronyoung|out|status",
+   "at": "2026-12-23T21:23:51.158Z",
+   "seen": "2026-12-23T21:32:21.594Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5eiukuwdw2f",
+   "player": "Byron Young",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Eagles now have placed RB Saquon Barkley, QB Joe Milton and DT Byron Young on season-ending injured reserve.\n\nOriginal post"
   }
  ]
 }
