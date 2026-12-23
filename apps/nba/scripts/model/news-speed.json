@@ -1,54 +1,6 @@
 {
  "sport": "nba",
  "entries": {
-  "401910096|svimykhailiuk|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Svi Mykhailiuk",
-   "status": "out",
-   "athlete": "3133602",
-   "espn": {
-    "seen": "2026-12-11T19:51:47.405Z",
-    "own": "2026-12-10T01:34:00.000Z"
-   }
-  },
-  "401910096|jarenjackson|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Jaren Jackson Jr.",
-   "status": "out",
-   "athlete": "4277961",
-   "espn": {
-    "seen": "2026-12-11T19:51:47.405Z",
-    "own": "2026-12-08T19:08:00.000Z"
-   }
-  },
-  "401910096|joshgreen|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Josh Green",
-   "status": "out",
-   "athlete": "4432811",
-   "espn": {
-    "seen": "2026-12-11T19:51:47.405Z",
-    "own": "2026-12-05T21:34:00.000Z"
-   }
-  },
-  "401910096|spencerjones|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "7",
-   "name": "Spencer Jones",
-   "status": "out",
-   "athlete": "4592427",
-   "espn": {
-    "seen": "2026-12-11T19:51:47.405Z",
-    "own": "2026-12-02T22:45:00.000Z"
-   }
-  },
   "401910097|jrueholiday|q": {
    "game": "401910097",
    "start": "2026-12-13T03:00Z",
@@ -162,30 +114,6 @@
     "own": "2026-09-21T19:50:00.000Z"
    }
   },
-  "401910096|oganunoby|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "OG Anunoby",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-11T22:09:23.639Z",
-    "own": "2026-12-11T21:49:34.000Z",
-    "why": "@rotowirenba.bsky.social: OG Anunoby: Questionable for Saturday \n\n https://www.r"
-   }
-  },
-  "401910096|jaylenbrown|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Jaylen Brown",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-11T22:09:23.639Z",
-    "own": "2026-12-11T22:06:37.000Z",
-    "why": "@rotowirenba.bsky.social: Jaylen Brown: Ruled out for Saturday \n\n https://www.ro"
-   }
-  },
   "401910097|oganunoby|q": {
    "game": "401910097",
    "start": "2026-12-13T03:00Z",
@@ -208,27 +136,6 @@
     "seen": "2026-12-11T22:09:23.639Z",
     "own": "2026-12-11T22:06:37.000Z",
     "why": "@rotowirenba.bsky.social: Jaylen Brown: Ruled out for Saturday \n\n https://www.ro"
-   }
-  },
-  "401910096|jusufnurkic|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Jusuf Nurkic",
-   "status": "q",
-   "athlete": "3102530",
-   "espn": {
-    "seen": "2026-12-12T00:27:36.037Z",
-    "own": "2026-12-12T00:10:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-12T00:29:01.839Z",
-    "own": "2026-12-12T00:10:38.000Z",
-    "why": "@rotowirenba.bsky.social: Jusuf Nurkic: Questionable for Saturday \n\n https://www"
-   },
-   "sleeper": {
-    "seen": "2026-12-12T20:13:36.333Z",
-    "own": "2026-12-12T16:20:51.572Z"
    }
   },
   "401910097|jusufnurkic|q": {
@@ -259,30 +166,6 @@
     "own": "2026-12-12T16:15:51.673Z"
    }
   },
-  "401910096|damianlillard|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Damian Lillard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-12T01:33:16.108Z",
-    "own": "2026-12-12T01:16:43.000Z",
-    "why": "@rotowirenba.bsky.social: Damian Lillard: Doubtful for Saturday \n\n https://www.r"
-   }
-  },
-  "401910096|kawhileonard|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Kawhi Leonard",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-12T17:26:47.066Z",
-    "own": "2026-12-12T17:10:15.000Z",
-    "why": "@rotowirenba.bsky.social: Kawhi Leonard: Limited to individual workouts Saturday"
-   }
-  },
   "401910097|kawhileonard|q": {
    "game": "401910097",
    "start": "2026-12-13T03:00Z",
@@ -293,17 +176,6 @@
     "seen": "2026-12-12T17:26:47.066Z",
     "own": "2026-12-12T17:10:15.000Z",
     "why": "@rotowirenba.bsky.social: Kawhi Leonard: Limited to individual workouts Saturday"
-   }
-  },
-  "401910096|svimykhailiuk|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Svi Mykhailiuk",
-   "status": "q",
-   "sleeper": {
-    "seen": "2026-12-12T20:13:36.333Z",
-    "own": "2026-12-12T16:20:51.581Z"
    }
   },
   "401910097|damianlillard|q": {
@@ -317,18 +189,6 @@
     "own": "2026-12-12T16:15:51.683Z"
    }
   },
-  "401910096|normanpowell|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Norman Powell",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-12T21:15:46.029Z",
-    "own": "2026-12-12T20:37:56.000Z",
-    "why": "@rotowirenba.bsky.social: Norman Powell: Won't play Sunday \n\n https://www.rotowi"
-   }
-  },
   "401910097|normanpowell|out": {
    "game": "401910097",
    "start": "2026-12-13T03:00Z",
@@ -339,54 +199,6 @@
     "seen": "2026-12-12T21:15:46.029Z",
     "own": "2026-12-12T20:37:56.000Z",
     "why": "@rotowirenba.bsky.social: Norman Powell: Won't play Sunday \n\n https://www.rotowi"
-   }
-  },
-  "401910096|neemiasqueta|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Neemias Queta",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-12T22:15:28.280Z",
-    "own": "2026-12-12T21:16:20.000Z",
-    "why": "@rotowirenba.bsky.social: Neemias Queta: Questionable for Sunday \n\n https://www."
-   }
-  },
-  "401910096|jalenduren|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Jalen Duren",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-12T22:15:28.280Z",
-    "own": "2026-12-12T21:40:03.000Z",
-    "why": "@rotowirenba.bsky.social: Jalen Duren: Ruled out for Sunday \n\n https://www.rotow"
-   }
-  },
-  "401910096|treymurphy|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Trey Murphy",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-12T22:15:28.280Z",
-    "own": "2026-12-12T21:51:51.000Z",
-    "why": "@rotowirenba.bsky.social: Trey Murphy: Questionable for Sunday \n\n https://www.ro"
-   }
-  },
-  "401910096|tyresehaliburton|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Tyrese Haliburton",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-12T22:15:28.280Z",
-    "own": "2026-12-12T22:11:13.000Z",
-    "why": "@rotowirenba.bsky.social: Tyrese Haliburton: Questionable for Sunday \n\n https://"
    }
   },
   "401910097|neemiasqueta|q": {
@@ -627,54 +439,6 @@
    "sleeper": {
     "seen": "2026-12-12T20:13:36.333Z",
     "own": "2026-12-12T17:10:51.839Z"
-   }
-  },
-  "401910096|victorwembanyama|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Victor Wembanyama",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-13T00:10:24.200Z",
-    "own": "2026-12-12T23:27:17.000Z",
-    "why": "@rotowirenba.bsky.social: Victor Wembanyama: Questionable for Sunday \n\n https://"
-   }
-  },
-  "401910096|dylanharper|q": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Dylan Harper",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-13T00:10:24.200Z",
-    "own": "2026-12-12T23:30:36.000Z",
-    "why": "@rotowirenba.bsky.social: Dylan Harper: Questionable for Sunday \n\n https://www.r"
-   }
-  },
-  "401910096|deaaronfox|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "De'Aaron Fox",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-13T00:10:24.200Z",
-    "own": "2026-12-12T23:31:01.000Z",
-    "why": "@rotowirenba.bsky.social: De'Aaron Fox: Ruled out for Sunday \n\n https://www.roto"
-   }
-  },
-  "401910096|terrenceshannon|out": {
-   "game": "401910096",
-   "start": "2026-12-13T02:30Z",
-   "team": "26",
-   "name": "Terrence Shannon",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-13T00:10:24.200Z",
-    "own": "2026-12-12T23:45:45.000Z",
-    "why": "@rotowirenba.bsky.social: Terrence Shannon: Ruled out for Saturday \n\n https://ww"
    }
   },
   "401910097|victorwembanyama|q": {
