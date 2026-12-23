@@ -2,12 +2,12 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-23T13:58:47.149Z",
-  "rapsheet.bsky.social": "2026-12-23T03:13:33.447Z",
+  "rapsheet.bsky.social": "2026-12-23T16:27:18.262Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-23T15:34:24.840Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T15:33:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T15:56:57.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-23T16:14:42.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T16:07:20.000Z"
  },
  "claims": [
   {
@@ -12476,6 +12476,45 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Will Howard: Expected to start next three games \n\n https://www.rotowire.com/football/player/will-howard-18512"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5dxlrvard2u|lawrence|limited|status",
+   "at": "2026-12-23T16:14:42.000Z",
+   "seen": "2026-12-23T16:27:57.652Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5dxlrvard2u",
+   "player": "Lawrence",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "Lawrence (concussion) to practice Wednesday"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5dycc5scc2k|joemilton|out|status",
+   "at": "2026-12-23T16:27:18.262Z",
+   "seen": "2026-12-23T16:27:57.652Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5dycc5scc2k",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Eagles QB Joe Milton’s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. \n\nNo surgery and a relatively quick recovery, but not enough time to play again "
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5dycc5scc2k|tannermckee|none|starting",
+   "at": "2026-12-23T16:27:18.262Z",
+   "seen": "2026-12-23T16:27:57.652Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5dycc5scc2k",
+   "player": "Tanner McKee",
+   "team": "PHI",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Eagles QB Joe Milton’s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. \n\nNo surgery and a relatively quick recovery, but not enough time to play again "
   }
  ]
 }
