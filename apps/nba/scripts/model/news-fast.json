@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-23T00:03:52.000Z",
+  "rotowirenba.bsky.social": "2026-12-23T00:26:30.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
@@ -3580,6 +3580,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Ivica Zubac: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/ivica-zubac-3888"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5cc7n7rsx2f|collingillespie|questionable|status",
+   "at": "2026-12-23T00:19:27.000Z",
+   "seen": "2026-12-23T00:26:49.783Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5cc7n7rsx2f",
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Collin Gillespie: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/collin-gillespie-5732"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ccmatw2o2f|milesbridges|questionable|status",
+   "at": "2026-12-23T00:26:30.000Z",
+   "seen": "2026-12-23T00:26:49.783Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ccmatw2o2f",
+   "player": "Miles Bridges",
+   "team": "CHA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Miles Bridges: Questionable vs. Indiana \n\n https://www.rotowire.com/basketball/player/miles-bridges-4383"
   }
  ]
 }
