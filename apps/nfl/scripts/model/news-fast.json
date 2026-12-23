@@ -5,8 +5,8 @@
   "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
-  "nflnewsposter.bsky.social": "2026-12-23T22:13:57.385Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T23:10:31.000Z",
+  "nflnewsposter.bsky.social": "2026-12-23T23:21:45.431Z",
+  "rotoworld-fb.bsky.social": "2026-12-23T23:32:13.000Z",
   "rotowirenfl.bsky.social": "2026-12-23T23:00:10.000Z"
  },
  "claims": [
@@ -13503,6 +13503,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ep3eq2jg2a|brockbowers|limited|status",
+   "at": "2026-12-23T23:15:02.000Z",
+   "seen": "2026-12-23T23:32:58.625Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ep3eq2jg2a",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Brock Bowers (ankle) continues limited Wednesdays"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eq24rboy2a|aaronjones|limited|status",
+   "at": "2026-12-23T23:32:13.000Z",
+   "seen": "2026-12-23T23:32:58.625Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eq24rboy2a",
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Aaron Jones (knee) limited again Wednesday"
   }
  ]
 }
