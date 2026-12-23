@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-23T16:48:48.945Z",
+  "adamscheftermirror.bsky.social": "2026-12-23T17:48:49.076Z",
   "rapsheet.bsky.social": "2026-12-23T16:32:09.068Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
-  "nflnewsposter.bsky.social": "2026-12-23T17:08:31.758Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T17:03:48.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T17:19:10.000Z"
+  "nflnewsposter.bsky.social": "2026-12-23T17:56:43.999Z",
+  "rotoworld-fb.bsky.social": "2026-12-23T17:57:18.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T17:59:53.000Z"
  },
  "claims": [
   {
@@ -12710,6 +12710,32 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Colston Loveland: Looks good in return to practice \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5e5c7d6rc22|bijanrobinson|questionable|status",
+   "at": "2026-12-23T17:56:43.999Z",
+   "seen": "2026-12-23T18:03:38.244Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5e5c7d6rc22",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "[Raimondi] No sign of RB Bijan Robinson (knee) at practice. WR Drake London (concussion) is at practice. twitter.com/marcraimondi..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e5dai7662r|drakelondon|limited|status",
+   "at": "2026-12-23T17:57:18.000Z",
+   "seen": "2026-12-23T18:03:38.244Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e5dai7662r",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "London (concussion) at practice Wednesday"
   }
  ]
 }
