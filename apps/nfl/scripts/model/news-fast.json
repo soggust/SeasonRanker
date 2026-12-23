@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-23T21:38:48.789Z",
+  "adamscheftermirror.bsky.social": "2026-12-23T22:43:49.266Z",
   "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-23T22:13:57.385Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T22:12:27.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T22:13:25.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-23T23:10:31.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T23:00:10.000Z"
  },
  "claims": [
   {
@@ -13360,6 +13360,149 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Aaron Jones: Another limited practice \n\n https://www.rotowire.com/football/player/aaron-jones-11763"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eludooqf2p|quinshonjudkins|active|status",
+   "at": "2026-12-23T22:17:24.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eludooqf2p",
+   "player": "Quinshon Judkins",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Quinshon Judkins (concussion) practicing in full"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5emlf2ha726|jordyntyson|limited|status",
+   "at": "2026-12-23T22:30:18.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5emlf2ha726",
+   "player": "Jordyn Tyson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Jordyn Tyson (knee) limited to begin Week 16"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5emni2ffl2a|patfreiermuth|questionable|status",
+   "at": "2026-12-23T22:31:28.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5emni2ffl2a",
+   "player": "Pat Freiermuth",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Pat Freiermuth: Sidelined Wednesday with knee issue \n\n https://www.rotowire.com/football/player/pat-freiermuth-15267"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5emsamsc32h|brockbowers|limited|status",
+   "at": "2026-12-23T22:34:08.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5emsamsc32h",
+   "player": "Brock Bowers",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Brock Bowers: Limited at practice Wednesday \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5emulm44f26|davanteadams|out|status",
+   "at": "2026-12-23T22:35:26.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5emulm44f26",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Rams rule out Davante Adams (hamstring) early"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5emx4ed2x2l|davanteadams|out|status",
+   "at": "2026-12-23T22:36:51.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5emx4ed2x2l",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Davante Adams: Ruled out for Friday \n\n https://www.rotowire.com/football/player/davante-adams-9455"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5endkpyfx2f|davanteadams|out|status",
+   "at": "2026-12-23T22:43:49.266Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5endkpyfx2f",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Rams have ruled out WR Davante Adams for Friday night’s game in Seattle.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eo2pjwzu2t|trevorlawrence|active|status",
+   "at": "2026-12-23T22:56:46.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eo2pjwzu2t",
+   "player": "Trevor Lawrence",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Trevor Lawrence (concussion) practicing in full"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5eoasesgs2x|michaelmayer|questionable|status",
+   "at": "2026-12-23T23:00:10.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5eoasesgs2x",
+   "player": "Michael Mayer",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Michael Mayer: Absent from practice with knee injury \n\n https://www.rotowire.com/football/player/michael-mayer-16666"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eocr5a7n22|parkerwashington|active|status",
+   "at": "2026-12-23T23:01:16.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eocr5a7n22",
+   "player": "Parker Washington",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Parker Washington (shoulder) practicing in full"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eotcmmrs2y|bhayshultuten|limited|status",
+   "at": "2026-12-23T23:10:31.000Z",
+   "seen": "2026-12-23T23:14:56.713Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eotcmmrs2y",
+   "player": "Bhayshul Tuten",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Bhayshul Tuten (ankle/foot) limited on Wednesday"
   }
  ]
 }
