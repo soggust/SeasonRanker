@@ -25664,6 +25664,42 @@
     "seen": "2026-12-23T01:27:00.156Z",
     "own": "2026-12-23T01:11:00.000Z"
    }
+  },
+  "401873140|davanteadams|q": {
+   "game": "401873140",
+   "start": "2026-12-25T01:15Z",
+   "team": "21",
+   "name": "Davante Adams",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-23T01:29:58.129Z",
+    "own": "2026-12-23T01:27:09.000Z",
+    "why": "@rotoworld-fb.bsky.social: Davante Adams (hamstring) limited Tuesday"
+   }
+  },
+  "401873142|zanedurant|out": {
+   "game": "401873142",
+   "start": "2026-12-25T21:30Z",
+   "team": "2",
+   "name": "Zane Durant",
+   "status": "out",
+   "athlete": "4685347",
+   "espn": {
+    "seen": "2026-12-23T01:43:35.412Z",
+    "own": "2026-12-23T01:26:00.000Z"
+   }
+  },
+  "401873150|isaiahworld|out": {
+   "game": "401873150",
+   "start": "2026-12-27T18:00Z",
+   "team": "24",
+   "name": "Isaiah World",
+   "status": "out",
+   "athlete": "5084965",
+   "espn": {
+    "seen": "2026-12-23T01:43:35.412Z",
+    "own": "2026-12-23T01:08:00.000Z"
+   }
   }
  }
 }
