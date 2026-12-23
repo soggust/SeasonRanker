@@ -2,12 +2,12 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-23T20:08:48.714Z",
-  "rapsheet.bsky.social": "2026-12-23T19:30:29.082Z",
+  "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
-  "insidenflnews.bsky.social": "2026-12-23T19:50:48.894Z",
+  "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-23T20:12:26.629Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T19:58:02.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T20:09:09.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-23T21:01:03.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T21:08:10.000Z"
  },
  "claims": [
   {
@@ -13035,6 +13035,149 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "[Raanan] Jaxson Dart was on the field (not in uniform) doing some rehab on Wednesday. John Harbaugh says that's a positive. Dart was throwing on Saturday but nothing has changed long term. \n\nIt's stil"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eg3gti2n26|davanteadams|limited|status",
+   "at": "2026-12-23T20:34:00.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eg3gti2n26",
+   "player": "Davante Adams",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Adams (hamstring) limited in Wednesday's practice"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5eg5pgplk22|masonrudolph|out|status",
+   "at": "2026-12-23T20:35:16.793Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5eg5pgplk22",
+   "player": "Mason Rudolph",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Mason Rudolph expected to miss rest of regular season with severe hamstring injury; could return for potential postseason, via Gerry Dulac."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5egqa7edk2v|christianwatson|limited|status",
+   "at": "2026-12-23T20:45:38.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5egqa7edk2v",
+   "player": "Christian Watson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Christian Watson: Stays limited Wednesday \n\n https://www.rotowire.com/football/player/christian-watson-15946"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5egtmr52g2r|masonrudolph|out|status",
+   "at": "2026-12-23T20:47:31.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5egtmr52g2r",
+   "player": "Mason Rudolph",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Rudolph (hamstring) out for the regular season"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5egvcb2zr2m|davanteadams|limited|status",
+   "at": "2026-12-23T20:48:28.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5egvcb2zr2m",
+   "player": "Davante Adams",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Davante Adams: Another limited practice on tap \n\n https://www.rotowire.com/football/player/davante-adams-9455"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5egya2x5e2m|joshjacobs|limited|status",
+   "at": "2026-12-23T20:50:06.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5egya2x5e2m",
+   "player": "Josh Jacobs",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Josh Jacobs: Limited again Wednesday \n\n https://www.rotowire.com/football/player/josh-jacobs-13582"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eh3nrirh26|christianwatson|limited|status",
+   "at": "2026-12-23T20:52:01.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5eh3nrirh26",
+   "player": "Christian Watson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Christian Watson (quad) limited again on Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ehdqrmmr2p|joshjacobs|limited|status",
+   "at": "2026-12-23T20:56:33.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ehdqrmmr2p",
+   "player": "Josh Jacobs",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Josh Jacobs (finger/illness) limited again on Wed."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ehls6yb52d|saquonbarkley|out|status",
+   "at": "2026-12-23T21:01:03.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ehls6yb52d",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Eagles place Barkley (neck) on injured reserve"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ehvgu5o323|willshipley|out|status",
+   "at": "2026-12-23T21:06:26.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ehvgu5o323",
+   "player": "Will Shipley",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Will Shipley: Won't play Thursday \n\n https://www.rotowire.com/football/player/will-shipley-17802"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ehyk2pzr2o|saquonbarkley|out|status",
+   "at": "2026-12-23T21:08:10.000Z",
+   "seen": "2026-12-23T21:17:01.146Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ehyk2pzr2o",
+   "player": "Saquon Barkley",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Saquon Barkley: Moving to IR, out for season \n\n https://www.rotowire.com/football/player/saquon-barkley-12507"
   }
  ]
 }
