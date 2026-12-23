@@ -1,99 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892918|kylecapobianco|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "9",
-   "name": "Kyle Capobianco",
-   "status": "out",
-   "athlete": "3939716",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-08T18:41:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-12T20:01:39.377Z",
-    "own": "2026-12-12T18:10:47.888Z"
-   }
-  },
-  "401892918|radekfaksa|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "9",
-   "name": "Radek Faksa",
-   "status": "out",
-   "athlete": "2976842",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-07T18:34:00.000Z"
-   }
-  },
-  "401892918|mattduchene|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "9",
-   "name": "Matt Duchene",
-   "status": "out",
-   "athlete": "5161",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-07T18:34:00.000Z"
-   }
-  },
-  "401892918|lianbichsel|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "9",
-   "name": "Lian Bichsel",
-   "status": "out",
-   "athlete": "5080162",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-07T18:32:00.000Z"
-   }
-  },
-  "401892918|robertthomas|q": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "19",
-   "name": "Robert Thomas",
-   "status": "q",
-   "athlete": "4233637",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-11T03:00:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-11T23:05:50.259Z",
-    "own": "2026-12-11T22:56:24.000Z",
-    "why": "@dailyfaceoff.bsky.social: Blues’ Robert Thomas day-to-day with lower-body injur"
-   }
-  },
-  "401892918|tylertucker|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "19",
-   "name": "Tyler Tucker",
-   "status": "out",
-   "athlete": "4587904",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-10T17:10:00.000Z"
-   }
-  },
-  "401892918|dillondube|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "19",
-   "name": "Dillon Dube",
-   "status": "out",
-   "athlete": "4063268",
-   "espn": {
-    "seen": "2026-12-11T17:13:50.708Z",
-    "own": "2026-12-07T18:05:00.000Z"
-   }
-  },
   "401892919|scottwedgewood|out": {
    "game": "401892919",
    "start": "2026-12-13T02:00Z",
@@ -316,18 +223,6 @@
    "espn": {
     "seen": "2026-12-11T17:13:50.708Z",
     "own": "2026-11-28T17:09:00.000Z"
-   }
-  },
-  "401892918|toreykrug|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "19",
-   "name": "Torey Krug",
-   "status": "out",
-   "athlete": "2952729",
-   "espn": {
-    "seen": "2026-12-11T17:35:11.135Z",
-    "own": "2026-10-13T01:42:00.000Z"
    }
   },
   "401892920|thatcherdemko|out": {
@@ -836,22 +731,6 @@
    "espn": {
     "seen": "2026-12-12T16:10:01.142Z",
     "own": "2026-11-24T15:34:00.000Z"
-   }
-  },
-  "401892918|robertthomas|out": {
-   "game": "401892918",
-   "start": "2026-12-13T01:00Z",
-   "team": "19",
-   "name": "Robert Thomas",
-   "status": "out",
-   "athlete": "4233637",
-   "espn": {
-    "seen": "2026-12-12T18:50:50.946Z",
-    "own": "2026-12-12T18:36:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-12T20:01:39.377Z",
-    "own": "2026-12-12T18:40:47.955Z"
    }
   },
   "401892925|robertthomas|out": {
