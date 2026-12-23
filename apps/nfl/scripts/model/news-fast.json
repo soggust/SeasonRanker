@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-23T17:48:49.076Z",
+  "adamscheftermirror.bsky.social": "2026-12-23T18:03:49.898Z",
   "rapsheet.bsky.social": "2026-12-23T16:32:09.068Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-23T17:56:43.999Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T17:57:18.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T17:59:53.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-23T18:15:55.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T18:04:50.000Z"
  },
  "claims": [
   {
@@ -12736,6 +12736,58 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "London (concussion) at practice Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e63q4gnx2y|carnelltate|questionable|status",
+   "at": "2026-12-23T18:11:00.000Z",
+   "seen": "2026-12-23T18:18:16.148Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e63q4gnx2y",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Carnell Tate (ankle) starts off week with 'DNP'"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6eey2hx2y|olliegordon|limited|status",
+   "at": "2026-12-23T18:15:50.000Z",
+   "seen": "2026-12-23T18:18:16.148Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6eey2hx2y",
+   "player": "Ollie Gordon",
+   "team": "MIA",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Ollie Gordon limited in Wednesday's practice"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6ehgtxh2y|quinshonjudkins|limited|status",
+   "at": "2026-12-23T18:15:53.000Z",
+   "seen": "2026-12-23T18:18:16.148Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6ehgtxh2y",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Judkins (concussion) to practice on Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6ejqncz2f|joemilton|out|status",
+   "at": "2026-12-23T18:15:55.000Z",
+   "seen": "2026-12-23T18:18:16.148Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6ejqncz2f",
+   "player": "Joe Milton",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Rapoport: Joe Milton (ankle) done for the year"
   }
  ]
 }
