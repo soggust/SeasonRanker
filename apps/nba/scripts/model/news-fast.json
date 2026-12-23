@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-23T17:51:21.000Z",
+  "rotowirenba.bsky.social": "2026-12-23T19:33:11.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3pklinql423|jalenduren|out|status",
-   "at": "2026-12-02T19:58:23.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "shamsbot.bsky.social",
-   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3pklinql423",
-   "player": "Jalen Duren",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Pistons center Jalen Duren suffered a sprained ankle during a workout Monday amid hamstring rehab, and will miss at least one more week. Duren has been sidelined since Oct. 23."
-  },
   {
    "id": "at://did:plc:ykcnnf6kqnn3lasmobrczoem/app.bsky.feed.post/3n3rixl47tk2o|justinchampagnie|out|status",
    "at": "2026-12-03T14:39:45.502Z",
@@ -3645,6 +3632,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Zion Williamson: Out due to personal reasons \n\n https://www.rotowire.com/basketball/player/zion-williamson-4777"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5e7ijhahn24|jalenduren|out|status",
+   "at": "2026-12-23T18:36:03.000Z",
+   "seen": "2026-12-23T20:15:30.685Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5e7ijhahn24",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Duren: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ebbb4mmu2t|tylerherro|out|status",
+   "at": "2026-12-23T19:07:47.000Z",
+   "seen": "2026-12-23T20:15:30.685Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ebbb4mmu2t",
+   "player": "Tyler Herro",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Tyler Herro: Ruled out Wednesday \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ecoogquk24|alexcaruso|out|status",
+   "at": "2026-12-23T19:33:11.000Z",
+   "seen": "2026-12-23T20:15:30.685Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ecoogquk24",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Alex Caruso: Out Wednesday \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
   }
  ]
 }
