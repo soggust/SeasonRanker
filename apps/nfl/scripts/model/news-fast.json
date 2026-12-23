@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-23T13:58:47.149Z",
-  "rapsheet.bsky.social": "2026-12-23T16:27:18.262Z",
+  "adamscheftermirror.bsky.social": "2026-12-23T16:48:48.945Z",
+  "rapsheet.bsky.social": "2026-12-23T16:32:09.068Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-23T15:34:24.840Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T16:14:42.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T16:07:20.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-23T16:41:13.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T16:46:07.000Z"
  },
  "claims": [
   {
@@ -12515,6 +12515,110 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Eagles QB Joe Milton’s season is over thanks to his high-ankle sprain, sources said after tests over the last few days. \n\nNo surgery and a relatively quick recovery, but not enough time to play again "
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dygpaikl2b|joemilton|out|status",
+   "at": "2026-12-23T16:29:46.000Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dygpaikl2b",
+   "player": "Joe Milton",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Joe Milton: Set to miss rest of season \n\n https://www.rotowire.com/football/player/joe-milton-17830"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5dyt5bfdg2a|tristanwirfs|out|status",
+   "at": "2026-12-23T16:36:43.000Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5dyt5bfdg2a",
+   "player": "Tristan Wirfs",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Wirfs (knee) lands on injured reserve"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dyubs2xd2r|malikwillis|none|starting",
+   "at": "2026-12-23T16:37:21.000Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dyubs2xd2r",
+   "player": "Malik Willis",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Malik Willis: Set to start Sunday's game \n\n https://www.rotowire.com/football/player/malik-willis-15872"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5dz37exzz26|vitavea|out|status",
+   "at": "2026-12-23T16:41:13.000Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5dz37exzz26",
+   "player": "Vita Vea",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bucs put Vita Vea on injured reserve"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dzdxeevl2a|olliegordon|limited|status",
+   "at": "2026-12-23T16:46:07.000Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dzdxeevl2a",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Ollie Gordon: Will be limited in Wednesday's practice \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5dziqz2c32m|jakeferguson|out|status",
+   "at": "2026-12-23T16:48:48.428Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5dziqz2c32m",
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Repost by @toddarcher\n\nCowboys TE Jake Ferguson had clean up surgery on his left knee Wednesday, according to sources, ending his season. Ferguson…\n\nClick to see original repost"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5dzir2xtb2p|vitavea|out|status",
+   "at": "2026-12-23T16:48:48.945Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5dzir2xtb2p",
+   "player": "Vita Vea",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bucs placed nose tackle Vita Vea and offensive tackle Tristan Wirfs on season-ending injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5dzir2xtb2p|tristanwirfs|out|status",
+   "at": "2026-12-23T16:48:48.945Z",
+   "seen": "2026-12-23T16:48:56.008Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5dzir2xtb2p",
+   "player": "Tristan Wirfs",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bucs placed nose tackle Vita Vea and offensive tackle Tristan Wirfs on season-ending injured reserve.\n\nOriginal post"
   }
  ]
 }
