@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-23T16:32:09.068Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
-  "nflnewsposter.bsky.social": "2026-12-23T15:34:24.840Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T16:41:13.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T16:46:07.000Z"
+  "nflnewsposter.bsky.social": "2026-12-23T17:08:31.758Z",
+  "rotoworld-fb.bsky.social": "2026-12-23T17:03:48.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T17:07:55.000Z"
  },
  "claims": [
   {
@@ -12619,6 +12619,97 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Bucs placed nose tackle Vita Vea and offensive tackle Tristan Wirfs on season-ending injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dzumbowy23|jaylenwright|limited|status",
+   "at": "2026-12-23T16:55:26.000Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5dzumbowy23",
+   "player": "Jaylen Wright",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaylen Wright: Set to log limited practice \n\n https://www.rotowire.com/football/player/jaylen-wright-17800"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5dzxfe3tk2y|trevorlawrence|limited|status",
+   "at": "2026-12-23T16:56:59.996Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5dzxfe3tk2y",
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Garafolo] Jaguars QB Trevor Lawrence is still in concussion protocol but will practice today, per HC Liam Coen. As Coen notes, practicing without experiencing further symptoms is part of the progress"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5dzycqvck2y|vitavea|out|status",
+   "at": "2026-12-23T16:57:30.827Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5dzycqvck2y",
+   "player": "Vita Vea",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schefter] Bucs placed nose tackle Vita Vea and offensive tackle Tristan Wirfs on season-ending injured reserve. twitter.com/adamschefter..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5dzycqvck2y|tristanwirfs|out|status",
+   "at": "2026-12-23T16:57:30.827Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5dzycqvck2y",
+   "player": "Tristan Wirfs",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schefter] Bucs placed nose tackle Vita Vea and offensive tackle Tristan Wirfs on season-ending injured reserve. twitter.com/adamschefter..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5e2336wv72m|jakeferguson|out|status",
+   "at": "2026-12-23T16:59:03.000Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5e2336wv72m",
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jake Ferguson: Undergoes season-ending knee surgery \n\n https://www.rotowire.com/football/player/jake-ferguson-15947"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5e26ckims2y|jakeferguson|out|status",
+   "at": "2026-12-23T17:00:51.944Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5e26ckims2y",
+   "player": "Jake Ferguson",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Archer] Cowboys TE Jake Ferguson had cleanup surgery on his left knee, ending his season.\n\nHe suffered a partially torn MCL/PCL on 11/8 vs IND but was close to returning. Knowing surgery would be nee"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5e2kwggbi2b|colstonloveland|limited|return",
+   "at": "2026-12-23T17:07:55.000Z",
+   "seen": "2026-12-23T17:09:52.012Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5e2kwggbi2b",
+   "player": "Colston Loveland",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Colston Loveland: Looks good in return to practice \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
   }
  ]
 }
