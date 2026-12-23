@@ -3,6 +3,83 @@
  "days": 2,
  "signals": [
   {
+   "team": "3",
+   "abbr": "CHI",
+   "athlete": "4723086",
+   "player": "Colston Loveland",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.5,
+   "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+   "at": "2026-12-23T00:10:34.000Z"
+  },
+  {
+   "team": "1",
+   "abbr": "ATL",
+   "athlete": "3917792",
+   "player": "Daniel Jones",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Falcons to start Daniel Jones at QB against Buccaneers",
+   "at": "2026-12-22T23:14:29.000Z"
+  },
+  {
+   "team": "33",
+   "abbr": "BAL",
+   "athlete": "4360939",
+   "player": "Rashod Bateman",
+   "kind": "restriction",
+   "direction": "down",
+   "confidence": 0.8,
+   "headline": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment",
+   "at": "2026-12-22T21:22:28.000Z"
+  },
+  {
+   "team": "16",
+   "abbr": "MIN",
+   "athlete": "3916945",
+   "player": "Darius Slayton",
+   "kind": "role",
+   "direction": "up",
+   "confidence": 0.4,
+   "headline": "Vikings, still seeking dependable No. 3 WR, reach deal with Darius Slayton",
+   "at": "2026-12-22T20:51:45.000Z"
+  },
+  {
+   "team": "21",
+   "abbr": "PHI",
+   "athlete": "4685201",
+   "player": "Tanner McKee",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+   "at": "2026-12-22T15:31:25.000Z"
+  },
+  {
+   "team": "21",
+   "abbr": "PHI",
+   "athlete": "4360698",
+   "player": "Joe Milton III",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+   "at": "2026-12-22T15:31:25.000Z"
+  },
+  {
+   "team": "17",
+   "abbr": "NE",
+   "athlete": "4240391",
+   "player": "Tommy DeVito",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "Patriots shock Chiefs with late TD, improve playoff chances",
+   "at": "2026-12-22T05:30:22.000Z"
+  },
+  {
    "team": "22",
    "abbr": "ARI",
    "athlete": "4430841",
@@ -58,5 +135,5 @@
    "at": "2026-12-21T00:26:00.000Z"
   }
  ],
- "at": "2026-12-22T23:51:09.886Z"
+ "at": "2026-12-23T00:12:05.476Z"
 }

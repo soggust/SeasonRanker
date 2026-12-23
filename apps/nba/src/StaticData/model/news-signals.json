@@ -1,6 +1,18 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [],
- "at": "2026-12-19T08:24:37.335Z"
+ "signals": [
+  {
+   "team": "29",
+   "abbr": "MEM",
+   "athlete": "5041935",
+   "player": "Cameron Boozer",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Grizzlies' Cameron Boozer returns from ankle sprain in win over Pels",
+   "at": "2026-12-22T03:29:22.000Z"
+  }
+ ],
+ "at": "2026-12-23T00:12:05.476Z"
 }
