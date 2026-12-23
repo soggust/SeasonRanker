@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-22T16:15:03.472Z",
   "nflnewsposter.bsky.social": "2026-12-23T17:56:43.999Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T18:15:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T18:04:50.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-23T18:24:21.000Z",
+  "rotowirenfl.bsky.social": "2026-12-23T18:33:31.000Z"
  },
  "claims": [
   {
@@ -12788,6 +12788,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Rapoport: Joe Milton (ankle) done for the year"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6tmpqo42u|bijanrobinson|questionable|status",
+   "at": "2026-12-23T18:24:21.000Z",
+   "seen": "2026-12-23T18:34:53.338Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5e6tmpqo42u",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Bijan Robinson (knee) not spotted at practice"
   }
  ]
 }
