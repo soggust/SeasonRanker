@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-24T15:22:13.187Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T16:54:43.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T17:07:42.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-24T17:17:17.000Z",
+  "rotowirenfl.bsky.social": "2026-12-24T17:30:16.000Z"
  },
  "claims": [
   {
@@ -13698,6 +13698,32 @@
    "kind": "status",
    "confidence": 0.35,
    "text": "Pat Freiermuth (knee) will practice on Thursday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5glkllq6726|bijanrobinson|limited|status",
+   "at": "2026-12-24T17:17:17.000Z",
+   "seen": "2026-12-24T17:35:49.491Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5glkllq6726",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Bijan Robinson (knee) not practicing Thursday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gmbt3a7d2i|chasebrown|questionable|status",
+   "at": "2026-12-24T17:30:16.000Z",
+   "seen": "2026-12-24T17:35:49.491Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gmbt3a7d2i",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Chase Brown: Set to be listed as questionable \n\n https://www.rotowire.com/football/player/chase-brown-16934"
   }
  ]
 }
