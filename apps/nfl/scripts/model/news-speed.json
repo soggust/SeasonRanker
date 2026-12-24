@@ -10225,6 +10225,11 @@
    "espn": {
     "seen": "2026-12-20T00:08:44.594Z",
     "own": "2026-12-19T02:48:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-24T19:15:27.467Z",
+    "own": "2026-12-24T19:05:12.429Z",
+    "why": "@rapsheet.bsky.social: Packers list DT Warren Brinson (groin) as questionable an"
    }
   },
   "401873141|warrenbrinson|out": {
@@ -10289,6 +10294,11 @@
    "sleeper": {
     "seen": "2026-12-23T20:02:49.375Z",
     "own": "2026-12-23T17:16:00.592Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-24T19:15:27.467Z",
+    "own": "2026-12-24T19:05:12.429Z",
+    "why": "@rapsheet.bsky.social: Packers list DT Warren Brinson (groin) as questionable an"
    }
   },
   "401873141|joshwhyle|out": {
@@ -17721,6 +17731,30 @@
     "seen": "2026-12-24T18:58:51.141Z",
     "own": "2026-12-24T18:42:47.183Z",
     "why": "@rapsheet.bsky.social: Pretty significant: Colston Loveland is officially a go. "
+   }
+  },
+  "401873141|warrenbrinson|q": {
+   "game": "401873141",
+   "start": "2026-12-25T18:00Z",
+   "team": "9",
+   "name": "Warren Brinson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-24T19:15:27.467Z",
+    "own": "2026-12-24T19:05:12.429Z",
+    "why": "@rapsheet.bsky.social: Packers list DT Warren Brinson (groin) as questionable an"
+   }
+  },
+  "401873141|kamalhadden|out": {
+   "game": "401873141",
+   "start": "2026-12-25T18:00Z",
+   "team": "9",
+   "name": "Kamal Hadden",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-24T19:15:27.467Z",
+    "own": "2026-12-24T19:05:12.429Z",
+    "why": "@rapsheet.bsky.social: Packers list DT Warren Brinson (groin) as questionable an"
    }
   }
  }
