@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-24T14:33:53.276Z",
+  "adamscheftermirror.bsky.social": "2026-12-24T15:33:54.079Z",
   "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-24T15:22:13.187Z",
   "rotoworld-fb.bsky.social": "2026-12-24T15:25:38.000Z",
-  "rotowirenfl.bsky.social": "2026-12-23T23:00:10.000Z"
+  "rotowirenfl.bsky.social": "2026-12-24T15:46:20.000Z"
  },
  "claims": [
   {
@@ -13646,6 +13646,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Chase Brown (ankle) 'very much in doubt' vs. Colts"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gghxhyun2x|olliegordon|limited|status",
+   "at": "2026-12-24T15:46:20.000Z",
+   "seen": "2026-12-24T15:48:02.632Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gghxhyun2x",
+   "player": "Ollie Gordon",
+   "team": "MIA",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Ollie Gordon: Set for another limited practice \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
   }
  ]
 }
