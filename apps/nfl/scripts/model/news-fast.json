@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-24T19:05:12.429Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T20:02:48.136Z",
-  "nflnewsposter.bsky.social": "2026-12-24T19:22:16.728Z",
+  "nflnewsposter.bsky.social": "2026-12-24T20:19:16.213Z",
   "rotoworld-fb.bsky.social": "2026-12-24T20:03:10.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T19:52:08.000Z"
+  "rotowirenfl.bsky.social": "2026-12-24T20:22:55.000Z"
  },
  "claims": [
   {
@@ -14075,6 +14075,58 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Jalen Coker (quad) added to the injury report, DNP"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5guv3pxpk2u|jalencoker|out|status",
+   "at": "2026-12-24T20:04:13.000Z",
+   "seen": "2026-12-24T20:24:54.881Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5guv3pxpk2u",
+   "player": "Jalen Coker",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Jalen Coker: DNP due to quad injury \n\n https://www.rotowire.com/football/player/jalen-coker-17976"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gvjiyryi2m|chasebrown|questionable|status",
+   "at": "2026-12-24T20:15:38.000Z",
+   "seen": "2026-12-24T20:24:54.881Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gvjiyryi2m",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Chase Brown: Officially questionable for Saturday \n\n https://www.rotowire.com/football/player/chase-brown-16934"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5gvpysqcc2k|joeburrow|none|restriction",
+   "at": "2026-12-24T20:19:16.213Z",
+   "seen": "2026-12-24T20:24:54.881Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5gvpysqcc2k",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "status": "none",
+   "kind": "restriction",
+   "confidence": 0.5,
+   "text": "[Baby] For the first time all year, Bengals QB Joe Burrow was not a full participant for any mid-week practice. \n\nHas battled a rib issue for weeks. Appeared to look more comfortable throwing today vs"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gvwjxflo2v|joeburrow|active|return",
+   "at": "2026-12-24T20:22:55.000Z",
+   "seen": "2026-12-24T20:24:54.881Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gvwjxflo2v",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Joe Burrow: Cleared to play Saturday \n\n https://www.rotowire.com/football/player/joe-burrow-14442"
   }
  ]
 }
