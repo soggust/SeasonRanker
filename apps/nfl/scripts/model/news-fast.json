@@ -6,8 +6,8 @@
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-24T15:22:13.187Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T16:01:22.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T15:46:20.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-24T16:54:43.000Z",
+  "rotowirenfl.bsky.social": "2026-12-24T17:07:42.000Z"
  },
  "claims": [
   {
@@ -13685,6 +13685,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Jaylen Wright (shoulder) to be limited Thursday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gkcajmd62d|patfreiermuth|limited|status",
+   "at": "2026-12-24T16:54:43.000Z",
+   "seen": "2026-12-24T17:15:01.150Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gkcajmd62d",
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Pat Freiermuth (knee) will practice on Thursday"
   }
  ]
 }
