@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-24T18:03:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-24T18:20:40.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-24T12:12:47.000Z"
+  "shamsbot.bsky.social": "2026-12-24T18:21:31.000Z"
  },
  "claims": [
   {
@@ -3723,6 +3723,19 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Darius Garland: Expected to miss time with ankle injury \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5gpd2ocfx26|dontedivincenzo|out|status",
+   "at": "2026-12-24T18:21:31.000Z",
+   "seen": "2026-12-24T18:31:36.297Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5gpd2ocfx26",
+   "player": "Donte DiVincenzo",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Reporting for NBA Today on Minnesota's Donte DiVincenzo returning in 244 days from a torn Achilles on Christmas Day -- and the latest on Anthony Edwards' rehab:"
   }
  ]
 }
