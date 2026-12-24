@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-24T00:23:58.000Z",
+  "rotowirenba.bsky.social": "2026-12-24T00:47:48.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
@@ -3762,6 +3762,19 @@
    "kind": "benched",
    "confidence": 0.85,
    "text": "Jusuf Nurkic: Not starting Wednesday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5eu5kyu4x2n|graysonallen|active|return",
+   "at": "2026-12-24T00:45:44.000Z",
+   "seen": "2026-12-24T00:53:45.730Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5eu5kyu4x2n",
+   "player": "Grayson Allen",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Grayson Allen: Returns Wednesday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
   }
  ]
 }
