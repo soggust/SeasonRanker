@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-23T23:37:33.000Z",
+  "rotowirenba.bsky.social": "2026-12-24T00:23:58.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
@@ -3710,6 +3710,58 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Ryan Kalkbrenner: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5erycp5uq26|deanwade|none|starting",
+   "at": "2026-12-24T00:07:00.000Z",
+   "seen": "2026-12-24T00:31:51.229Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5erycp5uq26",
+   "player": "Dean Wade",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Dean Wade: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/dean-wade-4893"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5es4hkuda2g|scoothenderson|none|starting",
+   "at": "2026-12-24T00:09:19.000Z",
+   "seen": "2026-12-24T00:31:51.229Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5es4hkuda2g",
+   "player": "Scoot Henderson",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Scoot Henderson: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/scoot-henderson-5377"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5esw2otd72f|collingillespie|out|status",
+   "at": "2026-12-24T00:23:38.000Z",
+   "seen": "2026-12-24T00:31:51.229Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5esw2otd72f",
+   "player": "Collin Gillespie",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Collin Gillespie: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/collin-gillespie-5732"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5eswnxo2q2c|jusufnurkic|none|benched",
+   "at": "2026-12-24T00:23:58.000Z",
+   "seen": "2026-12-24T00:31:51.229Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5eswnxo2q2c",
+   "player": "Jusuf Nurkic",
+   "team": null,
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.85,
+   "text": "Jusuf Nurkic: Not starting Wednesday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
   }
  ]
 }

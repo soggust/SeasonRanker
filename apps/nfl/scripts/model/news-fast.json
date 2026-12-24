@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-23T22:43:49.266Z",
+  "adamscheftermirror.bsky.social": "2026-12-24T00:28:51.598Z",
   "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-23T23:21:45.431Z",
-  "rotoworld-fb.bsky.social": "2026-12-23T23:59:11.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-24T00:16:55.000Z",
   "rotowirenfl.bsky.social": "2026-12-23T23:00:10.000Z"
  },
  "claims": [
@@ -13594,6 +13594,32 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "TreVeyon Henderson (illness) remains out Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5esk2fejj26|tankdell|questionable|status",
+   "at": "2026-12-24T00:16:55.000Z",
+   "seen": "2026-12-24T00:31:51.229Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5esk2fejj26",
+   "player": "Tank Dell",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tank Dell (abdomen) questionable for Week 16"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5et7f4j2i2f|davanteadams|out|status",
+   "at": "2026-12-24T00:28:51.598Z",
+   "seen": "2026-12-24T00:31:51.229Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5et7f4j2i2f",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "More about the Rams ruling out star WR Davante Adams for their Christmas night showdown vs. the Seahawks, via @sarahbarshop:\n\nOriginal post"
   }
  ]
 }
