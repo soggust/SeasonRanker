@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-24T15:33:54.079Z",
-  "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
+  "adamscheftermirror.bsky.social": "2026-12-24T18:53:56.331Z",
+  "rapsheet.bsky.social": "2026-12-24T18:42:47.183Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-24T18:29:37.519Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T17:57:44.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T18:22:51.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-24T18:51:34.000Z",
+  "rotowirenfl.bsky.social": "2026-12-24T18:45:51.000Z"
  },
  "claims": [
   {
@@ -13815,6 +13815,84 @@
    "kind": "role",
    "confidence": 0.4,
    "text": "[Boyd] Colts DT Jerry Tillery was listed as a limited participant in yesterday’s practice due to personal reasons, and then he was waived today.\n\nHC Shane Steichen said it was in “the best interest of"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5gqdhxnmk2m|colstonloveland|active|status",
+   "at": "2026-12-24T18:42:47.183Z",
+   "seen": "2026-12-24T18:58:51.141Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5gqdhxnmk2m",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Pretty significant: Colston Loveland is officially a go. As is Cam Lewis, while Dillon Thieneman is questionable (though he was a full participant)."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5gqdhxnmk2m|camlewis|active|status",
+   "at": "2026-12-24T18:42:47.183Z",
+   "seen": "2026-12-24T18:58:51.141Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5gqdhxnmk2m",
+   "player": "Cam Lewis",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Pretty significant: Colston Loveland is officially a go. As is Cam Lewis, while Dillon Thieneman is questionable (though he was a full participant)."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5gqdhxnmk2m|dillonthieneman|questionable|status",
+   "at": "2026-12-24T18:42:47.183Z",
+   "seen": "2026-12-24T18:58:51.141Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5gqdhxnmk2m",
+   "player": "Dillon Thieneman",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Pretty significant: Colston Loveland is officially a go. As is Cam Lewis, while Dillon Thieneman is questionable (though he was a full participant)."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gqixkegi2a|colstonloveland|active|return",
+   "at": "2026-12-24T18:45:51.000Z",
+   "seen": "2026-12-24T18:58:51.141Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gqixkegi2a",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Colston Loveland: Set for Friday return \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gqt6kli62g|colstonloveland|active|status",
+   "at": "2026-12-24T18:51:34.000Z",
+   "seen": "2026-12-24T18:58:51.141Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gqt6kli62g",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Colston Loveland (knee) cleared to play in Week 16"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5gqxgdfvh2y|colstonloveland|active|return",
+   "at": "2026-12-24T18:53:56.331Z",
+   "seen": "2026-12-24T18:58:51.141Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5gqxgdfvh2y",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Bears TE Colston Loveland is set to return from his knee injury on Christmas Day vs. the Green Bay Packers.\n\nRepost of @BearsPR:\n\nOriginal post"
   }
  ]
 }
