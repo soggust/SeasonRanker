@@ -4,9 +4,9 @@
   "adamscheftermirror.bsky.social": "2026-12-24T21:58:57.284Z",
   "rapsheet.bsky.social": "2026-12-24T19:05:12.429Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
-  "insidenflnews.bsky.social": "2026-12-24T20:02:48.136Z",
+  "insidenflnews.bsky.social": "2026-12-24T22:18:18.022Z",
   "nflnewsposter.bsky.social": "2026-12-24T21:47:34.518Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T22:03:39.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-24T22:26:10.000Z",
   "rotowirenfl.bsky.social": "2026-12-24T22:04:05.000Z"
  },
  "claims": [
@@ -14426,6 +14426,32 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Antonio Williams, Stefon Diggs cleared to play"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h4k6crpp26|jeremiyahlove|limited|status",
+   "at": "2026-12-24T22:21:16.000Z",
+   "seen": "2026-12-24T22:27:54.649Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h4k6crpp26",
+   "player": "Jeremiyah Love",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Jeremiyah Love (ankle) officially limited again"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h4swikmk2t|amonrastbrown|out|status",
+   "at": "2026-12-24T22:26:10.000Z",
+   "seen": "2026-12-24T22:27:54.649Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h4swikmk2t",
+   "player": "Amon-Ra St. Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Amon-Ra St. Brown has broken rib, DNP on Thu."
   }
  ]
 }
