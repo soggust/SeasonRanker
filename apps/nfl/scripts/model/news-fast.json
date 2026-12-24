@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-24T18:53:56.331Z",
-  "rapsheet.bsky.social": "2026-12-24T18:42:47.183Z",
+  "adamscheftermirror.bsky.social": "2026-12-24T19:08:55.969Z",
+  "rapsheet.bsky.social": "2026-12-24T19:05:12.429Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
   "nflnewsposter.bsky.social": "2026-12-24T18:29:37.519Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T18:51:34.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T18:45:51.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-24T19:09:29.000Z",
+  "rotowirenfl.bsky.social": "2026-12-24T19:05:52.000Z"
  },
  "claims": [
   {
@@ -13893,6 +13893,110 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Bears TE Colston Loveland is set to return from his knee injury on Christmas Day vs. the Green Bay Packers.\n\nRepost of @BearsPR:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5grbc2ljk23|rhamondrestevenson|questionable|status",
+   "at": "2026-12-24T18:59:27.000Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5grbc2ljk23",
+   "player": "Rhamondre Stevenson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Rhamondre Stevenson: Misses practice Thursday \n\n https://www.rotowire.com/football/player/rhamondre-stevenson-15372"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25|warrenbrinson|questionable|status",
+   "at": "2026-12-24T19:05:12.429Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25",
+   "player": "Warren Brinson",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Packers list DT Warren Brinson (groin) as questionable and rule out CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring), and edge Collin Oliver (calf)."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25|brandoncisse|out|status",
+   "at": "2026-12-24T19:05:12.429Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25",
+   "player": "Brandon Cisse",
+   "team": "GB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Packers list DT Warren Brinson (groin) as questionable and rule out CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring), and edge Collin Oliver (calf)."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25|kamalhadden|out|status",
+   "at": "2026-12-24T19:05:12.429Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25",
+   "player": "Kamal Hadden",
+   "team": "GB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Packers list DT Warren Brinson (groin) as questionable and rule out CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring), and edge Collin Oliver (calf)."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25|collinoliver|out|status",
+   "at": "2026-12-24T19:05:12.429Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5grlkvahk25",
+   "player": "Collin Oliver",
+   "team": "GB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Packers list DT Warren Brinson (groin) as questionable and rule out CBs Brandon Cisse (ankle) and Kamal Hadden (hamstring), and edge Collin Oliver (calf)."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5grmquqru2v|joshjacobs|active|status",
+   "at": "2026-12-24T19:05:52.000Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5grmquqru2v",
+   "player": "Josh Jacobs",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Josh Jacobs: Will play Friday \n\n https://www.rotowire.com/football/player/josh-jacobs-13582"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5grsa6gdz2i|christianwatson|active|status",
+   "at": "2026-12-24T19:08:55.969Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5grsa6gdz2i",
+   "player": "Christian Watson",
+   "team": "GB",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Packers WR Christian Watson (quad) and RB Josh Jacobs (finger, illness) have no injury designation for Friday’s game against the Bears and are good to go.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5grsa6gdz2i|joshjacobs|active|status",
+   "at": "2026-12-24T19:08:55.969Z",
+   "seen": "2026-12-24T19:15:27.467Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5grsa6gdz2i",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Packers WR Christian Watson (quad) and RB Josh Jacobs (finger, illness) have no injury designation for Friday’s game against the Bears and are good to go.\n\nOriginal post"
   }
  ]
 }

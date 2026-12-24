@@ -1,54 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892926|warrenfoegele|out": {
-   "game": "401892926",
-   "start": "2026-12-14T19:00Z",
-   "team": "14",
-   "name": "Warren Foegele",
-   "status": "out",
-   "athlete": "3151036",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-07T22:09:00.000Z"
-   }
-  },
-  "401892926|williameklund|out": {
-   "game": "401892926",
-   "start": "2026-12-14T19:00Z",
-   "team": "14",
-   "name": "William Eklund",
-   "status": "out",
-   "athlete": "4874721",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-02T17:56:00.000Z"
-   }
-  },
-  "401892926|mattiassamuelsson|out": {
-   "game": "401892926",
-   "start": "2026-12-14T19:00Z",
-   "team": "2",
-   "name": "Mattias Samuelsson",
-   "status": "out",
-   "athlete": "4378656",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-05T22:30:00.000Z"
-   }
-  },
-  "401892926|noahostlund|out": {
-   "game": "401892926",
-   "start": "2026-12-14T19:00Z",
-   "team": "2",
-   "name": "Noah Ostlund",
-   "status": "out",
-   "athlete": "5080160",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-11-28T04:27:00.000Z"
-   }
-  },
   "401892927|portermartone|q": {
    "game": "401892927",
    "start": "2026-12-15T00:00Z",
@@ -383,18 +335,6 @@
    "espn": {
     "seen": "2026-12-13T17:31:15.622Z",
     "own": "2026-09-29T17:03:00.000Z"
-   }
-  },
-  "401892926|mattgrzelcyk|out": {
-   "game": "401892926",
-   "start": "2026-12-14T19:00Z",
-   "team": "2",
-   "name": "Matt Grzelcyk",
-   "status": "out",
-   "athlete": "3069448",
-   "espn": {
-    "seen": "2026-12-13T18:10:04.122Z",
-    "own": "2026-10-13T20:51:00.000Z"
    }
   },
   "401892927|traviskonecny|q": {
