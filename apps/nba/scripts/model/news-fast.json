@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-24T05:11:25.000Z",
+  "rotowirenba.bsky.social": "2026-12-24T06:14:11.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-24T02:07:37.000Z"
  },
@@ -3853,6 +3853,19 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Yanic Konan Niederhauser: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/yanic-konan-niederhauser-6616"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5fdbpqiaw2g|lukadoncic|questionable|status",
+   "at": "2026-12-24T05:16:29.000Z",
+   "seen": "2026-12-24T06:18:53.101Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5fdbpqiaw2g",
+   "player": "Luka Doncic",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Luka Doncic: Exits with quad injury Wednesday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
   }
  ]
 }
