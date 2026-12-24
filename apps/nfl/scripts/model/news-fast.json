@@ -5,8 +5,8 @@
   "rapsheet.bsky.social": "2026-12-23T20:40:33.452Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-23T20:35:16.793Z",
-  "nflnewsposter.bsky.social": "2026-12-24T15:22:13.187Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T17:17:17.000Z",
+  "nflnewsposter.bsky.social": "2026-12-24T17:59:07.215Z",
+  "rotoworld-fb.bsky.social": "2026-12-24T17:57:44.000Z",
   "rotowirenfl.bsky.social": "2026-12-24T17:30:16.000Z"
  },
  "claims": [
@@ -13724,6 +13724,58 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Chase Brown: Set to be listed as questionable \n\n https://www.rotowire.com/football/player/chase-brown-16934"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gn35ecl422|irving|questionable|status",
+   "at": "2026-12-24T17:44:26.000Z",
+   "seen": "2026-12-24T18:10:34.550Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gn35ecl422",
+   "player": "Irving",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Irving (ankle/personal) not practicing Thursday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gnd6oojl2t|treylonburks|out|status",
+   "at": "2026-12-24T17:48:56.000Z",
+   "seen": "2026-12-24T18:10:34.550Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gnd6oojl2t",
+   "player": "Treylon Burks",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Treylon Burks (quad) won't play vs. Vikings"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5gnfjmzak2j|alexsingleton|out|status",
+   "at": "2026-12-24T17:50:14.817Z",
+   "seen": "2026-12-24T18:10:34.550Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5gnfjmzak2j",
+   "player": "Alex Singleton",
+   "team": "DEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Klis] Broncos linebacker Alex Singleton undergoes ankle clean-up procedure, likely out until the playoffs www.9news.com/article/spor..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gnsww2tq2p|chasebrown|active|status",
+   "at": "2026-12-24T17:57:44.000Z",
+   "seen": "2026-12-24T18:10:34.550Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gnsww2tq2p",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Taylor 'feels good' about Chase Brown (ankle) facing Colts"
   }
  ]
 }
