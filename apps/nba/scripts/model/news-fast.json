@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-24T00:47:48.000Z",
+  "rotowirenba.bsky.social": "2026-12-24T01:10:16.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
@@ -3775,6 +3775,32 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Grayson Allen: Returns Wednesday \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5euosnqga24|cobywhite|active|return",
+   "at": "2026-12-24T00:55:22.000Z",
+   "seen": "2026-12-24T01:14:15.319Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5euosnqga24",
+   "player": "Coby White",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Coby White: Returns Wednesday \n\n https://www.rotowire.com/basketball/player/coby-white-4801"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5euyx7whc2k|keeganmurray|out|status",
+   "at": "2026-12-24T01:01:03.000Z",
+   "seen": "2026-12-24T01:14:15.319Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5euyx7whc2k",
+   "player": "Keegan Murray",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Keegan Murray: Out at least one more week \n\n https://www.rotowire.com/basketball/player/keegan-murray-5699"
   }
  ]
 }
