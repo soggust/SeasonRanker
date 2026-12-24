@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T22:18:18.022Z",
   "nflnewsposter.bsky.social": "2026-12-24T21:47:34.518Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T22:26:10.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-24T22:34:38.000Z",
   "rotowirenfl.bsky.social": "2026-12-24T22:04:05.000Z"
  },
  "claims": [
@@ -14452,6 +14452,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Amon-Ra St. Brown has broken rib, DNP on Thu."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h5c35lsr2r|brockbowers|active|status",
+   "at": "2026-12-24T22:34:38.000Z",
+   "seen": "2026-12-24T22:50:25.744Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h5c35lsr2r",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Brock Bowers full, Michael Mayer DNP on Thursday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h5c35lsr2r|michaelmayer|questionable|status",
+   "at": "2026-12-24T22:34:38.000Z",
+   "seen": "2026-12-24T22:50:25.744Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5h5c35lsr2r",
+   "player": "Michael Mayer",
+   "team": "LV",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Brock Bowers full, Michael Mayer DNP on Thursday"
   }
  ]
 }
