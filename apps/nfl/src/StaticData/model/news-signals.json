@@ -3,6 +3,83 @@
  "days": 2,
  "signals": [
   {
+   "team": "1",
+   "abbr": "ATL",
+   "athlete": "3917792",
+   "player": "Daniel Jones",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+   "at": "2026-12-23T22:48:46.000Z"
+  },
+  {
+   "team": "21",
+   "abbr": "PHI",
+   "athlete": "3929630",
+   "player": "Saquon Barkley",
+   "kind": "return",
+   "direction": "down",
+   "confidence": 0.5,
+   "headline": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season",
+   "at": "2026-12-23T22:33:21.000Z"
+  },
+  {
+   "team": "23",
+   "abbr": "PIT",
+   "athlete": null,
+   "player": "Will Howard",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.85,
+   "headline": "Steelers sign veteran QB Rush to practice squad, place DL Benton on IR",
+   "at": "2026-12-23T21:39:48.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4361788",
+   "player": "Cade Mays",
+   "kind": "return",
+   "direction": "down",
+   "confidence": 0.3,
+   "headline": "Lions' Campbell: It's unlikely center Mays returns, Sewell's timeline unclear",
+   "at": "2026-12-23T20:31:59.000Z"
+  },
+  {
+   "team": "22",
+   "abbr": "ARI",
+   "athlete": "4870808",
+   "player": "Jeremiyah Love",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+   "at": "2026-12-23T20:09:21.000Z"
+  },
+  {
+   "team": "27",
+   "abbr": "TB",
+   "athlete": "4240589",
+   "player": "Tristan Wirfs",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.5,
+   "headline": "Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
+   "at": "2026-12-23T19:07:21.000Z"
+  },
+  {
+   "team": "27",
+   "abbr": "TB",
+   "athlete": "3134362",
+   "player": "Vita Vea",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.5,
+   "headline": "Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
+   "at": "2026-12-23T19:07:21.000Z"
+  },
+  {
    "team": "3",
    "abbr": "CHI",
    "athlete": "4723086",
@@ -91,5 +168,5 @@
    "at": "2026-12-22T00:10:12.000Z"
   }
  ],
- "at": "2026-12-23T23:14:56.713Z"
+ "at": "2026-12-24T00:03:51.138Z"
 }

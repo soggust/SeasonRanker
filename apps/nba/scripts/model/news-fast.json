@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-23T23:27:57.000Z",
+  "rotowirenba.bsky.social": "2026-12-23T23:37:33.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-22T23:03:00.000Z"
  },
@@ -3697,6 +3697,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Anthony Davis: Ruled out for Wednesday \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5eqdo3wtk2a|ryankalkbrenner|none|starting",
+   "at": "2026-12-23T23:37:33.000Z",
+   "seen": "2026-12-24T00:03:51.138Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5eqdo3wtk2a",
+   "player": "Ryan Kalkbrenner",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Ryan Kalkbrenner: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/ryan-kalkbrenner-6567"
   }
  ]
 }
