@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-24T19:38:56.772Z",
+  "adamscheftermirror.bsky.social": "2026-12-24T20:28:55.775Z",
   "rapsheet.bsky.social": "2026-12-24T19:05:12.429Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T20:02:48.136Z",
   "nflnewsposter.bsky.social": "2026-12-24T20:19:16.213Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T20:03:10.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T20:22:55.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-24T20:48:38.000Z",
+  "rotowirenfl.bsky.social": "2026-12-24T20:32:30.000Z"
  },
  "claims": [
   {
@@ -14127,6 +14127,84 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Joe Burrow: Cleared to play Saturday \n\n https://www.rotowire.com/football/player/joe-burrow-14442"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gw3ddoic2p|jeremiyahlove|active|return",
+   "at": "2026-12-24T20:25:36.000Z",
+   "seen": "2026-12-24T20:56:46.879Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gw3ddoic2p",
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Cardinals activate Jeremiyah Love (ankle) from IR"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5gwbbmwyn2f|jeremiyahlove|active|return",
+   "at": "2026-12-24T20:28:55.775Z",
+   "seen": "2026-12-24T20:56:46.879Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5gwbbmwyn2f",
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Cardinals activated rookie RB Jeremiyah Love to their 53-man roster today, and the team is hoping he will play Sunday at New Orleans.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gweevrwf2o|jeremiyahlove|active|return",
+   "at": "2026-12-24T20:30:39.000Z",
+   "seen": "2026-12-24T20:56:46.879Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gweevrwf2o",
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Jeremiyah Love: Activated from injured reserve \n\n https://www.rotowire.com/football/player/jeremiyah-love-19235"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gwho6fl42v|carnelltate|questionable|status",
+   "at": "2026-12-24T20:32:30.000Z",
+   "seen": "2026-12-24T20:56:46.879Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5gwho6fl42v",
+   "player": "Carnell Tate",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Carnell Tate: Misses another practice \n\n https://www.rotowire.com/football/player/carnell-tate-19268"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gwm2twug26|carnelltate|questionable|status",
+   "at": "2026-12-24T20:34:57.000Z",
+   "seen": "2026-12-24T20:56:46.879Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gwm2twug26",
+   "player": "Carnell Tate",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Carnell Tate (ankle) misses another practice"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gxej6lvr2t|chasebrown|questionable|status",
+   "at": "2026-12-24T20:48:38.000Z",
+   "seen": "2026-12-24T20:56:46.879Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5gxej6lvr2t",
+   "player": "Chase Brown",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Chase Brown (ankle) upgrades to full, questionable"
   }
  ]
 }
