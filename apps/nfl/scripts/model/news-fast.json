@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-25T16:29:50.250Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T23:39:23.049Z",
-  "nflnewsposter.bsky.social": "2026-12-25T19:16:55.138Z",
-  "rotoworld-fb.bsky.social": "2026-12-25T19:16:48.000Z",
-  "rotowirenfl.bsky.social": "2026-12-25T19:38:29.000Z"
+  "nflnewsposter.bsky.social": "2026-12-25T20:08:37.107Z",
+  "rotoworld-fb.bsky.social": "2026-12-25T20:19:33.000Z",
+  "rotowirenfl.bsky.social": "2026-12-25T20:14:31.000Z"
  },
  "claims": [
   {
@@ -14738,6 +14738,110 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Quinshon Judkins: Clears concussion protocol \n\n https://www.rotowire.com/football/player/quinshon-judkins-18516"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jemvzky22g|carnelltate|out|status",
+   "at": "2026-12-25T19:51:18.232Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jemvzky22g",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Wyatt] Titans WR Carnell Tate has been ruled OUT for Sunday’s game vs the Raiders twitter.com/jwyattsports..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jepqwkm42y|travishunter|questionable|status",
+   "at": "2026-12-25T19:52:53.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jepqwkm42y",
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Coen: Travis Hunter (thumb) day-to-day"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jf7u2imy26|kcconcepcion|active|status",
+   "at": "2026-12-25T20:01:53.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jf7u2imy26",
+   "player": "KC Concepcion",
+   "team": "CLE",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "KC Concepcion (knee) good to go Week 16"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jf7wfoei22|quinshonjudkins|active|return",
+   "at": "2026-12-25T20:01:56.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jf7wfoei22",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Quinshon Judkins (concussion) to return Week 16"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5jfe753qc2r|carnelltate|out|status",
+   "at": "2026-12-25T20:04:19.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5jfe753qc2r",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Carnell Tate: Won't play Sunday \n\n https://www.rotowire.com/football/player/carnell-tate-19268"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jfpemplm2d|carnelltate|out|status",
+   "at": "2026-12-25T20:10:34.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jfpemplm2d",
+   "player": "Carnell Tate",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Carnell Tate (ankle) officially out for Week 16"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jg7frmdm2d|gregrousseau|active|status",
+   "at": "2026-12-25T20:19:32.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jg7frmdm2d",
+   "player": "Greg Rousseau",
+   "team": "BUF",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Greg Rousseau (knee) active for Week 16"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jg7guen726|mikemcglinchey|active|status",
+   "at": "2026-12-25T20:19:33.000Z",
+   "seen": "2026-12-25T20:24:13.401Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jg7guen726",
+   "player": "Mike McGlinchey",
+   "team": "DEN",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Mike McGlinchey (ankle) active vs. Bills"
   }
  ]
 }
