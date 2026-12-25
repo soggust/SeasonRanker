@@ -1,6 +1,40 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [],
- "at": "2026-12-24T03:49:04.666Z"
+ "signals": [
+  {
+   "team": "7",
+   "abbr": "DEN",
+   "athlete": "3978",
+   "player": "DeMar DeRozan",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+   "at": "2026-12-24T23:40:16.000Z"
+  },
+  {
+   "team": "16",
+   "abbr": "MIN",
+   "athlete": "4594268",
+   "player": "Anthony Edwards",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
+   "at": "2026-12-24T20:21:45.000Z"
+  },
+  {
+   "team": "16",
+   "abbr": "MIN",
+   "athlete": "3934673",
+   "player": "Donte DiVincenzo",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+   "at": "2026-12-24T19:11:54.000Z"
+  }
+ ],
+ "at": "2026-12-25T00:10:24.375Z"
 }

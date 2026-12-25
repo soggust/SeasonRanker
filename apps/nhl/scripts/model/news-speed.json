@@ -1,54 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892927|portermartone|q": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "15",
-   "name": "Porter Martone",
-   "status": "q",
-   "athlete": "5291941",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-12T14:53:00.000Z"
-   }
-  },
-  "401892927|danvladar|out": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "15",
-   "name": "Dan Vladar",
-   "status": "out",
-   "athlete": "3942459",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-07T16:44:00.000Z"
-   }
-  },
-  "401892927|matthewtkachuk|q": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "26",
-   "name": "Matthew Tkachuk",
-   "status": "q",
-   "athlete": "4024854",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-13T02:08:00.000Z"
-   }
-  },
-  "401892927|larseller|out": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "26",
-   "name": "Lars Eller",
-   "status": "out",
-   "athlete": "3946",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-12T17:29:00.000Z"
-   }
-  },
   "401892928|ivandemidov|q": {
    "game": "401892928",
    "start": "2026-12-15T00:30Z",
@@ -337,62 +289,6 @@
     "own": "2026-09-29T17:03:00.000Z"
    }
   },
-  "401892927|traviskonecny|q": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "15",
-   "name": "Travis Konecny",
-   "status": "q",
-   "athlete": "3900169",
-   "espn": {
-    "seen": "2026-12-13T18:10:04.122Z",
-    "own": "2026-12-13T18:00:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-13T20:15:46.042Z",
-    "own": "2026-12-13T18:00:50.847Z"
-   }
-  },
-  "401892927|camyork|q": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "15",
-   "name": "Cam York",
-   "status": "q",
-   "athlete": "4565235",
-   "espn": {
-    "seen": "2026-12-13T18:10:04.122Z",
-    "own": "2026-12-13T17:54:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-13T20:15:46.042Z",
-    "own": "2026-12-13T18:00:50.847Z"
-   }
-  },
-  "401892927|nikitagrebenkin|out": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "15",
-   "name": "Nikita Grebenkin",
-   "status": "out",
-   "athlete": "5188490",
-   "espn": {
-    "seen": "2026-12-13T18:10:04.122Z",
-    "own": "2026-10-10T16:58:00.000Z"
-   }
-  },
-  "401892927|jonahgadjovich|out": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "26",
-   "name": "Jonah Gadjovich",
-   "status": "out",
-   "athlete": "4233890",
-   "espn": {
-    "seen": "2026-12-13T18:10:04.122Z",
-    "own": "2026-11-19T16:20:00.000Z"
-   }
-  },
   "401892930|thatcherdemko|out": {
    "game": "401892930",
    "start": "2026-12-15T03:00Z",
@@ -403,35 +299,6 @@
    "espn": {
     "seen": "2026-12-13T18:10:04.122Z",
     "own": "2026-09-28T17:58:00.000Z"
-   }
-  },
-  "401892927|larseller|q": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "26",
-   "name": "Lars Eller",
-   "status": "q",
-   "athlete": "3946",
-   "espn": {
-    "seen": "2026-12-14T15:12:07.212Z",
-    "own": "2026-12-14T14:56:00.000Z"
-   }
-  },
-  "401892927|matthewtkachuk|out": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "26",
-   "name": "Matthew Tkachuk",
-   "status": "out",
-   "athlete": "4024854",
-   "espn": {
-    "seen": "2026-12-14T17:31:43.662Z",
-    "own": "2026-12-14T17:29:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-14T18:53:39.495Z",
-    "own": "2026-12-14T18:33:28.000Z",
-    "why": "@dailyfaceoff.bsky.social: Panthers’ Matthew Tkachuk to miss two games with uppe"
    }
   },
   "401892934|evanrodrigues|q": {
@@ -1353,22 +1220,6 @@
    "espn": {
     "seen": "2026-12-14T17:47:35.066Z",
     "own": "2026-10-19T13:56:00.000Z"
-   }
-  },
-  "401892927|portermartone|out": {
-   "game": "401892927",
-   "start": "2026-12-15T00:00Z",
-   "team": "15",
-   "name": "Porter Martone",
-   "status": "out",
-   "athlete": "5291941",
-   "espn": {
-    "seen": "2026-12-14T19:18:05.474Z",
-    "own": "2026-12-14T19:14:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-14T20:00:53.184Z",
-    "own": "2026-12-14T19:20:47.952Z"
    }
   },
   "401892930|tylertoffoli|out": {

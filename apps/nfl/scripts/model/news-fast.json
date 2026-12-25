@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-24T22:58:56.861Z",
+  "adamscheftermirror.bsky.social": "2026-12-25T00:03:58.444Z",
   "rapsheet.bsky.social": "2026-12-24T23:47:02.988Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T23:39:23.049Z",
   "nflnewsposter.bsky.social": "2026-12-24T21:47:34.518Z",
-  "rotoworld-fb.bsky.social": "2026-12-24T22:34:38.000Z",
-  "rotowirenfl.bsky.social": "2026-12-24T22:04:05.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-25T00:04:27.000Z",
+  "rotowirenfl.bsky.social": "2026-12-24T23:52:42.000Z"
  },
  "claims": [
   {
@@ -14504,6 +14504,32 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Bears S Dillon Thieneman has cleared the NFL’s concussion protocol and does not carry a game designation for tomorrow. He’s good to go."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5hbnnmfon2m|tankdell|out|status",
+   "at": "2026-12-24T23:52:42.000Z",
+   "seen": "2026-12-25T00:10:24.375Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5hbnnmfon2m",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Tank Dell: Inactive Thursday night \n\n https://www.rotowire.com/football/player/tank-dell-16935"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5hcbskxsb2i|tankdell|out|status",
+   "at": "2026-12-25T00:03:58.444Z",
+   "seen": "2026-12-25T00:10:24.375Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5hcbskxsb2i",
+   "player": "Tank Dell",
+   "team": "HOU",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.96,
+   "text": "Tank Dell is inactive tonight:\n\nRepost of @HoustonTexans:\n\nOriginal post"
   }
  ]
 }
