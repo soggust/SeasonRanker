@@ -6,7 +6,7 @@
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T23:39:23.049Z",
   "nflnewsposter.bsky.social": "2026-12-25T05:09:59.914Z",
-  "rotoworld-fb.bsky.social": "2026-12-25T13:10:19.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-25T15:12:19.000Z",
   "rotowirenfl.bsky.social": "2026-12-25T05:55:41.000Z"
  },
  "claims": [
@@ -14543,6 +14543,19 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Woody Marks: Injures ankle in Week 16 \n\n https://www.rotowire.com/football/player/woody-marks-18449"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5iv22tp2c2p|mixon|none|starting",
+   "at": "2026-12-25T15:12:19.000Z",
+   "seen": "2026-12-25T15:14:01.568Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5iv22tp2c2p",
+   "player": "Mixon",
+   "team": "SEA",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "PFT: Seahawks to make Mixon their starter vs. LAR"
   }
  ]
 }
