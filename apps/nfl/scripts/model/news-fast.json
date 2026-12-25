@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-25T16:29:50.250Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T23:39:23.049Z",
-  "nflnewsposter.bsky.social": "2026-12-25T15:31:24.179Z",
-  "rotoworld-fb.bsky.social": "2026-12-25T15:12:19.000Z",
-  "rotowirenfl.bsky.social": "2026-12-25T05:55:41.000Z"
+  "nflnewsposter.bsky.social": "2026-12-25T17:39:17.107Z",
+  "rotoworld-fb.bsky.social": "2026-12-25T17:34:51.000Z",
+  "rotowirenfl.bsky.social": "2026-12-25T17:22:09.000Z"
  },
  "claims": [
   {
@@ -14647,6 +14647,32 @@
    "kind": "role",
    "confidence": 0.6,
    "text": "The Seahawks are planning to elevate RB Joe Mixon from the practice squad for tonight’s against the Rams — his first game since the playoffs after the 2024 season. \n\nEmmanuel Wilson should be the lead"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5j477wu5y2b|tommydevito|active|starting",
+   "at": "2026-12-25T17:20:28.000Z",
+   "seen": "2026-12-25T17:42:47.669Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5j477wu5y2b",
+   "player": "Tommy DeVito",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Tommy DeVito: Expected to start at QB on Sunday \n\n https://www.rotowire.com/football/player/tommy-devito-16797"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5j4ispsjf2f|masonrudolph|none|status",
+   "at": "2026-12-25T17:25:50.000Z",
+   "seen": "2026-12-25T17:42:47.669Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5j4ispsjf2f",
+   "player": "Mason Rudolph",
+   "team": "PIT",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Steelers won't place Rudolph on injured reserve"
   }
  ]
 }
