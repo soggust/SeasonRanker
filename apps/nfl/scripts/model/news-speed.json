@@ -16142,6 +16142,11 @@
    "sleeper": {
     "seen": "2026-12-25T20:08:48.126Z",
     "own": "2026-12-25T19:35:38.221Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-25T20:24:13.401Z",
+    "own": "2026-12-25T19:52:53.000Z",
+    "why": "@rotoworld-fb.bsky.social: Coen: Travis Hunter (thumb) day-to-day"
    }
   },
   "401873154|chrisrodriguez|q": {
@@ -17986,6 +17991,11 @@
    "espn": {
     "seen": "2026-12-25T20:13:54.678Z",
     "own": "2026-12-24T20:32:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-25T20:24:13.401Z",
+    "own": "2026-12-25T20:10:34.000Z",
+    "why": "@rotoworld-fb.bsky.social: Carnell Tate (ankle) officially out for Week 16"
    }
   },
   "401873142|mikedanna|out": {
@@ -18010,6 +18020,30 @@
    "espn": {
     "seen": "2026-12-25T20:17:48.721Z",
     "own": "2026-12-25T20:07:00.000Z"
+   }
+  },
+  "401873146|drakelondon|out": {
+   "game": "401873146",
+   "start": "2026-12-27T18:00Z",
+   "team": "1",
+   "name": "Drake London",
+   "status": "out",
+   "athlete": "4426502",
+   "espn": {
+    "seen": "2026-12-25T20:43:17.996Z",
+    "own": "2026-12-25T20:33:00.000Z"
+   }
+  },
+  "401873146|bijanrobinson|out": {
+   "game": "401873146",
+   "start": "2026-12-27T18:00Z",
+   "team": "1",
+   "name": "Bijan Robinson",
+   "status": "out",
+   "athlete": "4430807",
+   "espn": {
+    "seen": "2026-12-25T20:43:17.996Z",
+    "own": "2026-12-25T20:32:00.000Z"
    }
   }
  }

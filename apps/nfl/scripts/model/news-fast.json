@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-25T16:29:50.250Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T23:39:23.049Z",
-  "nflnewsposter.bsky.social": "2026-12-25T20:08:37.107Z",
-  "rotoworld-fb.bsky.social": "2026-12-25T20:19:33.000Z",
-  "rotowirenfl.bsky.social": "2026-12-25T20:14:31.000Z"
+  "nflnewsposter.bsky.social": "2026-12-25T20:45:08.141Z",
+  "rotoworld-fb.bsky.social": "2026-12-25T20:42:02.000Z",
+  "rotowirenfl.bsky.social": "2026-12-25T20:39:49.000Z"
  },
  "claims": [
   {
@@ -14842,6 +14842,97 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Mike McGlinchey (ankle) active vs. Bills"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jh6kyugk2g|bijanrobinson|out|status",
+   "at": "2026-12-25T20:36:58.137Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jh6kyugk2g",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Rapoport] For the Falcons, RB Bijan Robinson and WR Drake London have both been ruled out. twitter.com/RapSheet/sta..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jh6kyugk2g|drakelondon|out|status",
+   "at": "2026-12-25T20:36:58.137Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jh6kyugk2g",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Rapoport] For the Falcons, RB Bijan Robinson and WR Drake London have both been ruled out. twitter.com/RapSheet/sta..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5jhblmpw52x|drakelondon|out|status",
+   "at": "2026-12-25T20:38:39.000Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5jhblmpw52x",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Drake London: Won't play Sunday \n\n https://www.rotowire.com/football/player/drake-london-15868"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5jhdoptwf2x|bijanrobinson|out|status",
+   "at": "2026-12-25T20:39:49.000Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5jhdoptwf2x",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bijan Robinson: Won't play in Week 16 \n\n https://www.rotowire.com/football/player/bijan-robinson-16739"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jhhmgzti2a|bijanrobinson|out|status",
+   "at": "2026-12-25T20:42:01.000Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jhhmgzti2a",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bijan Robinson (knee) ruled out for Week 16"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jhhnis2u2a|drakelondon|out|status",
+   "at": "2026-12-25T20:42:02.000Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5jhhnis2u2a",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Drake London (concussion) out for Week 16"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jhn6ckyc2e|kevinzeitler|questionable|status",
+   "at": "2026-12-25T20:45:08.141Z",
+   "seen": "2026-12-25T20:45:33.614Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5jhn6ckyc2e",
+   "player": "Kevin Zeitler",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "[Packers] Injury update: G Kevin Zeitler (quad) is questionable to return. twitter.com/packers/stat..."
   }
  ]
 }
