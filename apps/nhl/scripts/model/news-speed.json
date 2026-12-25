@@ -1,126 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892930|igorchernyshov|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "18",
-   "name": "Igor Chernyshov",
-   "status": "out",
-   "athlete": "5216907",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-11T20:16:00.000Z"
-   }
-  },
-  "401892930|quentinmusty|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "18",
-   "name": "Quentin Musty",
-   "status": "out",
-   "athlete": "5149209",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-11-15T23:51:00.000Z"
-   }
-  },
-  "401892930|kylekeyser|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "18",
-   "name": "Kyle Keyser",
-   "status": "out",
-   "athlete": "4329962",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-09-28T22:10:00.000Z"
-   }
-  },
-  "401892930|jakedebrusk|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Jake DeBrusk",
-   "status": "out",
-   "athlete": "3900240",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-12T20:38:00.000Z"
-   }
-  },
-  "401892930|brendangallagher|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Brendan Gallagher",
-   "status": "out",
-   "athlete": "5614",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-07T18:39:00.000Z"
-   }
-  },
-  "401892930|zeevbuium|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Zeev Buium",
-   "status": "out",
-   "athlete": "5206642",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-07T18:39:00.000Z"
-   }
-  },
-  "401892930|filipchytil|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Filip Chytil",
-   "status": "out",
-   "athlete": "4233643",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-12-03T18:32:00.000Z"
-   }
-  },
-  "401892930|guillaumebrisebois|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Guillaume Brisebois",
-   "status": "out",
-   "athlete": "3942866",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-11-13T22:59:00.000Z"
-   }
-  },
-  "401892930|mackenziemaceachern|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Mackenzie MacEachern",
-   "status": "out",
-   "athlete": "3069342",
-   "espn": {
-    "seen": "2026-12-13T17:31:15.622Z",
-    "own": "2026-09-29T17:03:00.000Z"
-   }
-  },
-  "401892930|thatcherdemko|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "22",
-   "name": "Thatcher Demko",
-   "status": "out",
-   "athlete": "3096217",
-   "espn": {
-    "seen": "2026-12-13T18:10:04.122Z",
-    "own": "2026-09-28T17:58:00.000Z"
-   }
-  },
   "401892934|evanrodrigues|q": {
    "game": "401892934",
    "start": "2026-12-16T00:00Z",
@@ -1042,22 +922,6 @@
     "own": "2026-10-19T13:56:00.000Z"
    }
   },
-  "401892930|tylertoffoli|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "18",
-   "name": "Tyler Toffoli",
-   "status": "out",
-   "athlete": "5550",
-   "espn": {
-    "seen": "2026-12-14T19:40:07.503Z",
-    "own": "2026-12-14T19:29:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-14T20:00:53.184Z",
-    "own": "2026-12-14T19:35:47.960Z"
-   }
-  },
   "401892935|trevorvanriemsdyk|out": {
    "game": "401892935",
    "start": "2026-12-16T00:00Z",
@@ -1084,18 +948,6 @@
     "seen": "2026-12-15T00:04:12.191Z",
     "own": "2026-12-14T23:27:06.000Z",
     "why": "@dailyfaceoff.bsky.social: Sceptres’ Ella Shelton suspended two games for hit on"
-   }
-  },
-  "401892930|sarahwozniewicz|out": {
-   "game": "401892930",
-   "start": "2026-12-15T03:00Z",
-   "team": "18",
-   "name": "Sarah Wozniewicz",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-15T01:07:54.421Z",
-    "own": "2026-12-15T00:47:54.000Z",
-    "why": "@dailyfaceoff.bsky.social: Charge place Sarah Wozniewicz on LTIR with upper-body"
    }
   },
   "401892931|sarahwozniewicz|out": {
