@@ -1,8 +1,8 @@
 {
- "at": "2026-12-24T09:24:55.758Z",
+ "at": "2026-12-25T09:25:39.853Z",
  "baseline": {
-  "from": "2026-11-19",
-  "to": "2026-12-17"
+  "from": "2026-11-20",
+  "to": "2026-12-18"
  },
  "checks": [
   {
@@ -133,7 +133,7 @@
   },
   {
    "examples": [],
-   "headline": "Model files 1107h old, 0 open bets overdue to grade; Odds API credits 49% left; 0 bets placed in a week of 0 games",
+   "headline": "Model files 1131h old, 0 open bets overdue to grade; Odds API credits 48% left; 0 bets placed in a week of 0 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
@@ -141,7 +141,7 @@
    "needs": null,
    "rows": [
     {
-     "ageH": 1107,
+     "ageH": 1131,
      "at": "2026-11-08T00:06:23-06:00",
      "key": "files",
      "overdue": 0
@@ -150,8 +150,8 @@
      "cycleEnd": "2027-01-01T00:04:40.950Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 9889,
-     "share": 0.4945
+     "remaining": 9682,
+     "share": 0.4841
     },
     {
      "down": [],
@@ -167,11 +167,11 @@
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 1107
+   "value": 1131
   },
   {
    "examples": [],
-   "headline": "13 segments tested on 285 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-12-24): none of 37 segments losing on 276507 rows.",
+   "headline": "13 segments tested on 285 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-12-25): none of 37 segments losing on 276507 rows.",
    "how": "each graded row's log loss gain over the Book (its priced chance against the Book's no-vig: on the result and against the close, half each), a game's rows sharing their weight; a segment's mean, its standard error by game, z; the leaks ranked by the units staked into them in the last 28 days. Each leak's fix a candidate only: it ships when the replay gate passes it (node libs/ranker/scripts/model/gate.mjs --candidate <the fix>)",
    "id": "C23",
    "metric": "leaks",
@@ -1070,8 +1070,8 @@
  },
  "v": 1,
  "window": {
-  "from": "2026-12-17",
-  "to": "2026-12-24"
+  "from": "2026-12-18",
+  "to": "2026-12-25"
  },
  "writeups": {
   "calls": 0,
