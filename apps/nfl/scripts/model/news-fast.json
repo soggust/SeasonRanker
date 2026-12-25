@@ -5,7 +5,7 @@
   "rapsheet.bsky.social": "2026-12-24T23:47:02.988Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-24T23:39:23.049Z",
-  "nflnewsposter.bsky.social": "2026-12-25T05:09:59.914Z",
+  "nflnewsposter.bsky.social": "2026-12-25T15:31:24.179Z",
   "rotoworld-fb.bsky.social": "2026-12-25T15:12:19.000Z",
   "rotowirenfl.bsky.social": "2026-12-25T05:55:41.000Z"
  },
@@ -14556,6 +14556,58 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "PFT: Seahawks to make Mixon their starter vs. LAR"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j|zachcharbonnet|out|status",
+   "at": "2026-12-25T15:31:24.179Z",
+   "seen": "2026-12-25T15:32:25.088Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j",
+   "player": "Zach Charbonnet",
+   "team": "SEA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Rapoport] Seahawks are planning to elevate RB Joe Mixon from practice squad for tonight’s against the Rams — his 1st game since the playoffs after the 2024 season.\n\nEmmanuel Wilson should be the lead"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j|jadarianprice|out|status",
+   "at": "2026-12-25T15:31:24.179Z",
+   "seen": "2026-12-25T15:32:25.088Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j",
+   "player": "Jadarian Price",
+   "team": "SEA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Rapoport] Seahawks are planning to elevate RB Joe Mixon from practice squad for tonight’s against the Rams — his 1st game since the playoffs after the 2024 season.\n\nEmmanuel Wilson should be the lead"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j|emmanuelwilson|none|role",
+   "at": "2026-12-25T15:31:24.179Z",
+   "seen": "2026-12-25T15:32:25.088Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j",
+   "player": "Emmanuel Wilson",
+   "team": "SEA",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.8,
+   "text": "[Rapoport] Seahawks are planning to elevate RB Joe Mixon from practice squad for tonight’s against the Rams — his 1st game since the playoffs after the 2024 season.\n\nEmmanuel Wilson should be the lead"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j|joemixon|none|role",
+   "at": "2026-12-25T15:31:24.179Z",
+   "seen": "2026-12-25T15:32:25.088Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5iw46eul22j",
+   "player": "Joe Mixon",
+   "team": "SEA",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.6,
+   "text": "[Rapoport] Seahawks are planning to elevate RB Joe Mixon from practice squad for tonight’s against the Rams — his 1st game since the playoffs after the 2024 season.\n\nEmmanuel Wilson should be the lead"
   }
  ]
 }
