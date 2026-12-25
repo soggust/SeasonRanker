@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-25T20:34:44.000Z",
+  "rotowirenba.bsky.social": "2026-12-25T22:19:29.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-25T14:46:28.000Z"
+  "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
  "claims": [
   {
@@ -3827,6 +3827,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Rui Hachimura: Won't play against Golden State \n\n https://www.rotowire.com/basketball/player/rui-hachimura-4778"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jjhljgvl2a|lebronjames|active|status",
+   "at": "2026-12-25T21:17:48.000Z",
+   "seen": "2026-12-25T22:20:19.571Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jjhljgvl2a",
+   "player": "LeBron James",
+   "team": "LAL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "LeBron James: Will play Friday \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jlf7tqz624|kyshawngeorge|none|status",
+   "at": "2026-12-25T21:52:16.000Z",
+   "seen": "2026-12-25T22:20:19.571Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jlf7tqz624",
+   "player": "Kyshawn George",
+   "team": null,
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Kyshawn George: Dealing with right groin soreness \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jliq5mz32a|anthonydavis|questionable|status",
+   "at": "2026-12-25T21:54:14.000Z",
+   "seen": "2026-12-25T22:20:19.571Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jliq5mz32a",
+   "player": "Anthony Davis",
+   "team": "LAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Anthony Davis: Questionable to face Portland \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
   }
  ]
 }
