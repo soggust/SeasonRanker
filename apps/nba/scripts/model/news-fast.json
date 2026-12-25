@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-25T00:43:26.000Z",
+  "rotowirenba.bsky.social": "2026-12-25T01:17:33.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-24T23:38:56.000Z"
+  "shamsbot.bsky.social": "2026-12-25T01:05:18.000Z"
  },
  "claims": [
   {
@@ -3762,6 +3762,45 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Alex Caruso: Off injury report for Christmas Day \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5hfqsw3rq27|lukadoncic|out|status",
+   "at": "2026-12-25T01:05:18.000Z",
+   "seen": "2026-12-25T01:24:59.043Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5hfqsw3rq27",
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Lakers' Luka Doncic is out for Christmas Day against the Philadelphia 76ers due to a right quad contusion."
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5hftsy2g22f|lebronjames|active|status",
+   "at": "2026-12-25T01:07:44.000Z",
+   "seen": "2026-12-25T01:24:59.043Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5hftsy2g22f",
+   "player": "LeBron James",
+   "team": "LAL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "LeBron James: Probable for Christmas Day \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5hgfeus2h26|lukadoncic|out|status",
+   "at": "2026-12-25T01:17:33.000Z",
+   "seen": "2026-12-25T01:24:59.043Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5hgfeus2h26",
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Luka Doncic: Won't play Christmas Day \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
   }
  ]
 }
