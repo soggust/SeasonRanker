@@ -4,7 +4,7 @@
   "johnston-bot.bsky.social": "2026-12-23T01:32:14.887Z",
   "notfriedgehnic.bsky.social": "2026-12-22T23:35:30.625Z",
   "dailyfaceoff.bsky.social": "2026-12-26T17:12:21.000Z",
-  "dfotoronto.bsky.social": "2026-12-26T15:08:16.000Z",
+  "dfotoronto.bsky.social": "2026-12-26T17:50:24.000Z",
   "marklazerus.bsky.social": "2026-12-26T17:05:22.341Z"
  },
  "claims": [
@@ -1801,6 +1801,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Slovakia’s Lukas Tomka suspended five World Junior games following pre-tournament hit"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5lodnfhgt2d|anthonystolarz|none|starting",
+   "at": "2026-12-26T17:50:24.000Z",
+   "seen": "2026-12-26T18:04:54.697Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5lodnfhgt2d",
+   "player": "Anthony Stolarz",
+   "team": "TOR",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.6,
+   "text": "Leafs lineup news: Anthony Stolarz projected to start vs. Canadiens, Ben Danford skates as extra"
   }
  ]
 }

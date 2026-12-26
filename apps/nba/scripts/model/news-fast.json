@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T17:41:09.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T17:59:53.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4048,6 +4048,32 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Ja Morant: Not starting in return \n\n https://www.rotowire.com/basketball/player/ja-morant-4761"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5loqyajm62x|jamorant|none|starting",
+   "at": "2026-12-26T17:57:51.000Z",
+   "seen": "2026-12-26T18:04:54.697Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5loqyajm62x",
+   "player": "Ja Morant",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Ja Morant: Starting Saturday \n\n https://www.rotowire.com/basketball/player/ja-morant-4761"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5loumsj2c26|scoothenderson|none|benched",
+   "at": "2026-12-26T17:59:53.000Z",
+   "seen": "2026-12-26T18:04:54.697Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5loumsj2c26",
+   "player": "Scoot Henderson",
+   "team": null,
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.9,
+   "text": "Scoot Henderson: Not starting Saturday \n\n https://www.rotowire.com/basketball/player/scoot-henderson-5377"
   }
  ]
 }
