@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-26T14:44:11.292Z",
+  "adamscheftermirror.bsky.social": "2026-12-26T17:34:11.360Z",
   "rapsheet.bsky.social": "2026-12-25T21:03:38.869Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-26T03:35:47.317Z",
-  "nflnewsposter.bsky.social": "2026-12-26T16:48:54.556Z",
+  "nflnewsposter.bsky.social": "2026-12-26T17:26:53.507Z",
   "rotoworld-fb.bsky.social": "2026-12-26T06:18:26.000Z",
-  "rotowirenfl.bsky.social": "2026-12-26T13:47:45.000Z"
+  "rotowirenfl.bsky.social": "2026-12-26T17:21:32.000Z"
  },
  "claims": [
   {
@@ -15310,6 +15310,71 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Davante Adams: Still affected by hamstring issue \n\n https://www.rotowire.com/football/player/davante-adams-9455"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5lmq2eqnd2h|patfreiermuth|out|status",
+   "at": "2026-12-26T17:21:32.000Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5lmq2eqnd2h",
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Pat Freiermuth: Ruled out for Week 16 \n\n https://www.rotowire.com/football/player/pat-freiermuth-15267"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lmzm5wh22p|chrisboswell|active|status",
+   "at": "2026-12-26T17:26:53.507Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lmzm5wh22p",
+   "player": "Chris Boswell",
+   "team": "PIT",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Lauten] Steelers made the following injury updates vs. CAR:\n\n-K Chris Boswell (back - upgraded from Questionable to no designation)\n\n-TE Pat Freiermuth (knee/hamstring - downgraded from Questionable "
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lmzm5wh22p|patfreiermuth|out|status",
+   "at": "2026-12-26T17:26:53.507Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lmzm5wh22p",
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "[Lauten] Steelers made the following injury updates vs. CAR:\n\n-K Chris Boswell (back - upgraded from Questionable to no designation)\n\n-TE Pat Freiermuth (knee/hamstring - downgraded from Questionable "
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lmzm5wh22p|nickherbig|active|status",
+   "at": "2026-12-26T17:26:53.507Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lmzm5wh22p",
+   "player": "Nick Herbig",
+   "team": "PIT",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Lauten] Steelers made the following injury updates vs. CAR:\n\n-K Chris Boswell (back - upgraded from Questionable to no designation)\n\n-TE Pat Freiermuth (knee/hamstring - downgraded from Questionable "
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5lngnzjwq2n|patfreiermuth|out|status",
+   "at": "2026-12-26T17:34:11.360Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5lngnzjwq2n",
+   "player": "Pat Freiermuth",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Steelers downgraded TE Pat Freiermuth (knee/hamstring) to out for Sunday’s game against Carolina.\n\nOriginal post"
   }
  ]
 }

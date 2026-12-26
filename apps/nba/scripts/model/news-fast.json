@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T17:07:34.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T17:41:09.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4022,6 +4022,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Kyshawn George: Ruled out Saturday \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5lnovnxes2d|calebwilson|active|status",
+   "at": "2026-12-26T17:38:48.000Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5lnovnxes2d",
+   "player": "Caleb Wilson",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Caleb Wilson: Upgraded to probable \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5lnt4fesb2k|jamorant|active|starting",
+   "at": "2026-12-26T17:41:09.000Z",
+   "seen": "2026-12-26T17:44:19.475Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5lnt4fesb2k",
+   "player": "Ja Morant",
+   "team": "MEM",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Ja Morant: Not starting in return \n\n https://www.rotowire.com/basketball/player/ja-morant-4761"
   }
  ]
 }
