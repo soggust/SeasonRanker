@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T22:11:01.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T23:08:53.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4100,6 +4100,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jusuf Nurkic: Out Saturday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5m5q2lbe72t|kelelware|questionable|status",
+   "at": "2026-12-26T22:25:46.000Z",
+   "seen": "2026-12-26T23:19:49.012Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5m5q2lbe72t",
+   "player": "Kel'el Ware",
+   "team": "MIA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Kel'el Ware: Questionable for Sunday \n\n https://www.rotowire.com/basketball/player/kelel-ware-6275"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5m6r5utdc2k|victorwembanyama|doubtful|status",
+   "at": "2026-12-26T22:44:17.000Z",
+   "seen": "2026-12-26T23:19:49.012Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5m6r5utdc2k",
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.94,
+   "text": "Victor Wembanyama: Doubtful for Sunday \n\n https://www.rotowire.com/basketball/player/victor-wembanyama-5809"
   }
  ]
 }
