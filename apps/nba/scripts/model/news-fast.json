@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-25T23:49:37.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T00:15:47.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -3931,6 +3931,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Caleb Wilson: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jtfu5i4p2c|jusufnurkic|questionable|status",
+   "at": "2026-12-26T00:15:47.000Z",
+   "seen": "2026-12-26T00:18:39.837Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jtfu5i4p2c",
+   "player": "Jusuf Nurkic",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jusuf Nurkic: Questionable against Pacers \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
   }
  ]
 }

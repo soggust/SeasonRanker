@@ -3,6 +3,61 @@
  "days": 2,
  "signals": [
   {
+   "team": "26",
+   "abbr": "SEA",
+   "athlete": "3116385",
+   "player": "Joe Mixon",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.8,
+   "headline": "Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams",
+   "at": "2026-12-25T22:48:07.000Z"
+  },
+  {
+   "team": "5",
+   "abbr": "CLE",
+   "athlete": "4685702",
+   "player": "Quinshon Judkins",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+   "at": "2026-12-25T21:41:45.000Z"
+  },
+  {
+   "team": "22",
+   "abbr": "ARI",
+   "athlete": "4870808",
+   "player": "Jeremiyah Love",
+   "kind": "restriction",
+   "direction": "down",
+   "confidence": 0.8,
+   "headline": "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "at": "2026-12-25T20:18:32.000Z"
+  },
+  {
+   "team": "3",
+   "abbr": "CHI",
+   "athlete": "4686907",
+   "player": "Logan Jones",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Bears center Jones replaces Bradbury, makes first NFL start",
+   "at": "2026-12-25T20:00:30.000Z"
+  },
+  {
+   "team": "3",
+   "abbr": "CHI",
+   "athlete": "3116729",
+   "player": "Garrett Bradbury",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Bears center Jones replaces Bradbury, makes first NFL start",
+   "at": "2026-12-25T20:00:30.000Z"
+  },
+  {
    "team": "22",
    "abbr": "ARI",
    "athlete": "4870808",
@@ -69,5 +124,5 @@
    "at": "2026-12-24T01:30:08.000Z"
   }
  ],
- "at": "2026-12-25T22:58:16.716Z"
+ "at": "2026-12-26T00:18:39.837Z"
 }
