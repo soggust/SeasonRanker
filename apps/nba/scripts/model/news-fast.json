@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-25T23:27:00.000Z",
+  "rotowirenba.bsky.social": "2026-12-25T23:49:37.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -3905,6 +3905,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Kyrie Irving: Sitting out Saturday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jrfwqv6a2n|zionwilliamson|active|status",
+   "at": "2026-12-25T23:40:02.000Z",
+   "seen": "2026-12-25T23:58:04.152Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jrfwqv6a2n",
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Zion Williamson: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/zion-williamson-4777"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jrx2l7ri26|calebwilson|questionable|status",
+   "at": "2026-12-25T23:49:37.000Z",
+   "seen": "2026-12-25T23:58:04.152Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jrx2l7ri26",
+   "player": "Caleb Wilson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Caleb Wilson: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
   }
  ]
 }
