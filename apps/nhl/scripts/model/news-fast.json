@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-23T01:32:14.887Z",
   "notfriedgehnic.bsky.social": "2026-12-22T23:35:30.625Z",
-  "dailyfaceoff.bsky.social": "2026-12-26T17:12:21.000Z",
-  "dfotoronto.bsky.social": "2026-12-26T18:08:04.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-26T18:51:45.000Z",
+  "dfotoronto.bsky.social": "2026-12-26T18:40:10.000Z",
   "marklazerus.bsky.social": "2026-12-26T17:05:22.341Z"
  },
  "claims": [
@@ -1814,6 +1814,45 @@
    "kind": "starting",
    "confidence": 0.6,
    "text": "Leafs lineup news: Anthony Stolarz projected to start vs. Canadiens, Ben Danford skates as extra"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5lr4npghh2c|christanev|active|status",
+   "at": "2026-12-26T18:40:10.000Z",
+   "seen": "2026-12-26T18:52:46.683Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5lr4npghh2c",
+   "player": "Chris Tanev",
+   "team": "TOR",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Maple Leafs activate Chris Tanev from injured reserve"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5lrrelyec22|mikkorantanen|out|status",
+   "at": "2026-12-26T18:51:45.000Z",
+   "seen": "2026-12-26T18:52:46.683Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5lrrelyec22",
+   "player": "Mikko Rantanen",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Stars’ Mikko Rantanen, Jason Robertson out a few weeks with injuries"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5lrrelyec22|jasonrobertson|out|status",
+   "at": "2026-12-26T18:51:45.000Z",
+   "seen": "2026-12-26T18:52:46.683Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5lrrelyec22",
+   "player": "Jason Robertson",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Stars’ Mikko Rantanen, Jason Robertson out a few weeks with injuries"
   }
  ]
 }
