@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T20:46:21.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T22:11:01.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3x7zetrrq2a|stephencurry|active|return",
-   "at": "2026-12-05T21:14:20.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "shamsbot.bsky.social",
-   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n3x7zetrrq2a",
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.8,
-   "text": "Golden State's Stephen Curry is expected to return to action on Monday against the New Orleans Pelicans after missing nearly one month due to an oblique abdominal tear, sources tell ESPN."
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46meclf7q2u|jamalmurray|questionable|status",
    "at": "2026-12-08T19:45:10.000Z",
@@ -4100,6 +4087,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Coby White: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/coby-white-4801"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5lzpzp3jc2a|jusufnurkic|out|status",
+   "at": "2026-12-26T21:14:10.000Z",
+   "seen": "2026-12-26T22:14:45.966Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5lzpzp3jc2a",
+   "player": "Jusuf Nurkic",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jusuf Nurkic: Out Saturday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
   }
  ]
 }
