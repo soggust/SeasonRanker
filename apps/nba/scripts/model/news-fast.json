@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T00:21:36.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T00:45:51.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -3957,6 +3957,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Lauri Markkanen: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/lauri-markkanen-4119"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jv3mzadh26|alexcaruso|active|starting",
+   "at": "2026-12-26T00:45:51.000Z",
+   "seen": "2026-12-26T01:06:38.002Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5jv3mzadh26",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Alex Caruso: Starting versus Minnesota \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
   }
  ]
 }
