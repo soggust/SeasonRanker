@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-25T09:04:54.872Z",
+ "at": "2026-12-26T09:06:32.812Z",
  "from": "2020-09-11T00:20:00.000Z",
  "through": "2026-10-19T00:23:00.000Z",
  "n": {
@@ -2550,7 +2550,7 @@
     "beat": 25,
     "clv": 0.4326,
     "pN": 3101,
-    "p": 1531.709,
+    "p": 1531.7091,
     "wins": 1488
    },
    "spread:away": {
@@ -2650,7 +2650,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 2420,
-    "p": 1270.2877,
+    "p": 1270.2878,
     "wins": 1246
    },
    "prop:recYds:under": {
@@ -2750,7 +2750,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 266,
-    "p": 143.3053,
+    "p": 143.3054,
     "wins": 143
    },
    "prop:rushAtt": {
@@ -2760,7 +2760,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 272,
-    "p": 146.1797,
+    "p": 146.1798,
     "wins": 146
    },
    "prop:rushYds:under": {
@@ -2935,7 +2935,7 @@
    }
   }
  },
- "commit": "ac81c327",
+ "commit": "266b15b7",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
