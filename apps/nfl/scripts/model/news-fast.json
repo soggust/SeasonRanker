@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-26T19:34:11.377Z",
-  "rapsheet.bsky.social": "2026-12-26T19:32:23.094Z",
+  "adamscheftermirror.bsky.social": "2026-12-26T20:19:10.112Z",
+  "rapsheet.bsky.social": "2026-12-26T20:05:23.804Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-26T03:35:47.317Z",
   "nflnewsposter.bsky.social": "2026-12-26T19:08:08.896Z",
-  "rotoworld-fb.bsky.social": "2026-12-26T06:18:26.000Z",
-  "rotowirenfl.bsky.social": "2026-12-26T19:10:51.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-26T20:10:03.000Z",
+  "rotowirenfl.bsky.social": "2026-12-26T20:14:25.000Z"
  },
  "claims": [
   {
@@ -15466,6 +15466,58 @@
    "kind": "return",
    "confidence": 0.92,
    "text": "Big one for the Panthers: OT Ikem Ekwonu has been activated from the reserve/PUP list. He’s set to play for the first time since his ruptured patella tendon in January."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5lvuzv5uc2n|chasebrown|out|status",
+   "at": "2026-12-26T20:05:23.804Z",
+   "seen": "2026-12-26T20:25:59.239Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5lvuzv5uc2n",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Bengals RB Chase Brown is officially inactive. He has been dealing with an ankle injury."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5lw2yfoyg2h|chasebrown|out|status",
+   "at": "2026-12-26T20:08:43.000Z",
+   "seen": "2026-12-26T20:25:59.239Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5lw2yfoyg2h",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Chase Brown: Inactive for Saturday's game \n\n https://www.rotowire.com/football/player/chase-brown-16934"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5lw5em27z2y|chasebrown|out|status",
+   "at": "2026-12-26T20:10:03.000Z",
+   "seen": "2026-12-26T20:25:59.239Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5lw5em27z2y",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.96,
+   "text": "Chase Brown (ankle) ruled out for Week 16"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5lwnnza5p25|chasebrown|out|status",
+   "at": "2026-12-26T20:19:10.112Z",
+   "seen": "2026-12-26T20:25:59.239Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5lwnnza5p25",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Bengals RB Chase Brown is inactive today vs. the Colts due to his ankle injury.\n\nOriginal post"
   }
  ]
 }
