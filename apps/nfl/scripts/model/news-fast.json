@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-26T18:34:09.899Z",
+  "adamscheftermirror.bsky.social": "2026-12-26T19:04:10.604Z",
   "rapsheet.bsky.social": "2026-12-25T21:03:38.869Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-26T03:35:47.317Z",
-  "nflnewsposter.bsky.social": "2026-12-26T18:17:01.784Z",
+  "nflnewsposter.bsky.social": "2026-12-26T19:08:08.896Z",
   "rotoworld-fb.bsky.social": "2026-12-26T06:18:26.000Z",
-  "rotowirenfl.bsky.social": "2026-12-26T17:21:32.000Z"
+  "rotowirenfl.bsky.social": "2026-12-26T19:10:51.000Z"
  },
  "claims": [
   {
@@ -15401,6 +15401,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Patriots added CB Christian Gonzalez to their injury report (illness) and are now listing him as questionable for Sunday’s game against the Jets.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5lshkx6q32m|ikemekwonu|active|return",
+   "at": "2026-12-26T19:04:10.604Z",
+   "seen": "2026-12-26T19:21:50.085Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5lshkx6q32m",
+   "player": "Ikem Ekwonu",
+   "team": "CAR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Panthers activated OT Ikem Ekwonu to their 53-man roster to play Sunday versus the Steelers.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lsoo42k2nt|chasebrown|active|status",
+   "at": "2026-12-26T19:08:08.896Z",
+   "seen": "2026-12-26T19:21:50.085Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5lsoo42k2nt",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Rapoport] Bengals RB Chase Brown is expected to play today, despite an ankle injury that limited him this week. twitter.com/RapSheet/sta..."
   }
  ]
 }
