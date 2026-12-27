@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T23:40:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-27T00:30:43.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4178,6 +4178,19 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Jakob Poeltl: Starting versus Orlando \n\n https://www.rotowire.com/basketball/player/jakob-poeltl-3870"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mepij5m326|jalensmith|out|status",
+   "at": "2026-12-27T00:30:43.000Z",
+   "seen": "2026-12-27T00:39:28.261Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mepij5m326",
+   "player": "Jalen Smith",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Smith: Out at least another week \n\n https://www.rotowire.com/basketball/player/jalen-smith-5169"
   }
  ]
 }
