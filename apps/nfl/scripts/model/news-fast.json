@@ -1,106 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T15:14:20.509Z",
-  "rapsheet.bsky.social": "2026-12-27T00:49:57.716Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T15:44:19.627Z",
+  "rapsheet.bsky.social": "2026-12-27T15:41:10.221Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T14:25:00.771Z",
   "nflnewsposter.bsky.social": "2026-12-27T06:26:11.487Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T15:16:52.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T14:59:38.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-27T15:52:51.000Z",
+  "rotowirenfl.bsky.social": "2026-12-27T15:46:38.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5k3ffqc2u|teehiggins|questionable|status",
-   "at": "2026-12-06T15:36:39.564Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5k3ffqc2u",
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Bengals WR Tee Higgins, dealing with a sore hamstring and listed as questionable, is expected to play. Coach Zac Taylor said as much this week, especially after Higgins tested it out with sprints on F"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5uuwxjs2u|romeodoubs|active|status",
-   "at": "2026-12-06T15:42:41.899Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5uuwxjs2u",
-   "player": "Romeo Doubs",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Along with newly activated WR Romeo Doubs (shoulder), Patriots OT Will Campbell (ankle) is also expected to play, source says."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5uuwxjs2u|willcampbell|active|status",
-   "at": "2026-12-06T15:42:41.899Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5uuwxjs2u",
-   "player": "Will Campbell",
-   "team": "NE",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Along with newly activated WR Romeo Doubs (shoulder), Patriots OT Will Campbell (ankle) is also expected to play, source says."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5xktzb22u|jordanaddison|questionable|status",
-   "at": "2026-12-06T15:44:11.981Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5xktzb22u",
-   "player": "Jordan Addison",
-   "team": "MIN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Vikings WR Jordan Addison (thumb) has a realistic chance to play today, sources say, despite having thumb surgery just a few weeks ago. He's considered to be a game-time decision."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5yuz73k2u|darnellwright|questionable|status",
-   "at": "2026-12-06T15:44:56.190Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z5yuz73k2u",
-   "player": "Darnell Wright",
-   "team": "CHI",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Bears OT Darnell Wright is questionable with a calf injury and slated to be a game-time decision. Given his nature, he's pushing to play."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z65c5hls2u|tankdell|active|status",
-   "at": "2026-12-06T15:47:24.180Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z65c5hls2u",
-   "player": "Tank Dell",
-   "team": "HOU",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Texans WR Tank Dell (shoulder) and WR Marvin Harrison Jr. (hamstring) are both expected to go today against the Steelers."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z65c5hls2u|marvinharrison|active|status",
-   "at": "2026-12-06T15:47:24.180Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3z65c5hls2u",
-   "player": "Marvin Harrison Jr.",
-   "team": "HOU",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Texans WR Tank Dell (shoulder) and WR Marvin Harrison Jr. (hamstring) are both expected to go today against the Steelers."
-  },
   {
    "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3zarhwfbs2i|abdulcarter|out|status",
    "at": "2026-12-06T16:34:28.811Z",
@@ -15739,6 +15648,45 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Chase Brown (ankle) expected to play in Week 17"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5nxkb6qtc2s|kylemonangai|out|status",
+   "at": "2026-12-27T15:40:29.317Z",
+   "seen": "2026-12-27T15:54:44.020Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5nxkb6qtc2s",
+   "player": "Kyle Monangai",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Sources: Bears RB Kyle Monangai’s ACL is intact and there is no meniscus damage. The MRI and additional opinions revealed an MCL sprain. Best-case scenario for Chicago. \n\nThe injury was a result of Pa"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5nxydvrzy26|stevenson|active|status",
+   "at": "2026-12-27T15:48:21.000Z",
+   "seen": "2026-12-27T15:54:44.020Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5nxydvrzy26",
+   "player": "Stevenson",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Schefter: Stevenson (knee) expected to play vs NYJ"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5nyaezltz2f|creedhumphrey|active|status",
+   "at": "2026-12-27T15:52:51.000Z",
+   "seen": "2026-12-27T15:54:44.020Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5nyaezltz2f",
+   "player": "Creed Humphrey",
+   "team": "KC",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Creed Humphrey (knee) expected to play vs. 49ers"
   }
  ]
 }
