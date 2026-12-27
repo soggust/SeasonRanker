@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-27T21:05:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-27T21:20:54.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4399,6 +4399,45 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "LeBron James: Late addition to injury report Sunday \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5okcirngk2x|scottiebarnes|out|status",
+   "at": "2026-12-27T21:16:09.000Z",
+   "seen": "2026-12-27T21:36:23.418Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5okcirngk2x",
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Scottie Barnes: Remains out for Monday \n\n https://www.rotowire.com/basketball/player/scottie-barnes-5390"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5okgtq7ao26|dariusgarland|out|status",
+   "at": "2026-12-27T21:18:35.000Z",
+   "seen": "2026-12-27T21:36:23.418Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5okgtq7ao26",
+   "player": "Darius Garland",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Darius Garland: Out Sunday \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5okkyezah2d|brandoningram|out|status",
+   "at": "2026-12-27T21:20:54.000Z",
+   "seen": "2026-12-27T21:36:23.418Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5okkyezah2d",
+   "player": "Brandon Ingram",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Brandon Ingram: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/brandon-ingram-3861"
   }
  ]
 }

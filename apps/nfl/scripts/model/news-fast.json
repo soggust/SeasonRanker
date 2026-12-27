@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T21:09:18.904Z",
-  "rapsheet.bsky.social": "2026-12-27T21:10:34.899Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T21:24:21.026Z",
+  "rapsheet.bsky.social": "2026-12-27T21:35:38.770Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
-  "insidenflnews.bsky.social": "2026-12-27T21:14:58.696Z",
-  "nflnewsposter.bsky.social": "2026-12-27T21:10:54.207Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T21:14:42.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T20:54:46.000Z"
+  "insidenflnews.bsky.social": "2026-12-27T21:25:30.143Z",
+  "nflnewsposter.bsky.social": "2026-12-27T21:33:52.035Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T21:28:09.000Z",
+  "rotowirenfl.bsky.social": "2026-12-27T21:36:17.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zrkfykrs2n|kedonslovis|out|status",
-   "at": "2026-12-06T21:34:45.516Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zrkfykrs2n",
-   "player": "Kedon Slovis",
-   "team": "ARI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "🔁 Lineup alert: Josh Johnson enters game in place of injured Kedon Slovis on Sunday."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zrlx4lhs2n|teehiggins|out|status",
-   "at": "2026-12-06T21:35:37.028Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zrlx4lhs2n",
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Zac Taylor said Tee Higgins' hamstring tightened up at end of warmups leading to the late scratch, via Jaron May."
-  },
   {
    "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n3zs4pi7sc2i|carsonschwesinger|out|status",
    "at": "2026-12-06T21:44:59.445Z",
@@ -15895,6 +15869,45 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Denzel Boston: Returns to game after brief exit \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5okt6zrbc2i|danieljones|none|starting",
+   "at": "2026-12-27T21:25:30.143Z",
+   "seen": "2026-12-27T21:36:23.418Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5okt6zrbc2i",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Daniel Jones will start in Week 17."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5okvka56c2n|danieljones|none|starting",
+   "at": "2026-12-27T21:26:48.998Z",
+   "seen": "2026-12-27T21:36:23.418Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5okvka56c2n",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "[McElhaney] Kevin Stefanski said Daniel Jones will start the next two games for Atlanta. twitter.com/tori_mcelhan..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5olgidfri2u|danieljones|none|starting",
+   "at": "2026-12-27T21:36:17.000Z",
+   "seen": "2026-12-27T21:36:23.418Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5olgidfri2u",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Daniel Jones: To start down stretch \n\n https://www.rotowire.com/football/player/daniel-jones-13491"
   }
  ]
 }
