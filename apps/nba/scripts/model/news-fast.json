@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-27T17:40:19.000Z",
+  "rotowirenba.bsky.social": "2026-12-27T18:13:48.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4269,6 +4269,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Kyshawn George: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o7ooyx6m24|jusufnurkic|out|status",
+   "at": "2026-12-27T18:06:07.000Z",
+   "seen": "2026-12-27T18:18:38.535Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o7ooyx6m24",
+   "player": "Jusuf Nurkic",
+   "team": "POR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Jusuf Nurkic: Remaining out Sunday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o7ybgv3i24|nazreid|out|status",
+   "at": "2026-12-27T18:11:29.000Z",
+   "seen": "2026-12-27T18:18:38.535Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o7ybgv3i24",
+   "player": "Naz Reid",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Naz Reid: Won't play Sunday \n\n https://www.rotowire.com/basketball/player/naz-reid-4806"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5oa4fryq22k|graysonallen|active|status",
+   "at": "2026-12-27T18:13:48.000Z",
+   "seen": "2026-12-27T18:18:38.535Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5oa4fryq22k",
+   "player": "Grayson Allen",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Grayson Allen: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
   }
  ]
 }
