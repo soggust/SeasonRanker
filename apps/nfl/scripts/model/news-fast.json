@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T18:34:17.236Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T18:49:17.925Z",
   "rapsheet.bsky.social": "2026-12-27T18:14:09.732Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T17:19:11.738Z",
-  "nflnewsposter.bsky.social": "2026-12-27T18:35:20.393Z",
+  "nflnewsposter.bsky.social": "2026-12-27T18:52:00.967Z",
   "rotoworld-fb.bsky.social": "2026-12-27T18:38:08.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T16:41:32.000Z"
+  "rotowirenfl.bsky.social": "2026-12-27T18:45:12.000Z"
  },
  "claims": [
   {
@@ -15713,6 +15713,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Bengals edge Shemar Stewart, who left Saturday’s game with a knee injury, is considered week-to-week, source say. He’ll miss TNF, but not a major injury. \n\nStewart, who was really starting to come on,"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5obogvkhs2w|genosmith|questionable|status",
+   "at": "2026-12-27T18:41:46.938Z",
+   "seen": "2026-12-27T19:00:30.011Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5obogvkhs2w",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Jets] Geno Smith is questionable to return with a knee injury twitter.com/nyjets/statu..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5oc3uw2cd25|genosmith|questionable|status",
+   "at": "2026-12-27T18:49:17.739Z",
+   "seen": "2026-12-27T19:00:30.011Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5oc3uw2cd25",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jets say Geno Smith is questionable to return today due to a knee injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5oc3uyx2o2v|cadeklubnik|none|starting",
+   "at": "2026-12-27T18:49:17.925Z",
+   "seen": "2026-12-27T19:00:30.011Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5oc3uyx2o2v",
+   "player": "Cade Klubnik",
+   "team": "NYJ",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Jets rookie QB Cade Klubnik has replaced the injured Geno Smith.\n\nOriginal post"
   }
  ]
 }
