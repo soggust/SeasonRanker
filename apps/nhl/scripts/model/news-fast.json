@@ -3,8 +3,8 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-27T03:02:07.471Z",
   "notfriedgehnic.bsky.social": "2026-12-27T02:35:26.137Z",
-  "dailyfaceoff.bsky.social": "2026-12-27T15:47:51.000Z",
-  "dfotoronto.bsky.social": "2026-12-27T15:52:21.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-27T16:01:56.000Z",
+  "dfotoronto.bsky.social": "2026-12-27T16:05:26.000Z",
   "marklazerus.bsky.social": "2026-12-27T00:11:37.632Z"
  },
  "claims": [
@@ -1970,6 +1970,19 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Norway’s Casper Kjølmoen remains in hospital with serious neck injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5nyqmmd7f2o|jurajslafkovsky|questionable|status",
+   "at": "2026-12-27T16:01:56.000Z",
+   "seen": "2026-12-27T16:15:58.564Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5nyqmmd7f2o",
+   "player": "Juraj Slafkovsky",
+   "team": "MTL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Canadiens’ Juraj Slafkovsky exits last night’s game with a lower-body injury."
   }
  ]
 }
