@@ -3,6 +3,39 @@
  "days": 2,
  "signals": [
   {
+   "team": "4",
+   "abbr": "CIN",
+   "athlete": "3116389",
+   "player": "Samaje Perine",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+   "at": "2026-12-26T21:24:43.000Z"
+  },
+  {
+   "team": "4",
+   "abbr": "CIN",
+   "athlete": "4362238",
+   "player": "Chase Brown",
+   "kind": "return",
+   "direction": "down",
+   "confidence": 0.3,
+   "headline": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+   "at": "2026-12-26T21:24:43.000Z"
+  },
+  {
+   "team": "29",
+   "abbr": "CAR",
+   "athlete": "4427132",
+   "player": "Ikem Ekwonu",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Panthers activate veteran lineman Ickey Ekwonu from PUP list",
+   "at": "2026-12-26T20:21:14.000Z"
+  },
+  {
    "team": "26",
    "abbr": "SEA",
    "athlete": "3116385",
@@ -56,18 +89,7 @@
    "confidence": 0.9,
    "headline": "Bears center Jones replaces Bradbury, makes first NFL start",
    "at": "2026-12-25T20:00:30.000Z"
-  },
-  {
-   "team": "22",
-   "abbr": "ARI",
-   "athlete": "4870808",
-   "player": "Jeremiyah Love",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.6,
-   "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
-   "at": "2026-12-24T23:29:01.000Z"
   }
  ],
- "at": "2026-12-26T23:19:49.012Z"
+ "at": "2026-12-27T00:02:31.992Z"
 }

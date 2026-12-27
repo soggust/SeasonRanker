@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-26T23:08:53.000Z",
+  "rotowirenba.bsky.social": "2026-12-26T23:40:43.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4126,6 +4126,58 @@
    "kind": "status",
    "confidence": 0.94,
    "text": "Victor Wembanyama: Doubtful for Sunday \n\n https://www.rotowire.com/basketball/player/victor-wembanyama-5809"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mb763en72k|alexcaruso|out|status",
+   "at": "2026-12-26T23:27:54.000Z",
+   "seen": "2026-12-27T00:02:31.992Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mb763en72k",
+   "player": "Alex Caruso",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Alex Caruso: Out Sunday \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mb76xzc22x|jakobpoeltl|active|status",
+   "at": "2026-12-26T23:27:55.000Z",
+   "seen": "2026-12-27T00:02:31.992Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mb76xzc22x",
+   "player": "Jakob Poeltl",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jakob Poeltl: Cleared to play Saturday \n\n https://www.rotowire.com/basketball/player/jakob-poeltl-3870"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mbiox4wq26|calebwilson|active|return",
+   "at": "2026-12-26T23:33:14.000Z",
+   "seen": "2026-12-27T00:02:31.992Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mbiox4wq26",
+   "player": "Caleb Wilson",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Caleb Wilson: Officially returning Saturday \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mbw3avok2f|jakobpoeltl|none|starting",
+   "at": "2026-12-26T23:40:43.000Z",
+   "seen": "2026-12-27T00:02:31.992Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5mbw3avok2f",
+   "player": "Jakob Poeltl",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Jakob Poeltl: Starting versus Orlando \n\n https://www.rotowire.com/basketball/player/jakob-poeltl-3870"
   }
  ]
 }
