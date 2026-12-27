@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-27T18:13:48.000Z",
+  "rotowirenba.bsky.social": "2026-12-27T18:36:07.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4308,6 +4308,45 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Grayson Allen: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/grayson-allen-4454"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5oajktcni2t|victorwembanyama|out|status",
+   "at": "2026-12-27T18:21:09.000Z",
+   "seen": "2026-12-27T18:39:31.510Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5oajktcni2t",
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Victor Wembanyama: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/victor-wembanyama-5809"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ob7eccal2k|jalenduren|out|status",
+   "at": "2026-12-27T18:33:20.000Z",
+   "seen": "2026-12-27T18:39:31.510Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ob7eccal2k",
+   "player": "Jalen Duren",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Jalen Duren: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5obedb7dr2t|johncollins|out|status",
+   "at": "2026-12-27T18:36:07.000Z",
+   "seen": "2026-12-27T18:39:31.510Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5obedb7dr2t",
+   "player": "John Collins",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "John Collins: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/john-collins-4159"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-27T03:02:07.471Z",
   "notfriedgehnic.bsky.social": "2026-12-27T02:35:26.137Z",
-  "dailyfaceoff.bsky.social": "2026-12-27T18:02:50.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-27T18:38:38.000Z",
   "dfotoronto.bsky.social": "2026-12-27T18:06:56.000Z",
   "marklazerus.bsky.social": "2026-12-27T17:16:45.456Z"
  },
@@ -2009,6 +2009,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Canadiens’ Dylan Larkin, Juraj Slafkovsky out indefinitely"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5oay7ehgo2n|colereinhardt|out|status",
+   "at": "2026-12-27T18:29:20.000Z",
+   "seen": "2026-12-27T18:39:31.510Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5oay7ehgo2n",
+   "player": "Cole Reinhardt",
+   "team": "VAN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Report: Canucks’ Cole Reinhardt to miss time after appendectomy"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5obisymdb23|joshnorris|out|status",
+   "at": "2026-12-27T18:38:38.000Z",
+   "seen": "2026-12-27T18:39:31.510Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5obisymdb23",
+   "player": "Josh Norris",
+   "team": "BUF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Sabres’ Josh Norris to ‘miss some time’ with leg injury"
   }
  ]
 }
