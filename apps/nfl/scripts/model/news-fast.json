@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T13:44:18.536Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T15:14:20.509Z",
   "rapsheet.bsky.social": "2026-12-27T00:49:57.716Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T14:25:00.771Z",
   "nflnewsposter.bsky.social": "2026-12-27T06:26:11.487Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T14:49:39.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T15:16:52.000Z",
   "rotowirenfl.bsky.social": "2026-12-27T14:59:38.000Z"
  },
  "claims": [
@@ -15726,6 +15726,19 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Schefter: Bucky not expected to return this year"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5nw7zs2ma2f|chasebrown|active|status",
+   "at": "2026-12-27T15:16:52.000Z",
+   "seen": "2026-12-27T15:33:40.906Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5nw7zs2ma2f",
+   "player": "Chase Brown",
+   "team": "CHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Chase Brown (ankle) expected to play in Week 17"
   }
  ]
 }
