@@ -5,24 +5,11 @@
   "rapsheet.bsky.social": "2026-12-27T22:06:03.888Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T21:25:30.143Z",
-  "nflnewsposter.bsky.social": "2026-12-27T22:40:33.943Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T22:47:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T22:44:47.000Z"
+  "nflnewsposter.bsky.social": "2026-12-27T23:08:48.978Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T23:01:02.000Z",
+  "rotowirenfl.bsky.social": "2026-12-27T23:11:12.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zvs5d35c2l|calebwilliams|active|status",
-   "at": "2026-12-06T22:50:39.822Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zvs5d35c2l",
-   "player": "Caleb Williams",
-   "team": "CHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Caleb Williams said his right middle finger injury is related to ligament issue but added it \"has not bothered\" him.\n\nWilliams said it's a 4-6 week deal but there's no pain or limitations and he'll we"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n426obimv227|tankdell|questionable|status",
    "at": "2026-12-07T01:29:33.658Z",
@@ -16025,6 +16012,45 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Mike Washington: Sustains concussion Sunday \n\n https://www.rotowire.com/football/player/mike-washington-19300"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5opuzbnok26|tylerlinderbaum|questionable|status",
+   "at": "2026-12-27T22:55:59.931Z",
+   "seen": "2026-12-27T23:17:09.553Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5opuzbnok26",
+   "player": "Tyler Linderbaum",
+   "team": "LV",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Warren] Tyler Linderbaum has an elbow injury and is questionable to return. twitter.com/samwarren83/..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5oq5zsom32d|mikewashington|out|status",
+   "at": "2026-12-27T23:01:02.000Z",
+   "seen": "2026-12-27T23:17:09.553Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5oq5zsom32d",
+   "player": "Mike Washington",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Mike Washington (concussion) ruled out in Week 16"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5oqlwp54k26|tylerlinderbaum|out|status",
+   "at": "2026-12-27T23:08:48.978Z",
+   "seen": "2026-12-27T23:17:09.553Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5oqlwp54k26",
+   "player": "Tyler Linderbaum",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Raiders] Injury Update: C Tyler Linderbaum (elbow) is OUT twitter.com/Raiders/stat..."
   }
  ]
 }
