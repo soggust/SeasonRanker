@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-23T01:32:14.887Z",
-  "notfriedgehnic.bsky.social": "2026-12-22T23:35:30.625Z",
-  "dailyfaceoff.bsky.social": "2026-12-27T02:02:03.000Z",
-  "dfotoronto.bsky.social": "2026-12-27T01:01:31.857Z",
+  "notfriedgehnic.bsky.social": "2026-12-27T02:35:26.137Z",
+  "dailyfaceoff.bsky.social": "2026-12-27T02:43:21.000Z",
+  "dfotoronto.bsky.social": "2026-12-27T02:56:20.423Z",
   "marklazerus.bsky.social": "2026-12-27T00:11:37.632Z"
  },
  "claims": [
@@ -1931,6 +1931,32 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "The fact is, Bowen Byram doesn't know when he's going to play again. Might be soon. Might not. The issue he's dealing with is too nebulous to say anything for certain. \n\n@scottpowers.bsky.social caugh"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5mkermvgj2v|jurajslafkovsky|questionable|status",
+   "at": "2026-12-27T02:12:06.000Z",
+   "seen": "2026-12-27T03:00:11.256Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5mkermvgj2v",
+   "player": "Juraj Slafkovsky",
+   "team": "MTL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Canadiens’ Juraj Slafkovsky leaves game with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5mm4nhnl32v|zachbogosian|questionable|status",
+   "at": "2026-12-27T02:43:21.000Z",
+   "seen": "2026-12-27T03:00:11.256Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5mm4nhnl32v",
+   "player": "Zach Bogosian",
+   "team": "MIN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Wild’s Zach Bogosian leaves game with lower-body injury"
   }
  ]
 }
