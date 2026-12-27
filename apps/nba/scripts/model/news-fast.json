@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-27T20:50:10.000Z",
+  "rotowirenba.bsky.social": "2026-12-27T21:05:49.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4386,6 +4386,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Stephon Castle: Deemed questionable Sunday \n\n https://www.rotowire.com/basketball/player/stephon-castle-6250"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ojpz3wie2g|lebronjames|questionable|status",
+   "at": "2026-12-27T21:05:49.000Z",
+   "seen": "2026-12-27T21:16:08.936Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ojpz3wie2g",
+   "player": "LeBron James",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "LeBron James: Late addition to injury report Sunday \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
   }
  ]
 }
