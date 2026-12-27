@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T18:49:17.925Z",
-  "rapsheet.bsky.social": "2026-12-27T18:14:09.732Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T19:54:18.758Z",
+  "rapsheet.bsky.social": "2026-12-27T19:58:55.501Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
-  "insidenflnews.bsky.social": "2026-12-27T17:19:11.738Z",
-  "nflnewsposter.bsky.social": "2026-12-27T19:26:09.531Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T18:38:08.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T18:45:12.000Z"
+  "insidenflnews.bsky.social": "2026-12-27T19:46:13.384Z",
+  "nflnewsposter.bsky.social": "2026-12-27T19:59:22.607Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T19:58:39.000Z",
+  "rotowirenfl.bsky.social": "2026-12-27T19:59:19.000Z"
  },
  "claims": [
   {
@@ -15726,6 +15726,136 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Jets rookie QB Cade Klubnik has replaced the injured Geno Smith.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5of65i2n22e|maxxcrosby|out|status",
+   "at": "2026-12-27T19:44:15.157Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5of65i2n22e",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[McFadden] Raiders DE Maxx Crosby (shoulder) is officially inactive. twitter.com/ryanmcfadden..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ofa4pyye2g|maxxcrosby|out|status",
+   "at": "2026-12-27T19:45:21.000Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ofa4pyye2g",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Maxx Crosby (shoulder) out Week 16 vs. Titans"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5ofbo7utc2w|genosmith|out|status",
+   "at": "2026-12-27T19:46:13.384Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5ofbo7utc2w",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Status alert: Geno Smith (knee) won't return Sunday."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ofbrtmwk2e|genosmith|out|status",
+   "at": "2026-12-27T19:46:17.178Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ofbrtmwk2e",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Jets] Geno Smith (knee) has been downgraded to out twitter.com/nyjets/statu..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ofl5ke4e25|genosmith|out|status",
+   "at": "2026-12-27T19:51:31.000Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ofl5ke4e25",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Geno Smith: Won't return to Sunday's contest \n\n https://www.rotowire.com/football/player/geno-smith-8743"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ofn5d6vc2e|josiahtrotter|out|status",
+   "at": "2026-12-27T19:52:38.307Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ofn5d6vc2e",
+   "player": "Josiah Trotter",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "[Buccaneers] Buccaneers LB Josiah Trotter is OUT for the remainder of today's game (knee). twitter.com/BuccaneersCo..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5ofq4j42z2x|genosmith|out|status",
+   "at": "2026-12-27T19:54:18.015Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5ofq4j42z2x",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jets now have downgraded QB Geno Smith to out.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5ofq54wwn2f|maxxcrosby|out|status",
+   "at": "2026-12-27T19:54:18.758Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5ofq54wwn2f",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Maxx Crosby is inactive today.\n\nRepost of @Raiders:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ofxviv752r|genosmith|out|status",
+   "at": "2026-12-27T19:58:39.000Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ofxviv752r",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Geno Smith (knee) ruled out vs. Patriots"
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5ofyezvo227|maxxcrosby|out|status",
+   "at": "2026-12-27T19:58:55.501Z",
+   "seen": "2026-12-27T20:02:22.206Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5ofyezvo227",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Maxx Crosby officially out"
   }
  ]
 }
