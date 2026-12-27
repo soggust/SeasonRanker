@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-26T20:05:23.804Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-26T23:59:18.367Z",
-  "nflnewsposter.bsky.social": "2026-12-26T19:08:08.896Z",
+  "nflnewsposter.bsky.social": "2026-12-27T00:15:10.607Z",
   "rotoworld-fb.bsky.social": "2026-12-26T21:03:13.000Z",
-  "rotowirenfl.bsky.social": "2026-12-26T21:05:11.000Z"
+  "rotowirenfl.bsky.social": "2026-12-27T00:04:51.000Z"
  },
  "claims": [
   {
@@ -15661,6 +15661,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "🚨 Status alert: Anthony Richardson (left elbow) questionable to return Saturday."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5mdaljpss2h|daxhill|questionable|status",
+   "at": "2026-12-27T00:04:30.047Z",
+   "seen": "2026-12-27T00:22:49.786Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5mdaljpss2h",
+   "player": "Dax Hill",
+   "team": "CIN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Bengals] CB Dax Hill has a left shoulder injury and is being evaluated for a possible concussion. His return is questionable. twitter.com/Bengals/stat..."
   }
  ]
 }
