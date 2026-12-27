@@ -2,27 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2026-12-27T19:54:18.758Z",
-  "rapsheet.bsky.social": "2026-12-27T19:58:55.501Z",
+  "rapsheet.bsky.social": "2026-12-27T20:17:13.091Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T19:46:13.384Z",
-  "nflnewsposter.bsky.social": "2026-12-27T20:14:15.235Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T19:58:39.000Z",
+  "nflnewsposter.bsky.social": "2026-12-27T20:30:14.807Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T20:24:58.000Z",
   "rotowirenfl.bsky.social": "2026-12-27T20:13:46.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3znoh6zsk2r|keoncoleman|out|status",
-   "at": "2026-12-06T20:25:26.026Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3znoh6zsk2r",
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Keon Coleman inactive for Week 13 because of coaches decision, per Tracy Wolfson."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zojadplc2y|jahmyrgibbs|questionable|status",
    "at": "2026-12-06T20:40:24.809Z",
@@ -15869,6 +15856,58 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Zrebiec] Ravens say Kyle Hamilton questionable to return with groin injury. twitter.com/jeffzrebiec/..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5oh7g7yks26|kylehamilton|out|status",
+   "at": "2026-12-27T20:20:45.375Z",
+   "seen": "2026-12-27T20:33:47.094Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5oh7g7yks26",
+   "player": "Kyle Hamilton",
+   "team": "BAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Hensley] Ravens safety Kyle Hamilton (groin) has been ruled out for the rest of the game twitter.com/jamisonhensl..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ohgxgbqw2r|kylehamilton|out|status",
+   "at": "2026-12-27T20:24:58.000Z",
+   "seen": "2026-12-27T20:33:47.094Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ohgxgbqw2r",
+   "player": "Kyle Hamilton",
+   "team": "BAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyle Hamilton (groin) won't return vs. Browns"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ohojj6ck2u|alontaetaylor|out|status",
+   "at": "2026-12-27T20:29:12.137Z",
+   "seen": "2026-12-27T20:33:47.094Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ohojj6ck2u",
+   "player": "Alontae Taylor",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Wyatt] Titans Injury Update: CB Alontae Taylor has been ruled out of today’s contest with a concussion. twitter.com/jwyattsports..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ohqfbnjk23|teairtart|questionable|status",
+   "at": "2026-12-27T20:30:14.807Z",
+   "seen": "2026-12-27T20:33:47.094Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ohqfbnjk23",
+   "player": "Teair Tart",
+   "team": "LAC",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Chargers] Injury update: Teair Tart (hamstring) is questionable to return. twitter.com/chargers/sta..."
   }
  ]
 }
