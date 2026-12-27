@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T15:44:19.627Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T16:34:21.742Z",
   "rapsheet.bsky.social": "2026-12-27T15:41:10.221Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T14:25:00.771Z",
-  "nflnewsposter.bsky.social": "2026-12-27T06:26:11.487Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T15:52:51.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T16:15:36.000Z"
+  "nflnewsposter.bsky.social": "2026-12-27T16:32:22.823Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T16:32:39.000Z",
+  "rotowirenfl.bsky.social": "2026-12-27T16:38:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3zarhwfbs2i|abdulcarter|out|status",
-   "at": "2026-12-06T16:34:28.811Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3zarhwfbs2i",
-   "player": "Abdul Carter",
-   "team": "NYG",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Abdul Carter won't go. His status was very murky, but a neck injury is not one to mess with."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zj5xpy7k2f|peneisewell|out|status",
    "at": "2026-12-06T19:04:37.967Z",
@@ -15687,6 +15674,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Creed Humphrey (knee) expected to play vs. 49ers"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5nzynxqzc23|peneisewell|out|status",
+   "at": "2026-12-27T16:24:19.969Z",
+   "seen": "2026-12-27T16:40:41.118Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5nzynxqzc23",
+   "player": "Penei Sewell",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Garafolo] For Lions All-Pro Penei Sewell, surgery isn’t a question of “if,” it’s when, on a knee that has more damage than a sprained MCL. Story on where Detroit’s left tackle stands as he tries to r"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5o2kirffv2n|amonrastbrown|questionable|status",
+   "at": "2026-12-27T16:34:18.465Z",
+   "seen": "2026-12-27T16:40:41.118Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5o2kirffv2n",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "An update on the status of Lions WR Amon-Ra St. Brown, who is listed as questionable for Monday night’s game against the Giants due to his broken rib.\n\nOriginal post"
   }
  ]
 }
