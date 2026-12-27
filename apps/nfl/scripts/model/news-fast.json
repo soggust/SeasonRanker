@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T21:24:21.026Z",
-  "rapsheet.bsky.social": "2026-12-27T21:35:38.770Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T22:09:21.009Z",
+  "rapsheet.bsky.social": "2026-12-27T22:06:03.888Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T21:25:30.143Z",
-  "nflnewsposter.bsky.social": "2026-12-27T21:33:52.035Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T21:28:09.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T21:36:17.000Z"
+  "nflnewsposter.bsky.social": "2026-12-27T22:40:33.943Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T22:47:55.000Z",
+  "rotowirenfl.bsky.social": "2026-12-27T22:44:47.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n3zs4pi7sc2i|carsonschwesinger|out|status",
-   "at": "2026-12-06T21:44:59.445Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "nflnewsreposterbot.bsky.social",
-   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n3zs4pi7sc2i",
-   "player": "Carson Schwesinger",
-   "team": "CLE",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Jonathan Jones: Browns LB Carson Schwesinger has a tibia and fibula fracture and will have surgery tonight, head coach Todd Monken says. The reigning Defensive Player of the Year is out for the rest o"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zvs5d35c2l|calebwilliams|active|status",
    "at": "2026-12-06T22:50:39.822Z",
@@ -15908,6 +15895,136 @@
    "kind": "starting",
    "confidence": 0.8,
    "text": "Daniel Jones: To start down stretch \n\n https://www.rotowire.com/football/player/daniel-jones-13491"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5ollv6jjc2p|genosmith|none|status",
+   "at": "2026-12-27T21:39:18.532Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5ollv6jjc2p",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Jets HC Aaron Glenn told reporters that QB Geno Smith is believed to have suffered an MCL injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5omo3gxws2n|drewallar|active|starting",
+   "at": "2026-12-27T21:58:26.096Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5omo3gxws2n",
+   "player": "Drew Allar",
+   "team": "PIT",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "[Pryor] Steelers will start Drew Allar next week, Mike McCarthy says twitter.com/bepryor/stat..."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5on3pzrek2k|drewallar|active|starting",
+   "at": "2026-12-27T22:06:03.888Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5on3pzrek2k",
+   "player": "Drew Allar",
+   "team": "PIT",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.95,
+   "text": "Steelers QB Drew Allar will start next week, coach Mike McCarthy told reporters. They began the season with four QBs and now the fourth will get a start."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5onblzyjm2h|drewallar|active|starting",
+   "at": "2026-12-27T22:09:21.009Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5onblzyjm2h",
+   "player": "Drew Allar",
+   "team": "PIT",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Drew Allar will become Pittsburgh’s fourth different starting QB in its past seven games.\n\nRepost of @bepryor:\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ondy6ruo2u|drewallar|active|starting",
+   "at": "2026-12-27T22:10:40.000Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ondy6ruo2u",
+   "player": "Drew Allar",
+   "team": "PIT",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Drew Allar: On track to start in Week 17 \n\n https://www.rotowire.com/football/player/drew-allar-19286"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5onhnmomc25|willhoward|none|benched",
+   "at": "2026-12-27T22:12:43.000Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5onhnmomc25",
+   "player": "Will Howard",
+   "team": "PIT",
+   "status": "none",
+   "kind": "benched",
+   "confidence": 0.6,
+   "text": "Will Howard: Throws away starting opportunity \n\n https://www.rotowire.com/football/player/will-howard-18512"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5onpg4gts2t|drewallar|active|starting",
+   "at": "2026-12-27T22:17:04.000Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5onpg4gts2t",
+   "player": "Drew Allar",
+   "team": "PIT",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.95,
+   "text": "Mike McCarthy names Drew Allar starter for Week 17"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5oorxkbdk2n|mikewashington|out|status",
+   "at": "2026-12-27T22:36:23.710Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5oorxkbdk2n",
+   "player": "Mike Washington Jr.",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Raiders] Injury Update: RB Mike Washington Jr. (concussion) is OUT twitter.com/Raiders/stat..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5opa2kzqm2h|quinshonjudkins|active|return",
+   "at": "2026-12-27T22:44:16.000Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5opa2kzqm2h",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.7,
+   "text": "Quinshon Judkins: Logs 10 touches in return \n\n https://www.rotowire.com/football/player/quinshon-judkins-18516"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5opayhzub2x|mikewashington|out|status",
+   "at": "2026-12-27T22:44:47.000Z",
+   "seen": "2026-12-27T22:48:21.000Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5opayhzub2x",
+   "player": "Mike Washington",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Mike Washington: Sustains concussion Sunday \n\n https://www.rotowire.com/football/player/mike-washington-19300"
   }
  ]
 }
