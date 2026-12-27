@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-27T03:02:07.471Z",
   "notfriedgehnic.bsky.social": "2026-12-27T02:35:26.137Z",
-  "dailyfaceoff.bsky.social": "2026-12-27T20:03:40.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-27T20:38:51.000Z",
   "dfotoronto.bsky.social": "2026-12-27T19:30:24.568Z",
   "marklazerus.bsky.social": "2026-12-27T17:16:45.456Z"
  },
@@ -2035,6 +2035,19 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Sabres’ Josh Norris to ‘miss some time’ with leg injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5oi7pqf3n2v|rykerevans|out|status",
+   "at": "2026-12-27T20:38:48.000Z",
+   "seen": "2026-12-27T20:54:24.468Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5oi7pqf3n2v",
+   "player": "Ryker Evans",
+   "team": "SEA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Kraken place Ryker Evans on injured reserve"
   }
  ]
 }

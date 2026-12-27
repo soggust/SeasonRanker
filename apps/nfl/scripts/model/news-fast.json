@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T19:54:18.758Z",
-  "rapsheet.bsky.social": "2026-12-27T20:17:13.091Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T20:54:17.770Z",
+  "rapsheet.bsky.social": "2026-12-27T20:48:03.507Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T19:46:13.384Z",
-  "nflnewsposter.bsky.social": "2026-12-27T20:30:14.807Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T20:24:58.000Z",
+  "nflnewsposter.bsky.social": "2026-12-27T20:51:11.020Z",
+  "rotoworld-fb.bsky.social": "2026-12-27T20:38:48.000Z",
   "rotowirenfl.bsky.social": "2026-12-27T20:13:46.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zojadplc2y|jahmyrgibbs|questionable|status",
-   "at": "2026-12-06T20:40:24.809Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zojadplc2y",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "🚨 Status alert: Jahmyr Gibbs (ankle) questionable to return."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3zp4xcd6s22|jahmyrgibbs|questionable|status",
-   "at": "2026-12-06T20:51:26.415Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n3zp4xcd6s22",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Lions RB Jahmyr Gibbs is officially questionable with an ankle injury."
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n3zqhehkk22y|joeburrow|out|status",
    "at": "2026-12-06T21:15:09.504Z",
@@ -15908,6 +15882,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Chargers] Injury update: Teair Tart (hamstring) is questionable to return. twitter.com/chargers/sta..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ohxxbcfk23|alontaetaylor|out|status",
+   "at": "2026-12-27T20:34:28.551Z",
+   "seen": "2026-12-27T20:54:24.468Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ohxxbcfk23",
+   "player": "Alontae Taylor",
+   "team": "TEN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Warren] Looks like the Titans player was CB Alontae Taylor, who has now been ruled out with a concussion.\n\nTaylor apparently collided with a teammate during warmups. twitter.com/samwarren83/..."
   }
  ]
 }
