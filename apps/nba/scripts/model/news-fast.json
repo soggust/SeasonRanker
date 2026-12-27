@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-27T16:50:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-27T17:40:19.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4243,6 +4243,32 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Caleb Wilson: Plays 22 minutes in return \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o64od3no2n|anthonydavis|active|status",
+   "at": "2026-12-27T17:38:09.000Z",
+   "seen": "2026-12-27T17:57:05.401Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o64od3no2n",
+   "player": "Anthony Davis",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Anthony Davis: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/anthony-davis-3297"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o6akbact2t|kyshawngeorge|out|status",
+   "at": "2026-12-27T17:40:19.000Z",
+   "seen": "2026-12-27T17:57:05.401Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5o6akbact2t",
+   "player": "Kyshawn George",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyshawn George: Ruled out Sunday \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
   }
  ]
 }

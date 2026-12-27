@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-27T03:02:07.471Z",
   "notfriedgehnic.bsky.social": "2026-12-27T02:35:26.137Z",
-  "dailyfaceoff.bsky.social": "2026-12-27T17:08:16.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-27T17:48:46.000Z",
   "dfotoronto.bsky.social": "2026-12-27T17:29:03.198Z",
   "marklazerus.bsky.social": "2026-12-27T17:16:45.456Z"
  },
@@ -1983,6 +1983,32 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Canadiens’ Juraj Slafkovsky exits last night’s game with a lower-body injury."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5o6po5tn423|dylanlarkin|out|status",
+   "at": "2026-12-27T17:48:46.000Z",
+   "seen": "2026-12-27T17:57:05.401Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5o6po5tn423",
+   "player": "Dylan Larkin",
+   "team": "MTL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Canadiens’ Dylan Larkin, Juraj Slafkovsky out indefinitely"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5o6po5tn423|jurajslafkovsky|out|status",
+   "at": "2026-12-27T17:48:46.000Z",
+   "seen": "2026-12-27T17:57:05.401Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5o6po5tn423",
+   "player": "Juraj Slafkovsky",
+   "team": "MTL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Canadiens’ Dylan Larkin, Juraj Slafkovsky out indefinitely"
   }
  ]
 }
