@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-28T20:09:25.445Z",
+  "adamscheftermirror.bsky.social": "2026-12-28T20:54:26.530Z",
   "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-28T16:03:41.449Z",
-  "nflnewsposter.bsky.social": "2026-12-28T20:18:03.910Z",
+  "nflnewsposter.bsky.social": "2026-12-28T21:03:09.543Z",
   "rotoworld-fb.bsky.social": "2026-12-28T20:34:17.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T20:02:36.000Z"
+  "rotowirenfl.bsky.social": "2026-12-28T21:02:49.000Z"
  },
  "claims": [
   {
@@ -16376,6 +16376,19 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Sirianni confirms McKee as starter for Week 17"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qzzl7vtf2m|amonrastbrown|questionable|status",
+   "at": "2026-12-28T21:02:49.000Z",
+   "seen": "2026-12-28T21:06:41.260Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qzzl7vtf2m",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Amon-Ra St. Brown: True game-time decision Monday \n\n https://www.rotowire.com/football/player/amon-ra-st-brown-15332"
   }
  ]
 }
