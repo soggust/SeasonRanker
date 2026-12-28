@@ -1,200 +1,6 @@
 {
  "sport": "nba",
  "entries": {
-  "401910131|jaylenbrown|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Jaylen Brown",
-   "status": "out",
-   "athlete": "3917376",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T22:16:00.000Z"
-   }
-  },
-  "401910131|labaronphilon|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Labaron Philon Jr.",
-   "status": "q",
-   "athlete": "4873090",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T22:14:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T18:20:19.697Z"
-   }
-  },
-  "401910131|deanwade|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Dean Wade",
-   "status": "out",
-   "athlete": "3912848",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T22:14:00.000Z"
-   }
-  },
-  "401910131|arielhukporti|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Ariel Hukporti",
-   "status": "out",
-   "athlete": "4871141",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-10-06T19:17:00.000Z"
-   }
-  },
-  "401910131|labaronphilon|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Labaron Philon Jr.",
-   "status": "out",
-   "sleeper": {
-    "seen": "2026-12-16T21:14:28.038Z",
-    "own": "2026-12-16T18:20:10.429Z"
-   }
-  },
-  "401910131|jaylenbrown|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Jaylen Brown",
-   "status": "q",
-   "sleeper": {
-    "seen": "2026-12-16T21:14:28.038Z",
-    "own": "2026-12-16T18:20:11.406Z"
-   }
-  },
-  "401910131|calebwilson|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Caleb Wilson",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-16T22:48:27.491Z",
-    "own": "2026-12-16T22:07:01.000Z",
-    "why": "@rotowirenba.bsky.social: Caleb Wilson: Expected to miss at least two more weeks"
-   }
-  },
-  "401910131|collinmurrayboyles|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Collin Murray-Boyles",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T00:03:41.112Z",
-    "own": "2026-12-16T22:51:57.000Z",
-    "why": "@rotowirenba.bsky.social: Collin Murray-Boyles: Ruled out for Wednesday \n\n https"
-   }
-  },
-  "401910131|paulgeorge|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Paul George",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T00:03:41.112Z",
-    "own": "2026-12-16T23:41:35.000Z",
-    "why": "@rotowirenba.bsky.social: Paul George: Late scratch Wednesday \n\n https://www.rot"
-   }
-  },
-  "401910131|pjwashington|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "P.J. Washington",
-   "status": "out",
-   "athlete": "4278078",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T23:07:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-16T21:14:28.038Z",
-    "own": "2026-12-16T18:40:11.382Z"
-   }
-  },
-  "401910131|tobilawal|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Tobi Lawal",
-   "status": "out",
-   "athlete": "5106040",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T21:52:00.000Z"
-   }
-  },
-  "401910131|jetthoward|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Jett Howard",
-   "status": "out",
-   "athlete": "5105806",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T17:46:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T18:25:18.932Z"
-   }
-  },
-  "401910131|sergiodelarrea|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Sergio de Larrea",
-   "status": "out",
-   "athlete": "5279129",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-16T17:41:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-16T21:14:28.038Z",
-    "own": "2026-12-16T18:25:10.953Z"
-   }
-  },
-  "401910131|derecklively|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Dereck Lively II",
-   "status": "out",
-   "athlete": "4683688",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-07T15:11:00.000Z"
-   }
-  },
-  "401910131|tarikbiberovic|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Tarik Biberovic",
-   "status": "out",
-   "athlete": "5148538",
-   "espn": {
-    "seen": "2026-12-17T01:59:26.857Z",
-    "own": "2026-12-01T23:22:00.000Z"
-   }
-  },
   "401910132|spencerjones|out": {
    "game": "401910132",
    "start": "2026-12-18T02:00Z",
@@ -311,211 +117,6 @@
     "own": "2026-09-21T19:50:00.000Z"
    }
   },
-  "401910130|johnnyfurphy|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Johnny Furphy",
-   "status": "out",
-   "athlete": "5157066",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-12-16T16:24:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T18:30:19.222Z"
-   }
-  },
-  "401910130|quentonjackson|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Quenton Jackson",
-   "status": "out",
-   "athlete": "4592829",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-12-04T18:42:00.000Z"
-   }
-  },
-  "401910130|bensheppard|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Ben Sheppard",
-   "status": "out",
-   "athlete": "4433076",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-10-28T21:41:00.000Z"
-   }
-  },
-  "401910130|calebwilson|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Caleb Wilson",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-16T22:48:27.491Z",
-    "own": "2026-12-16T22:07:01.000Z",
-    "why": "@rotowirenba.bsky.social: Caleb Wilson: Expected to miss at least two more weeks"
-   }
-  },
-  "401910130|collinmurrayboyles|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Collin Murray-Boyles",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T00:03:41.112Z",
-    "own": "2026-12-16T22:51:57.000Z",
-    "why": "@rotowirenba.bsky.social: Collin Murray-Boyles: Ruled out for Wednesday \n\n https"
-   }
-  },
-  "401910130|paulgeorge|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Paul George",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T00:03:41.112Z",
-    "own": "2026-12-16T23:41:35.000Z",
-    "why": "@rotowirenba.bsky.social: Paul George: Late scratch Wednesday \n\n https://www.rot"
-   }
-  },
-  "401910130|tyresehaliburton|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Tyrese Haliburton",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T02:01:15.372Z",
-    "own": "2026-12-17T01:43:02.000Z",
-    "why": "@rotowirenba.bsky.social: Tyrese Haliburton: Won't return to Wednesday's game \n\n"
-   },
-   "athlete": "4396993",
-   "espn": {
-    "seen": "2026-12-17T18:43:44.141Z",
-    "own": "2026-12-17T18:20:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T18:25:18.930Z"
-   }
-  },
-  "401910130|yanghansen|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "22",
-   "name": "Yang Hansen",
-   "status": "out",
-   "athlete": "5217746",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-12-16T22:03:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-16T22:40:12.614Z"
-   }
-  },
-  "401910130|jrueholiday|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "22",
-   "name": "Jrue Holiday",
-   "status": "out",
-   "athlete": "3995",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-12-16T21:54:00.000Z"
-   }
-  },
-  "401910130|damianlillard|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "22",
-   "name": "Damian Lillard",
-   "status": "out",
-   "athlete": "6606",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-12-15T20:08:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-16T22:40:12.642Z"
-   }
-  },
-  "401910130|vitkrejci|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "22",
-   "name": "Vit Krejci",
-   "status": "out",
-   "athlete": "4578893",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-11-11T19:56:00.000Z"
-   }
-  },
-  "401910130|shaedonsharpe|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "22",
-   "name": "Shaedon Sharpe",
-   "status": "out",
-   "athlete": "4914336",
-   "espn": {
-    "seen": "2026-12-17T05:00:35.272Z",
-    "own": "2026-08-24T20:23:00.000Z"
-   }
-  },
-  "401910131|kyrieirving|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Kyrie Irving",
-   "status": "q",
-   "athlete": "6442",
-   "espn": {
-    "seen": "2026-12-17T12:29:10.231Z",
-    "own": "2026-12-17T11:54:00.000Z"
-   }
-  },
-  "401910131|jetthoward|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Jett Howard",
-   "status": "q",
-   "athlete": "5105806",
-   "espn": {
-    "seen": "2026-12-17T15:55:52.228Z",
-    "own": "2026-12-17T14:52:00.000Z"
-   }
-  },
-  "401910131|tobilawal|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Tobi Lawal",
-   "status": "q",
-   "athlete": "5106040",
-   "espn": {
-    "seen": "2026-12-17T15:55:52.228Z",
-    "own": "2026-12-17T14:51:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T18:30:19.225Z"
-   }
-  },
   "401910132|ruihachimura|q": {
    "game": "401910132",
    "start": "2026-12-18T02:00Z",
@@ -550,83 +151,6 @@
    "espn": {
     "seen": "2026-12-17T15:55:52.228Z",
     "own": "2026-12-17T15:16:00.000Z"
-   }
-  },
-  "401910131|jabariwalker|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Jabari Walker",
-   "status": "q",
-   "athlete": "4432446",
-   "espn": {
-    "seen": "2026-12-17T18:02:45.226Z",
-    "own": "2026-12-17T17:50:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T18:20:19.711Z"
-   }
-  },
-  "401910131|kyrieirving|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Kyrie Irving",
-   "status": "out",
-   "athlete": "6442",
-   "espn": {
-    "seen": "2026-12-17T18:21:52.287Z",
-    "own": "2026-12-17T18:14:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-17T18:28:34.311Z",
-    "own": "2026-12-17T18:14:26.000Z",
-    "why": "@rotowirenba.bsky.social: Kyrie Irving: Ruled out Thursday \n\n https://www.rotowi"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T19:20:19.898Z"
-   }
-  },
-  "401910130|tjmcconnell|q": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "T.J. McConnell",
-   "status": "q",
-   "athlete": "2530530",
-   "espn": {
-    "seen": "2026-12-17T18:27:05.584Z",
-    "own": "2026-12-17T18:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T19:20:20.195Z"
-   }
-  },
-  "401910130|kyrieirving|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Kyrie Irving",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T18:28:34.311Z",
-    "own": "2026-12-17T18:14:26.000Z",
-    "why": "@rotowirenba.bsky.social: Kyrie Irving: Ruled out Thursday \n\n https://www.rotowi"
-   }
-  },
-  "401910131|tyresehaliburton|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Tyrese Haliburton",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T18:28:34.311Z",
-    "own": "2026-12-17T18:20:17.000Z",
-    "why": "@rotowirenba.bsky.social: Tyrese Haliburton: Out Thursday \n\n https://www.rotowir"
    }
   },
   "401910132|kyrieirving|out": {
@@ -787,39 +311,6 @@
    "espn": {
     "seen": "2026-12-17T19:56:24.361Z",
     "own": "2026-12-17T15:00:00.000Z"
-   }
-  },
-  "401910130|jrueholiday|q": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "22",
-   "name": "Jrue Holiday",
-   "status": "q",
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-16T22:40:12.628Z"
-   }
-  },
-  "401910131|deanwade|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Dean Wade",
-   "status": "q",
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-16T22:30:12.982Z"
-   }
-  },
-  "401910131|sergiodelarrea|q": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "6",
-   "name": "Sergio De Larrea",
-   "status": "q",
-   "sleeper": {
-    "seen": "2026-12-17T20:17:43.242Z",
-    "own": "2026-12-17T19:20:19.887Z"
    }
   },
   "401910135|tristanvukcevic|out": {
@@ -1142,18 +633,6 @@
     "own": "2026-12-17T23:20:20.754Z"
    }
   },
-  "401910131|jabariwalker|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Jabari Walker",
-   "status": "out",
-   "athlete": "4432446",
-   "espn": {
-    "seen": "2026-12-17T22:34:04.663Z",
-    "own": "2026-12-17T22:20:00.000Z"
-   }
-  },
   "401910133|cobywhite|out": {
    "game": "401910133",
    "start": "2026-12-19T00:00Z",
@@ -1173,54 +652,6 @@
    "sleeper": {
     "seen": "2026-12-18T21:14:04.301Z",
     "own": "2026-12-17T22:40:21.130Z"
-   }
-  },
-  "401910130|cobywhite|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Coby White",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T22:35:27.651Z",
-    "own": "2026-12-17T22:18:52.000Z",
-    "why": "@rotowirenba.bsky.social: Coby White: Won't play Friday \n\n https://www.rotowire."
-   }
-  },
-  "401910130|alexcaruso|out": {
-   "game": "401910130",
-   "start": "2026-12-18T00:00Z",
-   "team": "11",
-   "name": "Alex Caruso",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T22:35:27.651Z",
-    "own": "2026-12-17T22:25:53.000Z",
-    "why": "@rotowirenba.bsky.social: Alex Caruso: Ruled out for Friday \n\n https://www.rotow"
-   }
-  },
-  "401910131|cobywhite|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Coby White",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T22:35:27.651Z",
-    "own": "2026-12-17T22:18:52.000Z",
-    "why": "@rotowirenba.bsky.social: Coby White: Won't play Friday \n\n https://www.rotowire."
-   }
-  },
-  "401910131|alexcaruso|out": {
-   "game": "401910131",
-   "start": "2026-12-18T00:00Z",
-   "team": "20",
-   "name": "Alex Caruso",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T22:35:27.651Z",
-    "own": "2026-12-17T22:25:53.000Z",
-    "why": "@rotowirenba.bsky.social: Alex Caruso: Ruled out for Friday \n\n https://www.rotow"
    }
   },
   "401910132|cobywhite|out": {
@@ -20766,6 +20197,11 @@
     "seen": "2026-12-27T01:24:20.106Z",
     "own": "2026-12-27T01:11:00.000Z",
     "why": "@rotowirenba.bsky.social: Luka Doncic: Doubtful for Sunday \n\n https://www.rotowi"
+   },
+   "athlete": "3945274",
+   "espn": {
+    "seen": "2026-12-28T00:15:35.889Z",
+    "own": "2026-12-28T00:10:00.000Z"
    }
   },
   "401910206|quintenpost|out": {
@@ -22104,6 +21540,42 @@
    "espn": {
     "seen": "2026-12-27T23:45:12.061Z",
     "own": "2026-12-27T23:24:00.000Z"
+   }
+  },
+  "401910203|johnnyfurphy|out": {
+   "game": "401910203",
+   "start": "2026-12-28T01:00Z",
+   "team": "11",
+   "name": "Johnny Furphy",
+   "status": "out",
+   "athlete": "5157066",
+   "espn": {
+    "seen": "2026-12-28T00:15:35.889Z",
+    "own": "2026-12-27T23:52:00.000Z"
+   }
+  },
+  "401910206|cameroncarr|out": {
+   "game": "401910206",
+   "start": "2026-12-28T02:00Z",
+   "team": "13",
+   "name": "Cameron Carr",
+   "status": "out",
+   "athlete": "5113969",
+   "espn": {
+    "seen": "2026-12-28T00:15:35.889Z",
+    "own": "2026-12-28T00:10:00.000Z"
+   }
+  },
+  "401910206|austinreaves|q": {
+   "game": "401910206",
+   "start": "2026-12-28T02:00Z",
+   "team": "13",
+   "name": "Austin Reaves",
+   "status": "q",
+   "athlete": "4066457",
+   "espn": {
+    "seen": "2026-12-28T00:15:35.889Z",
+    "own": "2026-12-28T00:07:00.000Z"
    }
   }
  }

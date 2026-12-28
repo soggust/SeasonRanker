@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-27T23:06:06.000Z",
+  "rotowirenba.bsky.social": "2026-12-28T00:15:39.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4477,6 +4477,32 @@
    "kind": "benched",
    "confidence": 0.9,
    "text": "Brayden Burries: Not starting Sunday \n\n https://www.rotowire.com/basketball/player/brayden-burries-6967"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5otuigjtc2x|austinreaves|questionable|status",
+   "at": "2026-12-28T00:07:17.000Z",
+   "seen": "2026-12-28T00:18:00.388Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5otuigjtc2x",
+   "player": "Austin Reaves",
+   "team": "LAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Austin Reaves: Questionable vs. Memphis \n\n https://www.rotowire.com/basketball/player/austin-reaves-5334"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ou2c32dc2t|lukadoncic|out|status",
+   "at": "2026-12-28T00:10:31.000Z",
+   "seen": "2026-12-28T00:18:00.388Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ou2c32dc2t",
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Luka Doncic: Sidelined again Sunday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
   }
  ]
 }

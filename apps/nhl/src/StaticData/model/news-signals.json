@@ -1,6 +1,18 @@
 {
  "sport": "nhl",
  "days": 2,
- "signals": [],
- "at": "2026-12-23T00:47:44.210Z"
+ "signals": [
+  {
+   "team": "4",
+   "abbr": "CHI",
+   "athlete": "3735",
+   "player": "Patrick Kane",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Blackhawks activate Patrick Kane (lower body) from IR",
+   "at": "2026-12-27T18:11:09.000Z"
+  }
+ ],
+ "at": "2026-12-28T00:18:00.388Z"
 }

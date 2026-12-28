@@ -3,6 +3,28 @@
  "days": 2,
  "signals": [
   {
+   "team": "1",
+   "abbr": "ATL",
+   "athlete": "3917792",
+   "player": "Daniel Jones",
+   "kind": "starting",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
+   "at": "2026-12-27T23:56:33.000Z"
+  },
+  {
+   "team": "17",
+   "abbr": "NE",
+   "athlete": "4431452",
+   "player": "Drake Maye",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.5,
+   "headline": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
+   "at": "2026-12-27T13:53:14.000Z"
+  },
+  {
    "team": "4",
    "abbr": "CIN",
    "athlete": "3116389",
@@ -36,5 +58,5 @@
    "at": "2026-12-26T20:21:14.000Z"
   }
  ],
- "at": "2026-12-27T22:48:21.000Z"
+ "at": "2026-12-28T00:18:00.388Z"
 }

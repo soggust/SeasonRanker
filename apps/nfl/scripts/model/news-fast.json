@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-27T22:09:21.009Z",
-  "rapsheet.bsky.social": "2026-12-27T22:06:03.888Z",
+  "adamscheftermirror.bsky.social": "2026-12-27T23:59:19.550Z",
+  "rapsheet.bsky.social": "2026-12-27T23:51:55.845Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-27T21:25:30.143Z",
-  "nflnewsposter.bsky.social": "2026-12-27T23:08:48.978Z",
-  "rotoworld-fb.bsky.social": "2026-12-27T23:01:02.000Z",
-  "rotowirenfl.bsky.social": "2026-12-27T23:46:31.000Z"
+  "nflnewsposter.bsky.social": "2026-12-27T23:55:35.904Z",
+  "rotoworld-fb.bsky.social": "2026-12-28T00:16:35.000Z",
+  "rotowirenfl.bsky.social": "2026-12-28T00:10:34.000Z"
  },
  "claims": [
   {
@@ -16051,6 +16051,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "[Raiders] Injury Update: C Tyler Linderbaum (elbow) is OUT twitter.com/Raiders/stat..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5osyf2aos26|travishunter|out|status",
+   "at": "2026-12-27T23:51:34.157Z",
+   "seen": "2026-12-28T00:18:00.388Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5osyf2aos26",
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Wolfe] Jaguars DB/WR Travis Hunter is OUT tonight vs. Cowboys with thumb injury. twitter.com/CameronWolfe..."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5osyzq3fk2l|travishunter|out|status",
+   "at": "2026-12-27T23:51:55.845Z",
+   "seen": "2026-12-28T00:18:00.388Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5osyzq3fk2l",
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaguars star CB/WR Travis Hunter will be out tonight against the Cowboys, source said. He was limited this week with a thumb injury."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5otgb74lr2y|travishunter|out|status",
+   "at": "2026-12-27T23:59:19.550Z",
+   "seen": "2026-12-28T00:18:00.388Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5otgb74lr2y",
+   "player": "Travis Hunter",
+   "team": "JAX",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaguars CB/WR Travis Hunter will be inactive tonight vs. the Cowboys.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ou2ejkgd2u|olliegordon|active|return",
+   "at": "2026-12-28T00:10:34.000Z",
+   "seen": "2026-12-28T00:18:00.388Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ou2ejkgd2u",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Ollie Gordon: Scores in return from ankle injury \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
   }
  ]
 }
