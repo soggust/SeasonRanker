@@ -3,7 +3,7 @@
  "cursor": {
   "rotowirenba.bsky.social": "2026-12-28T20:09:22.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-28T19:10:50.000Z"
+  "shamsbot.bsky.social": "2026-12-28T21:11:36.000Z"
  },
  "claims": [
   {
@@ -4620,6 +4620,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jonathan Kuminga: Out Monday \n\n https://www.rotowire.com/basketball/player/jonathan-kuminga-5287"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5r2jgzmrc2n|jonathankuminga|out|status",
+   "at": "2026-12-28T21:11:36.000Z",
+   "seen": "2026-12-28T21:34:14.500Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5r2jgzmrc2n",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with a AC joint sprain in his right shoulder, sources tell ESPN. Kuminga -- who has averaged 14.3 points, 5.5 re"
   }
  ]
 }
