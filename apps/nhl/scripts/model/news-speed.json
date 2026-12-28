@@ -1,118 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892952|trentfrederic|q": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Trent Frederic",
-   "status": "q",
-   "athlete": "4024997",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-15T03:57:00.000Z"
-   }
-  },
-  "401892952|mattiasjanmark|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Mattias Janmark",
-   "status": "out",
-   "athlete": "3042085",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-06T20:47:00.000Z"
-   }
-  },
-  "401892952|zachhyman|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Zach Hyman",
-   "status": "out",
-   "athlete": "5509",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-05T16:23:00.000Z"
-   }
-  },
-  "401892952|filiphallander|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Filip Hallander",
-   "status": "out",
-   "athlete": "4588331",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-11-28T22:36:00.000Z"
-   }
-  },
-  "401892952|frederikandersen|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Frederik Andersen",
-   "status": "out",
-   "athlete": "2517899",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-09-29T17:53:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:56.665Z",
-    "own": "2026-12-16T23:10:06.976Z"
-   }
-  },
-  "401892952|tylermyers|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "9",
-   "name": "Tyler Myers",
-   "status": "out",
-   "athlete": "5052",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-13T04:15:00.000Z"
-   }
-  },
-  "401892952|radekfaksa|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "9",
-   "name": "Radek Faksa",
-   "status": "out",
-   "athlete": "2976842",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-07T18:34:00.000Z"
-   }
-  },
-  "401892952|mattduchene|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "9",
-   "name": "Matt Duchene",
-   "status": "out",
-   "athlete": "5161",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-07T18:34:00.000Z"
-   }
-  },
-  "401892952|lianbichsel|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "9",
-   "name": "Lian Bichsel",
-   "status": "out",
-   "athlete": "5080162",
-   "espn": {
-    "seen": "2026-12-16T16:35:21.063Z",
-    "own": "2026-12-07T18:32:00.000Z"
-   }
-  },
   "401892953|mikhailsergachev|out": {
    "game": "401892953",
    "start": "2026-12-18T02:00Z",
@@ -151,18 +39,6 @@
    "espn": {
     "seen": "2026-12-16T16:35:21.063Z",
     "own": "2026-09-28T21:02:00.000Z"
-   }
-  },
-  "401892952|charlietrethewey|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Charlie Trethewey",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T15:57:29.759Z",
-    "own": "2026-12-17T15:43:22.000Z",
-    "why": "@dailyfaceoff.bsky.social: USA’s Charlie Trethewey to miss 2027 World Juniors"
    }
   },
   "401892953|charlietrethewey|out": {
@@ -826,34 +702,6 @@
     "own": "2026-10-19T13:56:00.000Z"
    }
   },
-  "401892952|trentfrederic|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Trent Frederic",
-   "status": "out",
-   "athlete": "4024997",
-   "espn": {
-    "seen": "2026-12-17T18:27:18.455Z",
-    "own": "2026-12-17T18:15:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-17T20:17:56.665Z",
-    "own": "2026-12-17T18:15:09.497Z"
-   }
-  },
-  "401892952|laurenbernard|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Lauren Bernard",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T18:05:17.863Z",
-    "own": "2026-12-17T18:03:03.000Z",
-    "why": "@dailyfaceoff.bsky.social: Sirens place Lauren Bernard on long-term injured rese"
-   }
-  },
   "401892953|laurenbernard|out": {
    "game": "401892953",
    "start": "2026-12-18T02:00Z",
@@ -912,18 +760,6 @@
     "seen": "2026-12-17T18:05:17.863Z",
     "own": "2026-12-17T18:03:03.000Z",
     "why": "@dailyfaceoff.bsky.social: Sirens place Lauren Bernard on long-term injured rese"
-   }
-  },
-  "401892952|mariahkeopple|out": {
-   "game": "401892952",
-   "start": "2026-12-18T01:00Z",
-   "team": "6",
-   "name": "Mariah Keopple",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-17T18:28:34.311Z",
-    "own": "2026-12-17T18:11:45.000Z",
-    "why": "@dailyfaceoff.bsky.social: Sea Lions place Mariah Keopple on long-term injured r"
    }
   },
   "401892953|mariahkeopple|out": {

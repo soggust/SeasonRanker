@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-28T00:15:39.000Z",
+  "rotowirenba.bsky.social": "2026-12-28T00:40:54.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4503,6 +4503,19 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Luka Doncic: Sidelined again Sunday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ovqmhrko24|jalenbrunson|active|return",
+   "at": "2026-12-28T00:40:54.000Z",
+   "seen": "2026-12-28T01:05:59.426Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ovqmhrko24",
+   "player": "Jalen Brunson",
+   "team": "NYK",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.8,
+   "text": "Jalen Brunson: Returns to Sunday's contest \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
   }
  ]
 }
