@@ -1,8 +1,8 @@
 {
- "at": "2026-12-26T09:31:44.819Z",
+ "at": "2026-12-28T09:28:52.962Z",
  "baseline": {
-  "from": "2026-11-21",
-  "to": "2026-12-19"
+  "from": "2026-11-23",
+  "to": "2026-12-21"
  },
  "checks": [
   {
@@ -224,7 +224,7 @@
    "how": "open bets on games not started: past the gap now, or published at a band today's trust wouldn't give them; open bets past their start plus VOID_AFTER; this week's graded bets with no close read",
    "id": "C13",
    "metric": "stale",
-   "n": 0,
+   "n": 1,
    "needs": null,
    "rows": [
     {
@@ -250,16 +250,16 @@
   },
   {
    "examples": [],
-   "headline": "Model files 245h old, 0 open bets overdue to grade; Odds API credits 46% left; 0 bets placed in a week of 0 games",
+   "headline": "Model files 32h old, 0 open bets overdue to grade; Odds API credits 41% left; 1 bets placed in a week of 0 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
-   "n": 0,
+   "n": 1,
    "needs": null,
    "rows": [
     {
-     "ageH": 245,
-     "at": "2026-12-16T04:24:18Z",
+     "ageH": 32,
+     "at": "2026-12-27T01:09:44Z",
      "key": "files",
      "overdue": 0
     },
@@ -267,8 +267,8 @@
      "cycleEnd": "2027-01-01T00:04:40.950Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 9274,
-     "share": 0.4637
+     "remaining": 8158,
+     "share": 0.4079
     },
     {
      "down": [],
@@ -277,14 +277,14 @@
     {
      "games": 0,
      "key": "week",
-     "placed": 0
+     "placed": 1
     }
    ],
    "status": "ok",
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 245
+   "value": 32
   },
   {
    "examples": [],
@@ -337,11 +337,11 @@
   },
   {
    "examples": [],
-   "headline": "0 of 0 bets placed this week had the line already moving against them",
+   "headline": "0 of 1 bets placed this week had the line already moving against them",
    "how": "placed this week: a prop's line a point or more against its side since it opened; a game's spread 1.5 (NFL) or 0.5, its total a point, a moneyline without a spread move 3 points of the home chance. A prop moved twice the guard's limit should have been skipped",
    "id": "C2",
    "metric": "roiGap",
-   "n": 0,
+   "n": 1,
    "needs": null,
    "rows": [
     {
@@ -358,7 +358,7 @@
      "e": 0,
      "key": "the rest",
      "n": 0,
-     "placed": 0,
+     "placed": 1,
      "profit": 0,
      "roi": null,
      "w": 0,
@@ -417,18 +417,44 @@
   },
   {
    "examples": [],
-   "headline": "No spread, moneyline or prop bets this week",
+   "headline": "Moneyline: dogs 100% of this week's bets against 31% before",
    "how": "placed this week against the 28 days before: a dog is a plus price or a spread side getting points",
    "id": "C5",
    "metric": "moved",
-   "n": 0,
+   "n": 1,
    "needs": null,
-   "rows": [],
+   "rows": [
+    {
+     "dogShare": 1,
+     "dogShareBase": 0.3125,
+     "dogs": {
+      "e": 0,
+      "n": 0,
+      "profit": 0,
+      "roi": null,
+      "w": 0,
+      "z": null
+     },
+     "favorites": {
+      "e": 0,
+      "n": 0,
+      "profit": 0,
+      "roi": null,
+      "w": 0,
+      "z": null
+     },
+     "key": "ml",
+     "moved": 0.6875,
+     "n": 1,
+     "nBase": 16,
+     "status": "thin"
+    }
+   ],
    "status": "thin",
    "tested": null,
    "threshold": "watch the dog share moved 20 points (20+ bets both); flag also the grown group z -2 (30+ graded)",
    "title": "Favorite/dog drift",
-   "value": null
+   "value": 0.6875
   },
   {
    "examples": [],
@@ -447,11 +473,11 @@
   },
   {
    "examples": [],
-   "headline": "No bet placed this week was cut by a guard (0 placed)",
+   "headline": "No bet placed this week was cut by a guard (1 placed)",
    "how": "placed this week against the 28 days before: the bets a guard cut to a half unit, by kind",
    "id": "C8",
    "metric": "ratio",
-   "n": 0,
+   "n": 1,
    "needs": [
     "state.tallies (the guards' skips by day: the Bot keeps only the bets it placed)"
    ],
@@ -521,18 +547,43 @@
   },
   {
    "examples": [],
-   "headline": "No bets placed this week",
+   "headline": "intent: missing on 0 of 1 bets this week (0%) against 0% before",
    "how": "placed this week against the 28 days before: the share of the bets each field applies to that are missing it",
    "id": "C14",
    "metric": "share",
-   "n": 0,
+   "n": 1,
    "needs": null,
-   "rows": [],
+   "rows": [
+    {
+     "key": "intent",
+     "n": 0,
+     "of": 1,
+     "share": 0,
+     "shareBase": 0,
+     "status": "thin"
+    },
+    {
+     "key": "publishedKelly",
+     "n": 0,
+     "of": 1,
+     "share": 0,
+     "shareBase": 0,
+     "status": "thin"
+    },
+    {
+     "key": "fairFrom unknown",
+     "n": 0,
+     "of": 1,
+     "share": 0,
+     "shareBase": 0.3889,
+     "status": "thin"
+    }
+   ],
    "status": "thin",
    "tested": null,
    "threshold": "watch a share up 5 points on the baseline (3+ bets, 20+ both); flag doubled (5+)",
    "title": "Data holes",
-   "value": null
+   "value": 0
   },
   {
    "examples": [],
@@ -651,8 +702,8 @@
  },
  "v": 1,
  "window": {
-  "from": "2026-12-19",
-  "to": "2026-12-26"
+  "from": "2026-12-21",
+  "to": "2026-12-28"
  },
  "writeups": {
   "calls": 0,

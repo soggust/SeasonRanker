@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-26T09:06:32.812Z",
+ "at": "2026-12-28T09:05:11.727Z",
  "from": "2020-09-11T00:20:00.000Z",
  "through": "2026-10-19T00:23:00.000Z",
  "n": {
@@ -2550,7 +2550,7 @@
     "beat": 25,
     "clv": 0.4326,
     "pN": 3101,
-    "p": 1531.7091,
+    "p": 1531.7094,
     "wins": 1488
    },
    "spread:away": {
@@ -2650,7 +2650,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 2420,
-    "p": 1270.2878,
+    "p": 1270.2881,
     "wins": 1246
    },
    "prop:recYds:under": {
@@ -2750,7 +2750,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 266,
-    "p": 143.3054,
+    "p": 143.3055,
     "wins": 143
    },
    "prop:rushAtt": {
@@ -2760,7 +2760,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 272,
-    "p": 146.1798,
+    "p": 146.1799,
     "wins": 146
    },
    "prop:rushYds:under": {
@@ -2860,7 +2860,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 194,
-    "p": 99.2823,
+    "p": 99.2825,
     "wins": 83
    },
    "prop:rushRecYds:over": {
@@ -2890,7 +2890,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 36,
-    "p": 17.5245,
+    "p": 17.5247,
     "wins": 19
    },
    "prop:passTd": {
@@ -2910,7 +2910,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 118,
-    "p": 60.8794,
+    "p": 60.8796,
     "wins": 50
    },
    "prop:passTd:over": {
@@ -2920,7 +2920,7 @@
     "beat": 0,
     "clv": 0,
     "pN": 130,
-    "p": 63.6351,
+    "p": 63.6349,
     "wins": 58
    },
    "prop:rushRecYds:under": {
@@ -2935,7 +2935,7 @@
    }
   }
  },
- "commit": "266b15b7",
+ "commit": "48dbfc4f",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
