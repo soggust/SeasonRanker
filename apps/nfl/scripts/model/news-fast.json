@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-28T21:09:26.858Z",
+  "adamscheftermirror.bsky.social": "2026-12-28T21:59:28.024Z",
   "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
-  "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
-  "insidenflnews.bsky.social": "2026-12-28T16:03:41.449Z",
-  "nflnewsposter.bsky.social": "2026-12-28T21:29:21.568Z",
-  "rotoworld-fb.bsky.social": "2026-12-28T20:34:17.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T21:02:49.000Z"
+  "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
+  "insidenflnews.bsky.social": "2026-12-28T21:56:43.696Z",
+  "nflnewsposter.bsky.social": "2026-12-28T21:57:07.854Z",
+  "rotoworld-fb.bsky.social": "2026-12-28T22:02:14.000Z",
+  "rotowirenfl.bsky.social": "2026-12-28T21:39:24.000Z"
  },
  "claims": [
   {
@@ -16389,6 +16389,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Amon-Ra St. Brown: True game-time decision Monday \n\n https://www.rotowire.com/football/player/amon-ra-st-brown-15332"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5r42ycmto25|carsonbeck|active|starting",
+   "at": "2026-12-28T21:39:24.000Z",
+   "seen": "2026-12-28T22:02:19.436Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5r42ycmto25",
+   "player": "Carson Beck",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Carson Beck: Confirmed starter for Week 17 \n\n https://www.rotowire.com/football/player/carson-beck-19287"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5r4ntwpk22q|anthonyrichardson|active|starting",
+   "at": "2026-12-28T21:49:57.569Z",
+   "seen": "2026-12-28T22:02:19.436Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5r4ntwpk22q",
+   "player": "Anthony Richardson",
+   "team": "IND",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Steichen: Anthony Richardson will remain starting QB for rest of the season."
+  },
+  {
+   "id": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n5r4zmbnks25|malikwillis|out|status",
+   "at": "2026-12-28T21:56:32.192Z",
+   "seen": "2026-12-28T22:02:19.436Z",
+   "handle": "nflnewsreposterbot.bsky.social",
+   "post": "at://did:plc:rx22hq465sfe5g2qyyf5gzu2/app.bsky.feed.post/3n5r4zmbnks25",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "Ian Rapoport: #Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, sources say. \n\nThe QB returned after rehab, but surgery was always on the table and is now n"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r52oc5ls2b|malikwillis|out|status",
+   "at": "2026-12-28T21:57:07.854Z",
+   "seen": "2026-12-28T22:02:19.436Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r52oc5ls2b",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "[Rapoport] Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, sources say. \n\nThe QB returned after rehab, but surgery was always on the table and is now neces"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5r5dt34bh2r|malikwillis|out|status",
+   "at": "2026-12-28T22:02:14.000Z",
+   "seen": "2026-12-28T22:02:19.436Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5r5dt34bh2r",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Malik Willis to have surgery, miss end of season"
   }
  ]
 }
