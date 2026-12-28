@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
-  "notfriedgehnic.bsky.social": "2026-12-28T04:05:52.315Z",
-  "dailyfaceoff.bsky.social": "2026-12-28T17:04:37.000Z",
-  "dfotoronto.bsky.social": "2026-12-28T17:04:07.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-28T17:48:17.879Z",
+  "dailyfaceoff.bsky.social": "2026-12-28T18:11:58.000Z",
+  "dfotoronto.bsky.social": "2026-12-28T17:53:36.099Z",
   "marklazerus.bsky.social": "2026-12-28T13:31:33.916Z"
  },
  "claims": [
@@ -2048,6 +2048,45 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "NHL Draft prospect Max Calce to miss remainder of 2027 World Juniors"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5qnaluji223|brandonhagel|out|status",
+   "at": "2026-12-28T17:14:06.000Z",
+   "seen": "2026-12-28T18:17:06.895Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5qnaluji223",
+   "player": "Brandon Hagel",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Lightning’s Brandon Hagel, Sam O’Reilly out with injuries"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5qnaluji223|samoreilly|out|status",
+   "at": "2026-12-28T17:14:06.000Z",
+   "seen": "2026-12-28T18:17:06.895Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5qnaluji223",
+   "player": "Sam O'Reilly",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Lightning’s Brandon Hagel, Sam O’Reilly out with injuries"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5qqhzw4d72u|jakobchychrun|active|status",
+   "at": "2026-12-28T18:11:57.000Z",
+   "seen": "2026-12-28T18:17:06.895Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5qqhzw4d72u",
+   "player": "Jakob Chychrun",
+   "team": "WSH",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Capitals’ Jakob Chychrun activated off injured reserve"
   }
  ]
 }
