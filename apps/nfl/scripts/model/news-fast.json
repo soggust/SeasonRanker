@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-28T16:03:41.449Z",
-  "nflnewsposter.bsky.social": "2026-12-28T18:28:10.241Z",
+  "nflnewsposter.bsky.social": "2026-12-28T20:00:12.870Z",
   "rotoworld-fb.bsky.social": "2026-12-28T19:27:26.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T18:40:24.000Z"
+  "rotowirenfl.bsky.social": "2026-12-28T20:02:36.000Z"
  },
  "claims": [
   {
@@ -16324,6 +16324,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Fowler: Monangai (knee) to miss 2-4 weeks"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5qwjmbofksz|tylerlinderbaum|out|status",
+   "at": "2026-12-28T20:00:12.870Z",
+   "seen": "2026-12-28T20:03:14.391Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5qwjmbofksz",
+   "player": "Tyler Linderbaum",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Warren] Raiders HC Klint Kubiak said C Tyler Linderbaum is going to have surgery on his bicep and be placed on IR.\n\nThat puts him out for the season. twitter.com/samwarren83/..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qwnvrjcq2r|tylershough|out|status",
+   "at": "2026-12-28T20:02:36.000Z",
+   "seen": "2026-12-28T20:03:14.391Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qwnvrjcq2r",
+   "player": "Tyler Shough",
+   "team": "NO",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tyler Shough: Won't return in Week 17 \n\n https://www.rotowire.com/football/player/tyler-shough-17037"
   }
  ]
 }
