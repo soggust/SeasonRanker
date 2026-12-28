@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-28T16:34:24.318Z",
-  "rapsheet.bsky.social": "2026-12-28T16:23:40.012Z",
+  "adamscheftermirror.bsky.social": "2026-12-28T17:54:25.149Z",
+  "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-28T16:03:41.449Z",
-  "nflnewsposter.bsky.social": "2026-12-28T17:08:22.935Z",
-  "rotoworld-fb.bsky.social": "2026-12-28T16:59:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T17:01:22.000Z"
+  "nflnewsposter.bsky.social": "2026-12-28T18:28:10.241Z",
+  "rotoworld-fb.bsky.social": "2026-12-28T19:00:27.000Z",
+  "rotowirenfl.bsky.social": "2026-12-28T18:40:24.000Z"
  },
  "claims": [
   {
@@ -16246,6 +16246,97 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Rapoport] Cowboys CB Shavon Revel Jr suffered a dislocated ankle that led to him being carted off with an air cast against the Jaguars, per owner Jerry Jones. His season is over. twitter.com/rapsheet"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qqmrxcau2m|chasebrown|questionable|status",
+   "at": "2026-12-28T18:14:36.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qqmrxcau2m",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Chase Brown: Considered day-to-day \n\n https://www.rotowire.com/football/player/chase-brown-16934"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qqwraq7m2t|bijanrobinson|questionable|status",
+   "at": "2026-12-28T18:20:11.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qqwraq7m2t",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Stefanski: Bijan and London will play if healthy"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qqwraq7m2t|drakelondon|questionable|status",
+   "at": "2026-12-28T18:20:11.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qqwraq7m2t",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Stefanski: Bijan and London will play if healthy"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qqws7uwk26|charbonnet|questionable|status",
+   "at": "2026-12-28T18:20:12.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qqws7uwk26",
+   "player": "Charbonnet",
+   "team": "SEA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Charbonnet (concussion) could play vs. Panthers"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qqzout442i|bijanrobinson|questionable|status",
+   "at": "2026-12-28T18:21:49.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qqzout442i",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Bijan Robinson: Deemed day-to-day by head coach \n\n https://www.rotowire.com/football/player/bijan-robinson-16739"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qrc6w3go2v|drakelondon|questionable|status",
+   "at": "2026-12-28T18:26:35.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qrc6w3go2v",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Drake London: Day-to-day, per coach \n\n https://www.rotowire.com/football/player/drake-london-15868"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qsp7yr3m2f|monangai|out|status",
+   "at": "2026-12-28T18:51:46.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qsp7yr3m2f",
+   "player": "Monangai",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Fowler: Monangai (knee) to miss 2-4 weeks"
   }
  ]
 }

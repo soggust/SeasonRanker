@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-28T16:48:20.000Z",
+  "rotowirenba.bsky.social": "2026-12-28T18:45:34.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-25T21:55:33.000Z"
  },
@@ -4594,6 +4594,19 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "Tyler Herro: Chips in 13 points in return \n\n https://www.rotowire.com/basketball/player/tyler-herro-4780"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5qse5bjvf2d|kyrieirving|questionable|status",
+   "at": "2026-12-28T18:45:34.000Z",
+   "seen": "2026-12-28T19:04:39.299Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5qse5bjvf2d",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Kyrie Irving: Still considered day-to-day \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
   }
  ]
 }
