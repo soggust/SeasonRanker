@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-28T22:30:20.000Z",
+  "rotowirenba.bsky.social": "2026-12-28T23:03:51.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-28T21:11:36.000Z"
  },
@@ -4711,6 +4711,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jalen Johnson: Remains sidelined Tuesday \n\n https://www.rotowire.com/basketball/player/jalen-johnson-5329"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ra33hdzk2f|kyrieirving|out|status",
+   "at": "2026-12-28T22:51:02.000Z",
+   "seen": "2026-12-28T23:05:41.244Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ra33hdzk2f",
+   "player": "Kyrie Irving",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Kyrie Irving: Ruled out for Tuesday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5raryy6sw2c|victorwembanyama|questionable|status",
+   "at": "2026-12-28T23:03:51.000Z",
+   "seen": "2026-12-28T23:05:41.244Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5raryy6sw2c",
+   "player": "Victor Wembanyama",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Victor Wembanyama: Listed as questionable for Tuesday \n\n https://www.rotowire.com/basketball/player/victor-wembanyama-5809"
   }
  ]
 }
