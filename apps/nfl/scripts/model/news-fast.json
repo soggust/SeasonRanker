@@ -1,12 +1,12 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-28T19:09:26.267Z",
+  "adamscheftermirror.bsky.social": "2026-12-28T20:09:25.445Z",
   "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-28T16:03:41.449Z",
-  "nflnewsposter.bsky.social": "2026-12-28T20:00:12.870Z",
-  "rotoworld-fb.bsky.social": "2026-12-28T19:27:26.000Z",
+  "nflnewsposter.bsky.social": "2026-12-28T20:18:03.910Z",
+  "rotoworld-fb.bsky.social": "2026-12-28T20:03:20.000Z",
   "rotowirenfl.bsky.social": "2026-12-28T20:02:36.000Z"
  },
  "claims": [
@@ -16350,6 +16350,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Tyler Shough: Won't return in Week 17 \n\n https://www.rotowire.com/football/player/tyler-shough-17037"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qwp7gjal2t|shough|out|status",
+   "at": "2026-12-28T20:03:20.000Z",
+   "seen": "2026-12-28T20:25:19.069Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5qwp7gjal2t",
+   "player": "Shough",
+   "team": "NO",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Scheduled post: Saints rule out Shough for Week 17"
   }
  ]
 }
