@@ -5,8 +5,8 @@
   "rapsheet.bsky.social": "2026-12-27T23:51:55.845Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-28T02:55:22.696Z",
-  "nflnewsposter.bsky.social": "2026-12-28T03:10:54.743Z",
-  "rotoworld-fb.bsky.social": "2026-12-28T03:01:18.000Z",
+  "nflnewsposter.bsky.social": "2026-12-28T03:25:07.139Z",
+  "rotoworld-fb.bsky.social": "2026-12-28T03:19:30.000Z",
   "rotowirenfl.bsky.social": "2026-12-28T03:05:48.000Z"
  },
  "claims": [
@@ -16051,6 +16051,32 @@
    "kind": "return",
    "confidence": 0.8,
    "text": "Ollie Gordon: Scores in return from ankle injury \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5p6m745ul2y|christianmccaffrey|none|restriction",
+   "at": "2026-12-28T03:19:30.000Z",
+   "seen": "2026-12-28T03:38:23.908Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5p6m745ul2y",
+   "player": "Christian McCaffrey",
+   "team": null,
+   "status": "none",
+   "kind": "restriction",
+   "confidence": 0.35,
+   "text": "Christian McCaffrey limited to 47 yards, 5 catches"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5p6oeulhs2m|lukeschoonmaker|out|status",
+   "at": "2026-12-28T03:20:43.331Z",
+   "seen": "2026-12-28T03:38:23.908Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5p6oeulhs2m",
+   "player": "Luke Schoonmaker",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Archer] Luke Schoonmaker has been ruled out with an ankle injury. twitter.com/toddarcher/s..."
   }
  ]
 }
