@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-28T23:21:47.000Z",
+  "rotowirenba.bsky.social": "2026-12-28T23:23:43.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-28T21:11:36.000Z"
  },
@@ -4750,6 +4750,19 @@
    "kind": "return",
    "confidence": 0.85,
    "text": "Alex Caruso: Will return Tuesday \n\n https://www.rotowire.com/basketball/player/alex-caruso-3952"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5rbvjmeya2d|shaigilgeousalexander|active|status",
+   "at": "2026-12-28T23:23:43.000Z",
+   "seen": "2026-12-28T23:42:46.182Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5rbvjmeya2d",
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Shai Gilgeous-Alexander: Off injury report for Tuesday \n\n https://www.rotowire.com/basketball/player/shai-gilgeous-alexander-4387"
   }
  ]
 }
