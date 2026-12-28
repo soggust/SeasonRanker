@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-28T16:23:40.012Z",
   "nflnewsreposterbot.bsky.social": "2026-12-22T16:19:07.798Z",
   "insidenflnews.bsky.social": "2026-12-28T16:03:41.449Z",
-  "nflnewsposter.bsky.social": "2026-12-28T04:37:09.088Z",
+  "nflnewsposter.bsky.social": "2026-12-28T16:51:56.089Z",
   "rotoworld-fb.bsky.social": "2026-12-28T16:37:59.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T16:31:17.000Z"
+  "rotowirenfl.bsky.social": "2026-12-28T16:52:21.000Z"
  },
  "claims": [
   {
@@ -16220,6 +16220,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Gainwell (shoulder) unlikely to return this season"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qlbir4gc2b|buckyirving|questionable|status",
+   "at": "2026-12-28T16:38:49.000Z",
+   "seen": "2026-12-28T16:52:37.344Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5qlbir4gc2b",
+   "player": "Bucky Irving",
+   "team": "TB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "Bucky Irving: Not entirely ruled out from returning \n\n https://www.rotowire.com/football/player/bucky-irving-17784"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5qlvrlopk2h|jeremiahtrotter|out|status",
+   "at": "2026-12-28T16:50:09.927Z",
+   "seen": "2026-12-28T16:52:37.344Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5qlvrlopk2h",
+   "player": "Jeremiah Trotter Jr.",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Garafolo] Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Thursday’s loss to the Texans, sources say. A tough end to a breakout season for Trotter, who seized a starting role and registered 97 "
   }
  ]
 }

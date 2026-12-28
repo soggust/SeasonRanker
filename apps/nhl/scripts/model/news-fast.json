@@ -3,50 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
   "notfriedgehnic.bsky.social": "2026-12-28T04:05:52.315Z",
-  "dailyfaceoff.bsky.social": "2026-12-28T16:33:35.000Z",
-  "dfotoronto.bsky.social": "2026-12-28T16:23:44.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-28T16:50:24.000Z",
+  "dfotoronto.bsky.social": "2026-12-28T16:41:57.679Z",
   "marklazerus.bsky.social": "2026-12-28T13:31:33.916Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n43rtdgy2o26|gavinmckenna|limited|status",
-   "at": "2026-12-07T16:45:04.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n43rtdgy2o26",
-   "player": "Gavin McKenna",
-   "team": "TOR",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Leafs lineup news: Gavin McKenna participates in practice, Jake McCabe, Oliver Ekman-Larsson receive maintenance"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n43rtdgy2o26|jakemccabe|limited|restriction",
-   "at": "2026-12-07T16:45:04.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n43rtdgy2o26",
-   "player": "Jake McCabe",
-   "team": "TOR",
-   "status": "limited",
-   "kind": "restriction",
-   "confidence": 0.5,
-   "text": "Leafs lineup news: Gavin McKenna participates in practice, Jake McCabe, Oliver Ekman-Larsson receive maintenance"
-  },
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n43rtdgy2o26|oliverekmanlarsson|limited|restriction",
-   "at": "2026-12-07T16:45:04.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n43rtdgy2o26",
-   "player": "Oliver Ekman-Larsson",
-   "team": "TOR",
-   "status": "limited",
-   "kind": "restriction",
-   "confidence": 0.5,
-   "text": "Leafs lineup news: Gavin McKenna participates in practice, Jake McCabe, Oliver Ekman-Larsson receive maintenance"
-  },
   {
    "id": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n466ildage2b|gavinmckenna|out|status",
    "at": "2026-12-08T15:37:00.792Z",
