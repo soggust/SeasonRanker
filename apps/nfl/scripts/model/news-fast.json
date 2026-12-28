@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-28T22:14:28.151Z",
+  "adamscheftermirror.bsky.social": "2026-12-28T22:44:27.260Z",
   "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-28T21:56:43.696Z",
-  "nflnewsposter.bsky.social": "2026-12-28T22:24:54.127Z",
+  "nflnewsposter.bsky.social": "2026-12-28T22:32:58.735Z",
   "rotoworld-fb.bsky.social": "2026-12-28T22:02:14.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T22:05:08.000Z"
+  "rotowirenfl.bsky.social": "2026-12-28T22:32:55.000Z"
  },
  "claims": [
   {
@@ -16467,6 +16467,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Rapoport] Cowboys TE Luke Schoonmaker suffered a high-ankle sprain and is out for the final two games, sources say. Presumably, he’ll be placed on IR. twitter.com/RapSheet/sta..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r72rjogslj|ceedeelamb|questionable|status",
+   "at": "2026-12-28T22:32:58.735Z",
+   "seen": "2026-12-28T22:48:14.812Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r72rjogslj",
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[Archer] CeeDee Lamb is in the concussion protocol. Shavon Revel Jr. will have surgery on an ankle fracture. Luke Schoonmaker has a high ankle sprain and is in a boot. twitter.com/toddarcher/s..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r72rjogslj|shavonrevel|out|status",
+   "at": "2026-12-28T22:32:58.735Z",
+   "seen": "2026-12-28T22:48:14.812Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r72rjogslj",
+   "player": "Shavon Revel Jr.",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Archer] CeeDee Lamb is in the concussion protocol. Shavon Revel Jr. will have surgery on an ankle fracture. Luke Schoonmaker has a high ankle sprain and is in a boot. twitter.com/toddarcher/s..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r72rjogslj|lukeschoonmaker|out|status",
+   "at": "2026-12-28T22:32:58.735Z",
+   "seen": "2026-12-28T22:48:14.812Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5r72rjogslj",
+   "player": "Luke Schoonmaker",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.45,
+   "text": "[Archer] CeeDee Lamb is in the concussion protocol. Shavon Revel Jr. will have surgery on an ankle fracture. Luke Schoonmaker has a high ankle sprain and is in a boot. twitter.com/toddarcher/s..."
   }
  ]
 }
