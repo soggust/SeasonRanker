@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-29T21:29:33.182Z",
-  "rapsheet.bsky.social": "2026-12-29T21:00:56.787Z",
+  "adamscheftermirror.bsky.social": "2026-12-29T22:14:32.256Z",
+  "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-29T20:44:20.412Z",
-  "nflnewsposter.bsky.social": "2026-12-29T21:12:54.483Z",
-  "rotoworld-fb.bsky.social": "2026-12-29T21:14:14.000Z",
-  "rotowirenfl.bsky.social": "2026-12-29T21:21:36.000Z"
+  "nflnewsposter.bsky.social": "2026-12-29T21:55:27.094Z",
+  "rotoworld-fb.bsky.social": "2026-12-29T22:02:43.000Z",
+  "rotowirenfl.bsky.social": "2026-12-29T22:21:14.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n46tgfizx22g|teehiggins|active|status",
-   "at": "2026-12-08T21:51:36.950Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n46tgfizx22g",
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Rap: Belief is Tee Higgins (hamstring) will play in Week 14."
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4725wefig2z|javontewilliams|active|status",
    "at": "2026-12-08T23:52:08.000Z",
@@ -16909,6 +16896,58 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Jameis Winston: Confirmed as Week 17 starter \n\n https://www.rotowire.com/football/player/jameis-winston-10037"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5tmfdxwxf23|kylemonangai|out|status",
+   "at": "2026-12-29T21:36:51.000Z",
+   "seen": "2026-12-29T23:14:35.847Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5tmfdxwxf23",
+   "player": "Kyle Monangai",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.65,
+   "text": "Kyle Monangai: Set to miss time \n\n https://www.rotowire.com/football/player/kyle-monangai-18520"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tntlpfpf22|chasebrown|active|status",
+   "at": "2026-12-29T22:02:43.000Z",
+   "seen": "2026-12-29T23:14:35.847Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tntlpfpf22",
+   "player": "Chase Brown",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Chase Brown (ankle) practicing in full again"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5toipunde2n|jeremiahtrotter|out|status",
+   "at": "2026-12-29T22:14:32.256Z",
+   "seen": "2026-12-29T23:14:35.847Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5toipunde2n",
+   "player": "Jeremiah Trotter Jr.",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Eagles signed LB Junior Colson to their active roster and placed LB Jeremiah Trotter Jr. on injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5toupjvii2a|samajeperine|limited|status",
+   "at": "2026-12-29T22:21:14.000Z",
+   "seen": "2026-12-29T23:14:35.847Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5toupjvii2a",
+   "player": "Samaje Perine",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Samaje Perine: Remains limited Tuesday \n\n https://www.rotowire.com/football/player/samaje-perine-11698"
   }
  ]
 }
