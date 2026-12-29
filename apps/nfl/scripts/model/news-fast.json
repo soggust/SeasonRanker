@@ -4,25 +4,12 @@
   "adamscheftermirror.bsky.social": "2026-12-29T15:04:30.715Z",
   "rapsheet.bsky.social": "2026-12-29T00:27:38.023Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-29T04:18:40.045Z",
+  "insidenflnews.bsky.social": "2026-12-29T16:26:29.573Z",
   "nflnewsposter.bsky.social": "2026-12-29T05:09:07.140Z",
-  "rotoworld-fb.bsky.social": "2026-12-29T15:40:12.000Z",
+  "rotoworld-fb.bsky.social": "2026-12-29T16:27:43.000Z",
   "rotowirenfl.bsky.social": "2026-12-29T05:35:22.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n46a6puhs223|andrewvanginkel|out|status",
-   "at": "2026-12-08T16:07:18.208Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n46a6puhs223",
-   "player": "Andrew Van Ginkel",
-   "team": "MIN",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Vikings LB Andrew Van Ginkel is out for the season due to a shoulder injury, as @DMRussini reported. He is expected be ready for the start of the offseason program.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n46m734ddr2m|carsonschwesinger|out|status",
    "at": "2026-12-08T19:42:14.901Z",
@@ -16688,6 +16675,19 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "J.J. McCarthy injured his right throwing thumb late in Monday night's 17-10 loss to the Detroit Lions and the Giants said they would know more Tuesday about the full extent of the injury. Story via @J"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5t32eiifk27|jjmccarthy|out|status",
+   "at": "2026-12-29T16:26:29.573Z",
+   "seen": "2026-12-29T16:27:44.384Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5t32eiifk27",
+   "player": "JJ McCarthy",
+   "team": "MIN",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Schefter: JJ McCarthy suffered fractured thumb that will sideline him for at least Week 17 and \"likely beyond.\"\n\nInjury could require surgery."
   }
  ]
 }

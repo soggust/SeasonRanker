@@ -7889,6 +7889,102 @@
     "seen": "2026-12-29T14:41:10.310Z",
     "own": "2026-12-29T14:35:00.000Z"
    }
+  },
+  "401893019|demidov|out": {
+   "game": "401893019",
+   "start": "2026-12-30T00:00Z",
+   "team": "10",
+   "name": "Demidov",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:05:50.982Z",
+    "own": "2026-12-29T15:54:34.000Z",
+    "why": "@dailyfaceoff.bsky.social: Canadiens’ Demidov to resume skating in a month after"
+   }
+  },
+  "401893031|jonahgadjovich|out": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "26",
+   "name": "Jonah Gadjovich",
+   "status": "out",
+   "athlete": "4233890",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-11-19T16:20:00.000Z"
+   }
+  },
+  "401893031|ukkopekkaluukkonen|q": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "2",
+   "name": "Ukko-Pekka Luukkonen",
+   "status": "q",
+   "athlete": "4233889",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-12-29T14:35:00.000Z"
+   }
+  },
+  "401893031|joshnorris|out": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "2",
+   "name": "Josh Norris",
+   "status": "out",
+   "athlete": "4233627",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-12-29T03:27:00.000Z"
+   }
+  },
+  "401893031|mattiassamuelsson|out": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "2",
+   "name": "Mattias Samuelsson",
+   "status": "out",
+   "athlete": "4378656",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-12-28T16:59:00.000Z"
+   }
+  },
+  "401893031|jasonzucker|out": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "2",
+   "name": "Jason Zucker",
+   "status": "out",
+   "athlete": "2593315",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-12-20T19:35:00.000Z"
+   }
+  },
+  "401893031|noahostlund|out": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "2",
+   "name": "Noah Ostlund",
+   "status": "out",
+   "athlete": "5080160",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-12-18T16:20:00.000Z"
+   }
+  },
+  "401893031|mattgrzelcyk|out": {
+   "game": "401893031",
+   "start": "2026-12-31T00:00Z",
+   "team": "2",
+   "name": "Matt Grzelcyk",
+   "status": "out",
+   "athlete": "3069448",
+   "espn": {
+    "seen": "2026-12-29T16:26:11.868Z",
+    "own": "2026-10-13T20:51:00.000Z"
+   }
   }
  }
 }
