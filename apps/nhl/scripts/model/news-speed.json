@@ -1,90 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892960|victorolofsson|q": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "37",
-   "name": "Victor Olofsson",
-   "status": "q",
-   "athlete": "3151096",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-17T14:12:00.000Z"
-   }
-  },
-  "401892960|bretthowden|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "37",
-   "name": "Brett Howden",
-   "status": "out",
-   "athlete": "4024989",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-15T19:06:00.000Z"
-   }
-  },
-  "401892960|ryanpulock|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "12",
-   "name": "Ryan Pulock",
-   "status": "out",
-   "athlete": "3042019",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-13T17:45:00.000Z"
-   }
-  },
-  "401892960|anthonyduclair|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "12",
-   "name": "Anthony Duclair",
-   "status": "out",
-   "athlete": "3042086",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-11-30T00:38:00.000Z"
-   }
-  },
-  "401892960|kylepalmieri|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "12",
-   "name": "Kyle Palmieri",
-   "status": "out",
-   "athlete": "5517",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-11-27T15:49:00.000Z"
-   }
-  },
-  "401892960|alexanderromanov|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "12",
-   "name": "Alexander Romanov",
-   "status": "out",
-   "athlete": "4587854",
-   "espn": {
-    "seen": "2026-12-17T16:19:46.350Z",
-    "own": "2026-10-19T13:56:00.000Z"
-   }
-  },
-  "401892960|kane|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "37",
-   "name": "Kane",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T11:25:15.160Z",
-    "own": "2026-12-18T11:04:12.479Z",
-    "why": "@marklazerus.bsky.social: Pretty clear now that Kane and Byram are both out toni"
-   }
-  },
   "401892961|brettpesce|out": {
    "game": "401892961",
    "start": "2026-12-19T17:00Z",
@@ -851,17 +767,6 @@
     "why": "@dailyfaceoff.bsky.social: Kings’ Darcy Kuemper placed on injured reserve; Carte"
    }
   },
-  "401892960|victorolofsson|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "37",
-   "name": "Victor Olofsson",
-   "status": "out",
-   "sleeper": {
-    "seen": "2026-12-18T21:14:24.760Z",
-    "own": "2026-12-18T20:15:13.806Z"
-   }
-  },
   "401892962|zayneparekh|out": {
    "game": "401892962",
    "start": "2026-12-19T18:00Z",
@@ -876,18 +781,6 @@
    "sleeper": {
     "seen": "2026-12-18T21:14:24.760Z",
     "own": "2026-12-18T20:20:12.751Z"
-   }
-  },
-  "401892960|hannahbilka|out": {
-   "game": "401892960",
-   "start": "2026-12-19T03:00Z",
-   "team": "37",
-   "name": "Hannah Bilka",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T23:06:07.079Z",
-    "own": "2026-12-18T22:35:52.000Z",
-    "why": "@dailyfaceoff.bsky.social: Clutch place Hannah Bilka on long-term injured reserv"
    }
   },
   "401892961|hannahbilka|out": {
