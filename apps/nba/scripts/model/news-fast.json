@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-29T17:46:31.000Z",
+  "rotowirenba.bsky.social": "2026-12-29T18:06:14.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T17:38:13.000Z"
  },
@@ -4945,6 +4945,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Damian Lillard: Cleared to return Tuesday \n\n https://www.rotowire.com/basketball/player/damian-lillard-3304"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tamqgrej26|jaylenbrown|questionable|status",
+   "at": "2026-12-29T18:06:14.000Z",
+   "seen": "2026-12-29T18:19:46.964Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tamqgrej26",
+   "player": "Jaylen Brown",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jaylen Brown: Questionable for Tuesday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
   }
  ]
 }

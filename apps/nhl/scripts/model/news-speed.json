@@ -1,42 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892962|matthewtkachuk|q": {
-   "game": "401892962",
-   "start": "2026-12-19T18:00Z",
-   "team": "26",
-   "name": "Matthew Tkachuk",
-   "status": "q",
-   "athlete": "4024854",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-16T14:26:00.000Z"
-   }
-  },
-  "401892962|brennanothmann|out": {
-   "game": "401892962",
-   "start": "2026-12-19T18:00Z",
-   "team": "3",
-   "name": "Brennan Othmann",
-   "status": "out",
-   "athlete": "4874733",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-07T19:33:00.000Z"
-   }
-  },
-  "401892962|kevinbahl|out": {
-   "game": "401892962",
-   "start": "2026-12-19T18:00Z",
-   "team": "3",
-   "name": "Kevin Bahl",
-   "status": "out",
-   "athlete": "4378686",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-11-08T16:17:00.000Z"
-   }
-  },
   "401892963|shakirmukhamadullin|q": {
    "game": "401892963",
    "start": "2026-12-19T20:30Z",
@@ -506,18 +470,6 @@
     "own": "2026-11-15T23:51:00.000Z"
    }
   },
-  "401892962|jonahgadjovich|out": {
-   "game": "401892962",
-   "start": "2026-12-19T18:00Z",
-   "team": "26",
-   "name": "Jonah Gadjovich",
-   "status": "out",
-   "athlete": "4233890",
-   "espn": {
-    "seen": "2026-12-18T16:50:03.176Z",
-    "own": "2026-11-19T16:20:00.000Z"
-   }
-  },
   "401892964|mileswood|out": {
    "game": "401892964",
    "start": "2026-12-20T00:00Z",
@@ -653,34 +605,6 @@
     "seen": "2026-12-18T19:29:53.722Z",
     "own": "2026-12-18T19:26:45.000Z",
     "why": "@dailyfaceoff.bsky.social: Kings’ Darcy Kuemper placed on injured reserve; Carte"
-   }
-  },
-  "401892962|zayneparekh|out": {
-   "game": "401892962",
-   "start": "2026-12-19T18:00Z",
-   "team": "3",
-   "name": "Zayne Parekh",
-   "status": "out",
-   "athlete": "5216878",
-   "espn": {
-    "seen": "2026-12-18T21:14:24.760Z",
-    "own": "2026-12-18T20:15:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:14:24.760Z",
-    "own": "2026-12-18T20:20:12.751Z"
-   }
-  },
-  "401892962|hannahbilka|out": {
-   "game": "401892962",
-   "start": "2026-12-19T18:00Z",
-   "team": "26",
-   "name": "Hannah Bilka",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T23:06:07.079Z",
-    "own": "2026-12-18T22:35:52.000Z",
-    "why": "@dailyfaceoff.bsky.social: Clutch place Hannah Bilka on long-term injured reserv"
    }
   },
   "401892963|hannahbilka|out": {
@@ -8316,6 +8240,11 @@
     "seen": "2026-12-29T16:48:45.720Z",
     "own": "2026-12-29T16:45:16.891Z",
     "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   },
+   "athlete": "3735",
+   "espn": {
+    "seen": "2026-12-29T18:18:44.539Z",
+    "own": "2026-12-29T17:13:00.000Z"
    }
   },
   "401893025|patrickkane|out": {

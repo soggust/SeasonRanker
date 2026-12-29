@@ -5,8 +5,8 @@
   "rapsheet.bsky.social": "2026-12-29T17:36:59.764Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-29T16:26:29.573Z",
-  "nflnewsposter.bsky.social": "2026-12-29T17:23:16.819Z",
-  "rotoworld-fb.bsky.social": "2026-12-29T17:39:24.000Z",
+  "nflnewsposter.bsky.social": "2026-12-29T18:03:06.534Z",
+  "rotoworld-fb.bsky.social": "2026-12-29T18:19:20.000Z",
   "rotowirenfl.bsky.social": "2026-12-29T16:38:25.000Z"
  },
  "claims": [
@@ -16779,6 +16779,45 @@
    "kind": "status",
    "confidence": 0.55,
    "text": "The Giants now have seen their second starting QB suffer a significant injury. JJ McCarthy joins Jaxson Dart in watching Week 17 on the sidelines"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5taeeuq432r|worthy|limited|status",
+   "at": "2026-12-29T18:01:34.000Z",
+   "seen": "2026-12-29T18:19:46.964Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5taeeuq432r",
+   "player": "Worthy",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Worthy (shoulder) won't practice Tuesday"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5tah4vq422q|brianbranch|questionable|status",
+   "at": "2026-12-29T18:03:06.534Z",
+   "seen": "2026-12-29T18:19:46.964Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5tah4vq422q",
+   "player": "Brian Branch",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "[Fowler] Lions Pro Bowl safety Brian Branch is ‘good’ after  Monday night’s collision that necessitated a trip to the hospital and is dealing with back soreness but not a major injury, per source. \n\nB"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tbe5kgek2f|gibbs|active|status",
+   "at": "2026-12-29T18:19:20.000Z",
+   "seen": "2026-12-29T18:19:46.964Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tbe5kgek2f",
+   "player": "Gibbs",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Gibbs says he has bone bruise, will play Week 17"
   }
  ]
 }
