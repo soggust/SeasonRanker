@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-29T04:33:29.000Z",
+  "rotowirenba.bsky.social": "2026-12-29T04:56:07.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-28T21:11:36.000Z"
  },
@@ -4867,6 +4867,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Will Richard: Won't return Monday \n\n https://www.rotowire.com/basketball/player/will-richard-6625"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5rtq76jzc2x|derrickjones|questionable|status",
+   "at": "2026-12-29T04:42:52.000Z",
+   "seen": "2026-12-29T04:56:57.279Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5rtq76jzc2x",
+   "player": "Derrick Jones",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Derrick Jones: Questionable to return \n\n https://www.rotowire.com/basketball/player/derrick-jones-4083"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ru3sx6452t|collingillespie|active|status",
+   "at": "2026-12-29T04:49:22.000Z",
+   "seen": "2026-12-29T04:56:57.279Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ru3sx6452t",
+   "player": "Collin Gillespie",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Collin Gillespie: Plays through ankle tweak \n\n https://www.rotowire.com/basketball/player/collin-gillespie-5732"
   }
  ]
 }
