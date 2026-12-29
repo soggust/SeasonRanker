@@ -1,66 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892958|yakovtrenin|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "30",
-   "name": "Yakov Trenin",
-   "status": "out",
-   "athlete": "3904188",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-12T20:33:00.000Z"
-   }
-  },
-  "401892958|kirillkaprizov|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "30",
-   "name": "Kirill Kaprizov",
-   "status": "out",
-   "athlete": "3942335",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-12T20:29:00.000Z"
-   }
-  },
-  "401892958|jeffmalott|q": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "25",
-   "name": "Jeff Malott",
-   "status": "q",
-   "athlete": "4895214",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-17T05:15:00.000Z"
-   }
-  },
-  "401892958|troyterry|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "25",
-   "name": "Troy Terry",
-   "status": "out",
-   "athlete": "3942905",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-10T19:18:00.000Z"
-   }
-  },
-  "401892958|timwashe|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "25",
-   "name": "Tim Washe",
-   "status": "out",
-   "athlete": "4996085",
-   "espn": {
-    "seen": "2026-12-17T16:12:49.302Z",
-    "own": "2026-12-09T21:09:00.000Z"
-   }
-  },
   "401892959|mackenzieblackwood|out": {
    "game": "401892959",
    "start": "2026-12-19T02:00Z",
@@ -196,39 +136,6 @@
    "espn": {
     "seen": "2026-12-17T16:19:46.350Z",
     "own": "2026-10-19T13:56:00.000Z"
-   }
-  },
-  "401892958|jeffmalott|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "25",
-   "name": "Jeff Malott",
-   "status": "out",
-   "athlete": "4895214",
-   "espn": {
-    "seen": "2026-12-17T21:32:08.696Z",
-    "own": "2026-12-17T21:16:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:14:24.760Z",
-    "own": "2026-12-17T21:20:09.929Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-18T21:16:27.874Z",
-    "own": "2026-12-18T20:20:49.000Z",
-    "why": "@dailyfaceoff.bsky.social: Ducks’ Jeff Malott out week-to-week with lower-body i"
-   }
-  },
-  "401892958|kane|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "30",
-   "name": "Kane",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T11:25:15.160Z",
-    "own": "2026-12-18T11:04:12.479Z",
-    "why": "@marklazerus.bsky.social: Pretty clear now that Kane and Byram are both out toni"
    }
   },
   "401892959|kane|out": {
@@ -1046,18 +953,6 @@
    "sleeper": {
     "seen": "2026-12-18T21:14:24.760Z",
     "own": "2026-12-18T20:20:12.751Z"
-   }
-  },
-  "401892958|hannahbilka|out": {
-   "game": "401892958",
-   "start": "2026-12-19T01:00Z",
-   "team": "30",
-   "name": "Hannah Bilka",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T23:06:07.079Z",
-    "own": "2026-12-18T22:35:52.000Z",
-    "why": "@dailyfaceoff.bsky.social: Clutch place Hannah Bilka on long-term injured reserv"
    }
   },
   "401892959|hannahbilka|out": {
