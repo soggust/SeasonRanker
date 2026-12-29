@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
   "notfriedgehnic.bsky.social": "2026-12-28T22:58:02.823Z",
-  "dailyfaceoff.bsky.social": "2026-12-29T15:32:34.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-29T16:03:37.000Z",
   "dfotoronto.bsky.social": "2026-12-29T15:37:22.397Z",
   "marklazerus.bsky.social": "2026-12-28T13:31:33.916Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n467t5l5is2w|gavinmckenna|out|status",
-   "at": "2026-12-08T16:00:49.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "dfotoronto.bsky.social",
-   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n467t5l5is2w",
-   "player": "Gavin McKenna",
-   "team": "TOR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Leafs place Gavin McKenna on IR retroactive to December 3, call up Noah Chadwick, Luke Haymes"
-  },
   {
    "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n46ckaq5kc2f|gavinmckenna|out|status",
    "at": "2026-12-08T16:49:32.000Z",
@@ -2100,6 +2087,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Sabres’ Josh Norris out at least a month with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5szbc7owf23|demidov|out|status",
+   "at": "2026-12-29T15:54:34.000Z",
+   "seen": "2026-12-29T16:05:50.982Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5szbc7owf23",
+   "player": "Demidov",
+   "team": "MTL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Canadiens’ Demidov to resume skating in a month after removing bone fragment from ankle"
   }
  ]
 }
