@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-29T20:44:20.412Z",
-  "nflnewsposter.bsky.social": "2026-12-29T21:55:27.094Z",
-  "rotoworld-fb.bsky.social": "2026-12-29T22:02:43.000Z",
-  "rotowirenfl.bsky.social": "2026-12-29T22:21:14.000Z"
+  "nflnewsposter.bsky.social": "2026-12-29T23:23:48.786Z",
+  "rotoworld-fb.bsky.social": "2026-12-29T23:27:57.000Z",
+  "rotowirenfl.bsky.social": "2026-12-29T23:18:51.000Z"
  },
  "claims": [
   {
@@ -16948,6 +16948,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Samaje Perine: Remains limited Tuesday \n\n https://www.rotowire.com/football/player/samaje-perine-11698"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ts3qkoes2u|stefondiggs|questionable|status",
+   "at": "2026-12-29T23:18:51.000Z",
+   "seen": "2026-12-29T23:31:09.123Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5ts3qkoes2u",
+   "player": "Stefon Diggs",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Stefon Diggs: Dealing with illness \n\n https://www.rotowire.com/football/player/stefon-diggs-10133"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tslyzz6l2t|stefondiggs|questionable|status",
+   "at": "2026-12-29T23:27:57.000Z",
+   "seen": "2026-12-29T23:31:09.123Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tslyzz6l2t",
+   "player": "Stefon Diggs",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Stefon Diggs (illness) DNP Tuesday"
   }
  ]
 }
