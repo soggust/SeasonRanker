@@ -1,10 +1,10 @@
 {
  "sport": "nfl",
  "epoch": "2026-10-26T15:00:00Z",
- "commit": "48dbfc4f",
- "at": "2026-12-28T09:05:24.104Z",
+ "commit": "9bf27bb2",
+ "at": "2026-12-29T09:05:10.727Z",
  "current": 2026,
- "held": 545,
+ "held": 561,
  "before": 0,
  "after": 0,
  "keys": {
@@ -17,84 +17,84 @@
    "sum": -3.5
   },
   "prop:passAtt:over": {
-   "n": 13,
-   "sum": -3.59
+   "n": 26,
+   "sum": -7.44
   },
   "prop:passAtt:under": {
-   "n": 230,
-   "sum": 3.33
+   "n": 221,
+   "sum": 3.39
   },
   "prop:passCmp:over": {
-   "n": 31,
-   "sum": -3.35
+   "n": 37,
+   "sum": -3.85
   },
   "prop:passCmp:under": {
-   "n": 47,
-   "sum": -1.29
+   "n": 50,
+   "sum": 1.27
   },
   "prop:passInt:over": {
-   "n": 76,
-   "sum": -9.76
+   "n": 83,
+   "sum": -11.13
   },
   "prop:passInt:under": {
-   "n": 118,
-   "sum": -22.71
+   "n": 119,
+   "sum": -22.37
   },
   "prop:passTd:over": {
-   "n": 130,
-   "sum": -4.75
+   "n": 151,
+   "sum": -10.38
   },
   "prop:passTd:under": {
-   "n": 36,
-   "sum": 3.28
+   "n": 38,
+   "sum": 3.72
   },
   "prop:passYds:over": {
-   "n": 37,
-   "sum": -10.49
+   "n": 39,
+   "sum": -10.63
   },
   "prop:passYds:under": {
-   "n": 11,
-   "sum": 4.05
+   "n": 10,
+   "sum": 3.16
   },
   "prop:rec:over": {
-   "n": 26,
-   "sum": -6.1
+   "n": 38,
+   "sum": -6.45
   },
   "prop:rec:under": {
-   "n": 495,
-   "sum": 27.32
+   "n": 507,
+   "sum": 32.11
   },
   "prop:recYds:over": {
-   "n": 10,
-   "sum": -4.42
+   "n": 11,
+   "sum": -5.42
   },
   "prop:recYds:under": {
-   "n": 545,
-   "sum": 19.29
+   "n": 541,
+   "sum": 21.3
   },
   "prop:rushAtt:over": {
    "n": 6,
    "sum": 0.46
   },
   "prop:rushAtt:under": {
-   "n": 266,
-   "sum": 3.77
+   "n": 268,
+   "sum": -0.28
   },
   "prop:rushRecYds:over": {
-   "n": 11,
-   "sum": -5.35
+   "n": 14,
+   "sum": -4.61
   },
   "prop:rushRecYds:under": {
-   "n": 11,
-   "sum": 2.27
+   "n": 12,
+   "sum": 1.27
   },
   "prop:rushYds:over": {
-   "n": 7,
-   "sum": -1.59
+   "n": 10,
+   "sum": -0.43
   },
   "prop:rushYds:under": {
-   "n": 314,
-   "sum": -8.89
+   "n": 332,
+   "sum": -6.06
   },
   "spread:away": {
    "n": 52,

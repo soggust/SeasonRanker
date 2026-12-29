@@ -2,7 +2,7 @@
  "v": 1,
  "sport": "mlb",
  "epoch": "2026-10-26T15:00:00Z",
- "at": "2026-12-28T09:26:48.070Z",
+ "at": "2026-12-29T09:23:05.947Z",
  "from": "2021-07-18T17:11:00.000Z",
  "through": "2026-10-16T00:00:00.000Z",
  "n": {
@@ -2873,7 +2873,7 @@
    }
   }
  },
- "commit": "48dbfc4f",
+ "commit": "9bf27bb2",
  "note": "D119. The Book's bands are the Bot's bets alone: a suggestion is never a LIKE (the owner, 2026-11-09: \"its got likes with no BETS which makes no sense\")",
  "inputs": {
   "v": 1,
@@ -2884,7 +2884,7 @@
    "pricing": "8bd303438afa",
    "record": "46b23ba593dd",
    "harness": "36c8c288f598",
-   "residual": "d3988751e5cbd548",
+   "residual": "a23fb9c6130c80a0",
    "tuned": "75ba5ef16d4ef1db"
   },
   "fit": {
@@ -2955,6 +2955,6 @@
     "want": 29
    }
   },
-  "hash": "8960d215b156a684"
+  "hash": "69eb083c08350a58"
  }
 }
