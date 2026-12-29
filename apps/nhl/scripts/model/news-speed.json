@@ -1,106 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892963|shakirmukhamadullin|q": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Shakir Mukhamadullin",
-   "status": "q",
-   "athlete": "4697403",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-18T04:15:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:14:24.760Z",
-    "own": "2026-12-18T18:45:12.590Z"
-   }
-  },
-  "401892963|trentfrederic|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Trent Frederic",
-   "status": "out",
-   "athlete": "4024997",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-17T20:50:00.000Z"
-   }
-  },
-  "401892963|mattiasjanmark|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Mattias Janmark",
-   "status": "out",
-   "athlete": "3042085",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-17T20:47:00.000Z"
-   }
-  },
-  "401892963|frederikandersen|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Frederik Andersen",
-   "status": "out",
-   "athlete": "2517899",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-16T23:07:00.000Z"
-   }
-  },
-  "401892963|zachhyman|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Zach Hyman",
-   "status": "out",
-   "athlete": "5509",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-12-05T16:23:00.000Z"
-   }
-  },
-  "401892963|filiphallander|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Filip Hallander",
-   "status": "out",
-   "athlete": "4588331",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-11-28T22:36:00.000Z"
-   }
-  },
-  "401892963|michaelcarcone|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "129764",
-   "name": "Michael Carcone",
-   "status": "out",
-   "athlete": "4031645",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-11-25T22:58:00.000Z"
-   }
-  },
-  "401892963|mavericlamoureux|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "129764",
-   "name": "Maveric Lamoureux",
-   "status": "out",
-   "athlete": "5080177",
-   "espn": {
-    "seen": "2026-12-18T16:25:12.663Z",
-    "own": "2026-09-28T21:02:00.000Z"
-   }
-  },
   "401892964|christanev|out": {
    "game": "401892964",
    "start": "2026-12-20T00:00Z",
@@ -605,18 +505,6 @@
     "seen": "2026-12-18T19:29:53.722Z",
     "own": "2026-12-18T19:26:45.000Z",
     "why": "@dailyfaceoff.bsky.social: Kings’ Darcy Kuemper placed on injured reserve; Carte"
-   }
-  },
-  "401892963|hannahbilka|out": {
-   "game": "401892963",
-   "start": "2026-12-19T20:30Z",
-   "team": "6",
-   "name": "Hannah Bilka",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T23:06:07.079Z",
-    "own": "2026-12-18T22:35:52.000Z",
-    "why": "@dailyfaceoff.bsky.social: Clutch place Hannah Bilka on long-term injured reserv"
    }
   },
   "401892964|hannahbilka|out": {
@@ -6380,6 +6268,10 @@
    "espn": {
     "seen": "2026-12-28T17:12:20.404Z",
     "own": "2026-12-27T16:40:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T15:20:26.483Z"
    }
   },
   "401893019|kaidenguhle|out": {
@@ -6920,6 +6812,10 @@
    "espn": {
     "seen": "2026-12-28T17:12:20.404Z",
     "own": "2026-12-27T14:19:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-28T19:35:29.434Z"
    }
   },
   "401893025|yaroslavaskarov|out": {
@@ -7616,6 +7512,10 @@
    "espn": {
     "seen": "2026-12-29T01:43:35.111Z",
     "own": "2026-12-29T01:32:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T03:40:24.782Z"
    }
   },
   "401893022|michaelbrandseggnygard|q": {
@@ -7628,6 +7528,10 @@
    "espn": {
     "seen": "2026-12-29T01:43:35.111Z",
     "own": "2026-12-29T01:34:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T01:15:24.423Z"
    }
   },
   "401893021|charleedouarddastous|q": {
@@ -7664,6 +7568,10 @@
    "espn": {
     "seen": "2026-12-29T03:57:50.141Z",
     "own": "2026-12-29T03:38:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T03:50:24.844Z"
    }
   },
   "401893021|brandonhagel|q": {
@@ -7688,6 +7596,10 @@
    "espn": {
     "seen": "2026-12-29T14:41:10.310Z",
     "own": "2026-12-29T14:35:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T02:35:24.725Z"
    }
   },
   "401893019|demidov|out": {
@@ -8245,6 +8157,10 @@
    "espn": {
     "seen": "2026-12-29T18:18:44.539Z",
     "own": "2026-12-29T17:13:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T17:20:26.966Z"
    }
   },
   "401893025|patrickkane|out": {
@@ -8389,6 +8305,10 @@
    "espn": {
     "seen": "2026-12-29T17:08:14.218Z",
     "own": "2026-12-29T17:03:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T17:05:27.042Z"
    }
   },
   "401893029|villehusso|out": {
@@ -8401,6 +8321,10 @@
    "espn": {
     "seen": "2026-12-29T18:58:47.500Z",
     "own": "2026-12-29T18:57:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T19:05:10.720Z"
    }
   },
   "401893027|lukehughes|out": {
@@ -8413,6 +8337,10 @@
    "espn": {
     "seen": "2026-12-29T19:57:59.145Z",
     "own": "2026-12-29T19:44:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-29T20:43:48.426Z",
+    "own": "2026-12-29T19:50:10.763Z"
    }
   }
  }
