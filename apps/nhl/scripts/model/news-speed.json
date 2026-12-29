@@ -1,90 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892961|brettpesce|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "11",
-   "name": "Brett Pesce",
-   "status": "out",
-   "athlete": "3025535",
-   "espn": {
-    "seen": "2026-12-18T16:04:20.695Z",
-    "own": "2026-12-11T22:30:00.000Z"
-   }
-  },
-  "401892961|codyglass|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "11",
-   "name": "Cody Glass",
-   "status": "out",
-   "athlete": "4233568",
-   "espn": {
-    "seen": "2026-12-18T16:04:20.695Z",
-    "own": "2026-12-11T22:28:00.000Z"
-   }
-  },
-  "401892961|johnathankovacevic|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "11",
-   "name": "Johnathan Kovacevic",
-   "status": "out",
-   "athlete": "4587933",
-   "espn": {
-    "seen": "2026-12-18T16:04:20.695Z",
-    "own": "2026-12-04T17:06:00.000Z"
-   }
-  },
-  "401892961|kane|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "11",
-   "name": "Kane",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T11:25:15.160Z",
-    "own": "2026-12-18T11:04:12.479Z",
-    "why": "@marklazerus.bsky.social: Pretty clear now that Kane and Byram are both out toni"
-   }
-  },
-  "401892961|hampuslindholm|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "1",
-   "name": "Hampus Lindholm",
-   "status": "out",
-   "athlete": "2968818",
-   "espn": {
-    "seen": "2026-12-18T16:04:20.695Z",
-    "own": "2026-12-17T19:34:00.000Z"
-   }
-  },
-  "401892961|nikitazadorov|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "1",
-   "name": "Nikita Zadorov",
-   "status": "out",
-   "athlete": "3042021",
-   "espn": {
-    "seen": "2026-12-18T16:04:20.695Z",
-    "own": "2026-12-12T22:18:00.000Z"
-   }
-  },
-  "401892961|eliaslindholm|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "1",
-   "name": "Elias Lindholm",
-   "status": "out",
-   "athlete": "3041994",
-   "espn": {
-    "seen": "2026-12-18T16:04:20.695Z",
-    "own": "2026-12-01T19:48:00.000Z"
-   }
-  },
   "401892962|matthewtkachuk|q": {
    "game": "401892962",
    "start": "2026-12-19T18:00Z",
@@ -662,34 +578,6 @@
     "own": "2026-09-28T17:58:00.000Z"
    }
   },
-  "401892961|charliemcavoy|q": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "1",
-   "name": "Charlie McAvoy",
-   "status": "q",
-   "athlete": "3988803",
-   "espn": {
-    "seen": "2026-12-18T17:59:48.390Z",
-    "own": "2026-12-18T17:33:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:14:24.760Z",
-    "own": "2026-12-18T17:40:12.433Z"
-   }
-  },
-  "401892961|willborgen|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "1",
-   "name": "Will Borgen",
-   "status": "out",
-   "athlete": "3941946",
-   "espn": {
-    "seen": "2026-12-18T17:59:48.390Z",
-    "own": "2026-12-18T17:30:00.000Z"
-   }
-  },
   "401892967|yakovtrenin|out": {
    "game": "401892967",
    "start": "2026-12-20T00:00Z",
@@ -781,18 +669,6 @@
    "sleeper": {
     "seen": "2026-12-18T21:14:24.760Z",
     "own": "2026-12-18T20:20:12.751Z"
-   }
-  },
-  "401892961|hannahbilka|out": {
-   "game": "401892961",
-   "start": "2026-12-19T17:00Z",
-   "team": "11",
-   "name": "Hannah Bilka",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-18T23:06:07.079Z",
-    "own": "2026-12-18T22:35:52.000Z",
-    "why": "@dailyfaceoff.bsky.social: Clutch place Hannah Bilka on long-term injured reserv"
    }
   },
   "401892962|hannahbilka|out": {
@@ -8380,6 +8256,186 @@
    "espn": {
     "seen": "2026-12-29T16:47:18.101Z",
     "own": "2026-09-29T04:30:00.000Z"
+   }
+  },
+  "401893019|patrickkane|out": {
+   "game": "401893019",
+   "start": "2026-12-30T00:00Z",
+   "team": "10",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893020|patrickkane|out": {
+   "game": "401893020",
+   "start": "2026-12-30T00:00Z",
+   "team": "14",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893022|patrickkane|out": {
+   "game": "401893022",
+   "start": "2026-12-30T00:00Z",
+   "team": "13",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893023|patrickkane|out": {
+   "game": "401893023",
+   "start": "2026-12-30T00:00Z",
+   "team": "16",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893024|patrickkane|out": {
+   "game": "401893024",
+   "start": "2026-12-30T01:00Z",
+   "team": "4",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893025|patrickkane|out": {
+   "game": "401893025",
+   "start": "2026-12-30T01:00Z",
+   "team": "3",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893026|patrickkane|out": {
+   "game": "401893026",
+   "start": "2026-12-30T02:00Z",
+   "team": "17",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893027|patrickkane|out": {
+   "game": "401893027",
+   "start": "2026-12-30T02:00Z",
+   "team": "129764",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893028|patrickkane|out": {
+   "game": "401893028",
+   "start": "2026-12-30T02:40Z",
+   "team": "124292",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893029|patrickkane|out": {
+   "game": "401893029",
+   "start": "2026-12-30T03:00Z",
+   "team": "25",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893030|alexanderromanov|out": {
+   "game": "401893030",
+   "start": "2026-12-30T21:00Z",
+   "team": "12",
+   "name": "Alexander Romanov",
+   "status": "out",
+   "athlete": "4587854",
+   "espn": {
+    "seen": "2026-12-29T17:02:17.150Z",
+    "own": "2026-10-19T13:56:00.000Z"
+   }
+  },
+  "401893030|patrickkane|out": {
+   "game": "401893030",
+   "start": "2026-12-30T21:00Z",
+   "team": "12",
+   "name": "Patrick Kane",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-29T16:48:45.720Z",
+    "own": "2026-12-29T16:45:16.891Z",
+    "why": "@marklazerus.bsky.social: Patrick Kane is out tonight. It could be this way for "
+   }
+  },
+  "401893033|thatcherdemko|out": {
+   "game": "401893033",
+   "start": "2026-12-31T02:30Z",
+   "team": "22",
+   "name": "Thatcher Demko",
+   "status": "out",
+   "athlete": "3096217",
+   "espn": {
+    "seen": "2026-12-29T17:02:17.150Z",
+    "own": "2026-09-28T17:58:00.000Z"
+   }
+  },
+  "401893034|mileswood|out": {
+   "game": "401893034",
+   "start": "2026-12-31T03:00Z",
+   "team": "21",
+   "name": "Miles Wood",
+   "status": "out",
+   "athlete": "3042110",
+   "espn": {
+    "seen": "2026-12-29T17:02:17.150Z",
+    "own": "2026-10-29T00:11:00.000Z"
+   }
+  },
+  "401893034|maxdomi|out": {
+   "game": "401893034",
+   "start": "2026-12-31T03:00Z",
+   "team": "21",
+   "name": "Max Domi",
+   "status": "out",
+   "athlete": "3042014",
+   "espn": {
+    "seen": "2026-12-29T17:02:17.150Z",
+    "own": "2026-09-30T18:51:00.000Z"
    }
   }
  }
