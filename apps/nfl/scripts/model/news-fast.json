@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-29T15:04:30.715Z",
+  "adamscheftermirror.bsky.social": "2026-12-29T16:39:34.241Z",
   "rapsheet.bsky.social": "2026-12-29T00:27:38.023Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-29T16:26:29.573Z",
   "nflnewsposter.bsky.social": "2026-12-29T05:09:07.140Z",
-  "rotoworld-fb.bsky.social": "2026-12-29T16:27:43.000Z",
-  "rotowirenfl.bsky.social": "2026-12-29T05:35:22.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-29T16:36:44.000Z",
+  "rotowirenfl.bsky.social": "2026-12-29T16:38:25.000Z"
  },
  "claims": [
   {
@@ -16688,6 +16688,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Schefter: JJ McCarthy suffered fractured thumb that will sideline him for at least Week 17 and \"likely beyond.\"\n\nInjury could require surgery."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5t37emjkd25|jjmccarthy|out|status",
+   "at": "2026-12-29T16:29:17.000Z",
+   "seen": "2026-12-29T16:48:45.720Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5t37emjkd25",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "J.J. McCarthy: Fractures thumb, set to miss time \n\n https://www.rotowire.com/football/player/jj-mccarthy-17689"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5t3moyoz626|jjmccarthy|out|status",
+   "at": "2026-12-29T16:36:44.000Z",
+   "seen": "2026-12-29T16:48:45.720Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5t3moyoz626",
+   "player": "JJ McCarthy",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "JJ McCarthy out with fractured thumb"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5t3poyk472u|jameiswinston|none|starting",
+   "at": "2026-12-29T16:38:25.000Z",
+   "seen": "2026-12-29T16:48:45.720Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5t3poyk472u",
+   "player": "Jameis Winston",
+   "team": "NYG",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Jameis Winston: Replacing injured McCarthy as starter \n\n https://www.rotowire.com/football/player/jameis-winston-10037"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5t3rpan5r2m|jjmccarthy|out|status",
+   "at": "2026-12-29T16:39:32.494Z",
+   "seen": "2026-12-29T16:48:45.720Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5t3rpan5r2m",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Giants QB JJ McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. He is out Sunday and likely beyond. Medical evaluations are ongoing, bu"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5t3rpan5r2m|jameiswinston|none|starting",
+   "at": "2026-12-29T16:39:32.494Z",
+   "seen": "2026-12-29T16:48:45.720Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5t3rpan5r2m",
+   "player": "Jameis Winston",
+   "team": "NYG",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Giants QB JJ McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. He is out Sunday and likely beyond. Medical evaluations are ongoing, bu"
   }
  ]
 }
