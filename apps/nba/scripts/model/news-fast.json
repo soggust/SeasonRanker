@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-29T18:27:49.000Z",
+  "rotowirenba.bsky.social": "2026-12-29T21:07:51.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T18:30:36.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46meclf7q2u|jamalmurray|questionable|status",
-   "at": "2026-12-08T19:45:10.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46meclf7q2u",
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Jamal Murray: Misses Tuesday's practice \n\n https://www.rotowire.com/basketball/player/jamal-murray-3882"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46pm77jwq2t|austinreaves|questionable|status",
-   "at": "2026-12-08T20:43:16.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46pm77jwq2t",
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Austin Reaves: Misses Tuesday's practice \n\n https://www.rotowire.com/basketball/player/austin-reaves-5334"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46pvirf5q2t|lukadoncic|questionable|status",
-   "at": "2026-12-08T20:48:28.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n46pvirf5q2t",
-   "player": "Luka Doncic",
-   "team": "LAL",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Luka Doncic: Sits out practice Tuesday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n47ambmqox2t|jalenjohnson|active|return",
    "at": "2026-12-09T01:47:32.000Z",
@@ -4958,6 +4919,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jaylen Brown: Questionable for Tuesday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tjpzavhj2k|jalenduren|questionable|status",
+   "at": "2026-12-29T20:49:08.000Z",
+   "seen": "2026-12-29T21:15:58.385Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tjpzavhj2k",
+   "player": "Jalen Duren",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jalen Duren: Questionable for Wednesday \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tkkzcfdg2f|jaylenbrown|out|status",
+   "at": "2026-12-29T21:04:14.000Z",
+   "seen": "2026-12-29T21:15:58.385Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tkkzcfdg2f",
+   "player": "Jaylen Brown",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jaylen Brown: Won't play Tuesday \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tkrisnla2d|damianlillard|active|status",
+   "at": "2026-12-29T21:07:51.000Z",
+   "seen": "2026-12-29T21:15:58.385Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5tkrisnla2d",
+   "player": "Damian Lillard",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Damian Lillard: Will play Tuesday \n\n https://www.rotowire.com/basketball/player/damian-lillard-3304"
   }
  ]
 }
