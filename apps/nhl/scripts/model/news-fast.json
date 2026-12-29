@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
-  "notfriedgehnic.bsky.social": "2026-12-28T22:58:02.823Z",
-  "dailyfaceoff.bsky.social": "2026-12-29T19:03:36.000Z",
-  "dfotoronto.bsky.social": "2026-12-29T18:16:49.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-29T19:08:37.546Z",
+  "dailyfaceoff.bsky.social": "2026-12-29T19:21:51.000Z",
+  "dfotoronto.bsky.social": "2026-12-29T19:06:19.000Z",
   "marklazerus.bsky.social": "2026-12-29T17:07:47.598Z"
  },
  "claims": [
@@ -2100,6 +2100,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Patrick Kane is out tonight. It could be this way for a while, in and out of the lineup, as he deals with swelling, mobility and pain waxing and waning.\n\nTeuvo Teräväinen is expected to play."
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n5te4c2asp2r|maxjones|active|status",
+   "at": "2026-12-29T19:08:37.546Z",
+   "seen": "2026-12-29T19:26:40.629Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n5te4c2asp2r",
+   "player": "Max Jones",
+   "team": "EDM",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "All cleared \n\nMax Jones (EDM) on waivers"
   }
  ]
 }
