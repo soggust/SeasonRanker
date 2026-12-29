@@ -4,8 +4,8 @@
   "adamscheftermirror.bsky.social": "2026-12-29T02:04:28.416Z",
   "rapsheet.bsky.social": "2026-12-29T00:27:38.023Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-29T03:01:37.910Z",
-  "nflnewsposter.bsky.social": "2026-12-29T03:01:18.434Z",
+  "insidenflnews.bsky.social": "2026-12-29T03:23:40.168Z",
+  "nflnewsposter.bsky.social": "2026-12-29T03:37:56.119Z",
   "rotoworld-fb.bsky.social": "2026-12-29T01:05:15.000Z",
   "rotowirenfl.bsky.social": "2026-12-29T00:43:08.000Z"
  },
@@ -16623,6 +16623,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "🚨 Status alert: JJ McCarthy cleared a concussion evaluation on Monday."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ro7fvnn222|brianbranch|questionable|status",
+   "at": "2026-12-29T03:04:00.444Z",
+   "seen": "2026-12-29T03:39:11.309Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5ro7fvnn222",
+   "player": "Brian Branch",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Lions] Lions Injury Update: DB Brian Branch, Back/Concussion Evaluation, Questionable twitter.com/LionsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5roizi5ls22|chrishubbard|questionable|status",
+   "at": "2026-12-29T03:09:22.964Z",
+   "seen": "2026-12-29T03:39:11.309Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5roizi5ls22",
+   "player": "Chris Hubbard",
+   "team": "DET",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Lions] Lions Injury Update: OL Chris Hubbard, Knee, Questionable twitter.com/LionsPR/stat..."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5rpckxxu22d|brianbranch|out|status",
+   "at": "2026-12-29T03:23:40.168Z",
+   "seen": "2026-12-29T03:39:11.309Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5rpckxxu22d",
+   "player": "Brian Branch",
+   "team": "DET",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "🚨 Status alert: Brian Branch (back, concussion) won't return Monday."
   }
  ]
 }
