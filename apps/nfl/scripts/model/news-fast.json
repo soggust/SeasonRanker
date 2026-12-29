@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-28T23:14:26.467Z",
-  "rapsheet.bsky.social": "2026-12-28T17:16:19.855Z",
+  "adamscheftermirror.bsky.social": "2026-12-28T23:59:28.023Z",
+  "rapsheet.bsky.social": "2026-12-28T23:54:22.924Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-28T21:56:43.696Z",
-  "nflnewsposter.bsky.social": "2026-12-28T23:40:03.907Z",
-  "rotoworld-fb.bsky.social": "2026-12-28T22:02:14.000Z",
-  "rotowirenfl.bsky.social": "2026-12-28T22:32:55.000Z"
+  "insidenflnews.bsky.social": "2026-12-28T23:51:42.341Z",
+  "nflnewsposter.bsky.social": "2026-12-29T00:01:12.278Z",
+  "rotoworld-fb.bsky.social": "2026-12-28T23:52:58.000Z",
+  "rotowirenfl.bsky.social": "2026-12-29T00:19:46.000Z"
  },
  "claims": [
   {
@@ -16519,6 +16519,71 @@
    "kind": "status",
    "confidence": 0.7,
    "text": "Lions HC Dan Campbell expressed optimism to @PatMcAfeeShow that standout WR Amon-Ra St. Brown will play tonight vs. the Giants with his rib injury. “He says he’s going, he’s going,” Campbell told McAf"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5rd7rqcho2o|lamarjackson|out|status",
+   "at": "2026-12-28T23:47:21.000Z",
+   "seen": "2026-12-29T00:24:37.578Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5rd7rqcho2o",
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Lamar Jackson: Will miss final two games of 2026 \n\n https://www.rotowire.com/football/player/lamar-jackson-12561"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5rdglpmts2w|lamarjackson|out|status",
+   "at": "2026-12-28T23:51:10.258Z",
+   "seen": "2026-12-29T00:24:37.578Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5rdglpmts2w",
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "‼️ Minter: Lamar Jackson (thumb) won't return this season."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5rdkpkuhs2q|genosmith|questionable|status",
+   "at": "2026-12-28T23:53:28.512Z",
+   "seen": "2026-12-29T00:24:37.578Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5rdkpkuhs2q",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Jets QB Geno Smith suffered a low-grade MCL sprain, source said after his tests today. His status will be determined later in the week. But not ruled out vs the Vikings."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5rdmdhdac2q|malikwillis|out|status",
+   "at": "2026-12-28T23:54:22.924Z",
+   "seen": "2026-12-29T00:24:37.578Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n5rdmdhdac2q",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Dolphins QB Malik Willis will have core muscle surgery and miss the remainder of the season, sources say. \n\nThe QB returned after rehab, but surgery was always on the table and is now necessary. His w"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5rdoc5rc227|genosmith|questionable|status",
+   "at": "2026-12-28T23:55:28.671Z",
+   "seen": "2026-12-29T00:24:37.578Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5rdoc5rc227",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Rapoport] Jets QB Geno Smith suffered a low-grade MCL sprain, source said after his tests today. His status will be determined later in the week. But not ruled out vs the Vikings. twitter.com/rapshee"
   }
  ]
 }
