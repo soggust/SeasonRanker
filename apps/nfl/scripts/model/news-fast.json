@@ -4,10 +4,10 @@
   "adamscheftermirror.bsky.social": "2026-12-29T02:04:28.416Z",
   "rapsheet.bsky.social": "2026-12-29T00:27:38.023Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-29T03:23:40.168Z",
-  "nflnewsposter.bsky.social": "2026-12-29T03:45:38.026Z",
+  "insidenflnews.bsky.social": "2026-12-29T04:18:40.045Z",
+  "nflnewsposter.bsky.social": "2026-12-29T04:24:05.731Z",
   "rotoworld-fb.bsky.social": "2026-12-29T01:05:15.000Z",
-  "rotowirenfl.bsky.social": "2026-12-29T00:43:08.000Z"
+  "rotowirenfl.bsky.social": "2026-12-29T04:32:34.000Z"
  },
  "claims": [
   {
@@ -16662,6 +16662,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "🚨 Status alert: Brian Branch (back, concussion) won't return Monday."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5rsevy7yc2d|jjmccarthy|out|status",
+   "at": "2026-12-29T04:18:40.045Z",
+   "seen": "2026-12-29T04:35:58.952Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5rsevy7yc2d",
+   "player": "JJ McCarthy",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "‼️ Lineup alert: Jameis Winston enters game in place of injured JJ McCarthy (hand) on Monday."
   }
  ]
 }
