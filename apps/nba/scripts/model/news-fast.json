@@ -1,9 +1,9 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-29T16:44:32.000Z",
+  "rotowirenba.bsky.social": "2026-12-29T17:46:31.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-28T21:11:36.000Z"
+  "shamsbot.bsky.social": "2026-12-29T17:38:13.000Z"
  },
  "claims": [
   {
@@ -4906,6 +4906,45 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Michael Porter: Limited offensive impact \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5t74rq6sa2x|damianlillard|active|return",
+   "at": "2026-12-29T17:38:13.000Z",
+   "seen": "2026-12-29T17:59:30.305Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5t74rq6sa2x",
+   "player": "Damian Lillard",
+   "team": "POR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.95,
+   "text": "Portland Trail Blazers star Damian Lillard announces he has cleared the NBA's fitness to play panel and will return against the Brooklyn Nets tonight. Lillard has been sidelined since Nov. 25."
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5t7et7rh32f|dariusgarland|doubtful|status",
+   "at": "2026-12-29T17:43:55.000Z",
+   "seen": "2026-12-29T17:59:30.305Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5t7et7rh32f",
+   "player": "Darius Garland",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Darius Garland: Downgraded to doubtful \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5t7jifqgw2a|damianlillard|active|return",
+   "at": "2026-12-29T17:46:31.000Z",
+   "seen": "2026-12-29T17:59:30.305Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5t7jifqgw2a",
+   "player": "Damian Lillard",
+   "team": "POR",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Damian Lillard: Cleared to return Tuesday \n\n https://www.rotowire.com/basketball/player/damian-lillard-3304"
   }
  ]
 }
