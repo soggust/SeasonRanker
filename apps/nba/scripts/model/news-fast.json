@@ -1,63 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-30T22:08:13.000Z",
+  "rotowirenba.bsky.social": "2026-12-30T23:04:25.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bfgkqv4626|pjwashington|questionable|status",
-   "at": "2026-12-09T22:19:09.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bfgkqv4626",
-   "player": "P.J. Washington",
-   "team": "CHA",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "P.J. Washington: Questionable with illness \n\n https://www.rotowire.com/basketball/player/pj-washington-4781"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bg6shidw26|rjbarrett|questionable|status",
-   "at": "2026-12-09T22:32:42.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bg6shidw26",
-   "player": "RJ Barrett",
-   "team": "TOR",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "RJ Barrett: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/rj-barrett-4767"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bgdf2mko26|jalenduren|out|status",
-   "at": "2026-12-09T22:35:16.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bgdf2mko26",
-   "player": "Jalen Duren",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Jalen Duren: Not ready to return \n\n https://www.rotowire.com/basketball/player/jalen-duren-5703"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bho3fc4e2w|jrueholiday|out|status",
-   "at": "2026-12-09T22:59:09.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bho3fc4e2w",
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Jrue Holiday: Ruled out for Thursday \n\n https://www.rotowire.com/basketball/player/jrue-holiday-3029"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4blgeubas2t|jamalmurray|active|status",
    "at": "2026-12-10T00:06:25.000Z",
@@ -5101,6 +5049,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Darius Garland: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wa3et2d22t|franzwagner|out|status",
+   "at": "2026-12-30T22:34:31.000Z",
+   "seen": "2026-12-30T23:15:37.246Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wa3et2d22t",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Franz Wagner: Remains sidelined \n\n https://www.rotowire.com/basketball/player/franz-wagner-5370"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wbqthmqb2g|immanuelquickley|out|status",
+   "at": "2026-12-30T23:04:25.000Z",
+   "seen": "2026-12-30T23:15:37.246Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wbqthmqb2g",
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Immanuel Quickley: Won't play Wednesday \n\n https://www.rotowire.com/basketball/player/immanuel-quickley-5201"
   }
  ]
 }
