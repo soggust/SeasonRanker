@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-30T20:14:40.734Z",
+  "adamscheftermirror.bsky.social": "2026-12-30T20:29:40.516Z",
   "rapsheet.bsky.social": "2026-12-30T20:04:37.376Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-30T18:48:39.012Z",
   "nflnewsposter.bsky.social": "2026-12-30T20:14:34.702Z",
-  "rotoworld-fb.bsky.social": "2026-12-30T20:10:19.000Z",
-  "rotowirenfl.bsky.social": "2026-12-30T20:08:14.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-30T20:27:31.000Z",
+  "rotowirenfl.bsky.social": "2026-12-30T20:45:31.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4b7zeztrs7i|tommydevito|active|status",
-   "at": "2026-12-09T20:42:18.379Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4b7zeztrs7i",
-   "player": "Tommy DeVito",
-   "team": "NE",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Schefter] Patriots QB Tommy DeVito has no injury designation for Thursday night’s game vs. the Vikings and is good to go. twitter.com/AdamSchefter..."
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4baeubqgv2d|addison|active|status",
    "at": "2026-12-09T20:48:43.000Z",
@@ -17026,6 +17013,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "[Schefter] Bengals RB Chase Brown has no injury designation for Thursday night‘s game against the Ravens and is good to go. twitter.com/AdamSchefter..."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vyybsc4z26|charbonnet|limited|status",
+   "at": "2026-12-30T20:27:31.000Z",
+   "seen": "2026-12-30T20:48:29.779Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vyybsc4z26",
+   "player": "Charbonnet",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Charbonnet (concussion) will practice on Wednesday"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vz452p472m|cobybryant|active|status",
+   "at": "2026-12-30T20:29:40.516Z",
+   "seen": "2026-12-30T20:48:29.779Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vz452p472m",
+   "player": "Coby Bryant",
+   "team": "CHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Bears listed Coby Bryant as a full participant in today’s practice.\n\nRepost of @BearsPR:\n\nOriginal post"
   }
  ]
 }

@@ -2,8 +2,8 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
-  "notfriedgehnic.bsky.social": "2026-12-30T19:07:49.202Z",
-  "dailyfaceoff.bsky.social": "2026-12-30T20:06:49.000Z",
+  "notfriedgehnic.bsky.social": "2026-12-30T20:44:29.872Z",
+  "dailyfaceoff.bsky.social": "2026-12-30T20:23:01.000Z",
   "dfotoronto.bsky.social": "2026-12-30T19:11:53.633Z",
   "marklazerus.bsky.social": "2026-12-30T19:41:39.111Z"
  },
@@ -2191,6 +2191,19 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Sabres’ Jack Quinn out, Jason Zucker returns to lineup"
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n5vzwn743r27|nikitakucherov|out|status",
+   "at": "2026-12-30T20:44:29.872Z",
+   "seen": "2026-12-30T20:48:29.779Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n5vzwn743r27",
+   "player": "Nikita Kucherov",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "There is a developing story out of Tampa Bay.\n\nAccording to multiple sources, the Lightning are suspending Nikita Kucherov following last night’s interaction with head coach Jon Cooper during the shoo"
   }
  ]
 }
