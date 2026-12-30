@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-30T17:06:41.000Z",
+  "rotowirenba.bsky.social": "2026-12-30T17:57:22.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4awpyzheb26|oganunoby|active|status",
-   "at": "2026-12-09T17:56:00.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4awpyzheb26",
-   "player": "OG Anunoby",
-   "team": "NYK",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "OG Anunoby: Full participant in Wednesday's practice \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ayktxuqh2t|klaythompson|questionable|status",
    "at": "2026-12-09T18:28:54.000Z",
@@ -5062,6 +5049,19 @@
    "kind": "status",
    "confidence": 0.35,
    "text": "Michael Porter: Late addition to injury report \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vq6pd2d42t|kyshawngeorge|out|status",
+   "at": "2026-12-30T17:50:03.000Z",
+   "seen": "2026-12-30T18:01:25.153Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vq6pd2d42t",
+   "player": "Kyshawn George",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyshawn George: Out for third straight game \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
   }
  ]
 }
