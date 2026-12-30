@@ -1,67 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-30T16:54:38.552Z",
+  "adamscheftermirror.bsky.social": "2026-12-30T17:39:38.814Z",
   "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-30T15:27:41.939Z",
-  "nflnewsposter.bsky.social": "2026-12-30T16:48:57.366Z",
-  "rotoworld-fb.bsky.social": "2026-12-30T17:25:32.000Z",
-  "rotowirenfl.bsky.social": "2026-12-30T17:16:15.000Z"
+  "insidenflnews.bsky.social": "2026-12-30T17:45:07.268Z",
+  "nflnewsposter.bsky.social": "2026-12-30T17:47:30.602Z",
+  "rotoworld-fb.bsky.social": "2026-12-30T17:34:32.000Z",
+  "rotowirenfl.bsky.social": "2026-12-30T17:29:13.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4aveoeiq22d|jahmyrgibbs|questionable|status",
-   "at": "2026-12-09T17:31:46.101Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4aveoeiq22d",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "[Schefter] Lions RB Jahmyr Gibbs will not participate in the team’s walkthrough practice today due to his sprained ankle. twitter.com/adamschefter..."
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4avfnlj5e2k|jahmyrgibbs|questionable|status",
-   "at": "2026-12-09T17:32:18.757Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4avfnlj5e2k",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Lions RB Jahmyr Gibbs will not participate in the team’s walkthrough practice today due to his sprained ankle.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4avghu7t22c|jaydendaniels|limited|status",
-   "at": "2026-12-09T17:32:46.387Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4avghu7t22c",
-   "player": "Jayden Daniels",
-   "team": "WAS",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "[Keim] Dan Quinn said Jayden Daniels (ankle) will be limited today with the goal of being full Thursday and Friday. twitter.com/john_keim/st..."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4avlu5suo2w|jahmyrgibbs|questionable|status",
-   "at": "2026-12-09T17:35:46.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4avlu5suo2w",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Gibbs (ankle) misses Wednesday walkthrough"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4awravxie2o|jaydendaniels|limited|status",
    "at": "2026-12-09T17:56:41.000Z",
@@ -16857,6 +16805,71 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "DJ Moore sits out practice Wednesday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5vozhp76p2m|djmoore|questionable|status",
+   "at": "2026-12-30T17:29:13.000Z",
+   "seen": "2026-12-30T17:49:34.514Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5vozhp76p2m",
+   "player": "DJ Moore",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "DJ Moore: To be listed as DNP in walk-through \n\n https://www.rotowire.com/football/player/dj-moore-12477"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vpcxw2272g|antoinewinfield|out|status",
+   "at": "2026-12-30T17:34:32.000Z",
+   "seen": "2026-12-30T17:49:34.514Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vpcxw2272g",
+   "player": "Antoine Winfield Jr.",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bucs place Antoine Winfield on IR"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vpm46fp52i|josiahtrotter|out|status",
+   "at": "2026-12-30T17:39:38.814Z",
+   "seen": "2026-12-30T17:49:34.514Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vpm46fp52i",
+   "player": "Josiah Trotter",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bucs placed LB Josiah Trotter and S Antoine Winfield Jr. on injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vpm46fp52i|antoinewinfield|out|status",
+   "at": "2026-12-30T17:39:38.814Z",
+   "seen": "2026-12-30T17:49:34.514Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vpm46fp52i",
+   "player": "Antoine Winfield Jr.",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Bucs placed LB Josiah Trotter and S Antoine Winfield Jr. on injured reserve.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vpzejsrk2b|bijanrobinson|active|status",
+   "at": "2026-12-30T17:47:04.118Z",
+   "seen": "2026-12-30T17:49:34.514Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vpzejsrk2b",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "[Raimondi] RB Bijan Robinson says he will play this weekend. twitter.com/marcraimondi..."
   }
  ]
 }
