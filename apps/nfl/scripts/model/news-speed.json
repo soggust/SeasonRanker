@@ -10768,6 +10768,10 @@
    "espn": {
     "seen": "2026-12-26T00:10:44.457Z",
     "own": "2026-12-25T20:00:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-29T22:25:22.421Z"
    }
   },
   "401873156|natewiggins|out": {
@@ -11002,6 +11006,10 @@
    "espn": {
     "seen": "2026-12-26T19:34:13.235Z",
     "own": "2026-12-26T19:25:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-29T21:15:11.582Z"
    }
   },
   "401873145|chasebrown|out": {
@@ -12276,6 +12284,10 @@
    "espn": {
     "seen": "2026-12-27T19:59:49.714Z",
     "own": "2026-12-27T19:54:00.000Z"
+   },
+   "sleeper": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T00:40:22.500Z"
    }
   },
   "401873153|kurtisrourke|out": {
@@ -14681,6 +14693,10 @@
     "seen": "2026-12-29T23:14:35.847Z",
     "own": "2026-12-29T22:21:14.000Z",
     "why": "@rotowirenfl.bsky.social: Samaje Perine: Remains limited Tuesday \n\n https://www."
+   },
+   "sleeper": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-29T23:10:21.065Z"
    }
   },
   "401873156|daltonrisner|q": {
@@ -16253,6 +16269,90 @@
    "espn": {
     "seen": "2026-12-30T18:33:49.882Z",
     "own": "2026-12-30T18:19:00.000Z"
+   }
+  },
+  "401873156|ronniestanley|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "33",
+   "name": "Ronnie Stanley",
+   "status": "out",
+   "athlete": "2980153",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T00:36:00.000Z"
+   }
+  },
+  "401873163|ryanvandemark|q": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "16",
+   "name": "Ryan Van Demark",
+   "status": "q",
+   "athlete": "4239140",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T19:17:00.000Z"
+   }
+  },
+  "401873163|zemaiahvaughn|q": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "16",
+   "name": "Zemaiah Vaughn",
+   "status": "q",
+   "athlete": "4695609",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T19:17:00.000Z"
+   }
+  },
+  "401873163|calebbanks|q": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "16",
+   "name": "Caleb Banks",
+   "status": "q",
+   "athlete": "4602019",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T19:16:00.000Z"
+   }
+  },
+  "401873163|jalenredmond|q": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "16",
+   "name": "Jalen Redmond",
+   "status": "q",
+   "athlete": "4360277",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T19:14:00.000Z"
+   }
+  },
+  "401873157|christianelliss|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Christian Elliss",
+   "status": "q",
+   "athlete": "4245273",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T19:47:00.000Z"
+   }
+  },
+  "401873157|rhamondrestevenson|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Rhamondre Stevenson",
+   "status": "q",
+   "athlete": "4569173",
+   "espn": {
+    "seen": "2026-12-30T20:11:49.641Z",
+    "own": "2026-12-30T19:45:00.000Z"
    }
   }
  }
