@@ -4,8 +4,8 @@
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
   "notfriedgehnic.bsky.social": "2026-12-29T19:08:37.546Z",
   "dailyfaceoff.bsky.social": "2026-12-30T00:29:05.000Z",
-  "dfotoronto.bsky.social": "2026-12-30T00:39:25.000Z",
-  "marklazerus.bsky.social": "2026-12-30T00:36:46.355Z"
+  "dfotoronto.bsky.social": "2026-12-30T01:10:36.000Z",
+  "marklazerus.bsky.social": "2026-12-30T01:18:20.122Z"
  },
  "claims": [
   {
@@ -2139,6 +2139,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Kraken activate Mackie Samoskevich from injured reserve"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5tydkqnl52n|anthonystolarz|active|starting",
+   "at": "2026-12-30T01:10:36.000Z",
+   "seen": "2026-12-30T01:20:27.514Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5tydkqnl52n",
+   "player": "Anthony Stolarz",
+   "team": "TOR",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Maple Leafs lineup news: Anthony Stolarz will start vs. Ducks in Gerard Gallant’s debut"
   }
  ]
 }
