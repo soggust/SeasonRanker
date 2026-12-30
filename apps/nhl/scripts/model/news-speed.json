@@ -7588,6 +7588,11 @@
    "espn": {
     "seen": "2026-12-30T15:32:26.743Z",
     "own": "2026-12-30T15:12:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-30T16:42:49.608Z",
+    "own": "2026-12-30T16:40:48.000Z",
+    "why": "@dailyfaceoff.bsky.social: Oilers place Shakir Mukhamadullin on injured reserve"
    }
   },
   "401891812|michaelcarcone|out": {
@@ -8104,6 +8109,66 @@
    "espn": {
     "seen": "2026-12-30T16:41:20.888Z",
     "own": "2026-09-29T16:39:00.000Z"
+   }
+  },
+  "401893035|ryangraves|out": {
+   "game": "401893035",
+   "start": "2026-12-31T19:00Z",
+   "team": "16",
+   "name": "Ryan Graves",
+   "status": "out",
+   "athlete": "3042122",
+   "espn": {
+    "seen": "2026-12-30T17:02:11.042Z",
+    "own": "2026-09-27T15:21:00.000Z"
+   }
+  },
+  "401893039|toreykrug|out": {
+   "game": "401893039",
+   "start": "2026-12-31T20:00Z",
+   "team": "19",
+   "name": "Torey Krug",
+   "status": "out",
+   "athlete": "2952729",
+   "espn": {
+    "seen": "2026-12-30T17:02:11.042Z",
+    "own": "2026-10-13T01:42:00.000Z"
+   }
+  },
+  "401893041|oliverbjorkstrand|out": {
+   "game": "401893041",
+   "start": "2027-01-01T02:00Z",
+   "team": "13",
+   "name": "Oliver Bjorkstrand",
+   "status": "out",
+   "athlete": "3042095",
+   "espn": {
+    "seen": "2026-12-30T17:02:11.042Z",
+    "own": "2026-11-21T16:33:00.000Z"
+   }
+  },
+  "401893041|joeveleno|out": {
+   "game": "401893041",
+   "start": "2027-01-01T02:00Z",
+   "team": "13",
+   "name": "Joe Veleno",
+   "status": "out",
+   "athlete": "4352804",
+   "espn": {
+    "seen": "2026-12-30T17:02:11.042Z",
+    "own": "2026-11-20T16:23:00.000Z"
+   }
+  },
+  "401893041|igorshesterkin|out": {
+   "game": "401893041",
+   "start": "2027-01-01T02:00Z",
+   "team": "13",
+   "name": "Igor Shesterkin",
+   "status": "out",
+   "athlete": "3151297",
+   "espn": {
+    "seen": "2026-12-30T17:02:11.042Z",
+    "own": "2026-10-11T21:06:00.000Z"
    }
   }
  }

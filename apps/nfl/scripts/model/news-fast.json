@@ -1,93 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-30T15:09:37.972Z",
+  "adamscheftermirror.bsky.social": "2026-12-30T16:54:38.552Z",
   "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-30T15:27:41.939Z",
-  "nflnewsposter.bsky.social": "2026-12-30T16:38:58.957Z",
-  "rotoworld-fb.bsky.social": "2026-12-30T16:41:16.000Z",
-  "rotowirenfl.bsky.social": "2026-12-30T16:41:18.000Z"
+  "nflnewsposter.bsky.social": "2026-12-30T16:48:57.366Z",
+  "rotoworld-fb.bsky.social": "2026-12-30T17:03:36.000Z",
+  "rotowirenfl.bsky.social": "2026-12-30T16:58:53.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4asv7byse2r|michaelpenix|out|status",
-   "at": "2026-12-09T16:47:19.409Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4asv7byse2r",
-   "player": "Michael Penix",
-   "team": "ATL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "With Michael Penix out for at least four games, Andy Dalton is now Atlanta’s QB1.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4at3hgnnc2u|davidmontgomery|out|status",
-   "at": "2026-12-09T16:50:49.361Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4at3hgnnc2u",
-   "player": "David Montgomery",
-   "team": "HOU",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Schefter: Texans RB David Montgomery was placed on IR due to season-ending foot injury."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4atbkcmgk26|davidmontgomery|out|status",
-   "at": "2026-12-09T16:54:13.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4atbkcmgk26",
-   "player": "David Montgomery",
-   "team": "HOU",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Texans place Montgomery (foot) on IR"
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ateemqsc2r|davidmontgomery|out|status",
-   "at": "2026-12-09T16:55:48.397Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ateemqsc2r",
-   "player": "David Montgomery",
-   "team": "HOU",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "The Texans have placed RB David Montgomery on Injured Reserve, ending his season."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4atepiv2i2g|davidmontgomery|out|status",
-   "at": "2026-12-09T16:55:59.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4atepiv2i2g",
-   "player": "David Montgomery",
-   "team": "HOU",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "David Montgomery: Lands on injured reserve \n\n https://www.rotowire.com/football/player/david-montgomery-13556"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4atpyhd6c2i|davidmontgomery|out|status",
-   "at": "2026-12-09T17:02:18.214Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4atpyhd6c2i",
-   "player": "David Montgomery",
-   "team": "HOU",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Texans are placing RB David Montgomery on injured reserve due to a season-ending foot injury.\n\nOriginal post"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4au2554cg2j|judkins|questionable|status",
    "at": "2026-12-09T17:07:58.000Z",
@@ -16909,6 +16831,71 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "[Wyatt] Titans CB Alontae Taylor is dealing with a knee injury from pre-game collision on Sunday, which is why he was placed on IR. Would've taken more than two weeks to heal. twitter.com/jwyattsports"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vmot4dpc2s|danieljones|active|starting",
+   "at": "2026-12-30T16:47:29.082Z",
+   "seen": "2026-12-30T17:03:47.380Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vmot4dpc2s",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "[McElhaney] Falcons sign QB Daniel Jones to active roster. The quarterback is expected to start this Sunday against the New Orleans Saints. www.atlantafalcons.com/news/falcons..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vmr2qajk2s|bernhardraimann|out|status",
+   "at": "2026-12-30T16:48:44.182Z",
+   "seen": "2026-12-30T17:03:47.380Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vmr2qajk2s",
+   "player": "Bernhard Raimann",
+   "team": "IND",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "[Boyd] Colts LT Bernhard Raimann is out for the rest of the season due to a hip injury that will require surgery, per HC Shane Steichen. Early recovery timeline is six months, Steichen said. twitter.c"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vmrhckkc2s|genosmith|limited|status",
+   "at": "2026-12-30T16:48:57.366Z",
+   "seen": "2026-12-30T17:03:47.380Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vmrhckkc2s",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Jets] Aaron Glenn said Geno Smith (knee) will be limited in today's walkthrough. twitter.com/nyjets/statu..."
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vn3mpgrs2v|genosmith|limited|status",
+   "at": "2026-12-30T16:54:38.552Z",
+   "seen": "2026-12-30T17:03:47.380Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vn3mpgrs2v",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Jets HC Aaron Glenn said QB Geno Smith will be a limited participant at today’s walkthrough practice due to his knee injury.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vnlngfyq2f|bijanrobinson|limited|return",
+   "at": "2026-12-30T17:03:36.000Z",
+   "seen": "2026-12-30T17:03:47.380Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vnlngfyq2f",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.7,
+   "text": "Bijan (knee) returns to practice Wednesday"
   }
  ]
 }
