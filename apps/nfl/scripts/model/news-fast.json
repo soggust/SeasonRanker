@@ -5,50 +5,11 @@
   "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-29T20:44:20.412Z",
-  "nflnewsposter.bsky.social": "2026-12-29T23:23:48.786Z",
-  "rotoworld-fb.bsky.social": "2026-12-29T23:27:57.000Z",
+  "nflnewsposter.bsky.social": "2026-12-29T23:32:51.929Z",
+  "rotoworld-fb.bsky.social": "2026-12-30T00:03:31.000Z",
   "rotowirenfl.bsky.social": "2026-12-29T23:18:51.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4725wefig2z|javontewilliams|active|status",
-   "at": "2026-12-08T23:52:08.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4725wefig2z",
-   "player": "Javonte Williams",
-   "team": "DEN",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Javonte Williams (ankle) fine for Week 15"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4725yniay2o|ceedeelamb|active|status",
-   "at": "2026-12-08T23:52:11.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4725yniay2o",
-   "player": "CeeDee Lamb",
-   "team": "DAL",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "CeeDee Lamb (ankle) not an issue for Week 15"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n472vejll526|tommydevito|questionable|status",
-   "at": "2026-12-09T00:05:15.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n472vejll526",
-   "player": "Tommy DeVito",
-   "team": "NYG",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.4,
-   "text": "Tommy DeVito adds chest injury designation Tuesday"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n475j34cky2i|javontewilliams|active|status",
    "at": "2026-12-09T00:52:04.000Z",
@@ -16974,6 +16935,32 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Stefon Diggs (illness) DNP Tuesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tttinbc522|treharris|limited|status",
+   "at": "2026-12-29T23:50:02.000Z",
+   "seen": "2026-12-30T00:17:48.582Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tttinbc522",
+   "player": "Tre' Harris",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Tre' Harris (back) limited Tuesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tulmc47v2r|michaelmayer|out|status",
+   "at": "2026-12-30T00:03:31.000Z",
+   "seen": "2026-12-30T00:17:48.582Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5tulmc47v2r",
+   "player": "Michael Mayer",
+   "team": "LV",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Raiders place Michael Mayer (knee) on IR"
   }
  ]
 }

@@ -1,29 +1,6 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [
-  {
-   "team": "15",
-   "abbr": "MIL",
-   "athlete": "4395725",
-   "player": "Tyler Herro",
-   "kind": "starting",
-   "direction": "up",
-   "confidence": 0.9,
-   "headline": "Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
-   "at": "2026-12-27T23:47:02.000Z"
-  },
-  {
-   "team": "15",
-   "abbr": "MIL",
-   "athlete": "4395725",
-   "player": "Tyler Herro",
-   "kind": "return",
-   "direction": "up",
-   "confidence": 0.9,
-   "headline": "Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
-   "at": "2026-12-27T23:47:02.000Z"
-  }
- ],
- "at": "2026-12-29T17:09:36.949Z"
+ "signals": [],
+ "at": "2026-12-30T00:17:48.582Z"
 }

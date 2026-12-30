@@ -3,6 +3,17 @@
  "days": 2,
  "signals": [
   {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "5123663",
+   "player": "Isaac TeSlaa",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.5,
+   "headline": "Lions' Isaac TeSlaa inactive for MNF due to rules violation",
+   "at": "2026-12-29T15:30:55.000Z"
+  },
+  {
    "team": "20",
    "abbr": "NYJ",
    "athlete": "15864",
@@ -34,18 +45,7 @@
    "confidence": 0.9,
    "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
    "at": "2026-12-28T03:00:31.000Z"
-  },
-  {
-   "team": "1",
-   "abbr": "ATL",
-   "athlete": "3917792",
-   "player": "Daniel Jones",
-   "kind": "starting",
-   "direction": "up",
-   "confidence": 0.6,
-   "headline": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
-   "at": "2026-12-27T23:56:33.000Z"
   }
  ],
- "at": "2026-12-29T14:02:43.842Z"
+ "at": "2026-12-30T00:17:48.582Z"
 }
