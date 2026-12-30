@@ -16281,6 +16281,11 @@
    "espn": {
     "seen": "2026-12-30T20:11:49.641Z",
     "own": "2026-12-30T00:36:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-30T20:19:09.608Z",
+    "own": "2026-12-30T20:14:07.996Z",
+    "why": "@nflnewsposter.bsky.social: [Rapoport] Veterans S Kyle Hamilton, CB Marlon Humph"
    }
   },
   "401873163|ryanvandemark|q": {
@@ -16353,6 +16358,88 @@
    "espn": {
     "seen": "2026-12-30T20:11:49.641Z",
     "own": "2026-12-30T19:45:00.000Z"
+   }
+  },
+  "401873156|daltonrisner|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "4",
+   "name": "Dalton Risner",
+   "status": "out",
+   "athlete": "3125082",
+   "espn": {
+    "seen": "2026-12-30T20:34:46.774Z",
+    "own": "2026-12-30T20:14:00.000Z"
+   }
+  },
+  "401873156|daxhill|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "4",
+   "name": "Dax Hill",
+   "status": "out",
+   "athlete": "4426422",
+   "espn": {
+    "seen": "2026-12-30T20:34:46.774Z",
+    "own": "2026-12-30T20:12:00.000Z"
+   }
+  },
+  "401873156|chidobeawuzie|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "33",
+   "name": "Chidobe Awuzie",
+   "status": "out",
+   "athlete": "3052101",
+   "espn": {
+    "seen": "2026-12-30T20:34:46.774Z",
+    "own": "2026-12-30T20:16:00.000Z"
+   }
+  },
+  "401873156|kylehamilton|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "33",
+   "name": "Kyle Hamilton",
+   "status": "out",
+   "athlete": "4575517",
+   "espn": {
+    "seen": "2026-12-30T20:34:46.774Z",
+    "own": "2026-12-30T20:07:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-30T20:19:09.608Z",
+    "own": "2026-12-30T20:14:07.996Z",
+    "why": "@nflnewsposter.bsky.social: [Rapoport] Veterans S Kyle Hamilton, CB Marlon Humph"
+   }
+  },
+  "401873156|marlonhumphrey|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "33",
+   "name": "Marlon Humphrey",
+   "status": "out",
+   "athlete": "3126356",
+   "espn": {
+    "seen": "2026-12-30T20:34:46.774Z",
+    "own": "2026-12-30T20:07:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-30T20:19:09.608Z",
+    "own": "2026-12-30T20:14:07.996Z",
+    "why": "@nflnewsposter.bsky.social: [Rapoport] Veterans S Kyle Hamilton, CB Marlon Humph"
+   }
+  },
+  "401873157|jonahelliss|out": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "7",
+   "name": "Jonah Elliss",
+   "status": "out",
+   "athlete": "4687592",
+   "espn": {
+    "seen": "2026-12-30T20:34:46.774Z",
+    "own": "2026-12-30T20:13:00.000Z"
    }
   }
  }
