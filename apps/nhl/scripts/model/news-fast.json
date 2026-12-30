@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
   "notfriedgehnic.bsky.social": "2026-12-29T19:08:37.546Z",
-  "dailyfaceoff.bsky.social": "2026-12-30T16:09:11.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-30T16:40:48.000Z",
   "dfotoronto.bsky.social": "2026-12-30T15:06:31.215Z",
   "marklazerus.bsky.social": "2026-12-30T15:43:03.175Z"
  },
@@ -2165,6 +2165,19 @@
    "kind": "status",
    "confidence": 0.3,
    "text": "Devils’ Anton Silaev leaves game with injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5vmcvdmt22u|shakirmukhamadullin|out|status",
+   "at": "2026-12-30T16:40:48.000Z",
+   "seen": "2026-12-30T16:42:49.608Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5vmcvdmt22u",
+   "player": "Shakir Mukhamadullin",
+   "team": "EDM",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Oilers place Shakir Mukhamadullin on injured reserve"
   }
  ]
 }
