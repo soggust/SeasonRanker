@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
   "notfriedgehnic.bsky.social": "2026-12-29T19:08:37.546Z",
-  "dailyfaceoff.bsky.social": "2026-12-30T18:14:43.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-30T19:03:57.000Z",
   "dfotoronto.bsky.social": "2026-12-30T18:36:33.000Z",
   "marklazerus.bsky.social": "2026-12-30T15:43:03.175Z"
  },
@@ -2165,6 +2165,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "Former NHLer Dan Renouf suspended for hit on top Red Wings prospect Michael Hage during Spengler Cup"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5vtsniohy2o|jackquinn|out|status",
+   "at": "2026-12-30T18:54:53.000Z",
+   "seen": "2026-12-30T19:06:06.034Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5vtsniohy2o",
+   "player": "Jack Quinn",
+   "team": "BUF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Sabres’ Jack Quinn out, Jason Zucker returns to lineup"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5vtsniohy2o|jasonzucker|active|return",
+   "at": "2026-12-30T18:54:53.000Z",
+   "seen": "2026-12-30T19:06:06.034Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5vtsniohy2o",
+   "player": "Jason Zucker",
+   "team": "BUF",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.9,
+   "text": "Sabres’ Jack Quinn out, Jason Zucker returns to lineup"
   }
  ]
 }

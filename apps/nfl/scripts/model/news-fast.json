@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-30T18:24:40.673Z",
+  "adamscheftermirror.bsky.social": "2026-12-30T18:59:38.701Z",
   "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-30T17:45:07.268Z",
+  "insidenflnews.bsky.social": "2026-12-30T18:48:39.012Z",
   "nflnewsposter.bsky.social": "2026-12-30T18:28:04.818Z",
   "rotoworld-fb.bsky.social": "2026-12-30T18:32:03.000Z",
   "rotowirenfl.bsky.social": "2026-12-30T18:32:38.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4azuefkhs7i|tylerloop|limited|return",
-   "at": "2026-12-09T18:52:07.491Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4azuefkhs7i",
-   "player": "Tyler Loop",
-   "team": "BAL",
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.7,
-   "text": "[Zrebiec] K Tyler Loop (groin) has also returned to practice, per Ravens. twitter.com/jeffzrebiec/..."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4azuezch72f|malikwillis|limited|return",
-   "at": "2026-12-09T18:52:08.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4azuezch72f",
-   "player": "Malik Willis",
-   "team": "MIA",
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.7,
-   "text": "Malik Willis (groin) returns to practice on Wed."
-  },
-  {
-   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4b2k3vor22l|keoncoleman|active|status",
-   "at": "2026-12-09T19:04:16.781Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "insidenflnews.bsky.social",
-   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4b2k3vor22l",
-   "player": "Keon Coleman",
-   "team": "BUF",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Brady: Keon Coleman will play in Week 14.\n\nHe didn't dress in Week 13 due to disciplinary reasons."
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4b3g34duw2f|sethmcgowan|limited|return",
    "at": "2026-12-09T19:19:55.000Z",
@@ -16831,6 +16792,32 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Henderson (illness) won't practice on Wednesday"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5vtgrnu3s2a|georgeholani|limited|return",
+   "at": "2026-12-30T18:48:15.314Z",
+   "seen": "2026-12-30T19:06:06.034Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5vtgrnu3s2a",
+   "player": "George Holani",
+   "team": "SEA",
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Schefter: Seahawks are planning to designate George Holani to return to practice this week."
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5vthiayps2a|ceedeelamb|questionable|status",
+   "at": "2026-12-30T18:48:39.012Z",
+   "seen": "2026-12-30T19:06:06.034Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n5vthiayps2a",
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "CeeDee Lamb remains in concussion protocol."
   }
  ]
 }
