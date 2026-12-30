@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-30T17:57:22.000Z",
+  "rotowirenba.bsky.social": "2026-12-30T20:08:36.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4b45we4vw2b|normanpowell|active|status",
-   "at": "2026-12-09T19:33:15.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4b45we4vw2b",
-   "player": "Norman Powell",
-   "team": "CHI",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Norman Powell: Removed from injury report \n\n https://www.rotowire.com/basketball/player/norman-powell-3726"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4beue27iu2r|cadecunningham|out|status",
    "at": "2026-12-09T22:08:58.000Z",
@@ -5049,6 +5036,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Kyshawn George: Out for third straight game \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vvnajzyy2n|calebwilson|limited|restriction",
+   "at": "2026-12-30T19:27:39.000Z",
+   "seen": "2026-12-30T20:19:09.608Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vvnajzyy2n",
+   "player": "Caleb Wilson",
+   "team": null,
+   "status": "limited",
+   "kind": "restriction",
+   "confidence": 0.75,
+   "text": "Caleb Wilson: Remains limited off bench \n\n https://www.rotowire.com/basketball/player/caleb-wilson-6926"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vxocl7ot2t|lebronjames|out|status",
+   "at": "2026-12-30T20:04:02.000Z",
+   "seen": "2026-12-30T20:19:09.608Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vxocl7ot2t",
+   "player": "LeBron James",
+   "team": "LAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "LeBron James: Won't play Wednesday \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vxwhjf2524|jaylenbrown|active|status",
+   "at": "2026-12-30T20:08:36.000Z",
+   "seen": "2026-12-30T20:19:09.608Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vxwhjf2524",
+   "player": "Jaylen Brown",
+   "team": "BOS",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.75,
+   "text": "Jaylen Brown: Absent from injury report \n\n https://www.rotowire.com/basketball/player/jaylen-brown-3894"
   }
  ]
 }
