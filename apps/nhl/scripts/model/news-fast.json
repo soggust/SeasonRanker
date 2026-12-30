@@ -1,10 +1,10 @@
 {
  "sport": "nhl",
  "cursor": {
-  "johnston-bot.bsky.social": "2026-12-28T04:30:05.204Z",
-  "notfriedgehnic.bsky.social": "2026-12-30T20:44:29.872Z",
-  "dailyfaceoff.bsky.social": "2026-12-30T20:23:01.000Z",
-  "dfotoronto.bsky.social": "2026-12-30T19:11:53.633Z",
+  "johnston-bot.bsky.social": "2026-12-30T21:11:33.593Z",
+  "notfriedgehnic.bsky.social": "2026-12-30T21:40:51.851Z",
+  "dailyfaceoff.bsky.social": "2026-12-30T22:16:01.000Z",
+  "dfotoronto.bsky.social": "2026-12-30T22:02:59.978Z",
   "marklazerus.bsky.social": "2026-12-30T19:41:39.111Z"
  },
  "claims": [
@@ -2204,6 +2204,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "There is a developing story out of Tampa Bay.\n\nAccording to multiple sources, the Lightning are suspending Nikita Kucherov following last night’s interaction with head coach Jon Cooper during the shoo"
+  },
+  {
+   "id": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n5w3h2htfd22|nikitakucherov|out|status",
+   "at": "2026-12-30T21:11:33.593Z",
+   "seen": "2026-12-30T22:16:26.757Z",
+   "handle": "johnston-bot.bsky.social",
+   "post": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n5w3h2htfd22",
+   "player": "Nikita Kucherov",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "The #TBLightning confirm that Nikita Kucherov will be suspended without pay until he's traded [Tampa Bay Lightning (@TBLightning) on X]"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5w4dlh2kv2z|nikitakucherov|out|status",
+   "at": "2026-12-30T21:27:31.000Z",
+   "seen": "2026-12-30T22:16:26.757Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5w4dlh2kv2z",
+   "player": "Nikita Kucherov",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Lightning suspend Nikita Kucherov indefinitely pending trade"
   }
  ]
 }
