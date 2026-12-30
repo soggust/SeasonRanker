@@ -1,90 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401891811|williameklund|out": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "14",
-   "name": "William Eklund",
-   "status": "out",
-   "athlete": "4874721",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-18T14:15:00.000Z"
-   }
-  },
-  "401891811|warrenfoegele|out": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "14",
-   "name": "Warren Foegele",
-   "status": "out",
-   "athlete": "3151036",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-07T22:09:00.000Z"
-   }
-  },
-  "401891811|spencerknight|q": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "4",
-   "name": "Spencer Knight",
-   "status": "q",
-   "athlete": "4565234",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-19T15:13:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:00:12.677Z",
-    "own": "2026-12-19T15:15:15.267Z"
-   }
-  },
-  "401891811|patrickkane|out": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "4",
-   "name": "Patrick Kane",
-   "status": "out",
-   "athlete": "3735",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-19T15:07:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:00:12.677Z",
-    "own": "2026-12-19T15:10:15.266Z"
-   }
-  },
-  "401891811|bowenbyram|out": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "4",
-   "name": "Bowen Byram",
-   "status": "out",
-   "athlete": "4565225",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-19T15:03:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:00:12.677Z",
-    "own": "2026-12-19T15:05:15.130Z"
-   }
-  },
-  "401891811|connorbedard|out": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "4",
-   "name": "Connor Bedard",
-   "status": "out",
-   "athlete": "5149125",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-11-24T02:56:00.000Z"
-   }
-  },
   "401892970|willborgen|out": {
    "game": "401892970",
    "start": "2026-12-20T18:00Z",
@@ -915,23 +831,6 @@
    "espn": {
     "seen": "2026-12-20T04:28:48.206Z",
     "own": "2026-12-20T04:11:00.000Z"
-   }
-  },
-  "401891811|spencerknight|out": {
-   "game": "401891811",
-   "start": "2026-12-20T13:00Z",
-   "team": "4",
-   "name": "Spencer Knight",
-   "status": "out",
-   "athlete": "4565234",
-   "espn": {
-    "seen": "2026-12-20T12:37:38.450Z",
-    "own": "2026-12-20T12:13:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-20T11:57:55.775Z",
-    "own": "2026-12-20T11:36:51.346Z",
-    "why": "@marklazerus.bsky.social: Drew Commesso will start for the Blackhawks. Spencer M"
    }
   },
   "401892970|willborgen|q": {
