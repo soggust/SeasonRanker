@@ -6,75 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-30T15:27:41.939Z",
   "nflnewsposter.bsky.social": "2026-12-30T16:48:57.366Z",
-  "rotoworld-fb.bsky.social": "2026-12-30T17:03:36.000Z",
-  "rotowirenfl.bsky.social": "2026-12-30T16:58:53.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-30T17:25:32.000Z",
+  "rotowirenfl.bsky.social": "2026-12-30T17:16:15.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4au2554cg2j|judkins|questionable|status",
-   "at": "2026-12-09T17:07:58.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4au2554cg2j",
-   "player": "Judkins",
-   "team": "CLE",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Judkins (concussion) doesn't practice Wednesday"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4aucphfl62j|fannin|questionable|status",
-   "at": "2026-12-09T17:12:46.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4aucphfl62j",
-   "player": "Fannin",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Fannin (groin) sits out practice Wednesday"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4auitiqfe2i|andydalton|active|starting",
-   "at": "2026-12-09T17:16:11.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4auitiqfe2i",
-   "player": "Andy Dalton",
-   "team": null,
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.9,
-   "text": "Andy Dalton: Confirmed as Week 14 starter \n\n https://www.rotowire.com/football/player/andy-dalton-7355"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4aukg7mzm2f|quinshonjudkins|questionable|status",
-   "at": "2026-12-09T17:17:05.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4aukg7mzm2f",
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.4,
-   "text": "Quinshon Judkins: In concussion protocol \n\n https://www.rotowire.com/football/player/quinshon-judkins-18516"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4aulpdvvc2w|andydalton|active|starting",
-   "at": "2026-12-09T17:17:48.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4aulpdvvc2w",
-   "player": "Andy Dalton",
-   "team": null,
-   "status": "active",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "QB1 rides again: Dalton to start Week 14"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4aveoeiq22d|jahmyrgibbs|questionable|status",
    "at": "2026-12-09T17:31:46.101Z",
@@ -16896,6 +16831,32 @@
    "kind": "return",
    "confidence": 0.7,
    "text": "Bijan (knee) returns to practice Wednesday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5vnpwtsry25|genosmith|limited|status",
+   "at": "2026-12-30T17:06:00.000Z",
+   "seen": "2026-12-30T17:28:12.139Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5vnpwtsry25",
+   "player": "Geno Smith",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Geno Smith: Set to log limited listing Wednesday \n\n https://www.rotowire.com/football/player/geno-smith-8743"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vosvdajz2y|djmoore|questionable|status",
+   "at": "2026-12-30T17:25:32.000Z",
+   "seen": "2026-12-30T17:28:12.139Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vosvdajz2y",
+   "player": "DJ Moore",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "DJ Moore sits out practice Wednesday"
   }
  ]
 }

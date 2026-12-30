@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-30T16:52:08.000Z",
+  "rotowirenba.bsky.social": "2026-12-30T17:06:41.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
@@ -5049,6 +5049,19 @@
    "kind": "return",
    "confidence": 0.6,
    "text": "LeBron James: Records triple-double in return \n\n https://www.rotowire.com/basketball/player/lebron-james-2344"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vnr6fdtq26|michaelporter|questionable|status",
+   "at": "2026-12-30T17:06:41.000Z",
+   "seen": "2026-12-30T17:28:12.139Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5vnr6fdtq26",
+   "player": "Michael Porter",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Michael Porter: Late addition to injury report \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
   }
  ]
 }
