@@ -1,78 +1,6 @@
 {
  "sport": "nhl",
  "entries": {
-  "401892970|willborgen|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "1",
-   "name": "Will Borgen",
-   "status": "out",
-   "athlete": "3941946",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-18T17:30:00.000Z"
-   }
-  },
-  "401892970|hampuslindholm|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "1",
-   "name": "Hampus Lindholm",
-   "status": "out",
-   "athlete": "2968818",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-17T19:34:00.000Z"
-   }
-  },
-  "401892970|nikitazadorov|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "1",
-   "name": "Nikita Zadorov",
-   "status": "out",
-   "athlete": "3042021",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-12T22:18:00.000Z"
-   }
-  },
-  "401892970|eliaslindholm|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "1",
-   "name": "Elias Lindholm",
-   "status": "out",
-   "athlete": "3041994",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-01T19:48:00.000Z"
-   }
-  },
-  "401892970|danvladar|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "15",
-   "name": "Dan Vladar",
-   "status": "out",
-   "athlete": "3942459",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-12-07T16:44:00.000Z"
-   }
-  },
-  "401892970|nikitagrebenkin|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "15",
-   "name": "Nikita Grebenkin",
-   "status": "out",
-   "athlete": "5188490",
-   "espn": {
-    "seen": "2026-12-19T16:47:05.625Z",
-    "own": "2026-10-10T16:58:00.000Z"
-   }
-  },
   "401892971|natedanielson|out": {
    "game": "401892971",
    "start": "2026-12-20T22:00Z",
@@ -833,18 +761,6 @@
     "own": "2026-12-20T04:11:00.000Z"
    }
   },
-  "401892970|willborgen|q": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "1",
-   "name": "Will Borgen",
-   "status": "q",
-   "athlete": "3941946",
-   "espn": {
-    "seen": "2026-12-20T13:11:11.245Z",
-    "own": "2026-12-20T12:51:00.000Z"
-   }
-  },
   "401892971|natedanielson|q": {
    "game": "401892971",
    "start": "2026-12-20T22:00Z",
@@ -867,18 +783,6 @@
    "espn": {
     "seen": "2026-12-20T15:27:58.273Z",
     "own": "2026-12-20T15:06:00.000Z"
-   }
-  },
-  "401892970|owentippett|out": {
-   "game": "401892970",
-   "start": "2026-12-20T18:00Z",
-   "team": "15",
-   "name": "Owen Tippett",
-   "status": "out",
-   "athlete": "4392072",
-   "espn": {
-    "seen": "2026-12-20T16:31:47.008Z",
-    "own": "2026-12-20T16:12:00.000Z"
    }
   },
   "401892973|mikkorantanen|out": {
