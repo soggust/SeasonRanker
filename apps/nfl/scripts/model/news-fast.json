@@ -1,13 +1,13 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-30T18:09:38.863Z",
+  "adamscheftermirror.bsky.social": "2026-12-30T18:24:40.673Z",
   "rapsheet.bsky.social": "2026-12-29T21:56:26.030Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-30T17:45:07.268Z",
-  "nflnewsposter.bsky.social": "2026-12-30T17:47:30.602Z",
-  "rotoworld-fb.bsky.social": "2026-12-30T17:51:55.000Z",
-  "rotowirenfl.bsky.social": "2026-12-30T17:59:37.000Z"
+  "nflnewsposter.bsky.social": "2026-12-30T18:28:04.818Z",
+  "rotoworld-fb.bsky.social": "2026-12-30T18:32:03.000Z",
+  "rotowirenfl.bsky.social": "2026-12-30T18:32:38.000Z"
  },
  "claims": [
   {
@@ -16766,6 +16766,71 @@
    "kind": "return",
    "confidence": 0.45,
    "text": "Seahawks are planning to designate RB George Holani to return to practice this week.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vs4mnyqn2h|ceedeelamb|questionable|status",
+   "at": "2026-12-30T18:24:40.673Z",
+   "seen": "2026-12-30T18:45:41.748Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n5vs4mnyqn2h",
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Cowboys HC Brian Schottenheimer told reporters that WR CeeDee Lamb remains in concussion protocol.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vs576zks2b|jonathanmingo|out|status",
+   "at": "2026-12-30T18:25:00.217Z",
+   "seen": "2026-12-30T18:45:41.748Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5vs576zks2b",
+   "player": "Jonathan Mingo",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "[Schultz] Cowboys WR Jonathan Mingo will undergo ankle surgery and miss the final two games of the season. \n\nThe former 2nd-round pick out of Ole Miss will be a free agent this offseason. twitter.com/"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5vs6v5nkv2h|ceedeelamb|questionable|status",
+   "at": "2026-12-30T18:25:56.000Z",
+   "seen": "2026-12-30T18:45:41.748Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5vs6v5nkv2h",
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "CeeDee Lamb: Remains in concussion protocol \n\n https://www.rotowire.com/football/player/ceedee-lamb-14411"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vsbr4cow2f|ceedeelamb|questionable|status",
+   "at": "2026-12-30T18:27:33.000Z",
+   "seen": "2026-12-30T18:45:41.748Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vsbr4cow2f",
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "CeeDee Lamb remains in NFL's concussion protocol"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vsjt2voj2f|henderson|questionable|status",
+   "at": "2026-12-30T18:32:03.000Z",
+   "seen": "2026-12-30T18:45:41.748Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5vsjt2voj2f",
+   "player": "Henderson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Henderson (illness) won't practice on Wednesday"
   }
  ]
 }
