@@ -15254,6 +15254,66 @@
     "seen": "2026-12-31T20:07:46.596Z",
     "own": "2026-12-31T19:55:00.000Z"
    }
+  },
+  "401873158|jadoncanady|out": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "12",
+   "name": "Jadon Canady",
+   "status": "out",
+   "athlete": "4710706",
+   "espn": {
+    "seen": "2026-12-31T20:43:53.748Z",
+    "own": "2026-12-31T20:30:00.000Z"
+   }
+  },
+  "401873158|rmasonthomas|q": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "12",
+   "name": "R Mason Thomas",
+   "status": "q",
+   "athlete": "5081927",
+   "espn": {
+    "seen": "2026-12-31T20:43:53.748Z",
+    "own": "2026-12-31T20:29:00.000Z"
+   }
+  },
+  "401873158|xavierworthy|out": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "12",
+   "name": "Xavier Worthy",
+   "status": "out",
+   "athlete": "4683062",
+   "espn": {
+    "seen": "2026-12-31T20:43:53.748Z",
+    "own": "2026-12-31T20:20:00.000Z"
+   }
+  },
+  "401873169|garrettbradbury|q": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "Garrett Bradbury",
+   "status": "q",
+   "athlete": "3116729",
+   "espn": {
+    "seen": "2026-12-31T20:43:53.748Z",
+    "own": "2026-12-31T20:28:00.000Z"
+   }
+  },
+  "401873169|camlewis|q": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "Cam Lewis",
+   "status": "q",
+   "athlete": "3916577",
+   "espn": {
+    "seen": "2026-12-31T20:43:53.748Z",
+    "own": "2026-12-31T15:39:00.000Z"
+   }
   }
  }
 }
