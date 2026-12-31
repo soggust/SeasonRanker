@@ -6,36 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2026-12-31T18:43:37.799Z",
   "nflnewsposter.bsky.social": "2026-12-31T19:03:44.654Z",
-  "rotoworld-fb.bsky.social": "2026-12-31T19:13:08.000Z",
-  "rotowirenfl.bsky.social": "2026-12-31T18:26:45.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-31T19:30:48.000Z",
+  "rotowirenfl.bsky.social": "2026-12-31T19:34:56.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dmcua6262c|jahmyrgibbs|questionable|status",
-   "at": "2026-12-10T19:27:40.000Z",
-   "seen": "2026-12-10T21:16:17.546Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dmcua6262c",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Jahmyr Gibbs: Misses practice again \n\n https://www.rotowire.com/football/player/jahmyr-gibbs-16808"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dmjpm7sy2j|jahmyrgibbs|questionable|status",
-   "at": "2026-12-10T19:31:30.000Z",
-   "seen": "2026-12-10T21:16:17.546Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dmjpm7sy2j",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Beat: Jahmyr Gibbs (ankle) misses another practice"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dpun7vpp2f|kylepitts|questionable|status",
    "at": "2026-12-10T20:31:18.000Z",
@@ -16961,6 +16935,19 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Sources: Former Falcons edge James Pearce Jr got into a fight during practice with fellow pass-rusher Za'Darius Smith, leading to disciplinary action against Pearce.\n\nAfter his previous suspension, an"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ygbrs23s2g|maxxcrosby|limited|status",
+   "at": "2026-12-31T19:30:48.000Z",
+   "seen": "2026-12-31T19:35:52.516Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ygbrs23s2g",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Maxx Crosby (shoulder) resumes practicing on Thu."
   }
  ]
 }
