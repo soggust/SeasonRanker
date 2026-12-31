@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T19:14:58.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T19:44:50.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
@@ -5075,6 +5075,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Zion Williamson: Ruled out Thursday \n\n https://www.rotowire.com/basketball/player/zion-williamson-4777"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yh2up6632t|dariusgarland|active|starting",
+   "at": "2026-12-31T19:44:50.000Z",
+   "seen": "2026-12-31T20:01:24.163Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yh2up6632t",
+   "player": "Darius Garland",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "Darius Garland: Will start Thursday \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
   }
  ]
 }
