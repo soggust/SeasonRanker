@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T21:52:58.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T23:15:18.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-31T21:29:32.000Z"
+  "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dxcmc53n2g|konknueppel|out|status",
-   "at": "2026-12-10T22:44:23.000Z",
-   "seen": "2026-12-10T23:15:56.225Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dxcmc53n2g",
-   "player": "Kon Knueppel",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.75,
-   "text": "Kon Knueppel: Without timetable for return \n\n https://www.rotowire.com/basketball/player/kon-knueppel-6540"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dy3e76tk26|ajdybantsa|active|status",
-   "at": "2026-12-10T22:58:13.000Z",
-   "seen": "2026-12-10T23:15:56.225Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dy3e76tk26",
-   "player": "AJ Dybantsa",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "AJ Dybantsa: Cleared to play Thursday \n\n https://www.rotowire.com/basketball/player/aj-dybantsa-6925"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dz2falwk2t|evanmobley|limited|status",
-   "at": "2026-12-10T23:15:35.000Z",
-   "seen": "2026-12-10T23:15:56.225Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dz2falwk2t",
-   "player": "Evan Mobley",
-   "team": null,
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Evan Mobley: Will be limited Thursday \n\n https://www.rotowire.com/basketball/player/evan-mobley-5355"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzj2b4nm2u|giannisantetokounmpo|active|status",
    "at": "2026-12-10T23:23:46.000Z",
@@ -5127,6 +5088,71 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Kyshawn George: Ruled out for Friday \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yrnh2wyj2t|cooperflagg|doubtful|status",
+   "at": "2026-12-31T22:54:10.000Z",
+   "seen": "2026-12-31T23:16:40.285Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yrnh2wyj2t",
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Cooper Flagg: Doubtful for Friday \n\n https://www.rotowire.com/basketball/player/cooper-flagg-6548"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yroolqtt2k|fredvanvleet|active|status",
+   "at": "2026-12-31T22:54:52.000Z",
+   "seen": "2026-12-31T23:16:40.285Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yroolqtt2k",
+   "player": "Fred VanVleet",
+   "team": "HOU",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Fred VanVleet: Cleared from injury report \n\n https://www.rotowire.com/basketball/player/fred-vanvleet-3935"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yrphmmdu2t|kevindurant|active|status",
+   "at": "2026-12-31T22:55:18.000Z",
+   "seen": "2026-12-31T23:16:40.285Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yrphmmdu2t",
+   "player": "Kevin Durant",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Kevin Durant: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/kevin-durant-2811"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ysjth3pl24|walkerkessler|out|status",
+   "at": "2026-12-31T23:10:03.000Z",
+   "seen": "2026-12-31T23:16:40.285Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ysjth3pl24",
+   "player": "Walker Kessler",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Walker Kessler: Won't play Thursday \n\n https://www.rotowire.com/basketball/player/walker-kessler-5644"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ystaghkw26|joelembiid|active|status",
+   "at": "2026-12-31T23:15:18.000Z",
+   "seen": "2026-12-31T23:16:40.285Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ystaghkw26",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Joel Embiid: Off injury report for Friday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
   }
  ]
 }

@@ -15345,6 +15345,11 @@
    "espn": {
     "seen": "2026-12-31T21:35:47.176Z",
     "own": "2026-12-31T21:28:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2026-12-31T22:11:09.014Z",
+    "own": "2026-12-31T21:37:09.000Z",
+    "why": "@rotowirenfl.bsky.social: Brian Thomas: Ruled out for Saturday's game \n\n https:/"
    }
   },
   "401873158|deaneleonard|q": {
@@ -15489,6 +15494,114 @@
    "espn": {
     "seen": "2026-12-31T22:09:05.052Z",
     "own": "2026-12-31T22:05:00.000Z"
+   }
+  },
+  "401873158|stefondiggs|q": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "24",
+   "name": "Stefon Diggs",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-31T22:11:09.014Z",
+    "own": "2026-12-31T21:09:58.000Z",
+    "why": "@rotowirenfl.bsky.social: Stefon Diggs: Questionable for Week 17 \n\n https://www."
+   }
+  },
+  "401873169|djwonnum|q": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "8",
+   "name": "DJ Wonnum",
+   "status": "q",
+   "athlete": "4038849",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:48:00.000Z"
+   }
+  },
+  "401873170|christianmccaffrey|q": {
+   "game": "401873170",
+   "start": "2027-01-03T21:25Z",
+   "team": "25",
+   "name": "Christian McCaffrey",
+   "status": "q",
+   "athlete": "3117251",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:42:00.000Z"
+   }
+  },
+  "401873157|kylewilliams|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Kyle Williams",
+   "status": "q",
+   "athlete": "4613202",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:24:00.000Z"
+   }
+  },
+  "401873157|ericgregory|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Eric Gregory",
+   "status": "q",
+   "athlete": "4567171",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:23:00.000Z"
+   }
+  },
+  "401873157|corydurden|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Cory Durden",
+   "status": "q",
+   "athlete": "4240042",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:23:00.000Z"
+   }
+  },
+  "401873171|loganhall|q": {
+   "game": "401873171",
+   "start": "2027-01-05T01:15Z",
+   "team": "34",
+   "name": "Logan Hall",
+   "status": "q",
+   "athlete": "4360189",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:48:00.000Z"
+   }
+  },
+  "401873171|christianbarmore|q": {
+   "game": "401873171",
+   "start": "2027-01-05T01:15Z",
+   "team": "34",
+   "name": "Christian Barmore",
+   "status": "q",
+   "athlete": "4372030",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:48:00.000Z"
+   }
+  },
+  "401873171|nikkoremigio|q": {
+   "game": "401873171",
+   "start": "2027-01-05T01:15Z",
+   "team": "34",
+   "name": "Nikko Remigio",
+   "status": "q",
+   "athlete": "4372716",
+   "espn": {
+    "seen": "2026-12-31T23:12:42.844Z",
+    "own": "2026-12-31T22:47:00.000Z"
    }
   }
  }
