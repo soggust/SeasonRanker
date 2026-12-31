@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-30T22:14:39.010Z",
+  "adamscheftermirror.bsky.social": "2026-12-30T23:34:40.708Z",
   "rapsheet.bsky.social": "2026-12-30T20:52:53.639Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-30T21:19:06.894Z",
   "nflnewsposter.bsky.social": "2026-12-30T22:14:46.671Z",
-  "rotoworld-fb.bsky.social": "2026-12-30T23:13:16.000Z",
-  "rotowirenfl.bsky.social": "2026-12-30T23:09:58.000Z"
+  "rotoworld-fb.bsky.social": "2026-12-31T00:02:46.000Z",
+  "rotowirenfl.bsky.social": "2026-12-30T23:57:41.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4bjuwdy4s7i|omarcooper|active|return",
-   "at": "2026-12-09T23:38:46.183Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4bjuwdy4s7i",
-   "player": "Omar Cooper",
-   "team": "NYJ",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.5,
-   "text": "[Zenitz] Jets first-round rookie wide receiver Omar Cooper, who has been out since Nov. 15 due to an ankle injury, is on track to return this week and play Sunday vs. Broncos. twitter.com/mzenitz/stat"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dbkbnbqh26|daniels|active|status",
    "at": "2026-12-10T16:14:58.000Z",
@@ -16935,6 +16922,45 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "DeVonta Smith DNP with new calf injury Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5wciqm6uy2f|willshipley|out|status",
+   "at": "2026-12-30T23:17:47.000Z",
+   "seen": "2026-12-31T00:02:58.674Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5wciqm6uy2f",
+   "player": "Will Shipley",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Will Shipley (abdomen) still out Wednesday"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5weq4blb62b|emanuelwilson|none|status",
+   "at": "2026-12-30T23:57:41.000Z",
+   "seen": "2026-12-31T00:02:58.674Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5weq4blb62b",
+   "player": "Emanuel Wilson",
+   "team": null,
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Emanuel Wilson: Has shoulder injury \n\n https://www.rotowire.com/football/player/emanuel-wilson-17593"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5wez737c42g|emanuelwilson|limited|status",
+   "at": "2026-12-31T00:02:46.000Z",
+   "seen": "2026-12-31T00:02:58.674Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5wez737c42g",
+   "player": "Emanuel Wilson",
+   "team": null,
+   "status": "limited",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Emanuel Wilson (shoulder) limited Wednesday"
   }
  ]
 }

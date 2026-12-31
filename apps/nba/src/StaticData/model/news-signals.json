@@ -1,6 +1,40 @@
 {
  "sport": "nba",
  "days": 2,
- "signals": [],
- "at": "2026-12-30T00:17:48.582Z"
+ "signals": [
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4433621",
+   "player": "Jalen Duren",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+   "at": "2026-12-30T23:38:44.000Z"
+  },
+  {
+   "team": "13",
+   "abbr": "LAL",
+   "athlete": "3945274",
+   "player": "Luka Doncic",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+   "at": "2026-12-30T13:00:49.000Z"
+  },
+  {
+   "team": "22",
+   "abbr": "POR",
+   "athlete": "6606",
+   "player": "Damian Lillard",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
+   "at": "2026-12-30T12:37:01.000Z"
+  }
+ ],
+ "at": "2026-12-31T00:02:58.674Z"
 }

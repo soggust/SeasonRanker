@@ -3,6 +3,17 @@
  "days": 2,
  "signals": [
   {
+   "team": "20",
+   "abbr": "TB",
+   "athlete": "2563060",
+   "player": "Nikita Kucherov",
+   "kind": "benched",
+   "direction": "down",
+   "confidence": 0.8,
+   "headline": "Lightning suspend Kucherov until 'suitable trade' can be made",
+   "at": "2026-12-30T23:42:47.000Z"
+  },
+  {
    "team": "17",
    "abbr": "COL",
    "athlete": "2590829",
@@ -25,5 +36,5 @@
    "at": "2026-12-29T02:15:22.000Z"
   }
  ],
- "at": "2026-12-30T07:19:40.388Z"
+ "at": "2026-12-31T00:02:58.674Z"
 }

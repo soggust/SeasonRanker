@@ -1,11 +1,11 @@
 {
  "sport": "nhl",
  "cursor": {
-  "johnston-bot.bsky.social": "2026-12-30T22:57:26.982Z",
-  "notfriedgehnic.bsky.social": "2026-12-30T22:57:46.623Z",
-  "dailyfaceoff.bsky.social": "2026-12-30T23:10:14.000Z",
-  "dfotoronto.bsky.social": "2026-12-30T22:22:51.000Z",
-  "marklazerus.bsky.social": "2026-12-30T19:41:39.111Z"
+  "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
+  "notfriedgehnic.bsky.social": "2026-12-30T23:53:46.657Z",
+  "dailyfaceoff.bsky.social": "2026-12-30T23:43:39.000Z",
+  "dfotoronto.bsky.social": "2026-12-30T23:20:40.000Z",
+  "marklazerus.bsky.social": "2026-12-30T23:27:06.707Z"
  },
  "claims": [
   {
@@ -2217,6 +2217,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Lightning suspend Nikita Kucherov indefinitely pending trade"
+  },
+  {
+   "id": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n5wej3xest2n|nikitakucherov|out|status",
+   "at": "2026-12-30T23:53:46.657Z",
+   "seen": "2026-12-31T00:02:58.674Z",
+   "handle": "notfriedgehnic.bsky.social",
+   "post": "at://did:plc:sdobrsxnvwczrjydmnubhibh/app.bsky.feed.post/3n5wej3xest2n",
+   "player": "Nikita Kucherov",
+   "team": "TB",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "NHLPA indicates it is reviewing Tampa’s Kucherov suspension. \n\nAt issue: if Kucherov wants to play…how long can he be kept out?"
   }
  ]
 }
