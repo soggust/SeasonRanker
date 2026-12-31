@@ -15615,6 +15615,78 @@
     "seen": "2026-12-30T23:58:58.546Z",
     "own": "2026-12-30T23:16:00.000Z"
    }
+  },
+  "401873156|willshipley|out": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "4",
+   "name": "Will Shipley",
+   "status": "out",
+   "bluesky": {
+    "seen": "2026-12-31T00:02:58.674Z",
+    "own": "2026-12-30T23:17:47.000Z",
+    "why": "@rotoworld-fb.bsky.social: Will Shipley (abdomen) still out Wednesday"
+   }
+  },
+  "401873156|emanuelwilson|q": {
+   "game": "401873156",
+   "start": "2027-01-01T01:15Z",
+   "team": "4",
+   "name": "Emanuel Wilson",
+   "status": "q",
+   "bluesky": {
+    "seen": "2026-12-31T00:02:58.674Z",
+    "own": "2026-12-31T00:02:46.000Z",
+    "why": "@rotoworld-fb.bsky.social: Emanuel Wilson (shoulder) limited Wednesday"
+   }
+  },
+  "401873167|demarcuslawrence|q": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "26",
+   "name": "DeMarcus Lawrence",
+   "status": "q",
+   "athlete": "16802",
+   "espn": {
+    "seen": "2026-12-31T00:15:50.646Z",
+    "own": "2026-12-31T00:01:00.000Z"
+   }
+  },
+  "401873167|derickhall|q": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "26",
+   "name": "Derick Hall",
+   "status": "q",
+   "athlete": "4567226",
+   "espn": {
+    "seen": "2026-12-31T00:15:50.646Z",
+    "own": "2026-12-31T00:01:00.000Z"
+   }
+  },
+  "401873167|emanuelwilson|q": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "26",
+   "name": "Emanuel Wilson",
+   "status": "q",
+   "athlete": "4887558",
+   "espn": {
+    "seen": "2026-12-31T00:15:50.646Z",
+    "own": "2026-12-30T23:54:00.000Z"
+   }
+  },
+  "401873169|malcolmrodriguez|out": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "8",
+   "name": "Malcolm Rodriguez",
+   "status": "out",
+   "athlete": "4241411",
+   "espn": {
+    "seen": "2026-12-31T00:15:50.646Z",
+    "own": "2026-12-31T00:00:00.000Z"
+   }
   }
  }
 }
