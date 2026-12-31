@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T00:10:01.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T01:04:54.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
@@ -5101,6 +5101,19 @@
    "kind": "starting",
    "confidence": 0.85,
    "text": "Jamal Shead: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/jamal-shead-6296"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wiicgozz2f|deandrehunter|questionable|status",
+   "at": "2026-12-31T01:04:54.000Z",
+   "seen": "2026-12-31T01:05:53.434Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wiicgozz2f",
+   "player": "De'Andre Hunter",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "De'Andre Hunter: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/deandre-hunter-4776"
   }
  ]
 }
