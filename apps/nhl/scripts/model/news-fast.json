@@ -3,37 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2026-12-31T20:45:16.701Z",
-  "dailyfaceoff.bsky.social": "2026-12-31T20:38:37.000Z",
-  "dfotoronto.bsky.social": "2026-12-31T19:57:07.145Z",
-  "marklazerus.bsky.social": "2026-12-31T15:16:56.134Z"
+  "dailyfaceoff.bsky.social": "2026-12-31T21:47:17.000Z",
+  "dfotoronto.bsky.social": "2026-12-31T21:27:26.000Z",
+  "marklazerus.bsky.social": "2026-12-31T21:24:19.223Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dsecchxz2z|troyterry|out|status",
-   "at": "2026-12-10T21:15:51.000Z",
-   "seen": "2026-12-10T21:16:17.546Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4dsecchxz2z",
-   "player": "Troy Terry",
-   "team": "ANA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Ducks’ Troy Terry out week-to-week with lower-body injury"
-  },
-  {
-   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4dsfelvqcdq|artyomlevshunov|none|benched",
-   "at": "2026-12-10T21:16:27.405Z",
-   "seen": "2026-12-10T22:16:41.821Z",
-   "handle": "marklazerus.bsky.social",
-   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4dsfelvqcdq",
-   "player": "Artyom Levshunov",
-   "team": "CHI",
-   "status": "none",
-   "kind": "benched",
-   "confidence": 0.35,
-   "text": "Earlier this week, Evan Bouchard told me how critical Duncan Keith's one season in Edmonton was to his leap to stardom. \n\nOn this Blackhawks roster, who does Artyom Levshunov have as a mentor, as some"
-  },
   {
    "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n4e2amfxbcyt|levshunov|out|status",
    "at": "2026-12-10T23:36:57.761Z",
@@ -2152,6 +2126,32 @@
    "kind": "return",
    "confidence": 0.9,
    "text": "Kings activate Darcy Kuemper off injured reserve"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5ylsq4urz22|nickpaul|out|status",
+   "at": "2026-12-31T21:09:45.000Z",
+   "seen": "2026-12-31T22:11:09.014Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5ylsq4urz22",
+   "player": "Nick Paul",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "Leafs place Nick Paul on injured reserve"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5ylwlykvk2q|nickpaul|out|status",
+   "at": "2026-12-31T21:11:55.525Z",
+   "seen": "2026-12-31T22:11:09.014Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5ylwlykvk2q",
+   "player": "Nick Paul",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.97,
+   "text": "The Leafs have placed Nick Paul on IR"
   }
  ]
 }

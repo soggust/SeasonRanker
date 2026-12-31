@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T20:38:31.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T21:52:58.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
-  "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
+  "shamsbot.bsky.social": "2026-12-31T21:29:32.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dtzayo3g26|oganunoby|out|status",
-   "at": "2026-12-10T21:45:28.000Z",
-   "seen": "2026-12-10T22:16:41.821Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dtzayo3g26",
-   "player": "OG Anunoby",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "OG Anunoby: Downgraded to out \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dxcmc53n2g|konknueppel|out|status",
    "at": "2026-12-10T22:44:23.000Z",
@@ -5101,6 +5088,45 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jalen Brunson: Questionable Thursday \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
+  },
+  {
+   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5yn6jpnjk27|brandinpodziemski|out|status",
+   "at": "2026-12-31T21:29:32.000Z",
+   "seen": "2026-12-31T22:11:09.014Z",
+   "handle": "shamsbot.bsky.social",
+   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n5yn6jpnjk27",
+   "player": "Brandin Podziemski",
+   "team": "GSW",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Golden State Warriors guard Brandin Podziemski is expected to miss at least two weeks with an oblique strain, sources tell me and @anthonyVslater. Podziemski is in the midst of a breakout season, aver"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ynieimws26|brandinpodziemski|out|status",
+   "at": "2026-12-31T21:39:45.000Z",
+   "seen": "2026-12-31T22:11:09.014Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ynieimws26",
+   "player": "Brandin Podziemski",
+   "team": "GSW",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Brandin Podziemski: Expected to miss at least two weeks \n\n https://www.rotowire.com/basketball/player/brandin-podziemski-5889"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yo22pdhp2f|kyshawngeorge|out|status",
+   "at": "2026-12-31T21:49:39.000Z",
+   "seen": "2026-12-31T22:11:09.014Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yo22pdhp2f",
+   "player": "Kyshawn George",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Kyshawn George: Ruled out for Friday \n\n https://www.rotowire.com/basketball/player/kyshawn-george-6269"
   }
  ]
 }
