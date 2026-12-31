@@ -1,28 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-31T15:09:48.227Z",
+  "adamscheftermirror.bsky.social": "2026-12-31T16:09:47.042Z",
   "rapsheet.bsky.social": "2026-12-31T15:52:51.179Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
   "insidenflnews.bsky.social": "2026-12-31T13:03:19.162Z",
-  "nflnewsposter.bsky.social": "2026-12-31T14:50:12.568Z",
-  "rotoworld-fb.bsky.social": "2026-12-31T13:14:31.000Z",
-  "rotowirenfl.bsky.social": "2026-12-31T15:14:38.000Z"
+  "nflnewsposter.bsky.social": "2026-12-31T16:25:31.326Z",
+  "rotoworld-fb.bsky.social": "2026-12-31T16:09:10.000Z",
+  "rotowirenfl.bsky.social": "2026-12-31T16:23:09.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dbkbnbqh26|daniels|active|status",
-   "at": "2026-12-10T16:14:58.000Z",
-   "seen": "2026-12-10T18:13:13.352Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dbkbnbqh26",
-   "player": "Daniels",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Daniels (ankle) practices in full ahead of Week 14"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dfz5maac2d|tankdell|limited|return",
    "at": "2026-12-10T17:34:52.000Z",
@@ -17013,6 +17000,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Bengals G Dalton Risner spent last night in the hospital undergoing a knee procedure to clean out an infection, according to his wife. He was already ruled out for tonight’s game."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5y2zanxsz2f|brandonaiyuk|out|status",
+   "at": "2026-12-31T16:09:10.000Z",
+   "seen": "2026-12-31T16:26:34.579Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5y2zanxsz2f",
+   "player": "Brandon Aiyuk",
+   "team": "SF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Peters: Aiyuk won't play in Week 17 vs. Jaguars"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5y3saxh2w2b|stefondiggs|limited|return",
+   "at": "2026-12-31T16:23:09.000Z",
+   "seen": "2026-12-31T16:26:34.579Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n5y3saxh2w2b",
+   "player": "Stefon Diggs",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.7,
+   "text": "Stefon Diggs: Returns to practice Thursday \n\n https://www.rotowire.com/football/player/stefon-diggs-10133"
   }
  ]
 }

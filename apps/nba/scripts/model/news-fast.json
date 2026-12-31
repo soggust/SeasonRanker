@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T15:47:31.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T16:07:18.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4dbmxjzar23|keldonjohnson|out|status",
-   "at": "2026-12-10T16:16:08.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "shamsbot.bsky.social",
-   "post": "at://did:plc:sa73fbx3vxzh2fw5pu5wmief/app.bsky.feed.post/3n4dbmxjzar23",
-   "player": "Keldon Johnson",
-   "team": "SA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "San Antonio Spurs Sixth Man of the Year Keldon Johnson has sustained a right hamstring strain and will miss at least a few weeks, sources tell ESPN."
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dbxjjmdb2f|keldonjohnson|out|status",
-   "at": "2026-12-10T16:22:22.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dbxjjmdb2f",
-   "player": "Keldon Johnson",
-   "team": "SA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Keldon Johnson: Diagnosed with hamstring strain \n\n https://www.rotowire.com/basketball/player/keldon-johnson-4782"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dfjajyjf2t|victorwembanyama|questionable|status",
    "at": "2026-12-10T17:25:58.000Z",
@@ -5088,6 +5062,19 @@
    "kind": "restriction",
    "confidence": 0.7,
    "text": "Josh Giddey: Limited to 20 minutes in loss \n\n https://www.rotowire.com/basketball/player/josh-giddey-5366"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5y2vvqqtw2k|cooperflagg|out|status",
+   "at": "2026-12-31T16:07:18.000Z",
+   "seen": "2026-12-31T16:26:34.579Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5y2vvqqtw2k",
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Cooper Flagg: Expected to miss time \n\n https://www.rotowire.com/basketball/player/cooper-flagg-6548"
   }
  ]
 }
