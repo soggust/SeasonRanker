@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T01:47:22.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T02:39:47.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
@@ -5036,6 +5036,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "De'Andre Hunter: Questionable for Thursday \n\n https://www.rotowire.com/basketball/player/deandre-hunter-4776"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wnnx3ssc26|reedsheppard|active|starting",
+   "at": "2026-12-31T02:37:33.000Z",
+   "seen": "2026-12-31T02:48:27.353Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wnnx3ssc26",
+   "player": "Reed Sheppard",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Reed Sheppard: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/reed-sheppard-6257"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wnrxlrtz2c|malevyleons|active|starting",
+   "at": "2026-12-31T02:39:47.000Z",
+   "seen": "2026-12-31T02:48:27.353Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wnrxlrtz2c",
+   "player": "Malevy Leons",
+   "team": null,
+   "status": "active",
+   "kind": "starting",
+   "confidence": 0.8,
+   "text": "Malevy Leons: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/malevy-leons-6329"
   }
  ]
 }
