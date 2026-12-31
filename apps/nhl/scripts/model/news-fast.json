@@ -4,7 +4,7 @@
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2026-12-31T00:22:00.077Z",
   "dailyfaceoff.bsky.social": "2026-12-31T02:22:47.000Z",
-  "dfotoronto.bsky.social": "2026-12-31T03:45:01.495Z",
+  "dfotoronto.bsky.social": "2026-12-31T04:48:52.918Z",
   "marklazerus.bsky.social": "2026-12-30T23:27:06.707Z"
  },
  "claims": [
@@ -2217,6 +2217,32 @@
    "kind": "status",
    "confidence": 0.6,
    "text": "NHLPA indicates it is reviewing Tampa’s Kucherov suspension. \n\nAt issue: if Kucherov wants to play…how long can he be kept out?"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5wsszpw6c2e|nickpaul|questionable|status",
+   "at": "2026-12-31T04:09:52.413Z",
+   "seen": "2026-12-31T05:01:39.795Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5wsszpw6c2e",
+   "player": "Nick Paul",
+   "team": "TOR",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "The Leafs announce that Nic Paul is done for the night due to a lower-body injury"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5wucahrrf24|nickpaul|questionable|status",
+   "at": "2026-12-31T04:36:16.000Z",
+   "seen": "2026-12-31T05:01:39.795Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n5wucahrrf24",
+   "player": "Nick Paul",
+   "team": "TOR",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "Maple Leafs’ Nick Paul leaves game vs. Kings with lower-body injury"
   }
  ]
 }
