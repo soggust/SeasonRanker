@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T23:15:18.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T23:28:07.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzj2b4nm2u|giannisantetokounmpo|active|status",
-   "at": "2026-12-10T23:23:46.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzj2b4nm2u",
-   "player": "Giannis Antetokounmpo",
-   "team": "MIL",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Giannis Antetokounmpo: Upgraded to probable \n\n https://www.rotowire.com/basketball/player/giannis-antetokounmpo-3456"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u|landryshamet|none|starting",
-   "at": "2026-12-10T23:27:05.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u",
-   "player": "Landry Shamet",
-   "team": null,
-   "status": "none",
-   "kind": "starting",
-   "confidence": 0.8,
-   "text": "Landry Shamet: Starting sans Anunoby \n\n https://www.rotowire.com/basketball/player/landry-shamet-4414"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u|oganunoby|out|status",
-   "at": "2026-12-10T23:27:05.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dzoxp4c42u",
-   "player": "OG Anunoby",
-   "team": null,
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Landry Shamet: Starting sans Anunoby \n\n https://www.rotowire.com/basketball/player/landry-shamet-4414"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e4h7j4ar24|evanmobley|active|return",
    "at": "2026-12-11T00:16:26.000Z",
