@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-30T23:29:43.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T00:10:01.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4blgeubas2t|jamalmurray|active|status",
-   "at": "2026-12-10T00:06:25.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4blgeubas2t",
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Jamal Murray: Not listed on injury report \n\n https://www.rotowire.com/basketball/player/jamal-murray-3882"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpdgavdk2w|lukadoncic|out|status",
    "at": "2026-12-10T01:16:21.000Z",
@@ -5088,6 +5075,32 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Chet Holmgren: Ruled out for Thursday \n\n https://www.rotowire.com/basketball/player/chet-holmgren-5697"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wf6iwial2f|bilalcoulibaly|none|starting",
+   "at": "2026-12-31T00:05:45.000Z",
+   "seen": "2026-12-31T00:24:06.268Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wf6iwial2f",
+   "player": "Bilal Coulibaly",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Bilal Coulibaly: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/bilal-coulibaly-5945"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wfg5nkrz2c|jamalshead|none|starting",
+   "at": "2026-12-31T00:10:01.000Z",
+   "seen": "2026-12-31T00:24:06.268Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5wfg5nkrz2c",
+   "player": "Jamal Shead",
+   "team": null,
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.85,
+   "text": "Jamal Shead: Starting Wednesday \n\n https://www.rotowire.com/basketball/player/jamal-shead-6296"
   }
  ]
 }

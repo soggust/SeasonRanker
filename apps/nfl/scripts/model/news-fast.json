@@ -4,9 +4,9 @@
   "adamscheftermirror.bsky.social": "2026-12-30T23:34:40.708Z",
   "rapsheet.bsky.social": "2026-12-30T20:52:53.639Z",
   "nflnewsreposterbot.bsky.social": "2026-12-28T21:56:32.192Z",
-  "insidenflnews.bsky.social": "2026-12-30T21:19:06.894Z",
-  "nflnewsposter.bsky.social": "2026-12-30T22:14:46.671Z",
-  "rotoworld-fb.bsky.social": "2026-12-31T00:02:46.000Z",
+  "insidenflnews.bsky.social": "2026-12-31T00:23:10.404Z",
+  "nflnewsposter.bsky.social": "2026-12-31T00:06:42.780Z",
+  "rotoworld-fb.bsky.social": "2026-12-31T00:19:55.000Z",
   "rotowirenfl.bsky.social": "2026-12-30T23:57:41.000Z"
  },
  "claims": [
@@ -16961,6 +16961,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Emanuel Wilson (shoulder) limited Wednesday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5wfxtpqbg26|darrenwaller|limited|return",
+   "at": "2026-12-31T00:19:55.000Z",
+   "seen": "2026-12-31T00:24:06.268Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5wfxtpqbg26",
+   "player": "Darren Waller",
+   "team": null,
+   "status": "limited",
+   "kind": "return",
+   "confidence": 0.6,
+   "text": "Darren Waller (knee) returns to practice Wednesday"
   }
  ]
 }
