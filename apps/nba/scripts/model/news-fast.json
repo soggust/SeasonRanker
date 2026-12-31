@@ -1,50 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T01:04:54.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T01:26:08.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpdgavdk2w|lukadoncic|out|status",
-   "at": "2026-12-10T01:16:21.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpdgavdk2w",
-   "player": "Luka Doncic",
-   "team": "LAL",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Luka Doncic: Won't play Thursday \n\n https://www.rotowire.com/basketball/player/luka-doncic-4396"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpmklzqt2b|austinreaves|active|status",
-   "at": "2026-12-10T01:21:27.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpmklzqt2b",
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Austin Reaves: Off injury report Thursday \n\n https://www.rotowire.com/basketball/player/austin-reaves-5334"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpmxn6fv2f|lameloball|out|status",
-   "at": "2026-12-10T01:21:41.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bpmxn6fv2f",
-   "player": "LaMelo Ball",
-   "team": "CHA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "LaMelo Ball: Out again Thursday \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4bqbkw2pt2g|jadenmcdaniels|active|status",
    "at": "2026-12-10T01:33:12.000Z",

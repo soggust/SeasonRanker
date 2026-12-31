@@ -1,306 +1,6 @@
 {
  "sport": "nfl",
  "entries": {
-  "401873138|mylesprice|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Myles Price",
-   "status": "out",
-   "athlete": "4430656",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T16:42:00.000Z"
-   }
-  },
-  "401873138|isaiahrodgers|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Isaiah Rodgers",
-   "status": "out",
-   "athlete": "4044540",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T16:42:00.000Z"
-   }
-  },
-  "401873138|andrewvanginkel|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Andrew Van Ginkel",
-   "status": "out",
-   "athlete": "3133487",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T16:42:00.000Z"
-   }
-  },
-  "401873138|josholiver|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Josh Oliver",
-   "status": "out",
-   "athlete": "3921690",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-11T22:07:00.000Z"
-   }
-  },
-  "401873138|gavinbartholomew|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Gavin Bartholomew",
-   "status": "out",
-   "athlete": "4708049",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-11T20:53:00.000Z"
-   }
-  },
-  "401873138|chuckclark|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Chuck Clark",
-   "status": "out",
-   "athlete": "3045463",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T21:35:00.000Z"
-   }
-  },
-  "401873138|sionevaki|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Sione Vaki",
-   "status": "q",
-   "athlete": "4912274",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T19:16:00.000Z"
-   }
-  },
-  "401873138|devincochran|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Devin Cochran",
-   "status": "q",
-   "athlete": "4035270",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T19:12:00.000Z"
-   }
-  },
-  "401873138|tylerlacy|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Tyler Lacy",
-   "status": "out",
-   "athlete": "4361861",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-14T16:31:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:06:52.784Z",
-    "own": "2026-12-19T02:35:32.402Z"
-   }
-  },
-  "401873138|blakemiller|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Blake Miller",
-   "status": "out",
-   "athlete": "5081450",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-13T22:16:00.000Z"
-   }
-  },
-  "401873138|jahmyrgibbs|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Jahmyr Gibbs",
-   "status": "out",
-   "athlete": "4429795",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-13T21:41:00.000Z"
-   }
-  },
-  "401873138|sethmclaughlin|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Seth McLaughlin",
-   "status": "out",
-   "athlete": "4429187",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-13T17:51:00.000Z"
-   }
-  },
-  "401873138|ennisrakestraw|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Ennis Rakestraw Jr.",
-   "status": "out",
-   "athlete": "4566092",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-13T17:31:00.000Z"
-   }
-  },
-  "401873138|deandrecarter|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "DeAndre Carter",
-   "status": "out",
-   "athlete": "2580216",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-13T17:27:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:06:52.784Z",
-    "own": "2026-12-19T00:55:32.082Z"
-   }
-  },
-  "401873138|joebachie|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Joe Bachie",
-   "status": "out",
-   "athlete": "4036507",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-13T00:31:00.000Z"
-   }
-  },
-  "401873138|peneisewell|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Penei Sewell",
-   "status": "out",
-   "athlete": "4373825",
-   "espn": {
-    "seen": "2026-12-15T00:00:46.138Z",
-    "own": "2026-12-12T23:12:00.000Z"
-   }
-  },
-  "401873138|mylesprice|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Myles Price",
-   "status": "q",
-   "athlete": "4430656",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   }
-  },
-  "401873138|isaiahrodgers|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Isaiah Rodgers",
-   "status": "q",
-   "athlete": "4044540",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   }
-  },
-  "401873138|ennisrakestraw|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Ennis Rakestraw Jr.",
-   "status": "q",
-   "athlete": "4566092",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:06:52.784Z",
-    "own": "2026-12-19T02:45:32.708Z"
-   }
-  },
-  "401873138|tylerlacy|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Tyler Lacy",
-   "status": "q",
-   "athlete": "4361861",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   }
-  },
-  "401873138|sethmclaughlin|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Seth McLaughlin",
-   "status": "q",
-   "athlete": "4429187",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   }
-  },
-  "401873138|deandrecarter|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "DeAndre Carter",
-   "status": "q",
-   "athlete": "2580216",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   }
-  },
-  "401873138|jahmyrgibbs|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Jahmyr Gibbs",
-   "status": "q",
-   "athlete": "4429795",
-   "espn": {
-    "seen": "2026-12-15T12:13:08.814Z",
-    "own": "2026-12-15T12:03:00.000Z"
-   }
-  },
-  "401873138|devincochran|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Devin Cochran",
-   "status": "out",
-   "athlete": "4035270",
-   "espn": {
-    "seen": "2026-12-15T15:37:58.682Z",
-    "own": "2026-12-15T00:56:00.000Z"
-   }
-  },
   "401873139|omarrnormanlott|q": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -447,22 +147,6 @@
     "own": "2026-12-14T14:23:00.000Z"
    }
   },
-  "401873138|tjhockenson|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "T.J. Hockenson",
-   "status": "q",
-   "athlete": "4036133",
-   "espn": {
-    "seen": "2026-12-16T19:14:55.041Z",
-    "own": "2026-12-16T19:00:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:12:55.997Z",
-    "own": "2026-12-18T19:45:29.669Z"
-   }
-  },
   "401873139|melvinsmith|out": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -475,38 +159,6 @@
     "own": "2026-12-16T21:36:00.000Z"
    }
   },
-  "401873138|thomasharper|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Thomas Harper",
-   "status": "out",
-   "athlete": "4569323",
-   "espn": {
-    "seen": "2026-12-17T02:18:53.636Z",
-    "own": "2026-12-17T02:10:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:06:52.784Z",
-    "own": "2026-12-19T00:55:32.100Z"
-   }
-  },
-  "401873138|giovannimanu|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Giovanni Manu",
-   "status": "out",
-   "athlete": "5209589",
-   "espn": {
-    "seen": "2026-12-17T02:18:53.636Z",
-    "own": "2026-12-17T02:06:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-19T20:06:52.784Z",
-    "own": "2026-12-19T02:45:32.735Z"
-   }
-  },
   "401873139|jeffreybassa|q": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -516,18 +168,6 @@
    "athlete": "4602389",
    "espn": {
     "seen": "2026-12-17T21:30:50.199Z",
-    "own": "2026-12-17T21:27:00.000Z"
-   }
-  },
-  "401873138|isiahpacheco|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Isiah Pacheco",
-   "status": "q",
-   "athlete": "4361529",
-   "espn": {
-    "seen": "2026-12-17T21:44:54.114Z",
     "own": "2026-12-17T21:27:00.000Z"
    }
   },
@@ -641,144 +281,6 @@
    "espn": {
     "seen": "2026-12-18T19:12:52.913Z",
     "own": "2026-12-18T19:02:00.000Z"
-   }
-  },
-  "401873138|hockenson|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Hockenson",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T19:29:53.722Z",
-    "own": "2026-12-18T19:27:44.000Z",
-    "why": "@rotoworld-fb.bsky.social: Hockenson (illness/chest) questionable for Week 15"
-   }
-  },
-  "401873138|mylesgarrett|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Myles Garrett",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T19:45:20.547Z",
-    "own": "2026-12-18T19:32:14.000Z",
-    "why": "@rotoworld-fb.bsky.social: Myles Garrett (knee) questionable vs. Dallas"
-   }
-  },
-  "401873138|sionevaki|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Sione Vaki",
-   "status": "out",
-   "athlete": "4912274",
-   "espn": {
-    "seen": "2026-12-18T21:12:55.997Z",
-    "own": "2026-12-18T20:54:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:12:55.997Z",
-    "own": "2026-12-18T21:00:30.288Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-18T21:16:27.874Z",
-    "own": "2026-12-18T21:07:01.728Z",
-    "why": "@insidenflnews.bsky.social: Lions RBs Sione Vaki (concussion) and Isiah Pacheco "
-   }
-  },
-  "401873138|isiahpacheco|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "8",
-   "name": "Isiah Pacheco",
-   "status": "out",
-   "athlete": "4361529",
-   "espn": {
-    "seen": "2026-12-18T21:12:55.997Z",
-    "own": "2026-12-18T20:52:00.000Z"
-   },
-   "sleeper": {
-    "seen": "2026-12-18T21:12:55.997Z",
-    "own": "2026-12-18T20:55:30.300Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-18T21:16:27.874Z",
-    "own": "2026-12-18T21:07:01.728Z",
-    "why": "@insidenflnews.bsky.social: Lions RBs Sione Vaki (concussion) and Isiah Pacheco "
-   }
-  },
-  "401873138|olliegordon|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Ollie Gordon",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T22:15:46.921Z",
-    "own": "2026-12-18T21:20:07.000Z",
-    "why": "@rotoworld-fb.bsky.social: Gordon (ankle) questionable after limited session"
-   }
-  },
-  "401873138|malikwillis|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Malik Willis",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T22:15:46.921Z",
-    "own": "2026-12-18T21:24:46.000Z",
-    "why": "@rotoworld-fb.bsky.social: Malik Willis (groin) questionable for Week 15"
-   }
-  },
-  "401873138|jeremiyahlove|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Jeremiyah Love",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T22:15:46.921Z",
-    "own": "2026-12-18T21:38:24.000Z",
-    "why": "@rotoworld-fb.bsky.social: Jeremiyah Love (ankle) officially questionable"
-   }
-  },
-  "401873138|rhamondrestevenson|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Rhamondre Stevenson",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T22:15:46.921Z",
-    "own": "2026-12-18T21:47:03.000Z",
-    "why": "@rotoworld-fb.bsky.social: Rhamondre Stevenson, TreVeyon Henderson limited"
-   }
-  },
-  "401873138|tommydevito|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Tommy DeVito",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T22:15:46.921Z",
-    "own": "2026-12-18T21:35:12.000Z",
-    "why": "@rotowirenfl.bsky.social: Tommy DeVito: Limited at practice again \n\n https://www"
-   }
-  },
-  "401873138|treveyonhenderson|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "TreVeyon Henderson",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-18T22:15:46.921Z",
-    "own": "2026-12-18T21:47:03.000Z",
-    "why": "@rotoworld-fb.bsky.social: Rhamondre Stevenson, TreVeyon Henderson limited"
    }
   },
   "401873139|jaylonmoore|q": {
@@ -1033,30 +535,6 @@
     "own": "2026-12-15T12:03:00.000Z"
    }
   },
-  "401873138|gregrousseau|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Greg Rousseau",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-19T17:09:50.375Z",
-    "own": "2026-12-19T16:56:23.000Z",
-    "why": "@rotoworld-fb.bsky.social: Schultz: Greg Rousseau (knee) not expected to play"
-   }
-  },
-  "401873138|denzelboston|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Denzel Boston",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-19T19:12:11.710Z",
-    "own": "2026-12-19T19:07:56.000Z",
-    "why": "@rotowirenfl.bsky.social: Denzel Boston: Clears concussion protocol, still quest"
-   }
-  },
   "401873139|brysoneason|q": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -1067,30 +545,6 @@
    "espn": {
     "seen": "2026-12-19T19:31:49.144Z",
     "own": "2026-12-19T19:12:00.000Z"
-   }
-  },
-  "401873138|dariuscooper|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Darius Cooper",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-19T20:35:48.904Z",
-    "own": "2026-12-19T20:35:36.000Z",
-    "why": "@rotoworld-fb.bsky.social: Darius Cooper, Dallas Goedert officially inactive"
-   }
-  },
-  "401873138|dallasgoedert|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Dallas Goedert",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-19T20:35:48.904Z",
-    "own": "2026-12-19T20:35:36.000Z",
-    "why": "@rotoworld-fb.bsky.social: Darius Cooper, Dallas Goedert officially inactive"
    }
   },
   "401873139|treveyonhenderson|q": {
@@ -1151,18 +605,6 @@
    "espn": {
     "seen": "2026-12-19T20:48:20.740Z",
     "own": "2026-12-19T20:32:00.000Z"
-   }
-  },
-  "401873138|jeremiyahlove|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Jeremiyah Love",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-19T21:08:42.831Z",
-    "own": "2026-12-19T21:07:10.000Z",
-    "why": "@rotoworld-fb.bsky.social: Jeremiyah Love not activated, ruled out for Sunday"
    }
   },
   "401873139|jeremiyahlove|out": {
@@ -1919,18 +1361,6 @@
     "own": "2026-12-20T03:16:00.000Z"
    }
   },
-  "401873138|olliegordon|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Ollie Gordon",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-20T13:03:44.763Z",
-    "own": "2026-12-20T12:43:47.000Z",
-    "why": "@rotoworld-fb.bsky.social: Ollie Gordon (ankle) not expected to play vs. GB"
-   }
-  },
   "401873139|olliegordon|out": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -1941,18 +1371,6 @@
     "seen": "2026-12-20T13:03:44.763Z",
     "own": "2026-12-20T12:43:47.000Z",
     "why": "@rotoworld-fb.bsky.social: Ollie Gordon (ankle) not expected to play vs. GB"
-   }
-  },
-  "401873138|ferguson|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Ferguson",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-20T13:12:45.097Z",
-    "own": "2026-12-20T13:10:26.000Z",
-    "why": "@rotoworld-fb.bsky.social: Ferguson (knee/ankle) 'not a slam dunk to play'"
    }
   },
   "401873139|ferguson|q": {
@@ -2075,18 +1493,6 @@
     "own": "2026-12-20T16:39:00.000Z"
    }
   },
-  "401873138|darrenwaller|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Darren Waller",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-20T17:15:11.178Z",
-    "own": "2026-12-20T16:46:06.000Z",
-    "why": "@rotoworld-fb.bsky.social: Darren Waller (knee) inactive for Week 15"
-   }
-  },
   "401873139|darrenwaller|out": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -2121,18 +1527,6 @@
    "espn": {
     "seen": "2026-12-20T18:47:42.433Z",
     "own": "2026-12-20T18:35:00.000Z"
-   }
-  },
-  "401873138|henderson|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Henderson",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-20T19:19:23.645Z",
-    "own": "2026-12-20T18:51:27.000Z",
-    "why": "@rotoworld-fb.bsky.social: Henderson (illness) downgraded to OUT for Week 15"
    }
   },
   "401873139|henderson|out": {
@@ -2279,47 +1673,6 @@
     "own": "2026-12-20T20:04:00.000Z"
    }
   },
-  "401873138|carsonwentz|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Carson Wentz",
-   "status": "out",
-   "athlete": "2573079",
-   "espn": {
-    "seen": "2026-12-20T22:03:48.826Z",
-    "own": "2026-12-20T22:02:00.000Z"
-   },
-   "bluesky": {
-    "seen": "2026-12-20T22:07:17.719Z",
-    "own": "2026-12-20T22:03:26.601Z",
-    "why": "@adamscheftermirror.bsky.social: Vikings QB Carson Wentz has been ruled out for "
-   }
-  },
-  "401873138|jackbech|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Jack Bech",
-   "status": "out",
-   "bluesky": {
-    "seen": "2026-12-20T21:16:03.060Z",
-    "own": "2026-12-20T20:03:51.000Z",
-    "why": "@rotowirenfl.bsky.social: Jack Bech: Won't play Sunday \n\n https://www.rotowire.c"
-   }
-  },
-  "401873138|justicehill|q": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Justice Hill",
-   "status": "q",
-   "bluesky": {
-    "seen": "2026-12-20T21:16:03.060Z",
-    "own": "2026-12-20T21:07:41.618Z",
-    "why": "@insidenflnews.bsky.social: 🚨 Status alert: Justice Hill is being evaluated for"
-   }
-  },
   "401873139|jackbech|out": {
    "game": "401873139",
    "start": "2026-12-22T01:15Z",
@@ -2387,66 +1740,6 @@
    "espn": {
     "seen": "2026-12-20T23:25:38.138Z",
     "own": "2026-12-20T22:53:00.000Z"
-   }
-  },
-  "401873138|maxbrosmer|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Max Brosmer",
-   "status": "out",
-   "athlete": "4573398",
-   "espn": {
-    "seen": "2026-12-21T00:21:12.249Z",
-    "own": "2026-12-21T00:05:00.000Z"
-   }
-  },
-  "401873138|joshross|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Josh Ross",
-   "status": "out",
-   "athlete": "4258198",
-   "espn": {
-    "seen": "2026-12-21T00:21:12.249Z",
-    "own": "2026-12-20T23:55:00.000Z"
-   }
-  },
-  "401873138|jakobethomas|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Jakobe Thomas",
-   "status": "out",
-   "athlete": "4710865",
-   "espn": {
-    "seen": "2026-12-21T00:21:12.249Z",
-    "own": "2026-12-20T23:55:00.000Z"
-   }
-  },
-  "401873138|jeshaunjones|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Jeshaun Jones",
-   "status": "out",
-   "athlete": "4360637",
-   "espn": {
-    "seen": "2026-12-21T00:21:12.249Z",
-    "own": "2026-12-20T23:55:00.000Z"
-   }
-  },
-  "401873138|keshawnbanks|out": {
-   "game": "401873138",
-   "start": "2026-12-21T01:20Z",
-   "team": "16",
-   "name": "Keshawn Banks",
-   "status": "out",
-   "athlete": "4361508",
-   "espn": {
-    "seen": "2026-12-21T00:21:12.249Z",
-    "own": "2026-12-20T23:55:00.000Z"
    }
   },
   "401873140|joemilton|out": {
@@ -15758,6 +15051,30 @@
    "espn": {
     "seen": "2026-12-31T01:02:49.110Z",
     "own": "2026-12-31T01:01:00.000Z"
+   }
+  },
+  "401873169|jonahjackson|q": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "Jonah Jackson",
+   "status": "q",
+   "athlete": "3930040",
+   "espn": {
+    "seen": "2026-12-31T01:27:49.773Z",
+    "own": "2026-12-31T01:06:00.000Z"
+   }
+  },
+  "401873157|nickgargiulo|out": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "7",
+   "name": "Nick Gargiulo",
+   "status": "out",
+   "athlete": "4368033",
+   "espn": {
+    "seen": "2026-12-31T01:27:49.773Z",
+    "own": "2026-12-31T01:07:00.000Z"
    }
   }
  }
