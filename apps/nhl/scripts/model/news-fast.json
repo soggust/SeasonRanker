@@ -2,9 +2,9 @@
  "sport": "nhl",
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
-  "notfriedgehnic.bsky.social": "2026-12-31T00:22:00.077Z",
-  "dailyfaceoff.bsky.social": "2026-12-31T18:51:49.000Z",
-  "dfotoronto.bsky.social": "2026-12-31T17:20:44.632Z",
+  "notfriedgehnic.bsky.social": "2026-12-31T19:08:16.821Z",
+  "dailyfaceoff.bsky.social": "2026-12-31T19:08:29.000Z",
+  "dfotoronto.bsky.social": "2026-12-31T19:05:24.430Z",
   "marklazerus.bsky.social": "2026-12-31T15:16:56.134Z"
  },
  "claims": [
@@ -2178,6 +2178,19 @@
    "kind": "status",
    "confidence": 0.35,
    "text": "Leafs’ Nick Paul leaves game with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5yebkqg4225|mavrikbourque|out|status",
+   "at": "2026-12-31T18:54:53.000Z",
+   "seen": "2026-12-31T19:14:51.349Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5yebkqg4225",
+   "player": "Mavrik Bourque",
+   "team": "NSH",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Predators’ Mavrik Bourque out week-to-week with upper-body injury"
   }
  ]
 }

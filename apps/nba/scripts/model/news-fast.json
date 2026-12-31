@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T18:28:14.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T19:09:03.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
@@ -5062,6 +5062,32 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "Kyrie Irving: Won't play Friday \n\n https://www.rotowire.com/basketball/player/kyrie-irving-3186"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yes5kwx32n|michaelporter|questionable|status",
+   "at": "2026-12-31T19:04:09.000Z",
+   "seen": "2026-12-31T19:14:51.349Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yes5kwx32n",
+   "player": "Michael Porter",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Michael Porter: Listed as questionable Thursday \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yf2vhhax2g|zionwilliamson|out|status",
+   "at": "2026-12-31T19:09:03.000Z",
+   "seen": "2026-12-31T19:14:51.349Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yf2vhhax2g",
+   "player": "Zion Williamson",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Zion Williamson: Ruled out Thursday \n\n https://www.rotowire.com/basketball/player/zion-williamson-4777"
   }
  ]
 }
