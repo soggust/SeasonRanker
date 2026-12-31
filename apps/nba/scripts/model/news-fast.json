@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T19:44:50.000Z",
+  "rotowirenba.bsky.social": "2026-12-31T20:38:31.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-29T23:13:49.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dpiyhwn62y|cadecunningham|out|status",
-   "at": "2026-12-10T20:24:47.000Z",
-   "seen": "2026-12-10T21:16:17.546Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dpiyhwn62y",
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Cade Cunningham: To miss at least two more weeks \n\n https://www.rotowire.com/basketball/player/cade-cunningham-5336"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4dtzayo3g26|oganunoby|out|status",
    "at": "2026-12-10T21:45:28.000Z",
@@ -5088,6 +5075,32 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Darius Garland: Will start Thursday \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yi6bbvye2t|oganunoby|out|status",
+   "at": "2026-12-31T20:04:37.000Z",
+   "seen": "2026-12-31T20:51:42.594Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yi6bbvye2t",
+   "player": "OG Anunoby",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "OG Anunoby: Ruled out Thursday \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yi6ci4np24|jalenbrunson|questionable|status",
+   "at": "2026-12-31T20:04:38.000Z",
+   "seen": "2026-12-31T20:51:42.594Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yi6ci4np24",
+   "player": "Jalen Brunson",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jalen Brunson: Questionable Thursday \n\n https://www.rotowire.com/basketball/player/jalen-brunson-4405"
   }
  ]
 }
