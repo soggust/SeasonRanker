@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2026-12-31T17:59:48.001Z",
-  "rapsheet.bsky.social": "2026-12-31T17:54:57.676Z",
-  "nflnewsreposterbot.bsky.social": "2026-12-31T17:25:49.772Z",
-  "insidenflnews.bsky.social": "2026-12-31T13:03:19.162Z",
-  "nflnewsposter.bsky.social": "2026-12-31T18:05:54.185Z",
-  "rotoworld-fb.bsky.social": "2026-12-31T17:42:54.000Z",
-  "rotowirenfl.bsky.social": "2026-12-31T17:20:07.000Z"
+  "adamscheftermirror.bsky.social": "2026-12-31T18:44:49.203Z",
+  "rapsheet.bsky.social": "2026-12-31T18:51:00.334Z",
+  "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
+  "insidenflnews.bsky.social": "2026-12-31T18:43:37.799Z",
+  "nflnewsposter.bsky.social": "2026-12-31T18:41:23.089Z",
+  "rotoworld-fb.bsky.social": "2026-12-31T18:49:54.000Z",
+  "rotowirenfl.bsky.social": "2026-12-31T18:26:45.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dibn7kg525|haroldfannin|limited|status",
-   "at": "2026-12-10T18:15:24.000Z",
-   "seen": "2026-12-10T18:34:24.930Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4dibn7kg525",
-   "player": "Harold Fannin",
-   "team": null,
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.6,
-   "text": "Harold Fannin (groin) resumes practicing on Thu."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4djrvilwj26|camskattebo|limited|return",
-   "at": "2026-12-10T18:42:23.000Z",
-   "seen": "2026-12-10T18:55:51.431Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4djrvilwj26",
-   "player": "Cam Skattebo",
-   "team": null,
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.8,
-   "text": "Cam Skattebo (calf) resumes practicing on Thursday"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dk34e5we2b|camskattebo|limited|return",
-   "at": "2026-12-10T18:47:33.000Z",
-   "seen": "2026-12-10T18:55:51.431Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dk34e5we2b",
-   "player": "Cam Skattebo",
-   "team": null,
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.8,
-   "text": "Cam Skattebo: Returns to practice Thursday \n\n https://www.rotowire.com/football/player/cam-skattebo-18514"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4dmcua6262c|jahmyrgibbs|questionable|status",
    "at": "2026-12-10T19:27:40.000Z",
