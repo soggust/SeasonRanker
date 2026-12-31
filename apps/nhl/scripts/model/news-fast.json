@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2026-12-31T00:22:00.077Z",
-  "dailyfaceoff.bsky.social": "2026-12-31T02:22:47.000Z",
+  "dailyfaceoff.bsky.social": "2026-12-31T05:03:29.000Z",
   "dfotoronto.bsky.social": "2026-12-31T04:48:52.918Z",
   "marklazerus.bsky.social": "2026-12-30T23:27:06.707Z"
  },
@@ -2243,6 +2243,19 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Maple Leafs’ Nick Paul leaves game vs. Kings with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5wvsvygib2z|nickpaul|out|status",
+   "at": "2026-12-31T05:03:29.000Z",
+   "seen": "2026-12-31T05:25:05.455Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5wvsvygib2z",
+   "player": "Nick Paul",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.35,
+   "text": "Leafs’ Nick Paul leaves game with lower-body injury"
   }
  ]
 }
