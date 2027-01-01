@@ -8720,6 +8720,11 @@
    "sleeper": {
     "seen": "2027-01-01T20:01:45.480Z",
     "own": "2027-01-01T19:10:07.786Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T20:03:24.536Z",
+    "own": "2027-01-01T19:28:08.000Z",
+    "why": "@dfotoronto.bsky.social: Maple Leafs place Nick Paul on IR retroactive to Decemb"
    }
   },
   "401893051|ryanoreilly|out": {
@@ -8731,6 +8736,18 @@
    "sleeper": {
     "seen": "2027-01-01T20:01:45.480Z",
     "own": "2027-01-01T18:55:07.748Z"
+   }
+  },
+  "401893060|scottmayfield|q": {
+   "game": "401893060",
+   "start": "2027-01-03T03:00Z",
+   "team": "12",
+   "name": "Scott Mayfield",
+   "status": "q",
+   "athlete": "2563069",
+   "espn": {
+    "seen": "2027-01-01T20:48:22.508Z",
+    "own": "2027-01-01T20:37:00.000Z"
    }
   }
  }
