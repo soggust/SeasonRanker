@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2027-01-01T19:13:00.257Z",
-  "dailyfaceoff.bsky.social": "2027-01-01T21:33:49.000Z",
+  "dailyfaceoff.bsky.social": "2027-01-01T22:13:32.000Z",
   "dfotoronto.bsky.social": "2027-01-01T21:47:17.000Z",
-  "marklazerus.bsky.social": "2027-01-01T21:45:46.388Z"
+  "marklazerus.bsky.social": "2027-01-01T22:12:10.870Z"
  },
  "claims": [
   {
@@ -1957,6 +1957,32 @@
    "kind": "restriction",
    "confidence": 0.6,
    "text": "Leafs lineup news: William Nylander joins Auston Matthews on 1st line, Jake McCabe given maintenance day"
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n637cycuis4s|antonfrondell|none|status",
+   "at": "2027-01-01T22:04:11.671Z",
+   "seen": "2027-01-01T22:13:41.878Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n637cycuis4s",
+   "player": "Anton Frondell",
+   "team": null,
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Anton Frondell isn't on the ice or the bench to start the third period. Appeared to hurt his foot blocking a shot earlier."
+  },
+  {
+   "id": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n637jhfq324s|antonfrondell|out|status",
+   "at": "2027-01-01T22:07:48.820Z",
+   "seen": "2027-01-01T22:13:41.878Z",
+   "handle": "marklazerus.bsky.social",
+   "post": "at://did:plc:54vdi5eoabhod2vumsbcpi7g/app.bsky.feed.post/3n637jhfq324s",
+   "player": "Anton Frondell",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Frondell won't return today, per the Blackhawks."
   }
  ]
 }

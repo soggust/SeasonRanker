@@ -11475,6 +11475,11 @@
    "espn": {
     "seen": "2026-12-29T00:01:07.849Z",
     "own": "2026-12-28T18:40:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:34:57.655Z",
+    "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
    }
   },
   "401873170|jonathanjones|out": {
@@ -13387,6 +13392,11 @@
    "espn": {
     "seen": "2026-12-30T20:11:49.641Z",
     "own": "2026-12-30T19:45:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:50:43.000Z",
+    "why": "@rotoworld-fb.bsky.social: Rhamondre Stevenson (knee) questionable vs. DEN"
    }
   },
   "401873156|daltonrisner|out": {
@@ -16221,6 +16231,11 @@
    "espn": {
     "seen": "2027-01-01T20:20:46.077Z",
     "own": "2027-01-01T20:03:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:49:56.335Z",
+    "why": "@adamscheftermirror.bsky.social: Raiders placed CB Taron Johnson on injured rese"
    }
   },
   "401873168|ianthomas|out": {
@@ -16473,6 +16488,11 @@
     "seen": "2027-01-01T21:10:56.913Z",
     "own": "2027-01-01T21:04:58.433Z",
     "why": "@adamscheftermirror.bsky.social: Lions now have ruled out safeties Brian Branch "
+   },
+   "athlete": "4360383",
+   "espn": {
+    "seen": "2027-01-01T22:11:29.890Z",
+    "own": "2027-01-01T21:45:00.000Z"
    }
   },
   "401873170|devontasmith|out": {
@@ -16658,6 +16678,78 @@
     "seen": "2027-01-01T21:31:44.998Z",
     "own": "2027-01-01T21:24:20.000Z",
     "why": "@rotoworld-fb.bsky.social: Woody Marks (ankle) not practicing Friday"
+   }
+  },
+  "401873163|jjmccarthy|out": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "16",
+   "name": "J.J. McCarthy",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:52:19.000Z",
+    "why": "@rotowirenfl.bsky.social: J.J. McCarthy: Lands on injured reserve \n\n https://www"
+   }
+  },
+  "401873169|kelvinbeachum|out": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "8",
+   "name": "Kelvin Beachum",
+   "status": "out",
+   "athlete": "15035",
+   "espn": {
+    "seen": "2027-01-01T22:11:29.890Z",
+    "own": "2027-01-01T21:45:00.000Z"
+   }
+  },
+  "401873170|jordanmailata|out": {
+   "game": "401873170",
+   "start": "2027-01-03T21:25Z",
+   "team": "21",
+   "name": "Jordan Mailata",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:34:57.655Z",
+    "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
+   }
+  },
+  "401873170|quinyonmitchell|out": {
+   "game": "401873170",
+   "start": "2027-01-03T21:25Z",
+   "team": "21",
+   "name": "Quinyon Mitchell",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:34:57.655Z",
+    "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
+   }
+  },
+  "401873170|kennymoore|out": {
+   "game": "401873170",
+   "start": "2027-01-03T21:25Z",
+   "team": "21",
+   "name": "Kenny Moore",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T21:52:55.114Z",
+    "own": "2027-01-01T21:34:57.655Z",
+    "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
+   }
+  },
+  "401873157|charleswoods|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Charles Woods",
+   "status": "q",
+   "athlete": "4368113",
+   "espn": {
+    "seen": "2027-01-01T22:11:29.890Z",
+    "own": "2027-01-01T21:50:00.000Z"
    }
   }
  }
