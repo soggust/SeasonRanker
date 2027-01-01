@@ -1,41 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2027-01-01T15:14:54.064Z",
+  "adamscheftermirror.bsky.social": "2027-01-01T17:14:56.244Z",
   "rapsheet.bsky.social": "2027-01-01T04:16:03.617Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T03:53:32.787Z",
-  "nflnewsposter.bsky.social": "2027-01-01T16:29:07.291Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T16:41:24.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T16:25:11.000Z"
+  "nflnewsposter.bsky.social": "2027-01-01T16:54:18.595Z",
+  "rotoworld-fb.bsky.social": "2027-01-01T17:04:07.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T17:12:30.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fufyuwtz2o|jahmyrgibbs|limited|return",
-   "at": "2026-12-11T16:57:55.000Z",
-   "seen": "2026-12-11T17:15:10.954Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fufyuwtz2o",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "limited",
-   "kind": "return",
-   "confidence": 0.75,
-   "text": "Jahmyr Gibbs: Returning to practice Friday \n\n https://www.rotowire.com/football/player/jahmyr-gibbs-16808"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fuixhtal2d|jahmyrgibbs|limited|status",
-   "at": "2026-12-11T16:59:34.000Z",
-   "seen": "2026-12-11T17:15:10.954Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fuixhtal2d",
-   "player": "Jahmyr Gibbs",
-   "team": "DET",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "Jahmyr Gibbs (ankle) will practice on Friday"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fvjvhdhn2m|chrisgodwin|questionable|status",
    "at": "2026-12-11T17:17:59.000Z",
@@ -16974,6 +16948,58 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Costello] Aaron Glenn said that Geno Smith will be listed as questionable for Sunday. He said they will see how Smith comes through practice today and the walkthrough tomorrow. No announcement about "
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n62nyulap22m|joshjacobs|doubtful|status",
+   "at": "2027-01-01T16:54:18.595Z",
+   "seen": "2027-01-01T17:17:45.861Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n62nyulap22m",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "[Demovsky] Matt LaFleur said Josh Jacobs (quad) won’t practice again today, and there’s concern about his availability for Monday night.\n\nIt was apparently an injury from last week’s game, although he"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62o2awm6k2r|samroush|out|status",
+   "at": "2027-01-01T16:55:05.000Z",
+   "seen": "2027-01-01T17:17:45.861Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62o2awm6k2r",
+   "player": "Sam Roush",
+   "team": "CHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Bears place Sam Roush (kidney) on injured reserve"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62okgngt226|lamb|out|status",
+   "at": "2027-01-01T17:04:07.000Z",
+   "seen": "2027-01-01T17:17:45.861Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62okgngt226",
+   "player": "Lamb",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Lamb (concussion) not expected to play vs. Giants"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n62p5qymbe2x|ceedeelamb|out|status",
+   "at": "2027-01-01T17:14:56.244Z",
+   "seen": "2027-01-01T17:17:45.861Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n62p5qymbe2x",
+   "player": "CeeDee Lamb",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Cowboys HC Brian Schottenheimer told reporters that he does not expect WR CeeDee Lamb to clear concussion protocol in time to play Sunday’s game against the Giants.\n\nOriginal post"
   }
  ]
 }
