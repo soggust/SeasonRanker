@@ -1,80 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2027-01-01T18:49:56.350Z",
+  "adamscheftermirror.bsky.social": "2027-01-01T19:49:57.652Z",
   "rapsheet.bsky.social": "2027-01-01T18:05:52.709Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T18:16:09.241Z",
   "nflnewsposter.bsky.social": "2027-01-01T17:40:37.906Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T19:09:59.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T19:02:10.000Z"
+  "rotoworld-fb.bsky.social": "2027-01-01T19:32:09.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T19:18:57.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g4idvxer2b|colstonloveland|out|status",
-   "at": "2026-12-11T19:22:24.136Z",
-   "seen": "2026-12-11T19:29:26.678Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g4idvxer2b",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Bears once again have ruled out TE Colston Loveland for Sunday’s game at Miami.\n\nRepost of @BearsPR:\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g4rgs2iy2b|dandreswift|questionable|status",
-   "at": "2026-12-11T19:27:29.000Z",
-   "seen": "2026-12-11T19:29:26.678Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g4rgs2iy2b",
-   "player": "D'Andre Swift",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.85,
-   "text": "D'Andre Swift: Listed as questionable \n\n https://www.rotowire.com/football/player/dandre-swift-14394"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4g4sowntg26|dandreswift|questionable|status",
-   "at": "2026-12-11T19:28:11.000Z",
-   "seen": "2026-12-11T19:29:26.678Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4g4sowntg26",
-   "player": "D'Andre Swift",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.88,
-   "text": "D'Andre Swift (knee) questionable for Week 14"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb|brockbowers|questionable|status",
-   "at": "2026-12-11T19:59:47.137Z",
-   "seen": "2026-12-11T20:14:14.669Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[McFadden] Raiders TE Brock Bowers (ankle) is questionable for Sunday, but HC Klint Kubiak still expects him to play. \n\nKubiak said Bowers was a full participant in practice on Friday. twitter.com/rya"
-  },
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb|brockbowers|active|status",
-   "at": "2026-12-11T19:59:47.137Z",
-   "seen": "2026-12-11T20:14:14.669Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6l6vmjcqb",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "[McFadden] Raiders TE Brock Bowers (ankle) is questionable for Sunday, but HC Klint Kubiak still expects him to play. \n\nKubiak said Bowers was a full participant in practice on Friday. twitter.com/rya"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6tg2zukqb|quinshonjudkins|out|status",
    "at": "2026-12-11T20:04:23.089Z",
@@ -16922,6 +16857,45 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Pat Freiermuth cleared to play in Week 17"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62wl27iyx2t|mylesgarrett|out|status",
+   "at": "2027-01-01T19:27:38.000Z",
+   "seen": "2027-01-01T20:03:24.536Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62wl27iyx2t",
+   "player": "Myles Garrett",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Myles Garrett (knee) won't play in Week 17"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62wt4yqbb2y|davanteadams|out|status",
+   "at": "2027-01-01T19:32:09.000Z",
+   "seen": "2027-01-01T20:03:24.536Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62wt4yqbb2y",
+   "player": "Davante Adams",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Rams rule out Davante Adams (hamstring) in Week 17"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n62xsxivai23|mylesgarrett|out|status",
+   "at": "2027-01-01T19:49:57.652Z",
+   "seen": "2027-01-01T20:03:24.536Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n62xsxivai23",
+   "player": "Myles Garrett",
+   "team": "LAR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.92,
+   "text": "Rams OLB Myles Garrett is out Sunday vs. Buccaneers due to his knee injury, per HC Sean McVay.\n\nOriginal post"
   }
  ]
 }

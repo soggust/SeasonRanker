@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2027-01-01T19:13:00.257Z",
-  "dailyfaceoff.bsky.social": "2027-01-01T18:57:15.000Z",
-  "dfotoronto.bsky.social": "2027-01-01T19:09:12.487Z",
-  "marklazerus.bsky.social": "2027-01-01T18:53:03.322Z"
+  "dailyfaceoff.bsky.social": "2027-01-01T19:28:08.000Z",
+  "dfotoronto.bsky.social": "2027-01-01T19:28:08.000Z",
+  "marklazerus.bsky.social": "2027-01-01T19:47:43.688Z"
  },
  "claims": [
   {
@@ -1905,6 +1905,19 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Patrick Kane is in today against Boston. Doesn't sound like there's any real risk of making things worse, it's just about \"grinding through\" the injury."
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n62wlwstqg24|nickpaul|out|status",
+   "at": "2027-01-01T19:28:08.000Z",
+   "seen": "2027-01-01T20:03:24.536Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n62wlwstqg24",
+   "player": "Nick Paul",
+   "team": "TOR",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Maple Leafs place Nick Paul on IR retroactive to December 30, call up Aatu Räty from Toronto Marlies"
   }
  ]
 }
