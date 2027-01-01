@@ -1,11 +1,11 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2027-01-01T01:24:50.294Z",
+  "adamscheftermirror.bsky.social": "2027-01-01T04:44:48.920Z",
   "rapsheet.bsky.social": "2027-01-01T04:16:03.617Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T03:53:32.787Z",
-  "nflnewsposter.bsky.social": "2027-01-01T04:34:09.180Z",
+  "nflnewsposter.bsky.social": "2027-01-01T04:41:21.976Z",
   "rotoworld-fb.bsky.social": "2027-01-01T00:10:47.000Z",
   "rotowirenfl.bsky.social": "2027-01-01T00:04:46.000Z"
  },
@@ -17000,6 +17000,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "[Bengals] Cook has been declared out. twitter.com/Bengals/stat..."
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5zexcdhbc22|natewiggins|questionable|status",
+   "at": "2027-01-01T04:39:42.498Z",
+   "seen": "2027-01-01T04:57:45.497Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n5zexcdhbc22",
+   "player": "Nate Wiggins",
+   "team": "BAL",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.93,
+   "text": "[Ravens] Nate Wiggins (knee) is questionable to return. twitter.com/Ravens/statu..."
   }
  ]
 }
