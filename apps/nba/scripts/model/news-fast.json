@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-01T21:31:41.000Z",
+  "rotowirenba.bsky.social": "2027-01-01T21:49:30.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gepivwjt2f|oganunoby|questionable|status",
-   "at": "2026-12-11T21:49:34.000Z",
-   "seen": "2026-12-11T22:09:23.639Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gepivwjt2f",
-   "player": "OG Anunoby",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "OG Anunoby: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gfnyh5wo2u|jaylenbrown|out|status",
    "at": "2026-12-11T22:06:37.000Z",
@@ -5166,6 +5153,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Josh Giddey: Listed as questionable for Saturday \n\n https://www.rotowire.com/basketball/player/josh-giddey-5366"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n636ipuh3x2a|jarrettallen|questionable|status",
+   "at": "2027-01-01T21:49:30.000Z",
+   "seen": "2027-01-01T21:52:55.114Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n636ipuh3x2a",
+   "player": "Jarrett Allen",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jarrett Allen: Listed as questionable for Saturday \n\n https://www.rotowire.com/basketball/player/jarrett-allen-4122"
   }
  ]
 }

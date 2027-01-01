@@ -3,9 +3,9 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2027-01-01T19:13:00.257Z",
-  "dailyfaceoff.bsky.social": "2027-01-01T21:16:13.000Z",
-  "dfotoronto.bsky.social": "2027-01-01T21:15:19.137Z",
-  "marklazerus.bsky.social": "2027-01-01T21:29:24.374Z"
+  "dailyfaceoff.bsky.social": "2027-01-01T21:33:49.000Z",
+  "dfotoronto.bsky.social": "2027-01-01T21:47:17.000Z",
+  "marklazerus.bsky.social": "2027-01-01T21:45:46.388Z"
  },
  "claims": [
   {
@@ -1905,6 +1905,58 @@
    "kind": "return",
    "confidence": 0.95,
    "text": "Devils’ Luke Hughes returns to lineup after one-game absence"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n635mosigf25|evgenimalkin|out|status",
+   "at": "2027-01-01T21:33:49.000Z",
+   "seen": "2027-01-01T21:52:55.114Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n635mosigf25",
+   "player": "Evgeni Malkin",
+   "team": "PIT",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Evgeni Malkin scratched by Penguins after missing team meeting"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n636erneje2t|williamnylander|none|role",
+   "at": "2027-01-01T21:47:17.000Z",
+   "seen": "2027-01-01T21:52:55.114Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n636erneje2t",
+   "player": "William Nylander",
+   "team": "TOR",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.85,
+   "text": "Leafs lineup news: William Nylander joins Auston Matthews on 1st line, Jake McCabe given maintenance day"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n636erneje2t|austonmatthews|none|role",
+   "at": "2027-01-01T21:47:17.000Z",
+   "seen": "2027-01-01T21:52:55.114Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n636erneje2t",
+   "player": "Auston Matthews",
+   "team": "TOR",
+   "status": "none",
+   "kind": "role",
+   "confidence": 0.8,
+   "text": "Leafs lineup news: William Nylander joins Auston Matthews on 1st line, Jake McCabe given maintenance day"
+  },
+  {
+   "id": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n636erneje2t|jakemccabe|limited|restriction",
+   "at": "2027-01-01T21:47:17.000Z",
+   "seen": "2027-01-01T21:52:55.114Z",
+   "handle": "dfotoronto.bsky.social",
+   "post": "at://did:plc:knaj2vcp4x6t7hr7ewd6e3uz/app.bsky.feed.post/3n636erneje2t",
+   "player": "Jake McCabe",
+   "team": "TOR",
+   "status": "limited",
+   "kind": "restriction",
+   "confidence": 0.6,
+   "text": "Leafs lineup news: William Nylander joins Auston Matthews on 1st line, Jake McCabe given maintenance day"
   }
  ]
 }
