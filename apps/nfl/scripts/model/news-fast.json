@@ -6,75 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T18:16:09.241Z",
   "nflnewsposter.bsky.social": "2027-01-01T17:40:37.906Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T19:32:09.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T19:18:57.000Z"
+  "rotoworld-fb.bsky.social": "2027-01-01T20:03:37.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T20:22:17.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6tg2zukqb|quinshonjudkins|out|status",
-   "at": "2026-12-11T20:04:23.089Z",
-   "seen": "2026-12-11T20:14:14.669Z",
-   "handle": "nflnewsposter.bsky.social",
-   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4g6tg2zukqb",
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "[Schefter] Browns ruled out RB Quinshon Judkins for Sunday’s game against the Falcons due to his concussion. twitter.com/AdamSchefter..."
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g73lutux2k|colstonloveland|out|status",
-   "at": "2026-12-11T20:08:57.000Z",
-   "seen": "2026-12-11T20:14:14.669Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g73lutux2k",
-   "player": "Colston Loveland",
-   "team": "CHI",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Colston Loveland: Out for Week 14 \n\n https://www.rotowire.com/football/player/colston-loveland-18460"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g74txllc24|brockbowers|questionable|status",
-   "at": "2026-12-11T20:09:39.000Z",
-   "seen": "2026-12-11T20:14:14.669Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4g74txllc24",
-   "player": "Brock Bowers",
-   "team": "LV",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Brock Bowers: Listed as questionable, should play \n\n https://www.rotowire.com/football/player/brock-bowers-17693"
-  },
-  {
-   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g7bs7dny2b|quinshonjudkins|out|status",
-   "at": "2026-12-11T20:12:25.408Z",
-   "seen": "2026-12-11T20:14:14.669Z",
-   "handle": "adamscheftermirror.bsky.social",
-   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g7bs7dny2b",
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Browns ruled out RB Quinshon Judkins for Sunday’s game against the Falcons due to his concussion.\n\nOriginal post"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4g7ld4o3h2x|brockbowers|questionable|status",
-   "at": "2026-12-11T20:17:45.000Z",
-   "seen": "2026-12-11T20:35:18.517Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4g7ld4o3h2x",
-   "player": "Brock Bowers",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Brock Bowers practices Friday, still questionable"
-  },
   {
    "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4gab7fpyi2k|malikwillis|questionable|status",
    "at": "2026-12-11T20:29:59.000Z",
@@ -16896,6 +16831,19 @@
    "kind": "status",
    "confidence": 0.92,
    "text": "Rams OLB Myles Garrett is out Sunday vs. Buccaneers due to his knee injury, per HC Sean McVay.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62ylfcgav2a|olliegordon|active|status",
+   "at": "2027-01-01T20:03:37.000Z",
+   "seen": "2027-01-01T20:23:46.440Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62ylfcgav2a",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Ollie Gordon (ankle) cleared to play in Week 17"
   }
  ]
 }
