@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-01T00:50:06.000Z",
+  "rotowirenba.bsky.social": "2027-01-01T01:13:42.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
@@ -5166,6 +5166,32 @@
    "kind": "starting",
    "confidence": 0.9,
    "text": "Derik Queen: Starting against Laker \n\n https://www.rotowire.com/basketball/player/derik-queen-6541"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yzfn75td24|domantassabonis|active|return",
+   "at": "2027-01-01T01:12:58.000Z",
+   "seen": "2027-01-01T01:15:54.960Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yzfn75td24",
+   "player": "Domantas Sabonis",
+   "team": "SAC",
+   "status": "active",
+   "kind": "return",
+   "confidence": 0.85,
+   "text": "Domantas Sabonis: Returns to Thursday's contest \n\n https://www.rotowire.com/basketball/player/domantas-sabonis-3865"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yzgxa26l2t|dejountemurray|out|status",
+   "at": "2027-01-01T01:13:42.000Z",
+   "seen": "2027-01-01T01:15:54.960Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yzgxa26l2t",
+   "player": "Dejounte Murray",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Dejounte Murray: Ruled out versus Knicks \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
   }
  ]
 }
