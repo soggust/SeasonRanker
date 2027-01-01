@@ -2,27 +2,14 @@
  "sport": "nfl",
  "cursor": {
   "adamscheftermirror.bsky.social": "2027-01-01T17:29:55.198Z",
-  "rapsheet.bsky.social": "2027-01-01T17:50:54.015Z",
+  "rapsheet.bsky.social": "2027-01-01T18:05:52.709Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
-  "insidenflnews.bsky.social": "2027-01-01T03:53:32.787Z",
+  "insidenflnews.bsky.social": "2027-01-01T18:05:10.858Z",
   "nflnewsposter.bsky.social": "2027-01-01T17:40:37.906Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T17:30:59.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T17:41:12.000Z"
+  "rotoworld-fb.bsky.social": "2027-01-01T18:11:22.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T17:58:58.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fxzmthpx2r|chrisgodwin|questionable|status",
-   "at": "2026-12-11T18:02:35.000Z",
-   "seen": "2026-12-11T18:03:26.316Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4fxzmthpx2r",
-   "player": "Chris Godwin",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Chris Godwin (shoulder) questionable vs. Ravens"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4fypfxl722v|maliknabers|active|status",
    "at": "2026-12-11T18:14:46.307Z",
@@ -16987,6 +16974,58 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Jaguars CB/WR Travis Hunter, who missed last week's game with a thumb injury, is expected to play Saturday against the Commanders, source says. He is listed as questionable."
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62rsk5sd62y|gibbs|active|status",
+   "at": "2027-01-01T18:02:21.000Z",
+   "seen": "2027-01-01T18:12:31.309Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62rsk5sd62y",
+   "player": "Gibbs",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Campbell: Gibbs (ankle) will play vs. Bears"
+  },
+  {
+   "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n62rxlu2b22p|christianmccaffrey|out|status",
+   "at": "2027-01-01T18:05:10.858Z",
+   "seen": "2027-01-01T18:12:31.309Z",
+   "handle": "insidenflnews.bsky.social",
+   "post": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n62rxlu2b22p",
+   "player": "Christian McCaffrey",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "‼️ Rap: Christian McCaffrey (kidney) expected to miss Week 17.\n\nUndergoing additional testing."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n62rytr6gc2q|bijanrobinson|active|status",
+   "at": "2027-01-01T18:05:52.709Z",
+   "seen": "2027-01-01T18:12:31.309Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n62rytr6gc2q",
+   "player": "Bijan Robinson",
+   "team": "ATL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Falcons Bijan Robinson and Drake London are both cleared to play and good to go on Sunday."
+  },
+  {
+   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n62rytr6gc2q|drakelondon|active|status",
+   "at": "2027-01-01T18:05:52.709Z",
+   "seen": "2027-01-01T18:12:31.309Z",
+   "handle": "rapsheet.bsky.social",
+   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n62rytr6gc2q",
+   "player": "Drake London",
+   "team": "ATL",
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Falcons Bijan Robinson and Drake London are both cleared to play and good to go on Sunday."
   }
  ]
 }
