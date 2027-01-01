@@ -3,6 +3,28 @@
  "days": 2,
  "signals": [
   {
+   "team": "9",
+   "abbr": "GS",
+   "athlete": "6583",
+   "player": "Anthony Davis",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.6,
+   "headline": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+   "at": "2026-12-31T06:58:51.000Z"
+  },
+  {
+   "team": "9",
+   "abbr": "GS",
+   "athlete": "3975",
+   "player": "Stephen Curry",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.3,
+   "headline": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+   "at": "2026-12-31T06:58:51.000Z"
+  },
+  {
    "team": "8",
    "abbr": "DET",
    "athlete": "4433621",
@@ -36,5 +58,5 @@
    "at": "2026-12-30T12:37:01.000Z"
   }
  ],
- "at": "2026-12-31T00:02:58.674Z"
+ "at": "2027-01-01T00:33:51.168Z"
 }

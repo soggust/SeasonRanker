@@ -6,75 +6,10 @@
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2026-12-31T18:43:37.799Z",
   "nflnewsposter.bsky.social": "2026-12-31T23:22:45.714Z",
-  "rotoworld-fb.bsky.social": "2026-12-31T23:26:24.000Z",
-  "rotowirenfl.bsky.social": "2026-12-31T23:25:16.000Z"
+  "rotoworld-fb.bsky.social": "2027-01-01T00:10:47.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T00:04:46.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f|mikeevans|questionable|status",
-   "at": "2026-12-10T23:33:43.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f",
-   "player": "Mike Evans",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.5,
-   "text": "Mike Evans absent, Deebo Samuel limited in Wk 14"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f|deebosamuel|limited|status",
-   "at": "2026-12-10T23:33:43.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e22t2t4a2f",
-   "player": "Deebo Samuel",
-   "team": null,
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Mike Evans absent, Deebo Samuel limited in Wk 14"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e2cpnogx2r|kyrenwilliams|limited|status",
-   "at": "2026-12-10T23:38:08.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4e2cpnogx2r",
-   "player": "Kyren Williams",
-   "team": null,
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Kyren Williams (toe) resumes practicing, limited"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4e2iyxjaf2o|kyrenwilliams|limited|status",
-   "at": "2026-12-10T23:41:39.000Z",
-   "seen": "2026-12-11T00:07:46.418Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4e2iyxjaf2o",
-   "player": "Kyren Williams",
-   "team": null,
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Kyren Williams: Progresses to limited practice Thursday \n\n https://www.rotowire.com/football/player/kyren-williams-15807"
-  },
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4e4eciwdc2i|deebosamuel|limited|status",
-   "at": "2026-12-11T00:14:49.000Z",
-   "seen": "2026-12-11T00:28:05.049Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4e4eciwdc2i",
-   "player": "Deebo Samuel",
-   "team": "WAS",
-   "status": "limited",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Deebo Samuel: Officially limited Thursday \n\n https://www.rotowire.com/football/player/deebo-samuel-13429"
-  },
   {
    "id": "at://did:plc:mbr4badgf6yu56mquzackzew/app.bsky.feed.post/3n4edj65emk2l|romeodoubs|active|return",
    "at": "2026-12-11T02:22:48.464Z",
@@ -17026,6 +16961,45 @@
    "kind": "status",
    "confidence": 0.4,
    "text": "Earlier in the week, 49ers coach Kyle Shanahan said he'd be \"very surprised\" if WRs Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) play this week. \n\nSo, SF pretty short-handed against the Eagle"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ytww2lxs26|djmoore|questionable|status",
+   "at": "2026-12-31T23:35:15.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5ytww2lxs26",
+   "player": "DJ Moore",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.4,
+   "text": "DJ Moore (knee) misses second Week 17 practice"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5yugnwx2h2g|olliegordon|active|status",
+   "at": "2026-12-31T23:44:04.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5yugnwx2h2g",
+   "player": "Ollie Gordon",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "Ollie Gordon (ankle) upgrades to full on Thursday"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5yvwhby3x26|zachcharbonnet|active|status",
+   "at": "2027-01-01T00:10:47.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n5yvwhby3x26",
+   "player": "Zach Charbonnet",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.7,
+   "text": "Zach Charbonnet (concussion) practices fully again"
   }
  ]
 }

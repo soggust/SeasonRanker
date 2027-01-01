@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2026-12-31T23:28:07.000Z",
+  "rotowirenba.bsky.social": "2027-01-01T00:26:26.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e4h7j4ar24|evanmobley|active|return",
-   "at": "2026-12-11T00:16:26.000Z",
-   "seen": "2026-12-11T00:28:05.049Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e4h7j4ar24",
-   "player": "Evan Mobley",
-   "team": "CLE",
-   "status": "active",
-   "kind": "return",
-   "confidence": 0.9,
-   "text": "Evan Mobley: Starting in return Thursday \n\n https://www.rotowire.com/basketball/player/evan-mobley-5355"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4e5lr55uy2b|rjbarrett|active|starting",
    "at": "2026-12-11T00:36:52.000Z",
@@ -5114,6 +5101,58 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Joel Embiid: Off injury report for Friday \n\n https://www.rotowire.com/basketball/player/joel-embiid-3572"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yvhenfiz24|jusufnurkic|out|status",
+   "at": "2027-01-01T00:02:21.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yvhenfiz24",
+   "player": "Jusuf Nurkic",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Jusuf Nurkic: Remains sidelined for Friday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yw43az4z24|jaysontatum|questionable|status",
+   "at": "2027-01-01T00:13:56.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5yw43az4z24",
+   "player": "Jayson Tatum",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jayson Tatum: Questionable for Friday \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ywgok7sb24|michaelporter|out|status",
+   "at": "2027-01-01T00:19:52.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ywgok7sb24",
+   "player": "Michael Porter",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Michael Porter: Out again Thursday \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ywsgb7h62f|dejountemurray|questionable|status",
+   "at": "2027-01-01T00:26:26.000Z",
+   "seen": "2027-01-01T00:33:51.168Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n5ywsgb7h62f",
+   "player": "Dejounte Murray",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Dejounte Murray: Now listed as questionable \n\n https://www.rotowire.com/basketball/player/dejounte-murray-3856"
   }
  ]
 }
