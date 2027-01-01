@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-01T18:07:09.000Z",
+  "rotowirenba.bsky.social": "2027-01-01T19:11:21.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
@@ -5153,6 +5153,19 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Darius Garland: Won't play Friday \n\n https://www.rotowire.com/basketball/player/darius-garland-4749"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n62vnx23rv2k|jaysontatum|out|status",
+   "at": "2027-01-01T19:11:21.000Z",
+   "seen": "2027-01-01T19:14:18.945Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n62vnx23rv2k",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jayson Tatum: Ruled out Friday \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
   }
  ]
 }

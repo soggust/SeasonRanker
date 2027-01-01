@@ -1,93 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2027-01-01T17:29:55.198Z",
+  "adamscheftermirror.bsky.social": "2027-01-01T18:49:56.350Z",
   "rapsheet.bsky.social": "2027-01-01T18:05:52.709Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T18:16:09.241Z",
   "nflnewsposter.bsky.social": "2027-01-01T17:40:37.906Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T18:38:40.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T18:37:10.000Z"
+  "rotoworld-fb.bsky.social": "2027-01-01T19:09:59.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T19:02:10.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r|maliknabers|active|status",
-   "at": "2026-12-11T18:42:42.958Z",
-   "seen": "2026-12-11T19:02:44.082Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r",
-   "player": "Malik Nabers",
-   "team": "NYG",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Positive injury news for the Giants, per coach John Harbaugh: WR Malik Nabers, RB Cam Skattebo, RB Tyrone Tracy, OLB Abdul Carter, and OLB Von Miller will all play on Sunday."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r|camskattebo|active|status",
-   "at": "2026-12-11T18:42:42.958Z",
-   "seen": "2026-12-11T19:02:44.082Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r",
-   "player": "Cam Skattebo",
-   "team": "NYG",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Positive injury news for the Giants, per coach John Harbaugh: WR Malik Nabers, RB Cam Skattebo, RB Tyrone Tracy, OLB Abdul Carter, and OLB Von Miller will all play on Sunday."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r|tyronetracy|active|status",
-   "at": "2026-12-11T18:42:42.958Z",
-   "seen": "2026-12-11T19:02:44.082Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r",
-   "player": "Tyrone Tracy",
-   "team": "NYG",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Positive injury news for the Giants, per coach John Harbaugh: WR Malik Nabers, RB Cam Skattebo, RB Tyrone Tracy, OLB Abdul Carter, and OLB Von Miller will all play on Sunday."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r|abdulcarter|active|status",
-   "at": "2026-12-11T18:42:42.958Z",
-   "seen": "2026-12-11T19:02:44.082Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r",
-   "player": "Abdul Carter",
-   "team": "NYG",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Positive injury news for the Giants, per coach John Harbaugh: WR Malik Nabers, RB Cam Skattebo, RB Tyrone Tracy, OLB Abdul Carter, and OLB Von Miller will all play on Sunday."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r|vonmiller|active|status",
-   "at": "2026-12-11T18:42:42.958Z",
-   "seen": "2026-12-11T19:02:44.082Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2bewupk2r",
-   "player": "Von Miller",
-   "team": "NYG",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Positive injury news for the Giants, per coach John Harbaugh: WR Malik Nabers, RB Cam Skattebo, RB Tyrone Tracy, OLB Abdul Carter, and OLB Von Miller will all play on Sunday."
-  },
-  {
-   "id": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2jki54k2r|bobbywagner|active|status",
-   "at": "2026-12-11T18:47:17.185Z",
-   "seen": "2026-12-11T19:02:44.082Z",
-   "handle": "rapsheet.bsky.social",
-   "post": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4g2jki54k2r",
-   "player": "Bobby Wagner",
-   "team": "DET",
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.7,
-   "text": "Source: LB Bobby Wagner signed to the Lions' 53-man roster and will play this Sunday.\n\nSome instant veteran help for Detroit."
-  },
   {
    "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n4g4idvxer2b|colstonloveland|out|status",
    "at": "2026-12-11T19:22:24.136Z",
@@ -16935,6 +16857,71 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Dalton Kincaid (hip) questionable for Week 17"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62u2xdauj2a|denzelboston|active|status",
+   "at": "2027-01-01T18:42:50.000Z",
+   "seen": "2027-01-01T19:14:18.945Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62u2xdauj2a",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Denzel Boston (hamstring) will play vs. Colts"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n62ugxffpi2b|denzelboston|active|status",
+   "at": "2027-01-01T18:49:33.000Z",
+   "seen": "2027-01-01T19:14:18.945Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n62ugxffpi2b",
+   "player": "Denzel Boston",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Denzel Boston: No injury designation for Week 17 \n\n https://www.rotowire.com/football/player/denzel-boston-19298"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n62v5jhm6v2u|daltonkincaid|questionable|status",
+   "at": "2027-01-01T19:02:10.000Z",
+   "seen": "2027-01-01T19:14:18.945Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n62v5jhm6v2u",
+   "player": "Dalton Kincaid",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Dalton Kincaid: Listed as questionable for Week 17 \n\n https://www.rotowire.com/football/player/dalton-kincaid-16697"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62vdlzau32a|estime|questionable|status",
+   "at": "2027-01-01T19:05:34.000Z",
+   "seen": "2027-01-01T19:14:18.945Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62vdlzau32a",
+   "player": "Estime",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Estime (illness) questionable, expected to play"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62vlic67p2d|patfreiermuth|active|status",
+   "at": "2027-01-01T19:09:59.000Z",
+   "seen": "2027-01-01T19:14:18.945Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n62vlic67p2d",
+   "player": "Pat Freiermuth",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Pat Freiermuth cleared to play in Week 17"
   }
  ]
 }
