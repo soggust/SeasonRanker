@@ -3,24 +3,11 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2027-01-01T19:13:00.257Z",
-  "dailyfaceoff.bsky.social": "2027-01-01T22:13:32.000Z",
-  "dfotoronto.bsky.social": "2027-01-01T21:47:17.000Z",
-  "marklazerus.bsky.social": "2027-01-01T22:12:10.870Z"
+  "dailyfaceoff.bsky.social": "2027-01-01T23:12:33.000Z",
+  "dfotoronto.bsky.social": "2027-01-01T23:15:04.371Z",
+  "marklazerus.bsky.social": "2027-01-01T23:03:36.766Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4gigz546p2z|robertthomas|questionable|status",
-   "at": "2026-12-11T22:56:24.000Z",
-   "seen": "2026-12-11T23:05:50.259Z",
-   "handle": "dailyfaceoff.bsky.social",
-   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4gigz546p2z",
-   "player": "Robert Thomas",
-   "team": "STL",
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Blues’ Robert Thomas day-to-day with lower-body injury"
-  },
   {
    "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n4gtxpalox2f|philippgrubauer|active|return",
    "at": "2026-12-12T02:22:35.000Z",
@@ -1983,6 +1970,19 @@
    "kind": "status",
    "confidence": 0.85,
    "text": "Frondell won't return today, per the Blackhawks."
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n63c3vzx3j23|alexkillorn|questionable|status",
+   "at": "2027-01-01T22:53:55.000Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n63c3vzx3j23",
+   "player": "Alex Killorn",
+   "team": "ANA",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.5,
+   "text": "Ducks’ Alex Killorn exits game with lower-body injury"
   }
  ]
 }

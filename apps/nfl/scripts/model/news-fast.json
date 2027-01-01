@@ -1,54 +1,15 @@
 {
  "sport": "nfl",
  "cursor": {
-  "adamscheftermirror.bsky.social": "2027-01-01T22:04:55.659Z",
+  "adamscheftermirror.bsky.social": "2027-01-01T22:39:57.458Z",
   "rapsheet.bsky.social": "2027-01-01T21:07:07.936Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T18:16:09.241Z",
-  "nflnewsposter.bsky.social": "2027-01-01T21:20:23.222Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T22:08:31.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T22:12:51.000Z"
+  "nflnewsposter.bsky.social": "2027-01-01T23:15:13.302Z",
+  "rotoworld-fb.bsky.social": "2027-01-01T22:52:57.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T22:15:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ggoavrgr2y|tyronetracy|questionable|status",
-   "at": "2026-12-11T22:24:39.000Z",
-   "seen": "2026-12-11T22:44:08.918Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ggoavrgr2y",
-   "player": "Tyrone Tracy",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Tyrone Tracy (hamstring) questionable after 3 LPs"
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ghnzz3qm2g|mylesgarrett|questionable|status",
-   "at": "2026-12-11T22:42:26.000Z",
-   "seen": "2026-12-11T22:44:08.918Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4ghnzz3qm2g",
-   "player": "Myles Garrett",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Myles Garrett (hamstring) questionable vs. 49ers."
-  },
-  {
-   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gho2xofu2o|kyrenwilliams|active|status",
-   "at": "2026-12-11T22:42:27.000Z",
-   "seen": "2026-12-11T22:44:08.918Z",
-   "handle": "rotoworld-fb.bsky.social",
-   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gho2xofu2o",
-   "player": "Kyren Williams",
-   "team": null,
-   "status": "active",
-   "kind": "status",
-   "confidence": 0.9,
-   "text": "Kyren Williams (toe) cleared after full practice"
-  },
   {
    "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n4gkwiwpe52f|jaydendaniels|active|status",
    "at": "2026-12-11T23:40:51.000Z",
@@ -16766,6 +16727,71 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Tommy DeVito: Listed as questionable for Week 17 \n\n https://www.rotowire.com/football/player/tommy-devito-16797"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n63a2ycmvv26|dezhaunstribling|questionable|status",
+   "at": "2027-01-01T22:17:36.000Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n63a2ycmvv26",
+   "player": "De'Zhaun Stribling",
+   "team": "SF",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Stribling (ankle) questionable, but won't play?"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n63ai4zljt2f|christianmccaffrey|out|status",
+   "at": "2027-01-01T22:24:58.016Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n63ai4zljt2f",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "With Christian McCaffrey ruled out for Sunday’s game vs. the Eagles, 49ers rookie RB Kaelon Black now will make his first NFL start.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n63ai4zljt2f|kaelonblack|none|starting",
+   "at": "2027-01-01T22:24:58.016Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n63ai4zljt2f",
+   "player": "Kaelon Black",
+   "team": "SF",
+   "status": "none",
+   "kind": "starting",
+   "confidence": 0.9,
+   "text": "With Christian McCaffrey ruled out for Sunday’s game vs. the Eagles, 49ers rookie RB Kaelon Black now will make his first NFL start.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n63bcw6bbh2h|dezhaunstribling|out|status",
+   "at": "2027-01-01T22:39:56.787Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "adamscheftermirror.bsky.social",
+   "post": "at://did:plc:qre6zxbmr3ixhdmgsgdretb5/app.bsky.feed.post/3n63bcw6bbh2h",
+   "player": "De'Zhaun Stribling",
+   "team": "SF",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Despite a good week of practice, 49ers WR De'Zhaun Stribling will not be activated for Sunday’s game vs. the Eagles. But Stribling is getting closer.\n\nOriginal post"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n63dbyjkis2m|jjmccarthy|out|status",
+   "at": "2027-01-01T23:15:13.302Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n63dbyjkis2m",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Garafolo] To make room for Carson Wentz, the Giants placed QB J.J. McCarthy on IR. He’s out four games. twitter.com/mikegarafolo..."
   }
  ]
 }

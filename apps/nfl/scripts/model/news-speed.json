@@ -11391,6 +11391,11 @@
    "espn": {
     "seen": "2026-12-29T00:01:07.849Z",
     "own": "2026-12-28T18:42:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
    }
   },
   "401873170|deommodorelenoir|out": {
@@ -11415,6 +11420,11 @@
    "espn": {
     "seen": "2026-12-29T00:01:07.849Z",
     "own": "2026-12-28T18:42:00.000Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
    }
   },
   "401873170|isaacguerendo|out": {
@@ -12621,6 +12631,11 @@
    "sleeper": {
     "seen": "2027-01-01T20:20:46.077Z",
     "own": "2027-01-01T17:35:19.650Z"
+   },
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:04:55.502Z",
+    "why": "@adamscheftermirror.bsky.social: Repost by @AdamSchefter\n\nTo make room for Carso"
    }
   },
   "401873160|deatrichwise|out": {
@@ -16714,6 +16729,11 @@
     "seen": "2027-01-01T21:52:55.114Z",
     "own": "2027-01-01T21:34:57.655Z",
     "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
+   },
+   "athlete": "4334215",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:24:00.000Z"
    }
   },
   "401873170|quinyonmitchell|out": {
@@ -16726,6 +16746,11 @@
     "seen": "2027-01-01T21:52:55.114Z",
     "own": "2027-01-01T21:34:57.655Z",
     "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
+   },
+   "athlete": "4686273",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:24:00.000Z"
    }
   },
   "401873170|kennymoore|out": {
@@ -16738,6 +16763,11 @@
     "seen": "2027-01-01T21:52:55.114Z",
     "own": "2027-01-01T21:34:57.655Z",
     "why": "@adamscheftermirror.bsky.social: Eagles ruled out DeVonta Smith, Jordan Mailata,"
+   },
+   "athlete": "4218312",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:24:00.000Z"
    }
   },
   "401873157|charleswoods|q": {
@@ -16750,6 +16780,654 @@
    "espn": {
     "seen": "2027-01-01T22:11:29.890Z",
     "own": "2027-01-01T21:50:00.000Z"
+   }
+  },
+  "401873160|mikeevans|out": {
+   "game": "401873160",
+   "start": "2027-01-02T21:30Z",
+   "team": "30",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873160|deebosamuel|out": {
+   "game": "401873160",
+   "start": "2027-01-02T21:30Z",
+   "team": "30",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873160|stribling|q": {
+   "game": "401873160",
+   "start": "2027-01-02T21:30Z",
+   "team": "30",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873158|mikeevans|out": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "24",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873158|deebosamuel|out": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "24",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873158|stribling|q": {
+   "game": "401873158",
+   "start": "2027-01-03T01:00Z",
+   "team": "24",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873164|mikeevans|out": {
+   "game": "401873164",
+   "start": "2027-01-03T18:00Z",
+   "team": "1",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873164|deebosamuel|out": {
+   "game": "401873164",
+   "start": "2027-01-03T18:00Z",
+   "team": "1",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873164|stribling|q": {
+   "game": "401873164",
+   "start": "2027-01-03T18:00Z",
+   "team": "1",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873162|mikeevans|out": {
+   "game": "401873162",
+   "start": "2027-01-03T18:00Z",
+   "team": "5",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873162|deebosamuel|out": {
+   "game": "401873162",
+   "start": "2027-01-03T18:00Z",
+   "team": "5",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873162|stribling|q": {
+   "game": "401873162",
+   "start": "2027-01-03T18:00Z",
+   "team": "5",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873165|mikeevans|out": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "6",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873165|deebosamuel|out": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "6",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873165|stribling|q": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "6",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873165|dawuanesmoot|out": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "19",
+   "name": "Dawuane Smoot",
+   "status": "out",
+   "athlete": "3042476",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:31:00.000Z"
+   }
+  },
+  "401873165|francismauigoa|out": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "19",
+   "name": "Francis Mauigoa",
+   "status": "out",
+   "athlete": "4870914",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:31:00.000Z"
+   }
+  },
+  "401873165|korieblack|out": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "19",
+   "name": "Korie Black",
+   "status": "out",
+   "athlete": "4429281",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:30:00.000Z"
+   }
+  },
+  "401873165|elijahcampbell|out": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "19",
+   "name": "Elijah Campbell",
+   "status": "out",
+   "athlete": "3932901",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:30:00.000Z"
+   }
+  },
+  "401873165|tommydevito|q": {
+   "game": "401873165",
+   "start": "2027-01-03T18:00Z",
+   "team": "19",
+   "name": "Tommy DeVito",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:12:51.000Z",
+    "why": "@rotowirenfl.bsky.social: Tommy DeVito: Listed as questionable for Week 17 \n\n ht"
+   }
+  },
+  "401873166|mikeevans|out": {
+   "game": "401873166",
+   "start": "2027-01-03T18:00Z",
+   "team": "10",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873166|deebosamuel|out": {
+   "game": "401873166",
+   "start": "2027-01-03T18:00Z",
+   "team": "10",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873166|stribling|q": {
+   "game": "401873166",
+   "start": "2027-01-03T18:00Z",
+   "team": "10",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873166|jameldean|q": {
+   "game": "401873166",
+   "start": "2027-01-03T18:00Z",
+   "team": "23",
+   "name": "Jamel Dean",
+   "status": "q",
+   "athlete": "3873935",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T23:03:00.000Z"
+   }
+  },
+  "401873161|mikeevans|out": {
+   "game": "401873161",
+   "start": "2027-01-03T18:00Z",
+   "team": "15",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873161|deebosamuel|out": {
+   "game": "401873161",
+   "start": "2027-01-03T18:00Z",
+   "team": "15",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873161|stribling|q": {
+   "game": "401873161",
+   "start": "2027-01-03T18:00Z",
+   "team": "15",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873163|mikeevans|out": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "20",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873163|deebosamuel|out": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "20",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873163|stribling|q": {
+   "game": "401873163",
+   "start": "2027-01-03T18:00Z",
+   "team": "20",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873159|mikeevans|out": {
+   "game": "401873159",
+   "start": "2027-01-03T18:00Z",
+   "team": "27",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873159|deebosamuel|out": {
+   "game": "401873159",
+   "start": "2027-01-03T18:00Z",
+   "team": "27",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873159|stribling|q": {
+   "game": "401873159",
+   "start": "2027-01-03T18:00Z",
+   "team": "27",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873167|torricellisimpkins|out": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "29",
+   "name": "Torricelli Simpkins III",
+   "status": "out",
+   "athlete": "4696902",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:39:00.000Z"
+   }
+  },
+  "401873167|mikeevans|out": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "29",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873167|deebosamuel|out": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "29",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873167|stribling|q": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "29",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873167|jalenmilroe|q": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "26",
+   "name": "Jalen Milroe",
+   "status": "q",
+   "athlete": "4432734",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T23:02:00.000Z"
+   }
+  },
+  "401873167|demarcuslawrence|out": {
+   "game": "401873167",
+   "start": "2027-01-03T18:00Z",
+   "team": "26",
+   "name": "DeMarcus Lawrence",
+   "status": "out",
+   "athlete": "16802",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T23:01:00.000Z"
+   }
+  },
+  "401873168|jedrickwills|out": {
+   "game": "401873168",
+   "start": "2027-01-03T21:05Z",
+   "team": "22",
+   "name": "Jedrick Wills Jr.",
+   "status": "out",
+   "athlete": "4241482",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:46:00.000Z"
+   }
+  },
+  "401873168|denzelburke|out": {
+   "game": "401873168",
+   "start": "2027-01-03T21:05Z",
+   "team": "22",
+   "name": "Denzel Burke",
+   "status": "out",
+   "athlete": "4432668",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:46:00.000Z"
+   }
+  },
+  "401873168|mikeevans|out": {
+   "game": "401873168",
+   "start": "2027-01-03T21:05Z",
+   "team": "22",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873168|deebosamuel|out": {
+   "game": "401873168",
+   "start": "2027-01-03T21:05Z",
+   "team": "22",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873168|stribling|q": {
+   "game": "401873168",
+   "start": "2027-01-03T21:05Z",
+   "team": "22",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873169|mikeevans|out": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873169|deebosamuel|out": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873169|stribling|q": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873170|stribling|q": {
+   "game": "401873170",
+   "start": "2027-01-03T21:25Z",
+   "team": "25",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873170|jalencarter|out": {
+   "game": "401873170",
+   "start": "2027-01-03T21:25Z",
+   "team": "21",
+   "name": "Jalen Carter",
+   "status": "out",
+   "athlete": "4685759",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T03:59:00.000Z"
+   }
+  },
+  "401873157|mikeevans|out": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Mike Evans",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873157|deebosamuel|out": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Deebo Samuel",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873157|stribling|q": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Stribling",
+   "status": "q",
+   "bluesky": {
+    "seen": "2027-01-01T22:13:41.878Z",
+    "own": "2027-01-01T22:08:31.000Z",
+    "why": "@rotoworld-fb.bsky.social: Evans, Samuel ruled out, Stribling questionable"
+   }
+  },
+  "401873171|seanrhyan|q": {
+   "game": "401873171",
+   "start": "2027-01-05T01:15Z",
+   "team": "9",
+   "name": "Sean Rhyan",
+   "status": "q",
+   "athlete": "4426411",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T22:58:00.000Z"
+   }
+  },
+  "401873171|nikkoremigio|out": {
+   "game": "401873171",
+   "start": "2027-01-05T01:15Z",
+   "team": "34",
+   "name": "Nikko Remigio",
+   "status": "out",
+   "athlete": "4372716",
+   "espn": {
+    "seen": "2027-01-01T23:12:52.174Z",
+    "own": "2027-01-01T03:31:00.000Z"
    }
   }
  }

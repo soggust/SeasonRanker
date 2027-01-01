@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-01T21:56:55.000Z",
+  "rotowirenba.bsky.social": "2027-01-01T23:05:25.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
@@ -5153,6 +5153,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jarrett Allen: Listed as questionable for Saturday \n\n https://www.rotowire.com/basketball/player/jarrett-allen-4122"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63bvrwa4r24|michaelporter|questionable|status",
+   "at": "2027-01-01T22:50:29.000Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63bvrwa4r24",
+   "player": "Michael Porter",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Michael Porter: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/michael-porter-4375"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63bz32dft2f|immanuelquickley|active|status",
+   "at": "2027-01-01T22:52:20.000Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63bz32dft2f",
+   "player": "Immanuel Quickley",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Immanuel Quickley: Will play Friday \n\n https://www.rotowire.com/basketball/player/immanuel-quickley-5201"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63c6tnccu2a|zionwilliamson|active|status",
+   "at": "2027-01-01T22:55:33.000Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63c6tnccu2a",
+   "player": "Zion Williamson",
+   "team": null,
+   "status": "active",
+   "kind": "status",
+   "confidence": 0.6,
+   "text": "Zion Williamson: Upgraded to probable for Saturday \n\n https://www.rotowire.com/basketball/player/zion-williamson-4777"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63cqi3aah2x|walkerkessler|questionable|status",
+   "at": "2027-01-01T23:05:25.000Z",
+   "seen": "2027-01-01T23:16:01.833Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63cqi3aah2x",
+   "player": "Walker Kessler",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Walker Kessler: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/walker-kessler-5644"
   }
  ]
 }
