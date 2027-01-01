@@ -1,82 +1,85 @@
 {
- "at": "2026-12-29T09:25:13.651Z",
+ "at": "2027-01-01T09:50:50.675Z",
  "baseline": {
-  "from": "2026-11-24",
-  "to": "2026-12-22"
+  "from": "2026-11-27",
+  "to": "2026-12-25"
  },
  "checks": [
   {
    "examples": [
-    "401893009:prop:saves:5111"
+    "401891812:prop:saves:3942065",
+    "401893009:prop:saves:5111",
+    "401893034:prop:saves:3036851",
+    "401893036:prop:sog:4697396"
    ],
-   "headline": "430 of 839 graded props (51%) saw the market move away after the bet; beat the close 20%",
+   "headline": "596 of 1158 graded props (51%) saw the market move away after the bet; beat the close 19%",
    "how": "graded props this week: the close a point or more against the side, or the CLV lost (2 points of chance or more); per prop type",
    "id": "C3",
    "metric": "share",
-   "n": 839,
+   "n": 1158,
    "needs": null,
    "rows": [
     {
-     "beat": 0.1973,
-     "ev": -0.0333,
+     "beat": 0.1929,
+     "ev": -0.0327,
      "key": "all",
      "label": "All props",
-     "moved": 430,
-     "n": 839,
-     "share": 0.5125
+     "moved": 596,
+     "n": 1158,
+     "share": 0.5147
     },
     {
-     "beat": 0.0222,
-     "ev": -0.0541,
+     "beat": 0.0526,
+     "ev": -0.0513,
      "key": "prop:saves",
      "label": "Saves",
-     "moved": 36,
-     "n": 56,
-     "share": 0.6429
+     "moved": 46,
+     "n": 70,
+     "share": 0.6571
     },
     {
-     "beat": 0.165,
-     "ev": -0.036,
+     "beat": 0.1657,
+     "ev": -0.0362,
      "key": "prop:pts",
      "label": "Points",
-     "moved": 277,
-     "n": 504,
-     "share": 0.5496
+     "moved": 390,
+     "n": 688,
+     "share": 0.5669
     },
     {
-     "beat": 0.2868,
-     "ev": -0.0248,
+     "beat": 0.2626,
+     "ev": -0.0238,
      "key": "prop:sog",
      "label": "Shots",
-     "moved": 117,
-     "n": 279,
-     "share": 0.4194
+     "moved": 160,
+     "n": 400,
+     "share": 0.4
     }
    ],
    "status": "flag",
    "tested": null,
    "threshold": "watch 45% (25+ props), flag 55% or a beat rate under 42%",
    "title": "Market moved after the bet, the Bot didn't",
-   "value": 0.5125
+   "value": 0.5147
   },
   {
    "examples": [],
-   "headline": "saves: beat the close 2% of 56, mean CLV -2.9 points; all bets 19% of 940",
+   "headline": "saves: beat the close 5% of 70, mean CLV -2.8 points; all bets 18% of 1300",
    "how": "graded this week by market and prop type, against the 28 days before and the last self-check; the return at the close counts the vig, so -4.5% is a flat close at -110",
    "id": "C6",
    "metric": "beat",
-   "n": 940,
+   "n": 1300,
    "needs": null,
    "rows": [
     {
      "base": {
-      "beat": 0.0422,
-      "ev": -0.0563,
-      "n": 295,
-      "prob": -0.0302
+      "beat": 0.038,
+      "ev": -0.0569,
+      "n": 290,
+      "prob": -0.0306
      },
-     "beat": 0.0222,
-     "ev": -0.0541,
+     "beat": 0.0526,
+     "ev": -0.0513,
      "key": "prop:saves",
      "lastWeek": {
       "beat": 0.7308,
@@ -84,19 +87,19 @@
       "n": 29,
       "prob": 0.0084
      },
-     "n": 56,
-     "prob": -0.0294,
+     "n": 70,
+     "prob": -0.0278,
      "status": "flag"
     },
     {
      "base": {
-      "beat": 0.1056,
-      "ev": -0.0268,
-      "n": 189,
-      "prob": -0.0145
+      "beat": 0.1034,
+      "ev": -0.0274,
+      "n": 183,
+      "prob": -0.015
      },
-     "beat": 0.0625,
-     "ev": -0.0275,
+     "beat": 0.0889,
+     "ev": -0.0249,
      "key": "spread",
      "lastWeek": {
       "beat": 0.4815,
@@ -104,19 +107,19 @@
       "n": 30,
       "prob": 0.0012
      },
-     "n": 32,
-     "prob": -0.0168,
+     "n": 45,
+     "prob": -0.0154,
      "status": "flag"
     },
     {
      "base": {
-      "beat": 0.1437,
-      "ev": -0.0242,
-      "n": 199,
-      "prob": -0.0127
+      "beat": 0.1302,
+      "ev": -0.0247,
+      "n": 195,
+      "prob": -0.013
      },
-     "beat": 0.0938,
-     "ev": -0.0249,
+     "beat": 0.1087,
+     "ev": -0.0254,
      "key": "total",
      "lastWeek": {
       "beat": 0.5714,
@@ -124,39 +127,19 @@
       "n": 32,
       "prob": 0.0017
      },
-     "n": 35,
-     "prob": -0.013,
+     "n": 48,
+     "prob": -0.0132,
      "status": "flag"
     },
     {
      "base": {
-      "beat": 0.1804,
-      "ev": -0.0379,
-      "n": 2266,
-      "prob": -0.0234
+      "beat": 0.2816,
+      "ev": -0.0184,
+      "n": 183,
+      "prob": -0.0114
      },
-     "beat": 0.165,
-     "ev": -0.036,
-     "key": "prop:pts",
-     "lastWeek": {
-      "beat": 0.5049,
-      "ev": -0.0669,
-      "n": 367,
-      "prob": 0
-     },
-     "n": 504,
-     "prob": -0.0208,
-     "status": "flag"
-    },
-    {
-     "base": {
-      "beat": 0.2707,
-      "ev": -0.019,
-      "n": 189,
-      "prob": -0.0118
-     },
-     "beat": 0.1818,
-     "ev": -0.021,
+     "beat": 0.1633,
+     "ev": -0.0259,
      "key": "ml",
      "lastWeek": {
       "beat": 0.6296,
@@ -164,19 +147,39 @@
       "n": 32,
       "prob": 0.0043
      },
-     "n": 34,
-     "prob": -0.0114,
+     "n": 49,
+     "prob": -0.0141,
      "status": "flag"
     },
     {
      "base": {
-      "beat": 0.2297,
-      "ev": -0.0293,
-      "n": 1603,
-      "prob": -0.0167
+      "beat": 0.1624,
+      "ev": -0.0399,
+      "n": 2208,
+      "prob": -0.0246
      },
-     "beat": 0.2868,
-     "ev": -0.0248,
+     "beat": 0.1657,
+     "ev": -0.0362,
+     "key": "prop:pts",
+     "lastWeek": {
+      "beat": 0.5049,
+      "ev": -0.0669,
+      "n": 367,
+      "prob": 0
+     },
+     "n": 688,
+     "prob": -0.023,
+     "status": "flag"
+    },
+    {
+     "base": {
+      "beat": 0.2129,
+      "ev": -0.0317,
+      "n": 1573,
+      "prob": -0.018
+     },
+     "beat": 0.2626,
+     "ev": -0.0238,
      "key": "prop:sog",
      "lastWeek": {
       "beat": 0.5874,
@@ -184,8 +187,8 @@
       "n": 306,
       "prob": 0.0047
      },
-     "n": 279,
-     "prob": -0.014,
+     "n": 400,
+     "prob": -0.0135,
      "status": "flag"
     }
    ],
@@ -193,75 +196,75 @@
    "tested": null,
    "threshold": "watch beat under 47% or mean return at the close -6% (20+); flag beat under 44% (25+) or mean CLV under -1 point two weeks running",
    "title": "CLV by bet type",
-   "value": 0.0222
+   "value": 0.0526
   },
   {
    "examples": [],
-   "headline": "Shots Overs: the bets projected +0.17 off (mean - actual, 507 bets) against an all-player bias of +0.03",
+   "headline": "Shots Overs: the bets projected +0.11 off (mean - actual, 511 bets) against an all-player bias of +0.03",
    "how": "each prop fit's all-player bias (projected - actual over every player) against its mean error; the 28 days' graded props' own miss by side and role",
    "id": "C10",
    "metric": "r",
-   "n": 3963,
+   "n": 3988,
    "needs": null,
    "rows": [
     {
-     "allBias": 0.034,
+     "allBias": 0.0335,
      "byRole": [],
      "key": "prop:sog",
      "label": "Shots",
-     "mae": 1.1597,
+     "mae": 1.1621,
      "over": {
-      "bias": 0.1708,
-      "n": 507,
-      "ofMae": 0.1473
+      "bias": 0.1135,
+      "n": 511,
+      "ofMae": 0.0976
      },
-     "r": 0.0293,
+     "r": 0.0288,
      "selection": "over",
      "status": "flag",
      "under": {
-      "bias": -0.0199,
-      "n": 977,
-      "ofMae": -0.0171
+      "bias": 0.0086,
+      "n": 1010,
+      "ofMae": 0.0074
      }
     },
     {
-     "allBias": -0.0155,
+     "allBias": 0.092,
      "byRole": [],
      "key": "prop:saves",
      "label": "Saves",
-     "mae": 5.3163,
+     "mae": 5.3563,
      "over": {
-      "bias": 1.2229,
-      "n": 109,
-      "ofMae": 0.23
+      "bias": 0.89,
+      "n": 110,
+      "ofMae": 0.1662
      },
-     "r": 0.0029,
+     "r": 0.0172,
      "selection": "over",
      "status": "flag",
      "under": {
-      "bias": -1.2535,
-      "n": 167,
-      "ofMae": -0.2358
+      "bias": -1.3303,
+      "n": 161,
+      "ofMae": -0.2484
      }
     },
     {
-     "allBias": 0.0207,
+     "allBias": 0.0221,
      "byRole": [],
      "key": "prop:pts",
      "label": "Points",
-     "mae": 0.6565,
+     "mae": 0.6528,
      "over": {
-      "bias": 0.0238,
-      "n": 840,
-      "ofMae": 0.0363
+      "bias": 0.0393,
+      "n": 821,
+      "ofMae": 0.0603
      },
-     "r": 0.0315,
+     "r": 0.0339,
      "selection": null,
      "status": "ok",
      "under": {
-      "bias": 0.0366,
-      "n": 1363,
-      "ofMae": 0.0557
+      "bias": 0.0283,
+      "n": 1375,
+      "ofMae": 0.0433
      }
     }
    ],
@@ -269,170 +272,186 @@
    "tested": 3,
    "threshold": "watch the all-player bias 10% of the error; flag 25%, or the bets' own miss 3x it the way that hurts their side (25+)",
    "title": "All-player and selection bias",
-   "value": 0.0293
+   "value": 0.0288
   },
   {
    "examples": [
-    "401892837:prop:pts:3069352",
-    "401892837:prop:pts:3899938",
-    "401892837:prop:pts:5229176",
-    "401892837:prop:pts:3998",
-    "401892837:prop:pts:3904183"
+    "401892858:prop:sog:5831",
+    "401892858:prop:pts:4968",
+    "401892858:prop:pts:4755684",
+    "401892858:prop:sog:3942905",
+    "401892858:prop:sog:5216858"
    ],
-   "headline": "Worst cell opponent: SEA: 66 won vs 81.5 expected (z -2.65) on 146 bets, ROI -22.1%",
+   "headline": "Worst cell opponent: SEA: 59.3 won vs 76.4 expected (z -2.96) on 141 bets, ROI -21.0%",
    "how": "graded in the 28 days, by team, opponent, player, home or away, role depth, the vacated term, teammates out or questionable, back-to-backs, a backup QB, the weather, the lead time, the start hour, the prices, the band, the guard and the disruption",
    "id": "C7",
    "metric": "z",
-   "n": 4491,
+   "n": 4518,
    "needs": null,
    "rows": [
     {
      "dim": "opponent",
-     "e": 81.5422,
+     "e": 76.4023,
      "key": "opponent: SEA",
-     "n": 146,
-     "profit": -16.112,
-     "roi": -0.2207,
+     "n": 141,
+     "profit": -15.231,
+     "roi": -0.2101,
      "status": "watch",
      "value": "SEA",
-     "w": 66,
-     "z": -2.6541
+     "w": 59.3,
+     "z": -2.9595
     },
     {
      "dim": "player",
-     "e": 5.302,
-     "key": "player: Dylan Larkin",
-     "n": 11,
-     "profit": -4.565,
-     "roi": -0.83,
+     "e": 5.4026,
+     "key": "player: Nick Schmaltz",
+     "n": 10,
+     "profit": -4.177,
+     "roi": -0.8354,
      "status": "watch",
-     "value": "Dylan Larkin",
+     "value": "Nick Schmaltz",
      "w": 1,
-     "z": -2.6134
+     "z": -2.8114
     },
     {
      "dim": "player",
-     "e": 5.3719,
+     "e": 5.6991,
      "key": "player: Damon Severson",
-     "n": 8,
-     "profit": -2.628,
-     "roi": -0.657,
+     "n": 9,
+     "profit": -3.128,
+     "roi": -0.6951,
      "status": "watch",
      "value": "Damon Severson",
      "w": 2,
-     "z": -2.5455
+     "z": -2.6322
     },
     {
      "dim": "player",
-     "e": 4.3466,
-     "key": "player: Nick Schmaltz",
-     "n": 8,
-     "profit": -3.177,
-     "roi": -0.7942,
+     "e": 4.7996,
+     "key": "player: Dylan Larkin",
+     "n": 10,
+     "profit": -4.065,
+     "roi": -0.813,
      "status": "ok",
-     "value": "Nick Schmaltz",
+     "value": "Dylan Larkin",
      "w": 1,
-     "z": -2.3924
+     "z": -2.4226
     },
     {
-     "dim": "team",
-     "e": 5.4683,
-     "key": "team: UTA",
-     "n": 10,
-     "profit": -3.905,
-     "roi": -0.71,
+     "dim": "player",
+     "e": 4.0933,
+     "key": "player: Matthew Tkachuk",
+     "n": 8,
+     "profit": -3.175,
+     "roi": -0.7937,
      "status": "ok",
-     "value": "UTA",
-     "w": 2,
-     "z": -2.2837
+     "value": "Matthew Tkachuk",
+     "w": 1,
+     "z": -2.233
     }
    ],
    "status": "watch",
-   "tested": 399,
+   "tested": 392,
    "threshold": "many cells tested: watch z -2.5, flag z -3 (cells of 8+)",
    "title": "Loss clusters",
-   "value": -2.6541
+   "value": -2.9595
   },
   {
    "examples": [],
-   "headline": "practice stake: beat the fair close % over graded spread bets, under %: 25 of 954 bets placed this week (3%) against 1% before",
+   "headline": "practice stake: beat the fair close % over graded spread bets, under %: 36 of 1315 bets placed this week (3%) against 1% before",
    "how": "placed this week against the 28 days before: the bets a guard cut to a half unit, by kind",
    "id": "C8",
    "metric": "ratio",
-   "n": 954,
+   "n": 1315,
    "needs": [
     "state.tallies (the guards' skips by day: the Bot keeps only the bets it placed)"
    ],
    "rows": [
     {
      "key": "practice stake: beat the fair close % over graded spread bets, under %",
-     "n": 25,
-     "ratio": 2.1962,
-     "share": 0.0262,
-     "shareBase": 0.0119,
-     "status": "watch"
-    },
-    {
-     "key": "no odds api price",
-     "n": 21,
-     "ratio": 2.4454,
-     "share": 0.022,
-     "shareBase": 0.009,
+     "n": 36,
+     "ratio": 2.0272,
+     "share": 0.0274,
+     "shareBase": 0.0135,
      "status": "watch"
     },
     {
      "key": "total:under: the bot's own bets there u flat on",
-     "n": 17,
-     "ratio": 3.405,
-     "share": 0.0178,
-     "shareBase": 0.0052,
+     "n": 18,
+     "ratio": 2.2806,
+     "share": 0.0137,
+     "shareBase": 0.006,
      "status": "watch"
     },
     {
      "key": "sog prop:sog:over: the bot's own bets there u flat on",
-     "n": 106,
-     "ratio": 1.8689,
-     "share": 0.1111,
-     "shareBase": 0.0595,
+     "n": 126,
+     "ratio": 1.6079,
+     "share": 0.0958,
+     "shareBase": 0.0596,
      "status": "ok"
     },
     {
      "key": "line moved",
-     "n": 31,
-     "ratio": 1.0488,
-     "share": 0.0325,
-     "shareBase": 0.031,
+     "n": 44,
+     "ratio": 1.1311,
+     "share": 0.0335,
+     "shareBase": 0.0296,
+     "status": "ok"
+    },
+    {
+     "key": "no odds api price",
+     "n": 22,
+     "ratio": 1.6605,
+     "share": 0.0167,
+     "shareBase": 0.0101,
      "status": "ok"
     },
     {
      "key": "ml:home: the bot's own bets there u flat on",
-     "n": 13,
-     "ratio": 0.9863,
-     "share": 0.0136,
-     "shareBase": 0.0138,
+     "n": 17,
+     "ratio": 0.9727,
+     "share": 0.0129,
+     "shareBase": 0.0133,
      "status": "ok"
     },
     {
      "key": "starter not confirmed",
-     "n": 10,
-     "ratio": 1.4307,
-     "share": 0.0105,
-     "shareBase": 0.0073,
+     "n": 12,
+     "ratio": 1.2163,
+     "share": 0.0091,
+     "shareBase": 0.0075,
      "status": "ok"
     },
     {
      "key": "clears only at bally bet price",
      "n": 2,
-     "ratio": 2.5037,
-     "share": 0.0021,
-     "shareBase": 0.0008,
+     "ratio": 1.7738,
+     "share": 0.0015,
+     "shareBase": 0.0009,
+     "status": "ok"
+    },
+    {
+     "key": "arttu hyry day-to-day",
+     "n": 1,
+     "ratio": null,
+     "share": 0.0008,
+     "shareBase": 0,
+     "status": "ok"
+    },
+    {
+     "key": "clears only at betrivers price",
+     "n": 1,
+     "ratio": 0.2729,
+     "share": 0.0008,
+     "shareBase": 0.0028,
      "status": "ok"
     },
     {
      "key": "erik haula day-to-day",
      "n": 1,
      "ratio": null,
-     "share": 0.001,
+     "share": 0.0008,
      "shareBase": 0,
      "status": "ok"
     },
@@ -440,24 +459,48 @@
      "key": "matt roy day-to-day",
      "n": 1,
      "ratio": null,
-     "share": 0.001,
+     "share": 0.0008,
      "shareBase": 0,
      "status": "ok"
     },
     {
      "key": "news pending",
      "n": 1,
-     "ratio": 0.0257,
-     "share": 0.001,
-     "shareBase": 0.0408,
+     "ratio": 0.0182,
+     "share": 0.0008,
+     "shareBase": 0.0418,
      "status": "ok"
     },
     {
      "key": "practice stake: beat the fair close % over graded spread bets, under %; clears only at betrivers price",
      "n": 1,
      "ratio": null,
-     "share": 0.001,
+     "share": 0.0008,
      "shareBase": 0,
+     "status": "ok"
+    },
+    {
+     "key": "practice stake: beat the fair close % over graded spread bets, under %; clears only at espn bet price",
+     "n": 1,
+     "ratio": 1.7738,
+     "share": 0.0008,
+     "shareBase": 0.0004,
+     "status": "ok"
+    },
+    {
+     "key": "practice stake: beat the fair close % over graded spread bets, under %; clears only at hard rock bet price",
+     "n": 1,
+     "ratio": 3.5475,
+     "share": 0.0008,
+     "shareBase": 0.0002,
+     "status": "ok"
+    },
+    {
+     "key": "questionable",
+     "n": 1,
+     "ratio": 1.1825,
+     "share": 0.0008,
+     "shareBase": 0.0006,
      "status": "ok"
     },
     {
@@ -513,15 +556,7 @@
      "n": 0,
      "ratio": 0,
      "share": 0,
-     "shareBase": 0.001,
-     "status": "ok"
-    },
-    {
-     "key": "clears only at betrivers price",
-     "n": 0,
-     "ratio": 0,
-     "share": 0,
-     "shareBase": 0.0027,
+     "shareBase": 0.0006,
      "status": "ok"
     },
     {
@@ -537,7 +572,7 @@
      "n": 0,
      "ratio": 0,
      "share": 0,
-     "shareBase": 0.0013,
+     "shareBase": 0.0009,
      "status": "ok"
     },
     {
@@ -613,14 +648,6 @@
      "status": "ok"
     },
     {
-     "key": "mattias samuelsson day-to-day; sog prop:sog:over: the bot's own bets there u flat on",
-     "n": 0,
-     "ratio": 0,
-     "share": 0,
-     "shareBase": 0.0002,
-     "status": "ok"
-    },
-    {
      "key": "owen tippett day-to-day",
      "n": 0,
      "ratio": 0,
@@ -645,31 +672,7 @@
      "status": "ok"
     },
     {
-     "key": "practice stake: beat the fair close % over graded spread bets, under %; clears only at espn bet price",
-     "n": 0,
-     "ratio": 0,
-     "share": 0,
-     "shareBase": 0.0004,
-     "status": "ok"
-    },
-    {
      "key": "practice stake: beat the fair close % over graded spread bets, under %; clears only at fanduel price",
-     "n": 0,
-     "ratio": 0,
-     "share": 0,
-     "shareBase": 0.0006,
-     "status": "ok"
-    },
-    {
-     "key": "practice stake: beat the fair close % over graded spread bets, under %; clears only at hard rock bet price",
-     "n": 0,
-     "ratio": 0,
-     "share": 0,
-     "shareBase": 0.0002,
-     "status": "ok"
-    },
-    {
-     "key": "questionable",
      "n": 0,
      "ratio": 0,
      "share": 0,
@@ -713,11 +716,11 @@
    "tested": null,
    "threshold": "watch twice the baseline share (10+ bets); flag 3x and a quarter of placements, or a new kind on 20+",
    "title": "Guards cutting unusually often",
-   "value": 2.1962
+   "value": 2.0272
   },
   {
    "examples": [],
-   "headline": "context: Home stand opener: 12 changes this week; 200 changelog entries this week",
+   "headline": "context: Home stand opener: 8 changes this week; 200 changelog entries this week",
    "how": "the day's last state.json for 35 days (git), the week's start against now; the changelog's entries this week verbatim",
    "id": "C9",
    "metric": "changes",
@@ -727,30 +730,38 @@
     {
      "key": "changelog:context: Home stand opener",
      "label": "context: Home stand opener",
-     "n": 12,
-     "status": "watch",
-     "what": "12 changes this week"
-    },
-    {
-     "key": "changelog:context: Long road trip",
-     "label": "context: Long road trip",
      "n": 8,
      "status": "watch",
      "what": "8 changes this week"
     },
     {
-     "key": "changelog:context: Off a blowout loss",
-     "label": "context: Off a blowout loss",
+     "key": "changelog:live calibration: pts|over|0.5",
+     "label": "live calibration: pts|over|0.5",
      "n": 7,
      "status": "watch",
      "what": "7 changes this week"
     },
     {
+     "key": "changelog:live calibration: sog|over|2.5",
+     "label": "live calibration: sog|over|2.5",
+     "n": 9,
+     "status": "watch",
+     "what": "9 changes this week"
+    },
+    {
      "key": "changelog:Open bets priced again on news",
      "label": "Open bets priced again on news",
-     "n": 74,
+     "n": 99,
      "status": "watch",
-     "what": "74 changes this week"
+     "what": "99 changes this week"
+    },
+    {
+     "from": 0.25,
+     "key": "prop:sog:vc",
+     "label": "Shots vc",
+     "status": "watch",
+     "to": 0,
+     "what": "term dropped"
     },
     {
      "days": 28,
@@ -799,7 +810,7 @@
      "key": "term:density7",
      "label": "Games in 7 days",
      "status": "watch",
-     "to": 0.0001,
+     "to": 0.0002,
      "what": "size moved half"
     },
     {
@@ -814,7 +825,7 @@
     },
     {
      "days": 28,
-     "from": 0.0001,
+     "from": 0,
      "keptDays": 28,
      "key": "term:letdown",
      "label": "Off a blowout win",
@@ -840,7 +851,7 @@
      "label": "Long road trip",
      "status": "watch",
      "to": 0,
-     "what": "sign flipped"
+     "what": "size moved half"
     },
     {
      "days": 28,
@@ -859,340 +870,390 @@
      "key": "term:tzMove",
      "label": "Time zones crossed",
      "status": "watch",
-     "to": -0.0001,
+     "to": -0.0002,
      "what": "size moved half"
     },
     {
      "days": 28,
-     "from": null,
-     "keptDays": 13,
+     "from": 0.42,
+     "keptDays": 15,
      "key": "term:xgEdge",
      "label": "Expected goals",
      "status": "watch",
      "to": 0.64,
-     "what": "kept now"
+     "what": "size moved half"
     },
     {
-     "from": 0,
-     "key": "prop:pts:b",
-     "label": "Points b",
+     "days": 28,
+     "from": 0.29,
+     "keptDays": 8,
+     "key": "term:xgT",
+     "label": "Expected goals (total)",
+     "status": "watch",
+     "to": 0.45,
+     "what": "size moved half"
+    },
+    {
+     "from": 1.002,
+     "key": "prop:pts:scale",
+     "label": "Points scale",
+     "status": "info",
+     "to": 1,
+     "what": "refit"
+    },
+    {
+     "from": 1,
+     "key": "prop:saves:a",
+     "label": "Saves a",
      "status": "info",
      "to": 0.5,
      "what": "refit"
     },
     {
-     "from": 1.008,
-     "key": "prop:pts:scale",
-     "label": "Points scale",
-     "status": "info",
-     "to": 0.998,
-     "what": "refit"
-    },
-    {
-     "from": 0.986,
-     "key": "prop:saves:scale",
-     "label": "Saves scale",
-     "status": "info",
-     "to": 0.983,
-     "what": "refit"
-    },
-    {
-     "from": 1.021,
-     "key": "prop:sog:scale",
-     "label": "Shots scale",
-     "status": "info",
-     "to": 1.022,
-     "what": "refit"
-    },
-    {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0,
+     "at": "2026-12-31T22:10:06.327Z",
+     "from": 0.0001,
      "key": "log:0",
-     "label": "context: Games in 7 days",
+     "label": "context: Home stand opener",
      "status": "info",
      "to": 0.0001,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "on 1428 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.4%)"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0,
+     "at": "2026-12-31T22:10:06.327Z",
+     "from": -0.0001,
      "key": "log:1",
-     "label": "context: Long road trip",
+     "label": "context: Off a blowout win (total)",
      "status": "info",
-     "to": 0,
+     "to": -0.0001,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "on 1428 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.4%)"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0,
+     "at": "2026-12-31T23:15:24.710Z",
+     "from": 0.0001,
      "key": "log:2",
      "label": "context: Home stand opener",
      "status": "info",
      "to": 0.0001,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "on 1428 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.8% right (56.4%)"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0,
+     "at": "2026-12-31T23:15:24.710Z",
+     "from": -0.0599,
      "key": "log:3",
-     "label": "context: Expected goals",
+     "label": "live calibration: sog|over|2.5",
      "status": "info",
-     "to": 0.64,
+     "to": -0.024,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "634 graded rows of its own (own shift -0.024: fit on the older 443, the newest 191's log loss 0 lower with it, target -0.0594), the rest pooled from its line class, at most 0.03 a rung a run"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": -0.46,
+     "at": "2027-01-01T00:32:15.120Z",
+     "from": -0.0338,
      "key": "log:4",
-     "label": "context: Goalies (total)",
+     "label": "live calibration: pts|over|0.5",
      "status": "info",
-     "to": -0.61,
+     "to": -0.0618,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "2618 graded rows of its own (own shift -0.0618: fit on the older 1832, the newest 786's log loss 0.0003 lower with it, target -0.0618), the rest pooled from its line class, at most 0.03 a rung a run"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0,
+     "at": "2027-01-01T00:32:15.120Z",
+     "from": -0.024,
      "key": "log:5",
+     "label": "live calibration: sog|over|2.5",
+     "status": "info",
+     "to": 0,
+     "what": "changelog",
+     "why": "634 graded rows: no held-out gain"
+    },
+    {
+     "at": "2027-01-01T00:32:15.120Z",
+     "from": 29,
+     "key": "log:6",
+     "label": "Open bets priced again on news",
+     "status": "info",
+     "to": 19,
+     "what": "changelog",
+     "why": "What they were priced on changed before the start: NYR @ DAL: NYR out list (-Oliver Bjorkstrand, -Igor Shesterkin) | BOS @ CHI: BOS goalie (Jeremy Swayman or Michael DiPietro) | NJ @ ANA: ANA goalie (Laurent Brossoit confirmed) | MIN @ PIT: PIT goalie (Sergei Murashov or Arturs Silovs)"
+    },
+    {
+     "at": "2027-01-01T00:53:04.791Z",
+     "from": 19,
+     "key": "log:7",
+     "label": "Open bets priced again on news",
+     "status": "info",
+     "to": 10,
+     "what": "changelog",
+     "why": "What they were priced on changed before the start: NYR @ DAL: NYR out list (+Oliver Bjorkstrand, +Igor Shesterkin)"
+    },
+    {
+     "at": "2027-01-01T01:14:16.550Z",
+     "from": 20,
+     "key": "log:8",
+     "label": "Open bets priced again on news",
+     "status": "info",
+     "to": 20,
+     "what": "changelog",
+     "why": "What they were priced on changed before the start: NYR @ DAL: NYR out list (-Oliver Bjorkstrand, -Igor Shesterkin)"
+    },
+    {
+     "at": "2027-01-01T02:07:50.072Z",
+     "from": 0,
+     "key": "log:9",
      "label": "context: Altitude (total)",
      "status": "info",
      "to": 0,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "on 1429 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.8% right (56.3%)"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0,
-     "key": "log:6",
-     "label": "context: Off a blowout win (total)",
+     "at": "2027-01-01T03:44:43.303Z",
+     "from": -0.0001,
+     "key": "log:10",
+     "label": "context: Off a blowout loss",
      "status": "info",
      "to": -0.0001,
      "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
+     "why": "on 1430 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.8% right (56.3%)"
     },
     {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0.31,
-     "key": "log:7",
-     "label": "context: Expected goals (total)",
-     "status": "info",
-     "to": 0.43,
-     "what": "changelog",
-     "why": "on 1412 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.9% right (56.5%)"
-    },
-    {
-     "at": "2026-12-29T02:49:46.665Z",
-     "from": 0.05,
-     "key": "log:8",
-     "label": "spread trust in the Bot",
-     "status": "info",
-     "to": 0.1,
-     "what": "changelog",
-     "why": "best fit to 513 graded spread bets (backtest and live) and 348 closing lines, 515 games' worth (log loss 0.6433)"
-    },
-    {
-     "at": "2026-12-29T03:38:04.361Z",
-     "from": -0.0638,
-     "key": "log:9",
-     "label": "live calibration: pts|over|0.5",
-     "status": "info",
-     "to": -0.0338,
-     "what": "changelog",
-     "why": "2538 graded rows of its own (own shift -0.0338: fit on the older 1776, the newest 762's log loss -0.0004 lower with it, target -0.0562), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-12-29T06:42:09.369Z",
-     "from": -0.0593,
-     "key": "log:10",
-     "label": "live calibration: sog|over|2.5",
-     "status": "info",
-     "to": -0.093,
-     "what": "changelog",
-     "why": "617 graded rows of its own (own shift -0.0379: fit on the older 431, the newest 186's log loss 0.0002 lower with it, target -0.0379), the rest pooled from its line class, at most 0.03 a rung a run"
-    },
-    {
-     "at": "2026-12-29T06:42:09.369Z",
-     "from": -0.0194,
+     "at": "2027-01-01T03:44:43.303Z",
+     "from": 0,
      "key": "log:11",
-     "label": "live calibration: sog|under|2.5",
+     "label": "context: Altitude (total)",
      "status": "info",
-     "to": -0.0551,
+     "to": 0,
      "what": "changelog",
-     "why": "934 graded rows of its own (own shift 0), the rest pooled from its line class, at most 0.03 a rung a run"
+     "why": "on 1430 games it hadn't seen: margins off by 2.12 (2.14 without the context), totals by 1.83 (1.84), winners 57.8% right (56.3%)"
     }
    ],
    "status": "watch",
    "tested": null,
    "threshold": "info; watch a term changed or more than 6 changelog entries of one kind; flag a term kept 3 weeks of 4 now dropped, or a trust gone to 0",
    "title": "Fitted terms, params and trust",
-   "value": 16
+   "value": 18
   },
   {
    "examples": [],
-   "headline": "games: the bets moved against did worse against the Book than the rest (z -2.68): cut their stake or pass",
-   "how": "every graded bet and CHECK: the line's move from its open to when it was bet, its side's way (a prop's line, a game's spread, total or moneyline chance, as C2; a prop's unmoved line by its fair chance's move, 2.5 points or more, where its open price was kept, since 2026-10-13: before that a prop's move is its line's alone, so 'unmoved' holds the ones the market moved by the price only, most of the NHL's at 0.5 and 1.5), the record against the Book's fair chance (overBook: won less the chance, a bet, weighted as zOf); by the hours before the start it was placed, the CLV chance (clvProb, its standard error clvSe) and the share that beat the close. Never applied: it says where to look",
-   "id": "C19",
-   "metric": "graded",
-   "n": 13830,
+   "headline": "Shots said 64%, was 71% (172 in the fit's check)",
+   "how": "the 28 days' published bets by the band they were published at, against the chance they were published with; the prop fits' calibration rows",
+   "id": "C11",
+   "metric": "z",
+   "n": 782,
    "needs": null,
    "rows": [
     {
-     "beat": 0.1285,
-     "clvN": 923,
-     "clvProb": -0.0259,
+     "key": "prop:sog:0.6",
+     "label": "Shots said 64%",
+     "n": 172,
+     "off": 0.0732,
+     "said": 0.6361,
+     "status": "watch",
+     "was": 0.7093
+    },
+    {
+     "key": "prop:sog:0.7",
+     "label": "Shots said 74%",
+     "n": 52,
+     "off": 0.1105,
+     "said": 0.7357,
+     "status": "watch",
+     "was": 0.8462
+    },
+    {
+     "e": 375.1525,
+     "key": "medium",
+     "label": "LIKE",
+     "n": 765,
+     "profit": -8.738,
+     "roi": -0.0228,
+     "status": "ok",
+     "w": 361.2,
+     "z": -1.0271
+    },
+    {
+     "e": 8.9454,
+     "key": "high",
+     "label": "LOVE",
+     "n": 17,
+     "profit": -0.861,
+     "roi": -0.0253,
+     "status": "ok",
+     "w": 9,
+     "z": 0.0267
+    }
+   ],
+   "status": "watch",
+   "tested": null,
+   "threshold": "watch a band's z -2 (10+) or a prop fit's calibration row off 7 points (30+); flag LOVE or LOCK at z -2 (20+)",
+   "title": "Band calibration",
+   "value": null
+  },
+  {
+   "examples": [],
+   "headline": "games: the bets moved against did worse against the Book than the rest (z -2.93): cut their stake or pass",
+   "how": "every graded bet and CHECK: the line's move from its open to when it was bet, its side's way (a prop's line, a game's spread, total or moneyline chance, as C2; a prop's unmoved line by its fair chance's move, 2.5 points or more, where its open price was kept, since 2026-10-13: before that a prop's move is its line's alone, so 'unmoved' holds the ones the market moved by the price only, most of the NHL's at 0.5 and 1.5), the record against the Book's fair chance (overBook: won less the chance, a bet, weighted as zOf); by the hours before the start it was placed, the CLV chance (clvProb, its standard error clvSe) and the share that beat the close. Never applied: it says where to look",
+   "id": "C19",
+   "metric": "graded",
+   "n": 14463,
+   "needs": null,
+   "rows": [
+    {
+     "beat": 0.1243,
+     "clvN": 969,
+     "clvProb": -0.026,
      "clvSe": 0.0007,
-     "e": 522.1672,
+     "e": 547.7977,
      "key": "bets props: moved against",
-     "n": 991,
-     "overBook": 0.0331,
-     "profit": 4.489,
-     "roi": 0.009,
-     "w": 554.9,
-     "z": 2.1135
+     "n": 1040,
+     "overBook": 0.0261,
+     "profit": -2.337,
+     "roi": -0.0045,
+     "w": 574.9,
+     "z": 1.708
     },
     {
-     "beat": 0.1667,
-     "clvN": 9083,
+     "beat": 0.1666,
+     "clvN": 9501,
      "clvProb": -0.0239,
-     "clvSe": 0.0003,
-     "e": 4914.2355,
+     "clvSe": 0.0002,
+     "e": 5153.052,
      "key": "bets props: unmoved",
-     "n": 9242,
-     "overBook": -0.0006,
-     "profit": -200.588,
-     "roi": -0.0425,
-     "w": 4908.5,
-     "z": -0.1224
+     "n": 9667,
+     "overBook": -0.0016,
+     "profit": -217.63,
+     "roi": -0.0441,
+     "w": 5137.8,
+     "z": -0.3184
     },
     {
-     "beat": 0.1758,
-     "clvN": 8398,
+     "beat": 0.1752,
+     "clvN": 8816,
      "clvProb": -0.0232,
      "clvSe": 0.0003,
-     "e": 4568.9114,
+     "e": 4807.7278,
      "key": "bets props: unmoved, its price too",
-     "n": 8545,
-     "overBook": 0.0025,
-     "profit": -158.493,
-     "roi": -0.0367,
-     "w": 4589.9,
-     "z": 0.4661
+     "n": 8970,
+     "overBook": 0.0013,
+     "profit": -175.535,
+     "roi": -0.0387,
+     "w": 4819.2,
+     "z": 0.2487
     },
     {
-     "beat": 0.2693,
-     "clvN": 1776,
-     "clvProb": -0.018,
+     "beat": 0.2709,
+     "clvN": 1864,
+     "clvProb": -0.0176,
      "clvSe": 0.0006,
-     "e": 946.6228,
+     "e": 992.7254,
      "key": "bets props: moved with",
-     "n": 1856,
-     "overBook": -0.009,
-     "profit": -45.942,
-     "roi": -0.0483,
-     "w": 929.9,
-     "z": -0.7871
+     "n": 1944,
+     "overBook": -0.0061,
+     "profit": -42.524,
+     "roi": -0.0427,
+     "w": 980.9,
+     "z": -0.5438
     },
     {
-     "beat": 0.4021,
-     "clvN": 199,
-     "clvProb": -0.0066,
+     "beat": 0.4109,
+     "clvN": 208,
+     "clvProb": -0.0056,
      "clvSe": 0.0015,
-     "e": 94.4301,
+     "e": 98.207,
      "key": "bets props: moved with, past the limit",
-     "n": 234,
-     "overBook": -0.0091,
-     "profit": -3.297,
-     "roi": -0.0282,
-     "w": 92.3,
-     "z": -0.2848
+     "n": 243,
+     "overBook": -0.0037,
+     "profit": -2.097,
+     "roi": -0.0173,
+     "w": 97.3,
+     "z": -0.119
     },
     {
-     "beat": 0.114,
-     "clvN": 200,
+     "beat": 0.1111,
+     "clvN": 205,
      "clvProb": -0.0168,
      "clvSe": 0.001,
-     "e": 103.7841,
+     "e": 106.8371,
      "key": "bets games: moved against",
-     "n": 207,
-     "overBook": -0.0879,
-     "profit": -21.572,
-     "roi": -0.2026,
-     "w": 86.2,
-     "z": -2.568
+     "n": 212,
+     "overBook": -0.0909,
+     "profit": -22.28,
+     "roi": -0.2044,
+     "w": 88.2,
+     "z": -2.6887
     },
     {
-     "beat": 0.1178,
-     "clvN": 1014,
-     "clvProb": -0.0143,
+     "beat": 0.1176,
+     "clvN": 1058,
+     "clvProb": -0.0142,
      "clvSe": 0.0004,
-     "e": 536.427,
+     "e": 558.4508,
      "key": "bets games: unmoved",
-     "n": 1058,
-     "overBook": 0.0065,
-     "profit": -19.577,
-     "roi": -0.0362,
-     "w": 543.1,
-     "z": 0.4251
+     "n": 1102,
+     "overBook": 0.009,
+     "profit": -17.45,
+     "roi": -0.031,
+     "w": 568.1,
+     "z": 0.6024
     },
     {
-     "beat": 0.195,
-     "clvN": 327,
-     "clvProb": -0.0121,
-     "clvSe": 0.0016,
-     "e": 171.6814,
+     "beat": 0.1917,
+     "clvN": 348,
+     "clvProb": -0.0124,
+     "clvSe": 0.0015,
+     "e": 182.3874,
      "key": "bets games: moved with",
-     "n": 336,
-     "overBook": 0.0207,
-     "profit": -1.591,
-     "roi": -0.0093,
-     "w": 178.5,
-     "z": 0.7702
+     "n": 357,
+     "overBook": 0.0327,
+     "profit": 3.339,
+     "roi": 0.0184,
+     "w": 193.8,
+     "z": 1.2504
     },
     {
-     "beat": 0.2028,
-     "clvN": 149,
-     "clvProb": -0.0087,
-     "clvSe": 0.001,
-     "e": 76.2103,
+     "beat": 0.2,
+     "clvN": 156,
+     "clvProb": -0.0091,
+     "clvSe": 0.0009,
+     "e": 79.5629,
      "key": "bets games: moved with, past the limit",
-     "n": 158,
-     "overBook": 0.0284,
-     "profit": -0.561,
-     "roi": -0.007,
-     "w": 80.6,
-     "z": 0.7216
+     "n": 165,
+     "overBook": 0.0374,
+     "profit": 0.914,
+     "roi": 0.0109,
+     "w": 85.6,
+     "z": 0.9699
     },
     {
      "beat": null,
      "clvN": 0,
      "clvProb": null,
      "clvSe": null,
-     "e": 0.8751,
+     "e": 0.4892,
      "key": "CHECKs games: unmoved",
-     "n": 2,
-     "overBook": 0.0625,
-     "profit": 0.33,
-     "roi": 0.165,
-     "w": 1,
-     "z": 0.1782
+     "n": 1,
+     "overBook": -0.4892,
+     "profit": -1,
+     "roi": -1,
+     "w": 0,
+     "z": -0.9786
     },
     {
-     "beat": 0.2018,
-     "clvN": 9912,
+     "beat": 0.2004,
+     "clvN": 10464,
      "clvProb": -0.0213,
      "clvSe": 0.0002,
-     "e": 5388.1534,
+     "e": 5698.703,
      "key": "bets props: placed 0-3h before",
-     "n": 10177,
-     "overBook": 0.0024,
-     "profit": -166.973,
-     "roi": -0.0324,
-     "w": 5412.9,
-     "z": 0.5019
+     "n": 10739,
+     "overBook": 0.0014,
+     "profit": -187.423,
+     "roi": -0.0344,
+     "w": 5713.2,
+     "z": 0.2863
     },
     {
      "beat": 0.0558,
@@ -1237,66 +1298,66 @@
      "z": -0.6579
     },
     {
-     "clvZ": -15.3844,
+     "clvZ": -15.5217,
      "key": "bets props: 6h or more before, against later",
-     "n": 12089,
-     "recordZ": -0.8554
+     "n": 12651,
+     "recordZ": -0.7973
     },
     {
      "beat": 0.1022,
-     "clvN": 565,
+     "clvN": 594,
      "clvProb": -0.0157,
-     "clvSe": 0.001,
-     "e": 290.6956,
+     "clvSe": 0.0009,
+     "e": 305.3063,
      "key": "bets games: placed 0-3h before",
-     "n": 583,
-     "overBook": 0.0081,
-     "profit": -5.565,
-     "roi": -0.019,
-     "w": 295.3,
-     "z": 0.3951
+     "n": 612,
+     "overBook": 0.0117,
+     "profit": -2.619,
+     "roi": -0.0085,
+     "w": 312.3,
+     "z": 0.5854
     },
     {
-     "beat": 0.1459,
-     "clvN": 436,
+     "beat": 0.1412,
+     "clvN": 450,
      "clvProb": -0.0127,
-     "clvSe": 0.0007,
-     "e": 230.5297,
+     "clvSe": 0.0006,
+     "e": 237.983,
      "key": "bets games: placed 3-6h before",
-     "n": 453,
-     "overBook": -0.0001,
-     "profit": -10.127,
-     "roi": -0.0443,
-     "w": 230.5,
-     "z": -0.0029
+     "n": 467,
+     "overBook": 0.0011,
+     "profit": -9.545,
+     "roi": -0.0405,
+     "w": 238.5,
+     "z": 0.0495
     },
     {
-     "beat": 0.1353,
-     "clvN": 409,
-     "clvProb": -0.0135,
+     "beat": 0.1357,
+     "clvN": 430,
+     "clvProb": -0.0136,
      "clvSe": 0.0007,
-     "e": 221.86,
+     "e": 232.2006,
      "key": "bets games: placed 6-12h before",
-     "n": 427,
-     "overBook": -0.0194,
-     "profit": -21.295,
-     "roi": -0.0959,
-     "w": 213.8,
-     "z": -0.8095
+     "n": 448,
+     "overBook": -0.0118,
+     "profit": -19.018,
+     "roi": -0.0818,
+     "w": 227.1,
+     "z": -0.5009
     },
     {
-     "beat": 0.25,
-     "clvN": 77,
-     "clvProb": -0.0135,
-     "clvSe": 0.0025,
-     "e": 41.5996,
+     "beat": 0.2561,
+     "clvN": 83,
+     "clvProb": -0.0134,
+     "clvSe": 0.0024,
+     "e": 44.9777,
      "key": "bets games: placed 12-24h before",
-     "n": 83,
-     "overBook": -0.0052,
-     "profit": -2.153,
-     "roi": -0.0519,
-     "w": 41.2,
-     "z": -0.0929
+     "n": 89,
+     "overBook": 0.0027,
+     "profit": -1.609,
+     "roi": -0.0362,
+     "w": 45.2,
+     "z": 0.0498
     },
     {
      "beat": 0.1887,
@@ -1315,104 +1376,105 @@
     {
      "clvZ": 0.7593,
      "key": "bets games: 6h or more before, against later",
-     "n": 1601,
-     "recordZ": -0.7903
+     "n": 1671,
+     "recordZ": -0.6346
     }
    ],
    "status": "watch",
    "tested": null,
    "threshold": "a watch when the bets moved against do better or worse against the Book's chance than the rest, the props moved past the guard's limit their way better than the unmoved, the game lines moved past it their way worse, or the bets 6h or more early beat the close more or less than the later ones (CLV z 2.5) with their record against the Book the same way at z 1 or more: z 2.5, 60+ a side; else a report",
    "title": "Line move and bet timing (all graded)",
-   "value": 13830
+   "value": 14463
   },
   {
    "examples": [
-    "401892987:total",
     "401892994:total",
     "401893016:total",
-    "401893009:prop:saves:5111"
+    "401893009:prop:saves:5111",
+    "401893034:prop:saves:3036851",
+    "401893036:prop:sog:4697396"
    ],
-   "headline": "4 of 935 graded bets (0%) saw the Book move against them after placement; they went 1 won vs 2.1 expected (z -1.13)",
+   "headline": "6 of 1288 graded bets (0%) saw the Book move against them after placement; they went 2 won vs 2.9 expected (z -0.76)",
    "how": "graded this week: a game bet whose later fair chance fell 3 points or more, or its line moved 0.5 against it; a prop whose close moved half a point against it",
    "id": "C1",
    "metric": "share",
-   "n": 935,
+   "n": 1288,
    "needs": [
     "inputsAtStart (the injury and starter hashes as the game started)"
    ],
    "rows": [
     {
-     "changed": 3,
+     "changed": 2,
      "key": "games",
-     "n": 96,
-     "share": 0.0313
+     "n": 130,
+     "share": 0.0154
     },
     {
-     "changed": 1,
+     "changed": 4,
      "key": "props",
-     "n": 839,
-     "share": 0.0012
+     "n": 1158,
+     "share": 0.0035
     },
     {
      "clvEv": null,
-     "e": 2.1268,
+     "e": 2.9274,
      "key": "changed",
-     "n": 4,
-     "profit": -1.115,
-     "roi": -0.5575,
-     "w": 1,
-     "z": -1.131
+     "n": 6,
+     "profit": -1.139,
+     "roi": -0.3797,
+     "w": 2,
+     "z": -0.7617
     },
     {
-     "e": 482.9733,
+     "e": 685.8504,
      "key": "unchanged",
-     "n": 931,
-     "profit": -10.247,
-     "roi": -0.0216,
-     "w": 485.2,
-     "z": 0.1505
+     "n": 1282,
+     "profit": -32,
+     "roi": -0.0493,
+     "w": 674.5,
+     "z": -0.655
     }
    ],
    "status": "partial",
    "tested": null,
    "threshold": "watch 30% (15+ bets), flag 40% or the changed group z -2 (20+)",
    "title": "Inputs changed after placement",
-   "value": 0.0043
+   "value": 0.0047
   },
   {
    "examples": [
-    "401892991:total",
-    "401892987:prop:saves:5188437",
-    "401892986:prop:saves:5188366",
-    "401892985:prop:saves:3069266",
-    "401892984:prop:sog:4697438"
+    "401893003:spread",
+    "401892998:prop:saves:4272888",
+    "401892998:prop:sog:2555315",
+    "401892998:prop:saves:4894366",
+    "401893000:prop:saves:3042109"
    ],
-   "headline": "24 of 954 bets placed this week had the line already moving against them: ROI -5.3% against -2.6% for the rest",
+   "headline": "36 of 1315 bets placed this week had the line already moving against them: ROI -5.4% against -4.9% for the rest",
    "how": "placed this week: a prop's line a point or more against its side since it opened; a game's spread 1.5 (NFL) or 0.5, its total a point, a moneyline without a spread move 3 points of the home chance. A prop moved twice the guard's limit should have been skipped",
    "id": "C2",
    "metric": "roiGap",
-   "n": 954,
+   "n": 1315,
    "needs": null,
    "rows": [
     {
-     "e": 13.4082,
+     "e": 20.7434,
      "key": "moving against",
-     "n": 24,
-     "placed": 24,
-     "profit": -0.714,
-     "roi": -0.0529,
-     "w": 12,
-     "z": -0.585
+     "n": 36,
+     "placed": 36,
+     "profit": -1.051,
+     "roi": -0.0539,
+     "w": 19,
+     "z": -0.5942
     },
     {
-     "e": 474.2497,
+     "e": 674.2054,
      "key": "the rest",
-     "n": 916,
-     "placed": 930,
-     "profit": -12.269,
-     "roi": -0.0264,
-     "w": 475.2,
-     "z": 0.0648
+     "n": 1264,
+     "placed": 1279,
+     "profit": -31.359,
+     "roi": -0.049,
+     "w": 663.5,
+     "z": -0.6222
     },
     {
      "key": "guard bugs",
@@ -1423,189 +1485,189 @@
    "tested": null,
    "threshold": "watch an ROI gap of 10 points (15+ graded), flag also their ROI -15% or any guard bug",
    "title": "Line already moving against at placement",
-   "value": 0.0265
+   "value": 0.0049
   },
   {
    "examples": [],
-   "headline": "Points Over: 99 won vs 103.9 expected (z -0.65), 47% of its stat's props, ROI -11.1%",
+   "headline": "Points Over: 111 won vs 122.2 expected (z -1.4), 39% of its stat's props, ROI -14.5%",
    "how": "props placed this week, by type and side: the share, the record against the expected wins, the ROI, the projection's miss (mean - actual) beside the fit's bias and the all-player bias",
    "id": "C4",
    "metric": "z",
-   "n": 845,
+   "n": 1164,
    "needs": null,
    "rows": [
     {
-     "allBias": 0.0207,
-     "bias": 0.049,
-     "e": 103.8957,
-     "fitBias": -0.0041,
+     "allBias": 0.0221,
+     "bias": 0.0692,
+     "e": 122.2318,
+     "fitBias": -0.0002,
      "key": "pts:over",
      "label": "Points Over",
-     "n": 240,
-     "placed": 240,
-     "profit": -13.327,
-     "roi": -0.1111,
-     "share": 0.4743,
+     "n": 271,
+     "placed": 271,
+     "profit": -19.694,
+     "roi": -0.1453,
+     "share": 0.3933,
      "status": "ok",
-     "w": 99,
-     "z": -0.6513
+     "w": 111,
+     "z": -1.4021
     },
     {
-     "allBias": 0.034,
-     "bias": -0.0556,
-     "e": 84.2854,
-     "fitBias": 0.0147,
-     "key": "sog:under",
-     "label": "Shots Under",
-     "n": 165,
-     "placed": 168,
-     "profit": 0.38,
-     "roi": 0.0042,
-     "share": 0.5957,
-     "status": "ok",
-     "w": 81.3,
-     "z": -0.4702
-    },
-    {
-     "allBias": -0.0155,
-     "bias": 2.9255,
-     "e": 10.269,
-     "fitBias": -0.0155,
-     "key": "saves:over",
-     "label": "Saves Over",
-     "n": 20,
-     "placed": 21,
-     "profit": -0.8,
-     "roi": -0.08,
-     "share": 0.3684,
-     "status": "ok",
-     "w": 10,
-     "z": -0.1204
-    },
-    {
-     "allBias": 0.034,
-     "bias": 0.1708,
-     "e": 55.704,
-     "fitBias": 0.0147,
-     "key": "sog:over",
-     "label": "Shots Over",
-     "n": 114,
-     "placed": 114,
-     "profit": -0.697,
-     "roi": -0.0122,
-     "share": 0.4043,
-     "status": "ok",
-     "w": 56,
-     "z": 0.0561
-    },
-    {
-     "allBias": -0.0155,
-     "bias": -1.4131,
-     "e": 18.4202,
-     "fitBias": -0.0155,
-     "key": "saves:under",
-     "label": "Saves Under",
-     "n": 36,
-     "placed": 36,
-     "profit": 1.05,
-     "roi": 0.0538,
-     "share": 0.6316,
-     "status": "ok",
-     "w": 19,
-     "z": 0.1934
-    },
-    {
-     "allBias": 0.0207,
-     "bias": 0.0618,
-     "e": 160.9228,
-     "fitBias": -0.0041,
+     "allBias": 0.0221,
+     "bias": -0.02,
+     "e": 260.7868,
+     "fitBias": -0.0002,
      "key": "pts:under",
      "label": "Points Under",
-     "n": 264,
-     "placed": 266,
-     "profit": 3.627,
-     "roi": 0.0275,
-     "share": 0.5257,
+     "n": 417,
+     "placed": 418,
+     "profit": -18.913,
+     "roi": -0.0907,
+     "share": 0.6067,
      "status": "ok",
-     "w": 168.9,
-     "z": 1.0461
+     "w": 249.9,
+     "z": -1.1386
+    },
+    {
+     "allBias": 0.0335,
+     "bias": 0.0974,
+     "e": 68.1635,
+     "fitBias": 0.0162,
+     "key": "sog:over",
+     "label": "Shots Over",
+     "n": 140,
+     "placed": 140,
+     "profit": -0.218,
+     "roi": -0.0031,
+     "share": 0.3465,
+     "status": "ok",
+     "w": 68,
+     "z": -0.0279
+    },
+    {
+     "allBias": 0.0335,
+     "bias": 0.1168,
+     "e": 133.7952,
+     "fitBias": 0.0162,
+     "key": "sog:under",
+     "label": "Shots Under",
+     "n": 260,
+     "placed": 264,
+     "profit": 1.486,
+     "roi": 0.0108,
+     "share": 0.6535,
+     "status": "ok",
+     "w": 136.3,
+     "z": 0.314
+    },
+    {
+     "allBias": 0.092,
+     "bias": 1.4952,
+     "e": 13.6746,
+     "fitBias": 0.092,
+     "key": "saves:over",
+     "label": "Saves Over",
+     "n": 27,
+     "placed": 27,
+     "profit": 0.591,
+     "roi": 0.0438,
+     "share": 0.3803,
+     "status": "ok",
+     "w": 15,
+     "z": 0.5104
+    },
+    {
+     "allBias": 0.092,
+     "bias": -0.2405,
+     "e": 21.9882,
+     "fitBias": 0.092,
+     "key": "saves:under",
+     "label": "Saves Under",
+     "n": 43,
+     "placed": 44,
+     "profit": 3.198,
+     "roi": 0.139,
+     "share": 0.6197,
+     "status": "ok",
+     "w": 25,
+     "z": 0.9193
     }
    ],
    "status": "ok",
    "tested": 6,
    "threshold": "watch one side 75% of a stat (20+) or a side z -2 (10+ graded); flag z -2.5 (30+) or one-sided at ROI -10% (10+ graded)",
    "title": "Over/under drift by stat",
-   "value": -0.6513
+   "value": -1.4021
   },
   {
    "examples": [],
-   "headline": "Props: dogs 40% of this week's bets against 32% before",
+   "headline": "Moneyline: dogs 33% of this week's bets against 44% before",
    "how": "placed this week against the 28 days before: a dog is a plus price or a spread side getting points",
    "id": "C5",
    "metric": "moved",
-   "n": 916,
+   "n": 1264,
    "needs": null,
    "rows": [
     {
-     "dogShare": 0.4024,
-     "dogShareBase": 0.3193,
+     "dogShare": 0.3269,
+     "dogShareBase": 0.442,
      "dogs": {
-      "e": 136.4961,
-      "n": 339,
-      "profit": -11.15,
-      "roi": -0.0652,
-      "w": 128.9,
-      "z": -0.8492
+      "e": 6.5081,
+      "n": 15,
+      "profit": 2.09,
+      "roi": 0.2613,
+      "w": 8,
+      "z": 0.7797
      },
      "favorites": {
-      "e": 297.001,
-      "n": 500,
-      "profit": 1.383,
-      "roi": 0.0054,
-      "w": 305.3,
-      "z": 0.768
-     },
-     "key": "prop",
-     "moved": 0.0831,
-     "n": 845,
-     "nBase": 4200,
-     "status": "ok"
-    },
-    {
-     "dogShare": 0.3514,
-     "dogShareBase": 0.4339,
-     "dogs": {
-      "e": 5.0498,
-      "n": 12,
-      "profit": 0.78,
-      "roi": 0.13,
-      "w": 6,
-      "z": 0.5587
-     },
-     "favorites": {
-      "e": 13.1688,
-      "n": 22,
-      "profit": -2.986,
-      "roi": -0.2715,
-      "w": 10,
-      "z": -1.3893
+      "e": 19.7667,
+      "n": 34,
+      "profit": 2.05,
+      "roi": 0.1206,
+      "w": 22.3,
+      "z": 0.9009
      },
      "key": "ml",
-     "moved": -0.0825,
-     "n": 37,
-     "nBase": 189,
+     "moved": -0.1151,
+     "n": 52,
+     "nBase": 181,
      "status": "ok"
     },
     {
-     "dogShare": 0.9706,
-     "dogShareBase": 0.9735,
+     "dogShare": 0.36,
+     "dogShareBase": 0.3119,
      "dogs": {
-      "e": 17.4615,
-      "n": 31,
-      "profit": 4.783,
-      "roi": 0.3086,
+      "e": 174.1435,
+      "n": 418,
+      "profit": -24.035,
+      "roi": -0.1126,
+      "w": 154.9,
+      "z": -1.925
+     },
+     "favorites": {
+      "e": 446.4966,
+      "n": 740,
+      "profit": -9.515,
+      "roi": -0.0254,
+      "w": 450.3,
+      "z": 0.2907
+     },
+     "key": "prop",
+     "moved": 0.048,
+     "n": 1164,
+     "nBase": 4110,
+     "status": "ok"
+    },
+    {
+     "dogShare": 0.9792,
+     "dogShareBase": 0.9724,
+     "dogs": {
+      "e": 23.6165,
+      "n": 44,
+      "profit": -0.646,
+      "roi": -0.0294,
       "w": 24,
-      "z": 2.4373
+      "z": 0.1215
      },
      "favorites": {
       "e": 0.5574,
@@ -1616,9 +1678,9 @@
       "z": 0.8911
      },
      "key": "spread",
-     "moved": -0.003,
-     "n": 34,
-     "nBase": 189,
+     "moved": 0.0068,
+     "n": 48,
+     "nBase": 181,
      "status": "ok"
     }
    ],
@@ -1626,72 +1688,38 @@
    "tested": null,
    "threshold": "watch the dog share moved 20 points (20+ bets both); flag also the grown group z -2 (30+ graded)",
    "title": "Favorite/dog drift",
-   "value": 0.0831
-  },
-  {
-   "examples": [],
-   "headline": "LIKE: 357.5 won vs 362.8 expected (z -0.4) at the published chances (738 bets)",
-   "how": "the 28 days' published bets by the band they were published at, against the chance they were published with; the prop fits' calibration rows",
-   "id": "C11",
-   "metric": "z",
-   "n": 752,
-   "needs": null,
-   "rows": [
-    {
-     "e": 362.7821,
-     "key": "medium",
-     "label": "LIKE",
-     "n": 738,
-     "profit": -1.925,
-     "roi": -0.0052,
-     "status": "ok",
-     "w": 357.5,
-     "z": -0.3963
-    },
-    {
-     "e": 7.3443,
-     "key": "high",
-     "label": "LOVE",
-     "n": 14,
-     "profit": -2.3,
-     "roi": -0.0742,
-     "status": "ok",
-     "w": 7,
-     "z": -0.1858
-    }
-   ],
-   "status": "ok",
-   "tested": null,
-   "threshold": "watch a band's z -2 (10+) or a prop fit's calibration row off 7 points (30+); flag LOVE or LOCK at z -2 (20+)",
-   "title": "Band calibration",
-   "value": -0.3963
+   "value": -0.1151
   },
   {
    "examples": [
-    "401892990:prop:pts:4233875",
-    "401892992:prop:sog:5291934",
     "401892997:prop:pts:4915349",
     "401893016:prop:pts:3042083",
-    "401893013:prop:sog:5216883"
+    "401893013:prop:sog:5216883",
+    "401893033:spread",
+    "401893033:total"
    ],
-   "headline": "5 of 940 graded bets (1%) had their premise break in the game",
+   "headline": "7 of 1300 graded bets (1%) had their premise break in the game",
    "how": "graded this week: a bet whose premise broke (postmortem.mjs: its weight under 1) by the disruption's kind",
    "id": "C12",
    "metric": "share",
-   "n": 940,
+   "n": 1300,
    "needs": null,
    "rows": [
     {
      "key": "early",
-     "n": 5
+     "n": 4
+    },
+    {
+     "key": "goalie",
+     "n": 4
     },
     {
      "key": "blowout",
      "n": 2
     },
     {
-     "key": "goalie",
-     "n": 1
+     "key": "story",
+     "n": 2
     },
     {
      "key": "overtime",
@@ -1702,15 +1730,15 @@
    "tested": null,
    "threshold": "watch 10%, flag 15% (15+ graded)",
    "title": "Disruption",
-   "value": 0.0053
+   "value": 0.0054
   },
   {
    "examples": [],
-   "headline": "0 open bets stale, 0 past their start by 48h ungraded, 0 of 940 graded this week without a close",
+   "headline": "0 open bets stale, 0 past their start by 48h ungraded, 0 of 1300 graded this week without a close",
    "how": "open bets on games not started: past the gap now, or published at a band today's trust wouldn't give them; open bets past their start plus VOID_AFTER; this week's graded bets with no close read",
    "id": "C13",
    "metric": "stale",
-   "n": 8,
+   "n": 9,
    "needs": null,
    "rows": [
     {
@@ -1725,7 +1753,7 @@
     {
      "key": "graded without a close",
      "n": 0,
-     "of": 940
+     "of": 1300
     }
    ],
    "status": "ok",
@@ -1736,33 +1764,33 @@
   },
   {
    "examples": [],
-   "headline": "fairFrom unknown: missing on 14 of 109 bets this week (13%) against 16% before; fair chances from draftkings",
+   "headline": "fairFrom unknown: missing on 22 of 151 bets this week (15%) against 16% before; fair chances from draftkings",
    "how": "placed this week against the 28 days before: the share of the bets each field applies to that are missing it",
    "id": "C14",
    "metric": "share",
-   "n": 954,
+   "n": 1315,
    "needs": null,
    "rows": [
     {
      "key": "fairFrom unknown",
-     "n": 14,
-     "of": 109,
-     "share": 0.1284,
-     "shareBase": 0.1577,
+     "n": 22,
+     "of": 151,
+     "share": 0.1457,
+     "shareBase": 0.1568,
      "status": "ok"
     },
     {
      "key": "seen",
-     "n": 5,
-     "of": 101,
-     "share": 0.0495,
-     "shareBase": 0.1334,
+     "n": 12,
+     "of": 142,
+     "share": 0.0845,
+     "shareBase": 0.1333,
      "status": "ok"
     },
     {
      "key": "team",
      "n": 0,
-     "of": 845,
+     "of": 1164,
      "share": 0,
      "shareBase": 0,
      "status": "ok"
@@ -1770,7 +1798,7 @@
     {
      "key": "intent",
      "n": 0,
-     "of": 954,
+     "of": 1315,
      "share": 0,
      "shareBase": 0,
      "status": "ok"
@@ -1778,7 +1806,7 @@
     {
      "key": "pricesFrom",
      "n": 0,
-     "of": 845,
+     "of": 1164,
      "share": 0,
      "shareBase": 0,
      "status": "ok"
@@ -1786,7 +1814,7 @@
     {
      "key": "publishedKelly",
      "n": 0,
-     "of": 153,
+     "of": 229,
      "share": 0,
      "shareBase": 0,
      "status": "ok"
@@ -1794,7 +1822,7 @@
     {
      "key": "projection.applied",
      "n": 0,
-     "of": 845,
+     "of": 1164,
      "share": 0,
      "shareBase": 0,
      "status": "ok"
@@ -1802,7 +1830,7 @@
     {
      "key": "oddsAssumed",
      "n": 0,
-     "of": 845,
+     "of": 1164,
      "share": 0,
      "shareBase": 0,
      "status": "ok"
@@ -1812,11 +1840,11 @@
    "tested": null,
    "threshold": "watch a share up 5 points on the baseline (3+ bets, 20+ both); flag doubled (5+)",
    "title": "Data holes",
-   "value": 0.1284
+   "value": 0.1457
   },
   {
    "examples": [],
-   "headline": "1 plain write-ups (mean 424 characters), 0 Claude analyses tried this week (0 ok); AI calls 0, $0.00 this week, $0.00 of $25 this month",
+   "headline": "1 plain write-ups (mean 438 characters), 0 Claude analyses tried this week (0 ok); AI calls 0, $0.00 this week, $0.00 of $25 this month",
    "how": "writeups.json's plain and Claude write-ups, and the AI usage log's calls this week (ai-budget.mjs: every sport's spend counts against the caps)",
    "id": "C15",
    "metric": "rejectRate",
@@ -1826,7 +1854,7 @@
     {
      "key": "plain",
      "legacy": 0,
-     "meanLength": 424,
+     "meanLength": 438,
      "n": 1
     },
     {
@@ -1862,49 +1890,49 @@
   },
   {
    "examples": [],
-   "headline": "Model files 0h old, 0 open bets overdue to grade; Odds API credits 39% left; 954 bets placed in a week of 36 games",
+   "headline": "Model files 1h old, 0 open bets overdue to grade; Odds API credits 100% left; 1315 bets placed in a week of 49 games",
    "how": "the newest commit of the sport's model files, the open bets started 12 hours ago or more, The Odds API's credits (state.odds), the state's sources",
    "id": "C16",
    "metric": "ageH",
-   "n": 954,
+   "n": 1315,
    "needs": null,
    "rows": [
     {
-     "ageH": 0,
-     "at": "2026-12-29T08:56:05Z",
+     "ageH": 1,
+     "at": "2027-01-01T08:07:50Z",
      "key": "files",
      "overdue": 0
     },
     {
-     "cycleEnd": "2027-01-01T00:04:40.950Z",
+     "cycleEnd": "2027-02-01T00:01:16.715Z",
      "key": "credits",
      "monthly": 20000,
-     "remaining": 7831,
-     "share": 0.3916
+     "remaining": 19906,
+     "share": 0.9953
     },
     {
      "down": [],
      "key": "sources"
     },
     {
-     "games": 36,
+     "games": 49,
      "key": "week",
-     "placed": 954
+     "placed": 1315
     }
    ],
    "status": "ok",
    "tested": null,
    "threshold": "watch files 3h old with bets overdue, credits under 20%, a source down, or no bets in a week with games; flag 6h old with bets overdue, or credits under 10%",
    "title": "Ops",
-   "value": 0
+   "value": 1
   },
   {
    "examples": [],
-   "headline": "65 segments tested on 13690 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-12-29): none of 30 segments losing on 133981 rows.",
+   "headline": "65 segments tested on 14322 priced rows: none losing to the Book beyond the false discovery rate, none trending worse The priced history (every season, the gate's run of 2026-12-29): none of 30 segments losing on 133981 rows.",
    "how": "each graded row's log loss gain over the Book (its priced chance against the Book's no-vig: on the result and against the close, half each), a game's rows sharing their weight; a segment's mean, its standard error by game, z; the leaks ranked by the units staked into them in the last 28 days. Each leak's fix a candidate only: it ships when the replay gate passes it (node libs/ranker/scripts/model/gate.mjs --candidate <the fix>)",
    "id": "C23",
    "metric": "leaks",
-   "n": 13690,
+   "n": 14322,
    "needs": null,
    "rows": [],
    "status": "ok",
@@ -2029,11 +2057,11 @@
   },
   {
    "examples": [],
-   "headline": "12184 graded props at the Book's price (716 with the ratio estimated): no difference past z 2.5 between the far lines the Bot bet against, or the line alarm's, and the near ones",
+   "headline": "12746 graded props at the Book's price (716 with the ratio estimated): no difference past z 2.5 between the far lines the Bot bet against, or the line alarm's, and the near ones",
    "how": "every graded prop bet and CHECK at the Book's own price: the mean its price implies at its line over the Bot's projection (projection.lineRatio since 2026-10-13, else estimated from the line, the fair chance and the projection's dispersion), far over, far under or near (in SDs of the count: props.mjs lineZ), the Bot's side against the market's reading or with it; each row's record against the Book's fair chance (overBook, weighted as zOf). The line alarm's labeled rows (props.mjs lineAlarmOf: a far line with a cause known before the game that the fit doesn't size, on the side against the market's reading; a label, bet or not by the other guards) apart, the bets' set against the near ones. Never applied: it says where to look",
    "id": "C20",
    "metric": "graded props",
-   "n": 12184,
+   "n": 12746,
    "needs": null,
    "rows": [
     {
@@ -2067,14 +2095,14 @@
      "z": 0.7583
     },
     {
-     "e": 6379.8723,
+     "e": 6690.4219,
      "key": "bets: line near the projection",
-     "n": 12082,
-     "overBook": 0.0007,
-     "profit": -250.366,
-     "roi": -0.0406,
-     "w": 6388.3,
-     "z": 0.1569
+     "n": 12644,
+     "overBook": -0.0001,
+     "profit": -270.816,
+     "roi": -0.042,
+     "w": 6688.6,
+     "z": -0.0332
     },
     {
      "e": 2.7791,
@@ -2111,131 +2139,131 @@
    "tested": null,
    "threshold": "a watch when the props bet against a line far from the projection (its implied mean 1.15 or more SDs of the count over the Bot's, or -0.75 under) do better or worse against the Book's chance than the near ones, or the line alarm's labeled bets worse: z 2.5, 60+ a side; else a report",
    "title": "Line far from the projection (all graded)",
-   "value": 12184
+   "value": 12746
   },
   {
    "examples": [],
-   "headline": "7 of 14 spots shifted: pts|over|0.5 -0.034 (n 2545, no held-out gain: fading to 0 by 0.03 a day), pts|over|1.5 -0.075 (n 163, pooled only (its own rung: too few rows (200 needed))), pts|under|1.5 -0.075 (n 137, pooled only (its own rung: too few rows (200 needed))), sog|over|1.5 -0.122 (n 1028, held-out gain +0.0007), sog|over|2.5 -0.093 (n 617, held-out gain +0.0002), sog|under|1.5 -0.052 (n 1852, held-out gain +0.0001), sog|under|2.5 -0.055 (n 934, pooled only (its own rung: no held-out gain))",
+   "headline": "6 of 14 spots shifted: pts|over|0.5 -0.062 (n 2630, held-out gain +0.0002), pts|over|1.5 -0.071 (n 166, pooled only (its own rung: too few rows (200 needed))), pts|under|1.5 -0.071 (n 142, pooled only (its own rung: too few rows (200 needed))), sog|over|1.5 -0.124 (n 1069, held-out gain +0.0005), sog|under|1.5 -0.042 (n 1959, held-out gain +0.0002), sog|under|2.5 -0.016 (n 977, held-out gain +0.0001)",
    "how": "state.calib as the last run left it (calib.mjs fitCalib: every graded prop since MODEL_EPOCH, the tracked rows among them, by its raw model chance), each spot's shift, target and held-out gain; the week's graded props of each spot, the sum of their raw chances (said), of the chances as shifted (shifted) and their wins. Never more than the desk applies: it says where the model's been running hot or cold",
    "id": "C21",
    "metric": "spots shifted",
-   "n": 12089,
+   "n": 12651,
    "needs": null,
    "rows": [
     {
-     "gain": -0.0001,
+     "gain": 0,
      "kept": false,
      "key": "pts|under|0.5",
-     "n": 3698,
-     "said": 156.979,
+     "n": 3910,
+     "said": 256.0788,
      "shift": 0,
-     "shifted": 156.979,
-     "target": 0.0313,
-     "week": 256,
+     "shifted": 256.0788,
+     "target": 0.0183,
+     "week": 408,
      "why": "no held-out gain",
-     "won": 164
-    },
-    {
-     "gain": -0.0005,
-     "kept": true,
-     "key": "pts|over|0.5",
-     "n": 2545,
-     "said": 97.7879,
-     "shift": -0.0338,
-     "shifted": 96.0026,
-     "target": -0.0549,
-     "week": 225,
-     "why": "no held-out gain: fading to 0 by 0.03 a day",
-     "won": 94
-    },
-    {
-     "gain": 0.0001,
-     "kept": true,
-     "key": "sog|under|1.5",
-     "n": 1852,
-     "said": 51.4507,
-     "shift": -0.0519,
-     "shifted": 50.1377,
-     "target": 0.0236,
-     "week": 103,
-     "why": null,
-     "won": 50
-    },
-    {
-     "gain": 0.0007,
-     "kept": true,
-     "key": "sog|over|1.5",
-     "n": 1028,
-     "said": 30.6167,
-     "shift": -0.1219,
-     "shifted": 28.8819,
-     "target": -0.0464,
-     "week": 58,
-     "why": null,
-     "won": 26
-    },
-    {
-     "gain": 0,
-     "kept": true,
-     "key": "sog|under|2.5",
-     "n": 934,
-     "said": 29.8352,
-     "shift": -0.0551,
-     "shifted": 29.1111,
-     "target": 0.0111,
-     "week": 54,
-     "why": "pooled only (its own rung: no held-out gain)",
-     "won": 29
+     "won": 245
     },
     {
      "gain": 0.0002,
      "kept": true,
-     "key": "sog|over|2.5",
-     "n": 617,
-     "said": 21.4265,
-     "shift": -0.093,
-     "shifted": 20.3783,
-     "target": -0.0379,
-     "week": 46,
+     "key": "pts|over|0.5",
+     "n": 2630,
+     "said": 115.7383,
+     "shift": -0.0618,
+     "shifted": 112.0175,
+     "target": -0.0618,
+     "week": 255,
      "why": null,
-     "won": 23
+     "won": 106
     },
     {
-     "gain": -0.0006,
+     "gain": 0.0002,
+     "kept": true,
+     "key": "sog|under|1.5",
+     "n": 1959,
+     "said": 84.8918,
+     "shift": -0.0421,
+     "shifted": 83.1434,
+     "target": 0.029,
+     "week": 169,
+     "why": null,
+     "won": 88
+    },
+    {
+     "gain": 0.0005,
+     "kept": true,
+     "key": "sog|over|1.5",
+     "n": 1069,
+     "said": 37.6499,
+     "shift": -0.124,
+     "shifted": 35.4588,
+     "target": -0.0529,
+     "week": 72,
+     "why": null,
+     "won": 30
+    },
+    {
+     "gain": 0.0001,
+     "kept": true,
+     "key": "sog|under|2.5",
+     "n": 977,
+     "said": 43.0469,
+     "shift": -0.0157,
+     "shifted": 42.7487,
+     "target": -0.0157,
+     "week": 78,
+     "why": null,
+     "won": 42
+    },
+    {
+     "gain": -0.0008,
+     "kept": false,
+     "key": "sog|over|2.5",
+     "n": 637,
+     "said": 25.9903,
+     "shift": 0,
+     "shifted": 25.9903,
+     "target": -0.0546,
+     "week": 57,
+     "why": "no held-out gain",
+     "won": 30
+    },
+    {
+     "gain": -0.001,
      "kept": false,
      "key": "saves|under|>2.5",
-     "n": 516,
-     "said": 19.0326,
+     "n": 535,
+     "said": 22.8063,
      "shift": 0,
-     "shifted": 19.0326,
-     "target": 0.0111,
-     "week": 36,
+     "shifted": 22.8063,
+     "target": 0.0137,
+     "week": 43,
      "why": "no held-out gain",
-     "won": 19
+     "won": 25
     },
     {
-     "gain": -0.0001,
+     "gain": -0.0002,
      "kept": false,
      "key": "saves|over|>2.5",
-     "n": 313,
-     "said": 10.3906,
+     "n": 328,
+     "said": 13.8733,
      "shift": 0,
-     "shifted": 10.3906,
-     "target": 0.0061,
-     "week": 20,
+     "shifted": 13.8733,
+     "target": 0.0094,
+     "week": 27,
      "why": "no held-out gain",
-     "won": 10
+     "won": 15
     },
     {
      "gain": null,
      "kept": true,
      "key": "pts|over|1.5",
-     "n": 163,
-     "said": 5.9008,
-     "shift": -0.0755,
-     "shifted": 5.6355,
+     "n": 166,
+     "said": 6.2684,
+     "shift": -0.0711,
+     "shifted": 6.0022,
      "target": 0,
-     "week": 15,
+     "week": 16,
      "why": "pooled only (its own rung: too few rows (200 needed))",
      "won": 5
     },
@@ -2243,10 +2271,10 @@
      "gain": null,
      "kept": false,
      "key": "sog|over|>2.5",
-     "n": 142,
-     "said": 4.7479,
+     "n": 145,
+     "said": 4.7151,
      "shift": 0,
-     "shifted": 4.7479,
+     "shifted": 4.7151,
      "target": 0,
      "week": 10,
      "why": "too few rows (200 needed)",
@@ -2256,12 +2284,12 @@
      "gain": null,
      "kept": true,
      "key": "pts|under|1.5",
-     "n": 137,
-     "said": 4.9869,
-     "shift": -0.0755,
-     "shifted": 4.8445,
+     "n": 142,
+     "said": 5.6788,
+     "shift": -0.0711,
+     "shifted": 5.5292,
      "target": 0,
-     "week": 8,
+     "week": 9,
      "why": "pooled only (its own rung: too few rows (200 needed))",
      "won": 7
     },
@@ -2269,27 +2297,27 @@
      "gain": null,
      "kept": false,
      "key": "sog|under|>2.5",
-     "n": 133,
-     "said": 4.3322,
+     "n": 141,
+     "said": 7.237,
      "shift": 0,
-     "shifted": 4.3322,
+     "shifted": 7.237,
      "target": 0,
-     "week": 8,
+     "week": 13,
      "why": "too few rows (200 needed)",
-     "won": 3
+     "won": 7
     },
     {
      "gain": null,
      "kept": false,
      "key": "sog|over|0.5",
-     "n": 6,
-     "said": null,
+     "n": 7,
+     "said": 0.6653,
      "shift": 0,
-     "shifted": null,
+     "shifted": 0.6653,
      "target": 0,
-     "week": 0,
+     "week": 1,
      "why": "too few rows (200 needed)",
-     "won": 0
+     "won": 1
     },
     {
      "gain": null,
@@ -2309,7 +2337,7 @@
    "tested": null,
    "threshold": "a report: a spot's shift is 0 under 200 graded rows, pulled toward 0 by its evidence, at most 0.25 on the log-odds and 0.03 a UTC day (toward 0 too), and kept only where the newest rows' log loss is lower with it",
    "title": "Live calibration by spot",
-   "value": 7
+   "value": 6
   }
  ],
  "notes": [
@@ -2414,17 +2442,17 @@
  "sport": "nhl",
  "summary": {
   "flag": 3,
-  "headline": "Market moved after the bet, the Bot didn't: 430 of 839 graded props (51%) saw the market move away after the bet; beat the close 20%; CLV by bet type: saves: beat the close 2% of 56, mean CLV -2.9 points; all bets 19% of 940",
+  "headline": "Market moved after the bet, the Bot didn't: 596 of 1158 graded props (51%) saw the market move away after the bet; beat the close 19%; CLV by bet type: saves: beat the close 5% of 70, mean CLV -2.8 points; all bets 18% of 1300",
   "info": 2,
-  "ok": 10,
+  "ok": 9,
   "partial": 1,
   "thin": 3,
-  "watch": 4
+  "watch": 5
  },
  "v": 1,
  "window": {
-  "from": "2026-12-22",
-  "to": "2026-12-29"
+  "from": "2026-12-25",
+  "to": "2027-01-01"
  },
  "writeups": {
   "calls": 0,
