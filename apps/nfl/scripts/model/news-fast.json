@@ -5,24 +5,11 @@
   "rapsheet.bsky.social": "2027-01-01T04:16:03.617Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-01T03:53:32.787Z",
-  "nflnewsposter.bsky.social": "2027-01-01T06:03:45.844Z",
-  "rotoworld-fb.bsky.social": "2027-01-01T06:28:24.000Z",
-  "rotowirenfl.bsky.social": "2027-01-01T06:19:56.000Z"
+  "nflnewsposter.bsky.social": "2027-01-01T16:29:07.291Z",
+  "rotoworld-fb.bsky.social": "2027-01-01T16:14:54.000Z",
+  "rotowirenfl.bsky.social": "2027-01-01T16:25:11.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fscm5yez24|olliegordon|doubtful|status",
-   "at": "2026-12-11T16:20:14.000Z",
-   "seen": "2026-12-11T17:15:10.954Z",
-   "handle": "rotowirenfl.bsky.social",
-   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n4fscm5yez24",
-   "player": "Ollie Gordon",
-   "team": null,
-   "status": "doubtful",
-   "kind": "status",
-   "confidence": 0.8,
-   "text": "Ollie Gordon: Appears doubtful for Sunday \n\n https://www.rotowire.com/football/player/ollie-gordon-18450"
-  },
   {
    "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n4ftzgj6i2qb|jaylenharrell|out|status",
    "at": "2026-12-11T16:50:53.720Z",
@@ -16974,6 +16961,32 @@
    "kind": "status",
    "confidence": 0.93,
    "text": "[Ravens] Nate Wiggins (knee) is questionable to return. twitter.com/Ravens/statu..."
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n62mesq2zb2m|genosmith|questionable|status",
+   "at": "2027-01-01T16:25:11.000Z",
+   "seen": "2027-01-01T16:31:44.122Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n62mesq2zb2m",
+   "player": "Geno Smith",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Geno Smith: Will be listed questionable \n\n https://www.rotowire.com/football/player/geno-smith-8743"
+  },
+  {
+   "id": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n62mltbuvs27|genosmith|questionable|status",
+   "at": "2027-01-01T16:29:07.291Z",
+   "seen": "2027-01-01T16:31:44.122Z",
+   "handle": "nflnewsposter.bsky.social",
+   "post": "at://did:plc:fuqjc7x4gxvnwzksnlxwbe4x/app.bsky.feed.post/3n62mltbuvs27",
+   "player": "Geno Smith",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "[Costello] Aaron Glenn said that Geno Smith will be listed as questionable for Sunday. He said they will see how Smith comes through practice today and the walkthrough tomorrow. No announcement about "
   }
  ]
 }
