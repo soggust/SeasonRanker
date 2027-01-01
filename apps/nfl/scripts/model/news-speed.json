@@ -15489,6 +15489,66 @@
     "seen": "2027-01-01T18:37:51.034Z",
     "own": "2027-01-01T18:31:00.000Z"
    }
+  },
+  "401873162|blakewhiteheart|q": {
+   "game": "401873162",
+   "start": "2027-01-03T18:00Z",
+   "team": "5",
+   "name": "Blake Whiteheart",
+   "status": "q",
+   "athlete": "4362018",
+   "espn": {
+    "seen": "2027-01-01T18:56:48.766Z",
+    "own": "2027-01-01T18:51:00.000Z"
+   }
+  },
+  "401873161|djmoore|out": {
+   "game": "401873161",
+   "start": "2027-01-03T18:00Z",
+   "team": "2",
+   "name": "DJ Moore",
+   "status": "out",
+   "athlete": "3915416",
+   "espn": {
+    "seen": "2027-01-01T18:56:48.766Z",
+    "own": "2027-01-01T18:37:00.000Z"
+   }
+  },
+  "401873169|djmoore|out": {
+   "game": "401873169",
+   "start": "2027-01-03T21:25Z",
+   "team": "3",
+   "name": "DJ Moore",
+   "status": "out",
+   "bluesky": {
+    "seen": "2027-01-01T18:40:53.382Z",
+    "own": "2027-01-01T18:37:10.000Z",
+    "why": "@rotowirenfl.bsky.social: DJ Moore: Won't play Sunday \n\n https://www.rotowire.co"
+   }
+  },
+  "401873157|dariusmuasau|out": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Darius Muasau",
+   "status": "out",
+   "athlete": "4428072",
+   "espn": {
+    "seen": "2027-01-01T18:56:48.766Z",
+    "own": "2027-01-01T18:28:00.000Z"
+   }
+  },
+  "401873157|ericgregory|out": {
+   "game": "401873157",
+   "start": "2027-01-04T01:20Z",
+   "team": "17",
+   "name": "Eric Gregory",
+   "status": "out",
+   "athlete": "4567171",
+   "espn": {
+    "seen": "2027-01-01T18:56:48.766Z",
+    "own": "2027-01-01T18:28:00.000Z"
+   }
   }
  }
 }
