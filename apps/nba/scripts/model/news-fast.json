@@ -1,7 +1,7 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-01T21:06:37.000Z",
+  "rotowirenba.bsky.social": "2027-01-01T21:31:41.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
@@ -5153,6 +5153,19 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Jayson Tatum: Ruled out Friday \n\n https://www.rotowire.com/basketball/player/jayson-tatum-4108"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n634yclzru2a|joshgiddey|questionable|status",
+   "at": "2027-01-01T21:22:25.000Z",
+   "seen": "2027-01-01T21:31:44.998Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n634yclzru2a",
+   "player": "Josh Giddey",
+   "team": null,
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Josh Giddey: Listed as questionable for Saturday \n\n https://www.rotowire.com/basketball/player/josh-giddey-5366"
   }
  ]
 }
