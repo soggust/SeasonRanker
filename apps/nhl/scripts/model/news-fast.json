@@ -3,7 +3,7 @@
  "cursor": {
   "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
   "notfriedgehnic.bsky.social": "2026-12-31T22:33:22.599Z",
-  "dailyfaceoff.bsky.social": "2027-01-01T01:56:20.000Z",
+  "dailyfaceoff.bsky.social": "2027-01-01T03:30:52.000Z",
   "dfotoronto.bsky.social": "2027-01-01T00:17:08.660Z",
   "marklazerus.bsky.social": "2027-01-01T01:31:50.641Z"
  },
@@ -1996,6 +1996,19 @@
    "kind": "status",
    "confidence": 0.97,
    "text": "The Leafs have placed Nick Paul on IR"
+  },
+  {
+   "id": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5zb47umlm25|adamklapka|none|status",
+   "at": "2027-01-01T03:30:52.000Z",
+   "seen": "2027-01-01T04:15:39.455Z",
+   "handle": "dailyfaceoff.bsky.social",
+   "post": "at://did:plc:3uus7y6h3rlrk6sbctzxm4bg/app.bsky.feed.post/3n5zb47umlm25",
+   "player": "Adam Klapka",
+   "team": "CGY",
+   "status": "none",
+   "kind": "status",
+   "confidence": 0.3,
+   "text": "Flames’ Adam Klapka exits with injury after fight with Jets’ Tyrel Bauer"
   }
  ]
 }
