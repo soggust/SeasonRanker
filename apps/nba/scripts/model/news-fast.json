@@ -1,24 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-02T17:13:04.000Z",
+  "rotowirenba.bsky.social": "2027-01-02T17:34:48.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ihh3wc3p2f|draymondgreen|out|status",
-   "at": "2026-12-12T17:43:52.000Z",
-   "seen": "2026-12-12T17:50:05.857Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ihh3wc3p2f",
-   "player": "Draymond Green",
-   "team": "GS",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.93,
-   "text": "Draymond Green: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/draymond-green-3299"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4ir6e2uki2y|normanpowell|out|status",
    "at": "2026-12-12T20:37:56.000Z",
@@ -5270,6 +5257,32 @@
    "kind": "status",
    "confidence": 0.8,
    "text": "Paul George: Does not return Friday \n\n https://www.rotowire.com/basketball/player/paul-george-3114"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n657yomhh32k|jarrettallen|out|status",
+   "at": "2027-01-02T17:21:39.000Z",
+   "seen": "2027-01-02T17:46:25.081Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n657yomhh32k",
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Jarrett Allen: Won't play Saturday \n\n https://www.rotowire.com/basketball/player/jarrett-allen-4122"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n65aq7qm3k2f|joshgiddey|doubtful|status",
+   "at": "2027-01-02T17:34:48.000Z",
+   "seen": "2027-01-02T17:46:25.081Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n65aq7qm3k2f",
+   "player": "Josh Giddey",
+   "team": null,
+   "status": "doubtful",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "Josh Giddey: Downgraded to doubtful \n\n https://www.rotowire.com/basketball/player/josh-giddey-5366"
   }
  ]
 }
