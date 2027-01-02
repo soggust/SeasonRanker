@@ -1,7 +1,7 @@
 {
  "sport": "nhl",
  "cursor": {
-  "johnston-bot.bsky.social": "2026-12-30T23:22:32.558Z",
+  "johnston-bot.bsky.social": "2027-01-02T00:06:38.337Z",
   "notfriedgehnic.bsky.social": "2027-01-01T19:13:00.257Z",
   "dailyfaceoff.bsky.social": "2027-01-01T23:12:33.000Z",
   "dfotoronto.bsky.social": "2027-01-01T23:15:04.371Z",
@@ -1983,6 +1983,19 @@
    "kind": "status",
    "confidence": 0.5,
    "text": "Ducks’ Alex Killorn exits game with lower-body injury"
+  },
+  {
+   "id": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n63g5xvbln2i|nikitakucherov|out|status",
+   "at": "2027-01-02T00:06:38.337Z",
+   "seen": "2027-01-02T00:23:14.689Z",
+   "handle": "johnston-bot.bsky.social",
+   "post": "at://did:plc:ma4xzjexknxz7geuggbqbsmi/app.bsky.feed.post/3n63g5xvbln2i",
+   "player": "Nikita Kucherov",
+   "team": "TBL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.8,
+   "text": "The NHLPA has filed a grievance on behalf of Nikita Kucherov following the #TBLightning suspending him without pay"
   }
  ]
 }

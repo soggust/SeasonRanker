@@ -21551,6 +21551,42 @@
     "seen": "2027-01-02T00:01:08.614Z",
     "own": "2026-12-31T17:08:00.000Z"
    }
+  },
+  "401910239|marcussmart|out": {
+   "game": "401910239",
+   "start": "2027-01-02T01:30Z",
+   "team": "10",
+   "name": "Marcus Smart",
+   "status": "out",
+   "athlete": "2990992",
+   "espn": {
+    "seen": "2027-01-02T00:21:27.646Z",
+    "own": "2027-01-02T00:10:00.000Z"
+   }
+  },
+  "401910239|calebmartin|out": {
+   "game": "401910239",
+   "start": "2027-01-02T01:30Z",
+   "team": "6",
+   "name": "Caleb Martin",
+   "status": "out",
+   "athlete": "3138160",
+   "espn": {
+    "seen": "2027-01-02T00:21:27.646Z",
+    "own": "2027-01-02T00:05:00.000Z"
+   }
+  },
+  "401910239|danielgafford|out": {
+   "game": "401910239",
+   "start": "2027-01-02T01:30Z",
+   "team": "6",
+   "name": "Daniel Gafford",
+   "status": "out",
+   "athlete": "4278049",
+   "espn": {
+    "seen": "2027-01-02T00:21:27.646Z",
+    "own": "2027-01-02T00:03:00.000Z"
+   }
   }
  }
 }

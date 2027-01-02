@@ -3,6 +3,116 @@
  "days": 2,
  "signals": [
   {
+   "team": "26",
+   "abbr": "SEA",
+   "athlete": "4426385",
+   "player": "Zach Charbonnet",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.9,
+   "headline": "Seahawks' Zach Charbonnet set to return vs. Panthers",
+   "at": "2027-01-01T23:25:12.000Z"
+  },
+  {
+   "team": "16",
+   "abbr": "MIN",
+   "athlete": "4433970",
+   "player": "JJ McCarthy",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.5,
+   "headline": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
+   "at": "2027-01-01T22:22:42.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4692025",
+   "player": "Brian Branch",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
+   "at": "2027-01-01T22:05:30.000Z"
+  },
+  {
+   "team": "8",
+   "abbr": "DET",
+   "athlete": "4360383",
+   "player": "Kerby Joseph",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
+   "at": "2027-01-01T22:05:30.000Z"
+  },
+  {
+   "team": "6",
+   "abbr": "DAL",
+   "athlete": "4241389",
+   "player": "CeeDee Lamb",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "WR CeeDee Lamb not expected to clear protocol ahead of Giants game, coach says",
+   "at": "2027-01-01T21:23:56.000Z"
+  },
+  {
+   "team": "2",
+   "abbr": "BUF",
+   "athlete": "3915416",
+   "player": "DJ Moore",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+   "at": "2027-01-01T21:09:09.000Z"
+  },
+  {
+   "team": "2",
+   "abbr": "BUF",
+   "athlete": "3930086",
+   "player": "Dawson Knox",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.9,
+   "headline": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+   "at": "2027-01-01T21:09:09.000Z"
+  },
+  {
+   "team": "14",
+   "abbr": "LAR",
+   "athlete": "3122132",
+   "player": "Myles Garrett",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.6,
+   "headline": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
+   "at": "2027-01-01T20:29:24.000Z"
+  },
+  {
+   "team": "3",
+   "abbr": "CHI",
+   "athlete": "4685504",
+   "player": "Sam Roush",
+   "kind": "role",
+   "direction": "down",
+   "confidence": 0.8,
+   "headline": "Bears rookie TE Sam Roush out rest of regular season with lacerated kidney",
+   "at": "2027-01-01T19:21:45.000Z"
+  },
+  {
+   "team": "28",
+   "abbr": "WSH",
+   "athlete": "3886598",
+   "player": "Jauan Jennings",
+   "kind": "return",
+   "direction": "up",
+   "confidence": 0.7,
+   "headline": "Source: WR Jennings to make Commanders debut vs. Jaguars",
+   "at": "2027-01-01T18:49:57.000Z"
+  },
+  {
    "team": "25",
    "abbr": "SF",
    "athlete": "3117251",
@@ -36,5 +146,5 @@
    "at": "2026-12-31T04:02:57.000Z"
   }
  ],
- "at": "2027-01-01T23:16:01.833Z"
+ "at": "2027-01-02T00:23:14.689Z"
 }

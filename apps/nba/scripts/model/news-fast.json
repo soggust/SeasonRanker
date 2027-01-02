@@ -1,37 +1,11 @@
 {
  "sport": "nba",
  "cursor": {
-  "rotowirenba.bsky.social": "2027-01-01T23:05:25.000Z",
+  "rotowirenba.bsky.social": "2027-01-02T00:03:08.000Z",
   "insidenbanews.bsky.social": "2026-12-18T21:07:21.119Z",
   "shamsbot.bsky.social": "2026-12-31T23:00:20.000Z"
  },
  "claims": [
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gkvzaufc2f|lameloball|out|status",
-   "at": "2026-12-11T23:40:35.000Z",
-   "seen": "2026-12-11T23:46:18.399Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gkvzaufc2f",
-   "player": "LaMelo Ball",
-   "team": "CHA",
-   "status": "out",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "LaMelo Ball: Ruled out for Saturday \n\n https://www.rotowire.com/basketball/player/lamelo-ball-5151"
-  },
-  {
-   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gmlqrmtq2b|jusufnurkic|questionable|status",
-   "at": "2026-12-12T00:10:38.000Z",
-   "seen": "2026-12-12T00:29:01.839Z",
-   "handle": "rotowirenba.bsky.social",
-   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gmlqrmtq2b",
-   "player": "Jusuf Nurkic",
-   "team": null,
-   "status": "questionable",
-   "kind": "status",
-   "confidence": 0.95,
-   "text": "Jusuf Nurkic: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/jusuf-nurkic-3580"
-  },
   {
    "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4gqbwq5xy2u|damianlillard|doubtful|status",
    "at": "2026-12-12T01:16:43.000Z",
@@ -5205,6 +5179,58 @@
    "kind": "status",
    "confidence": 0.95,
    "text": "Walker Kessler: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/walker-kessler-5644"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63ei2rqum2f|vjedgecombe|out|status",
+   "at": "2027-01-01T23:36:30.000Z",
+   "seen": "2027-01-02T00:23:14.689Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63ei2rqum2f",
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "VJ Edgecombe: Ruled out Friday \n\n https://www.rotowire.com/basketball/player/vj-edgecombe-6550"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63fbaezz424|oganunoby|questionable|status",
+   "at": "2027-01-01T23:50:35.000Z",
+   "seen": "2027-01-02T00:23:14.689Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63fbaezz424",
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.9,
+   "text": "OG Anunoby: Questionable for Saturday \n\n https://www.rotowire.com/basketball/player/og-anunoby-4121"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63frbjvb52g|cooperflagg|out|status",
+   "at": "2027-01-01T23:59:33.000Z",
+   "seen": "2027-01-02T00:23:14.689Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63frbjvb52g",
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Cooper Flagg: Ruled out Friday \n\n https://www.rotowire.com/basketball/player/cooper-flagg-6548"
+  },
+  {
+   "id": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63fxotizv26|danielgafford|out|status",
+   "at": "2027-01-02T00:03:08.000Z",
+   "seen": "2027-01-02T00:23:14.689Z",
+   "handle": "rotowirenba.bsky.social",
+   "post": "at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n63fxotizv26",
+   "player": "Daniel Gafford",
+   "team": null,
+   "status": "out",
+   "kind": "status",
+   "confidence": 0.85,
+   "text": "Daniel Gafford: Sidelined versus Houston \n\n https://www.rotowire.com/basketball/player/daniel-gafford-4824"
   }
  ]
 }
