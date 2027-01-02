@@ -5,9 +5,9 @@
   "rapsheet.bsky.social": "2027-01-01T21:07:07.936Z",
   "nflnewsreposterbot.bsky.social": "2026-12-31T18:41:15.577Z",
   "insidenflnews.bsky.social": "2027-01-02T15:37:25.872Z",
-  "nflnewsposter.bsky.social": "2027-01-02T16:55:49.417Z",
-  "rotoworld-fb.bsky.social": "2027-01-02T16:16:48.000Z",
-  "rotowirenfl.bsky.social": "2027-01-02T16:41:47.000Z"
+  "nflnewsposter.bsky.social": "2027-01-02T17:02:39.828Z",
+  "rotoworld-fb.bsky.social": "2027-01-02T17:05:37.000Z",
+  "rotowirenfl.bsky.social": "2027-01-02T16:56:24.000Z"
  },
  "claims": [
   {
@@ -16701,6 +16701,32 @@
    "kind": "status",
    "confidence": 0.9,
    "text": "Geno Smith: Considered game-time decision \n\n https://www.rotowire.com/football/player/geno-smith-8743"
+  },
+  {
+   "id": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n656lk5z4h2v|joshjacobs|questionable|status",
+   "at": "2027-01-02T16:56:24.000Z",
+   "seen": "2027-01-02T17:16:53.488Z",
+   "handle": "rotowirenfl.bsky.social",
+   "post": "at://did:plc:jitd4nqasdhftyqsw25mjhl2/app.bsky.feed.post/3n656lk5z4h2v",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "Josh Jacobs: Game-time decision for MNF \n\n https://www.rotowire.com/football/player/josh-jacobs-13582"
+  },
+  {
+   "id": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n6573zteel2g|joshjacobs|questionable|status",
+   "at": "2027-01-02T17:05:37.000Z",
+   "seen": "2027-01-02T17:16:53.488Z",
+   "handle": "rotoworld-fb.bsky.social",
+   "post": "at://did:plc:lbe3b7ce6n7oa6cbl5jwoifo/app.bsky.feed.post/3n6573zteel2g",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "status": "questionable",
+   "kind": "status",
+   "confidence": 0.95,
+   "text": "LaFleur: Josh Jacobs (quad) to be game-time decision"
   }
  ]
 }
